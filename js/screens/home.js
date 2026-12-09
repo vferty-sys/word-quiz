@@ -1,0 +1,202 @@
+// 홈 화면 (S1)
+// 제목 아래 두 칸: 왼쪽 단어시험, 오른쪽 백백시험 (2026-11-29 변경: 단어장은 시험 종류별로 따로 만든다)
+// 칸마다 [+ 새 단어장]과 그 종류의 단어장 카드 목록(이름, 단어 수, [고치기]). 카드를 누르면 시험 선택(S3)
+// 제목 아래 [기록] [오답노트] [백업] 버튼 줄 (11단계). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
+
+Screens.home = {
+  // 시험 종류 칸: [값, 칸 제목]
+  EXAMS: [["word", Books.EXAM_TITLE.word], ["baekbaek", Books.EXAM_TITLE.baekbaek]],
+  // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
+  TOGGLES: [
+    { key: "ttsOn", id: "btn-tts", on: "🔊 발음 켜짐", off: "🔇 발음 꺼짐" },
+    { key: "soundOn", id: "btn-sound", on: "🎵 효과음 켜짐", off: "🎵 효과음 꺼짐" }
+  ],
+  // 버튼 줄: [화면 이름, 버튼 id, 글자]. 그 화면이 없으면 버튼을 그리지 않는다
+  ACTIONS: [["records", "btn-records", "기록"], ["wrongNote", "btn-wrong-note", "오답노트"], ["backup", "btn-backup", "백업"]],
+
+  // 오늘 (테스트에서 바꿔 끼울 수 있다)
+  now: function () { return new Date(); },
+
+  // 홈 백업 안내 (05 문서 1장): { text, warn(노란 상자) } 또는 null(안내 없음)
+  // 예: 단어장 있음 + 백업 없음 → { "아직 백업한 적이 없어요. …", warn: true }
+  //     8일 전 → { "마지막 백업이 8일 전이에요. …", warn: true }, 2일 전 → { "마지막 백업: 11월 27일", warn: false }
+  //     단어장도 백업도 없음 → null
+  backupNotice: function (data, now) {
+    var DAY_MS = 24 * 60 * 60 * 1000;
+    var please = "[백업]에서 파일로 저장해 주세요";
+    if (!data.lastBackupAt) {
+      return data.books.length > 0 ? { text: "아직 백업한 적이 없어요. " + please, warn: true } : null;
+    }
+    var elapsed = now.getTime() - new Date(data.lastBackupAt).getTime();
+    // 오늘보다 뒤이거나 읽을 수 없는 날짜(PC 시계가 틀림 등)는 알 수 없는 것으로 보고 다시 백업하게 한다
+    if (isNaN(elapsed) || elapsed < 0) return { text: "마지막 백업 날짜를 알 수 없어요. " + please, warn: true };
+    if (elapsed > 7 * DAY_MS) {
+      return { text: "마지막 백업이 " + Math.floor(elapsed / DAY_MS) + "일 전이에요. " + please, warn: true };
+    }
+    return { text: "마지막 백업: " + Records.dayLabel(data.lastBackupAt), warn: false };
+  },
+
+  render: function (container) {
+    var screen = document.createElement("div");
+    screen.className = "screen";
+
+    // 제목 줄: 왼쪽 제목, 오른쪽 🔊 발음 / 🎵 효과음 켜기·끄기 (05 문서 5장)
+    var titleRow = document.createElement("div");
+    titleRow.className = "home-title-row";
+    var title = document.createElement("h1");
+    title.textContent = "영어 단어 외우기";
+    titleRow.appendChild(title);
+    var toggles = document.createElement("div");
+    toggles.className = "home-toggles";
+    Screens.home.TOGGLES.forEach(function (t) {
+      var on = !!App.data.settings[t.key];
+      var btn = document.createElement("button");
+      btn.id = t.id;
+      btn.className = "btn btn-toggle" + (on ? "" : " off");
+      btn.textContent = on ? t.on : t.off;
+      btn.addEventListener("click", function () {
+        var saved = App.changeAndSave(function () { App.data.settings[t.key] = !App.data.settings[t.key]; });
+        if (saved) {
+          App.go("home");
+          return;
+        }
+        var message = screen.querySelector("#settings-message") || document.createElement("p");
+        message.id = "settings-message";
+        message.className = "notice";
+        message.textContent = App.saveFailMessage();
+        titleRow.insertAdjacentElement("afterend", message);
+      });
+      toggles.appendChild(btn);
+    });
+    titleRow.appendChild(toggles);
+    screen.appendChild(titleRow);
+
+    var actions = document.createElement("div");
+    actions.className = "home-actions";
+    Screens.home.ACTIONS.forEach(function (a) {
+      if (!Object.prototype.hasOwnProperty.call(Screens, a[0])) return;
+      var btn = document.createElement("button");
+      btn.id = a[1];
+      btn.className = "btn";
+      btn.textContent = a[2];
+      btn.addEventListener("click", function () { App.go(a[0]); });
+      actions.appendChild(btn);
+    });
+    screen.appendChild(actions);
+
+    var backup = Screens.home.backupNotice(App.data, Screens.home.now());
+    if (backup) {
+      var backupEl = document.createElement("p");
+      backupEl.id = "backup-notice";
+      backupEl.className = backup.warn ? "notice" : "backup-last";
+      backupEl.textContent = backup.text;
+      screen.appendChild(backupEl);
+    }
+
+    var notices = [Screens.home.noticeFor(App.loadProblem, App.safeToSave)];
+    if (Sound.status() === "none") notices.push("영어 음성을 찾지 못했어요");
+    notices.forEach(function (text) {
+      if (!text) return;
+      var notice = document.createElement("p");
+      notice.className = "notice";
+      notice.textContent = text;
+      screen.appendChild(notice);
+    });
+
+    var columns = document.createElement("div");
+    columns.className = "home-columns";
+    Screens.home.EXAMS.forEach(function (exam) {
+      columns.appendChild(Screens.home.column(exam[0], exam[1]));
+    });
+    screen.appendChild(columns);
+
+    container.appendChild(screen);
+  },
+
+  // 시험 종류 칸 하나: 제목, [+ 새 단어장], 그 종류의 단어장 카드(새로 만든 것이 먼저) 또는 빈 안내
+  // 예: column("baekbaek", "백백시험") → h2 "백백시험", #btn-new-baekbaek, 백백시험 단어장 카드들
+  column: function (examType, title) {
+    var column = document.createElement("div");
+    column.className = "book-column";
+    column.setAttribute("data-exam", examType);
+
+    var heading = document.createElement("h2");
+    heading.textContent = title;
+    column.appendChild(heading);
+
+    var newBtn = document.createElement("button");
+    newBtn.id = "btn-new-" + examType;
+    newBtn.className = "btn btn-primary";
+    newBtn.textContent = "+ 새 단어장";
+    newBtn.addEventListener("click", function () { App.go("bookEdit", { examType: examType }); });
+    column.appendChild(newBtn);
+
+    var books = Books.sorted(App.data, examType);
+    if (books.length === 0) {
+      var empty = document.createElement("p");
+      empty.className = "empty";
+      empty.textContent = "아직 단어장이 없어요";
+      column.appendChild(empty);
+    } else {
+      var list = document.createElement("div");
+      list.className = "book-list";
+      books.forEach(function (book) { list.appendChild(Screens.home.card(book)); });
+      column.appendChild(list);
+    }
+    return column;
+  },
+
+  // 단어장 카드 하나: 이름, 단어 수, [고치기]. 카드를 누르면 시험 선택(S3)
+  card: function (book) {
+    var card = document.createElement("div");
+    card.className = "book-card";
+    card.addEventListener("click", function () { App.go("testSelect", { bookId: book.id }); });
+
+    var name = document.createElement("div");
+    name.className = "book-name";
+    name.textContent = book.name;
+    card.appendChild(name);
+
+    var count = document.createElement("div");
+    count.className = "book-count";
+    count.textContent = "단어 " + book.words.length + "개";
+    card.appendChild(count);
+
+    // 시험 완료 ⭐: 단어시험 단어장은 어려운 모드 통과, 백백시험 단어장은 주관식 통과
+    var progress = Progress.of(book, App.data.currentStudentId);
+    var starText = Books.examTypeOf(book.examType) === "baekbaek"
+      ? (progress.baekbaek.writePassed ? "백백시험 완료 ⭐" : null)
+      : (progress.word.hardPassed ? "단어시험 완료 ⭐" : null);
+    if (starText) {
+      var stars = document.createElement("div");
+      stars.className = "book-stars";
+      stars.textContent = starText;
+      card.appendChild(stars);
+    }
+
+    var editBtn = document.createElement("button");
+    editBtn.className = "btn btn-edit";
+    editBtn.textContent = "고치기";
+    editBtn.addEventListener("click", function (e) {
+      e.stopPropagation(); // 카드 클릭(시험 선택)으로 번지지 않게
+      App.go("bookEdit", { bookId: book.id });
+    });
+    card.appendChild(editBtn);
+
+    return card;
+  },
+
+  // 불러오기 문제에 맞는 안내 문구. 문제가 없으면 null
+  noticeFor: function (problem, safeToSave) {
+    if (problem === "corrupt" || problem === "newer") {
+      if (!safeToSave) {
+        return "저장된 자료를 읽지 못했어요. 예전 자료를 지키려고 지금은 저장하지 않아요.";
+      }
+      return "저장된 자료를 읽지 못해서 새로 시작했어요. 예전 자료는 따로 보관해 두었어요.";
+    }
+    if (problem === "unavailable") {
+      return "이 브라우저 설정에서는 저장이 안 돼요. 시크릿 창이 아닌 보통 창에서 열고, 사이트 데이터 저장이 막혀 있지 않은지 확인해 주세요.";
+    }
+    return null;
+  }
+};

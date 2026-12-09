@@ -1,0 +1,304 @@
+// 어려운 모드 화면 (S7, 주관식) — docs/02_MODE_WORD.md [3], 채점은 docs/04_QUIZ_RULES.md 4장
+// 백백시험 주관식도 이 화면을 쓴다 (docs/03_MODE_BAEKBAEK.md [4]): 늘 영→한, 힌트 없음, 기록 단계 "write"
+// 영→한: 영어를 보고 뜻을 한글로 쓴다 (문제가 나올 때 영어를 읽어 줌)
+// 한→영: 뜻을 보고 영어 철자를 쓴다 (단어장에 뜻이 겹치는 단어가 있으면 첫 글자 힌트, 채점 뒤 정답 영어를 읽어 줌)
+// Enter 또는 [제출]. 한글 조합 중 Enter와 빈 답은 제출하지 않는다.
+//   정답: 초록 → 0.8초 뒤 저절로 다음 (발음 중이면 끝날 때까지, 최대 2초)
+//   오답: 빨강 + 내가 쓴 답·정답 + 하트 감소 → [확인]을 눌러야 다음 (하트가 다 없어졌으면 결과 화면)
+
+Screens.hard = (function () {
+  var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
+  var DELAY = 800;     // 정답 뒤 넘어가기까지
+  var MAX_WAIT = 2000; // 발음이 끝나지 않아도 넘어가는 때
+  var OK_GUARD = 700;  // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다 (정답을 보도록, 사용자 결정)
+  var TITLE = { word: "어려운 모드", baekbaek: "백백시험 주관식" }; // 위 표시 (시험마다)
+  var WRONG_SCRIPT = "한/영 키를 눌러 바꿔 쓰세요";
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function render(container, params) {
+    var mode = params.mode || "word";
+    var studentId = App.data.currentStudentId;
+    var book = Books.find(App.data, params.bookId);
+    var screen = el("div", "screen quiz-screen");
+
+    if (!book) {
+      screen.appendChild(el("p", "notice", "단어장을 찾을 수 없어요"));
+      container.appendChild(screen);
+      return;
+    }
+
+    var bookId = book.id;
+    var title = TITLE[mode] || TITLE.word;
+    // 백백시험: 실제 시험처럼 영어를 보고 뜻을 쓰는 방향만, 기록·통과 표시는 "write" 단계로
+    var session = mode === "baekbaek"
+      ? QuizSession.createHard(book.words, api.rng, { direction: "en-ko", stage: "write" })
+      : QuizSession.createHard(book.words, api.rng);
+    var clock = api.clock;
+    var timers = [];
+    var active = true;       // 이 화면을 떠나면 false
+    var locked = false;      // 제출한 뒤 다음 문제가 나오기 전까지 true
+    var waitingOk = false;   // 오답 뒤 [확인]을 기다리는 중
+    var okReady = false;     // [확인]을 누를 수 있는지 (틀린 뒤 0.7초가 지나면 true)
+    var promptDone = true;   // 영→한 문제 발음을 다 읽었는지
+    var onPromptDone = null;
+
+    // 위쪽: [그만하기] · 진행 · 하트
+    var topBar = el("div", "top-bar");
+    var quitBtn = el("button", "btn", "그만하기");
+    quitBtn.id = "btn-quit";
+    var progress = el("div", "progress-text");
+    progress.id = "hard-progress";
+    var hearts = el("div", "hearts");
+    hearts.id = "hearts";
+    topBar.appendChild(quitBtn);
+    topBar.appendChild(progress);
+    topBar.appendChild(hearts);
+    screen.appendChild(topBar);
+
+    var promptBox = el("div", "prompt");
+    promptBox.id = "prompt";
+    screen.appendChild(promptBox);
+
+    var guide = el("p", "answer-guide");
+    guide.id = "answer-guide";
+    screen.appendChild(guide);
+
+    var answerRow = el("div", "answer-row");
+    var input = el("input", "answer-input");
+    input.id = "answer-input";
+    input.type = "text";
+    input.setAttribute("spellcheck", "false");
+    input.setAttribute("autocomplete", "off");
+    var submitBtn = el("button", "btn btn-primary", "제출");
+    submitBtn.id = "btn-submit";
+    answerRow.appendChild(input);
+    answerRow.appendChild(submitBtn);
+    screen.appendChild(answerRow);
+
+    var feedback = el("div", "feedback");
+    feedback.id = "feedback";
+    screen.appendChild(feedback);
+
+    var okBtn = el("button", "btn btn-primary btn-ok", "확인");
+    okBtn.id = "btn-ok";
+    okBtn.hidden = true;
+    screen.appendChild(okBtn);
+
+    container.appendChild(screen);
+
+    function later(fn, ms) {
+      timers.push(clock.set(function () { if (active) fn(); }, ms));
+    }
+
+    function clearTimers() {
+      timers.forEach(function (id) { clock.clear(id); });
+      timers = [];
+    }
+
+    function stopAll() {
+      active = false;
+      clearTimers();
+    }
+
+    function speakPrompt(question) {
+      promptDone = false;
+      Sound.speak(question.word.en, function () {
+        promptDone = true;
+        if (onPromptDone) onPromptDone();
+      });
+    }
+
+    function showQuestion() {
+      clearTimers();
+      locked = false;
+      waitingOk = false;
+      okReady = false;
+      onPromptDone = null;
+      var question = QuizSession.current(session);
+      var english = question.direction === "en-ko";
+
+      progress.textContent = title + " " + (session.index + 1) + " / " + session.total;
+      hearts.textContent = QuizSession.heartsText(session);
+
+      promptBox.innerHTML = "";
+      var text = el("div", "prompt-text " + (english ? "prompt-en" : "prompt-ko"), question.prompt);
+      text.id = "prompt-text";
+      promptBox.appendChild(text);
+      if (question.hint) {
+        var hintEl = el("span", "prompt-hint", "(" + question.hint + ")");
+        hintEl.id = "hint";
+        promptBox.appendChild(hintEl);
+      }
+      if (english && Sound.enabled() && Sound.status() !== "none") {
+        var speakBtn = el("button", "btn btn-speak", "🔊");
+        speakBtn.setAttribute("aria-label", "발음 듣기");
+        // 누를 때 포커스를 가져가지 않게 (입력칸에서 계속 쓸 수 있게)
+        speakBtn.addEventListener("mousedown", function (e) { e.preventDefault(); });
+        speakBtn.addEventListener("click", function () {
+          speakPrompt(question);
+          refocus();
+        });
+        promptBox.appendChild(speakBtn);
+      }
+
+      guide.textContent = english ? "뜻을 한글로 쓰세요" : "영어 철자를 쓰세요";
+      input.value = "";
+      input.readOnly = false;
+      input.className = "answer-input";
+      input.setAttribute("lang", english ? "ko" : "en");
+      submitBtn.disabled = false;
+      feedback.innerHTML = "";
+      feedback.className = "feedback";
+      okBtn.hidden = true;
+      input.focus();
+
+      Sound.stop();
+      promptDone = true;
+      if (english) speakPrompt(question);
+    }
+
+    function submit() {
+      if (locked || !active) return;
+      var text = input.value;
+      if (Grader.isBlank(text)) return; // 빈 답(기호만 있는 답 포함)은 제출하지 않는다 (04 문서 4장)
+
+      var question = QuizSession.current(session);
+      var english = question.direction === "en-ko";
+
+      // 한/영을 안 바꾸고 친 답은 채점하지 않고 알려 준다 (사용자 결정)
+      if (Grader.wrongScript(text, question.direction, question.word)) {
+        feedback.className = "feedback feedback-warn";
+        feedback.textContent = WRONG_SCRIPT;
+        input.select();
+        return;
+      }
+
+      locked = true;
+      input.readOnly = true;
+      submitBtn.disabled = true;
+      var result = QuizSession.submit(session, text);
+      hearts.textContent = QuizSession.heartsText(session);
+      Sound.effect(result.correct ? "correct" : "wrong");
+
+      if (result.correct) {
+        input.classList.add("correct");
+        feedback.className = "feedback feedback-correct";
+        feedback.textContent = "정답!";
+        waitThenNext(question, english);
+      } else {
+        input.classList.add("wrong");
+        feedback.className = "feedback feedback-wrong";
+        feedback.appendChild(el("div", "", "내가 쓴 답: " + text.trim()));
+        feedback.appendChild(el("div", "feedback-answer", "정답: " + result.expected));
+        if (!english) Sound.speak(question.word.en);
+        waitingOk = true;
+        okBtn.hidden = false;
+        okBtn.focus();
+        later(function () { okReady = true; }, OK_GUARD);
+      }
+    }
+
+    // 정답 뒤: 0.8초가 지나고 발음도 끝나면 넘어간다 (발음이 끝나지 않아도 2초에는 넘어간다)
+    function waitThenNext(question, english) {
+      var delayDone = false;
+      var speechDone = english ? promptDone : false;
+      var moved = false;
+      function move() {
+        if (moved) return;
+        moved = true;
+        next();
+      }
+      function maybeMove() {
+        if (delayDone && speechDone) move();
+      }
+      function speechFinished() {
+        speechDone = true;
+        if (active) maybeMove();
+      }
+      if (english) {
+        if (!speechDone) onPromptDone = speechFinished;
+      } else {
+        Sound.speak(question.word.en, speechFinished);
+      }
+      later(function () { delayDone = true; maybeMove(); }, DELAY);
+      later(move, MAX_WAIT);
+    }
+
+    function next() {
+      clearTimers();
+      if (session.finished) finish();
+      else showQuestion();
+    }
+
+    // 시도가 끝났다: 기록과 통과 표시를 저장하고 결과 화면으로
+    function finish() {
+      stopAll();
+      var passed = QuizSession.passed(session);
+      var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
+      var saved = App.changeAndSave(function () {
+        App.data.attempts.push(attempt);
+        if (passed) Progress.markPassed(Books.find(App.data, bookId), studentId, mode, session.stage);
+      });
+      App.go("result", {
+        bookId: bookId,
+        mode: mode,
+        stage: session.stage,
+        passed: passed,
+        wrongItems: session.wrongItems,
+        newlyOpened: false,
+        saveMessage: saved ? null : App.saveFailMessage()
+      });
+    }
+
+    input.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      if (e.isComposing || e.keyCode === 229) return; // 한글 조합 중 Enter는 제출이 아니다
+      e.preventDefault();
+      submit();
+    });
+    submitBtn.addEventListener("click", submit);
+
+    // [확인]은 click으로만 넘어간다 (Enter로 누르면 브라우저가 click을 보낸다). 다음 입력칸 포커스는 그 뒤에
+    okBtn.addEventListener("click", function () {
+      if (!waitingOk || !okReady || !active) return;
+      waitingOk = false;
+      Sound.stop();
+      next();
+    });
+
+    // 쓰던 곳으로 포커스를 돌려준다 (오답 뒤면 [확인], 아니면 입력칸)
+    function refocus() {
+      if (waitingOk) okBtn.focus();
+      else input.focus();
+    }
+
+    quitBtn.addEventListener("click", function () {
+      if (!App.confirm(QUIT_CONFIRM)) {
+        refocus();
+        return;
+      }
+      stopAll();
+      Sound.stop();
+      App.go("testSelect", { bookId: bookId });
+    });
+
+    showQuestion();
+  }
+
+  var api = {
+    render: render,
+    modes: ["word", "baekbaek"], // 지원하는 시험 (백백시험은 주관식 단계)
+    rng: Math.random, // 테스트에서 정해진 값을 주는 함수로 바꿔 끼운다
+    clock: {
+      set: function (fn, ms) { return setTimeout(fn, ms); },
+      clear: function (id) { clearTimeout(id); }
+    }
+  };
+  return api;
+})();

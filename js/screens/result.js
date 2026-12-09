@@ -1,0 +1,183 @@
+// 단계 결과 화면 (S9) — 5지선다·어려운 모드 등이 끝나면 보여 준다
+// 통과하면 화면 가득 별·색종이가 떨어지고 2.9초 뒤 사라진다 (단계 통과 40개, 시험 완료 80개. 클릭을 막지 않음, 05 문서 5장)
+// 통과: 칭찬 + 처음 열린 단계 안내 + 한 번 더 볼 단어 + 다음 단계 버튼(그 화면이 있을 때만)
+// 실패: 틀린 문제와 정답 + [처음부터 다시]
+// params = { bookId, mode, stage, passed, wrongItems, newlyOpened, saveMessage }
+
+Screens.result = (function () {
+  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
+  var GIVEN_LABEL = { mcq: "고른 답", remove: "누른 단어" }; // 실패 목록의 "학생 답" 이름표 (그 밖은 "쓴 답")
+  // 시험을 다 끝낸 표시: 그 시험의 마지막 단계와 저장된 통과 표시, 글
+  var COMPLETE = {
+    word: { stage: "hard", key: "hardPassed", text: "단어시험 완료 ⭐" },
+    baekbaek: { stage: "write", key: "writePassed", text: "백백시험 완료 ⭐" }
+  };
+  // 통과하면 열리는 다음 단계 (시험마다 다름)
+  var NEXT_STAGE = {
+    word: { mcq: "hard" },
+    baekbaek: { mcq: "remove", remove: "write" }
+  };
+
+  var CELEBRATE_MS = 2900;                             // 칭찬 층을 지우기까지 (가장 늦은 조각: 2.2초 + 늦게 시작 0.6초)
+  var PIECES = ["⭐", "🌟", "✨", "●", "■", "▲"];       // 별·색종이 조각
+  var COLORS = ["#f5b700", "#e8505b", "#3b6fd8", "#2e9e44", "#9b59b6", "#ff8c42"];
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  // 받침이 있으면 "이", 없으면 "가"
+  // 예: "어려운 모드" → "가", "주관식" → "이"
+  function subjectParticle(word) {
+    var code = word.charCodeAt(word.length - 1) - 0xac00;
+    if (code < 0 || code >= 11172) return "가";
+    return code % 28 === 0 ? "가" : "이";
+  }
+
+  // 틀린 단어의 뜻 전체. 단어장에서 찾고, 없으면 기록의 정답 글
+  function meaningsOf(book, item) {
+    var word = book && book.words.filter(function (w) { return w.id === item.wordId; })[0];
+    return word ? word.meanings.join(", ") : item.expected;
+  }
+
+  // 칭찬 층: 클릭을 막지 않고(pointer-events: none) 읽기 도구에는 숨긴다. 조각마다 위치·늦게 시작·색을 무작위로
+  // 예: celebrate(40) → <div class="celebrate" aria-hidden="true"> 안에 span.confetti 40개 (left 0~100%, 0~0.6초 늦게)
+  function celebrate(count) {
+    var rng = api.rng;
+    var layer = el("div", "celebrate");
+    layer.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < count; i++) {
+      var piece = el("span", "confetti", PIECES[Math.floor(rng() * PIECES.length)]);
+      piece.style.left = (rng() * 100).toFixed(1) + "%";
+      piece.style.animationDelay = (rng() * 0.6).toFixed(2) + "s";
+      piece.style.color = COLORS[Math.floor(rng() * COLORS.length)];
+      layer.appendChild(piece);
+    }
+    return layer;
+  }
+
+  function render(container, params) {
+    var book = Books.find(App.data, params.bookId);
+    var timer = null; // 칭찬 층을 지우는 예약 (화면을 떠나면 지운다)
+    function leave(screenName, screenParams) {
+      if (timer !== null) api.clock.clear(timer);
+      App.go(screenName, screenParams);
+    }
+    var label = STAGE_LABEL[params.stage] || params.stage;
+    var next = (NEXT_STAGE[params.mode] || NEXT_STAGE.word)[params.stage];
+
+    var screen = el("div", "screen");
+    var box = el("div", "result-box " + (params.passed ? "result-pass" : "result-fail"));
+
+    if (params.passed) {
+      var stars = el("div", "result-stars");
+      ["⭐", "🌟", "⭐"].forEach(function (s) { stars.appendChild(el("span", "", s)); });
+      box.appendChild(stars);
+    }
+
+    var title = el("h1", "", params.passed ? "대단해요! " + label + " 통과! 🎉" : "아쉬워요! 처음부터 다시 해 봐요");
+    title.id = "result-title";
+    box.appendChild(title);
+
+    // 시험 완료 ⭐: 그 시험의 마지막 단계를 통과했고 그 표시가 저장되었을 때 (02 문서 [3], 03 문서 [4])
+    var done = COMPLETE[params.mode];
+    var completed = params.passed && !!done && params.stage === done.stage && !!book &&
+      Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
+    if (completed) {
+      var complete = el("p", "result-complete", done.text);
+      complete.id = "result-complete";
+      complete.classList.add("complete-pulse");
+      box.appendChild(complete);
+    }
+
+    if (params.passed && params.newlyOpened && next) {
+      var nextLabel = STAGE_LABEL[next];
+      var open = el("p", "result-open", nextLabel + subjectParticle(nextLabel) + " 열렸어요!");
+      open.id = "result-open";
+      box.appendChild(open);
+    }
+
+    if (params.saveMessage) {
+      var message = el("p", "message-error", params.saveMessage);
+      message.id = "save-message";
+      box.appendChild(message);
+    }
+
+    var items = params.wrongItems || [];
+    var givenLabel = GIVEN_LABEL[params.stage] || "쓴 답"; // 5지선다는 고르고, 제거 단계는 누르고, 주관식은 쓴다
+    if (items.length > 0) {
+      var wrong = el("div", "result-wrong");
+      wrong.id = "result-wrong";
+      wrong.appendChild(el("h2", "", params.passed ? "이 단어는 한 번 더 보세요" : "틀린 문제"));
+      var list = el("ul", "");
+      // 통과 화면의 "한 번 더 보세요"는 같은 단어를 한 번만 (제거 단계는 한 뜻에서 여러 번 틀릴 수 있다)
+      var seen = {};
+      var shown = params.passed ? items.filter(function (item) {
+        var key = item.wordId || String(item.en).toLowerCase();
+        if (seen[key]) return false;
+        seen[key] = true;
+        return true;
+      }) : items;
+      shown.forEach(function (item) {
+        var text = params.passed
+          ? item.en + " — " + meaningsOf(book, item)
+          : "문제: " + item.prompt + " / " + givenLabel + ": " + item.given + " / 정답: " + item.expected;
+        list.appendChild(el("li", "", text));
+      });
+      wrong.appendChild(list);
+      box.appendChild(wrong);
+    }
+
+    // 다음 단계 버튼: 통과했고, 그 단계가 저장된 진행에서 정말 열렸고, 그 화면이 있을 때만
+    // (저장에 실패한 통과는 진행이 되돌려져서 열리지 않은 것으로 본다)
+    var nextOpened = !!(book && next) && Progress.stages(book, App.data.currentStudentId, params.mode)
+      .some(function (s) { return s.stage === next && s.state !== "locked"; });
+    // 단계 → 화면 이름은 Progress.screenFor (백백 주관식 → 어려운 모드 화면), 그 화면이 이 시험을 지원해야 한다
+    var nextScreen = next ? Progress.screenFor(params.mode, next) : null;
+    var actions = el("div", "actions");
+    if (params.passed && nextOpened && App.canOpen(nextScreen, params.mode)) {
+      var nextBtn = el("button", "btn btn-primary", STAGE_LABEL[next] + " 시작하기");
+      nextBtn.id = "btn-next-stage";
+      nextBtn.addEventListener("click", function () { leave(nextScreen, { bookId: params.bookId, mode: params.mode }); });
+      actions.appendChild(nextBtn);
+    }
+    if (!params.passed) {
+      var retryBtn = el("button", "btn btn-primary", "처음부터 다시");
+      retryBtn.id = "btn-retry";
+      retryBtn.addEventListener("click", function () {
+        leave(Progress.screenFor(params.mode, params.stage), { bookId: params.bookId, mode: params.mode });
+      });
+      actions.appendChild(retryBtn);
+    }
+    var backBtn = el("button", "btn", "시험 선택으로");
+    backBtn.id = "btn-back";
+    backBtn.addEventListener("click", function () { leave("testSelect", { bookId: params.bookId }); });
+    actions.appendChild(backBtn);
+    box.appendChild(actions);
+
+    screen.appendChild(box);
+    if (params.passed) {
+      var layer = celebrate(completed ? 80 : 40);
+      screen.appendChild(layer);
+      timer = api.clock.set(function () {
+        timer = null;
+        if (layer.parentNode) layer.parentNode.removeChild(layer);
+      }, CELEBRATE_MS);
+    }
+    container.appendChild(screen);
+  }
+
+  var api = {
+    render: render,
+    rng: Math.random, // 조각 위치·색 (테스트에서 바꿔 끼운다)
+    // 시간 예약 (테스트에서 가짜 시계로 바꿔 끼운다)
+    clock: {
+      set: function (fn, ms) { return setTimeout(fn, ms); },
+      clear: function (id) { clearTimeout(id); }
+    }
+  };
+  return api;
+})();

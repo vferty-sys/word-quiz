@@ -1,0 +1,152 @@
+// records.js — 기록(S10)·오답노트(S11) 계산 (docs/05_DATA_SCREENS.md 2장 Attempt, 3장 S10·S11)
+// 화면과 따로, 저장된 시도 기록(data.attempts)에서 목록을 만든다.
+
+var Records = (function () {
+  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
+  var DELETED_BOOK = "(삭제된 단어장)";
+
+  function two(n) {
+    return (n < 10 ? "0" : "") + n;
+  }
+
+  // 현지 날짜 "11월 29일"
+  // 예: dayLabel("2026-11-29T06:30:00.000Z") → 한국 시각이면 "11월 29일"
+  function dayLabel(iso) {
+    var d = new Date(iso);
+    return (d.getMonth() + 1) + "월 " + d.getDate() + "일";
+  }
+
+  // 현지 날짜와 시각 "11월 29일 15:30" (시·분은 두 자리)
+  // 예: 1월 5일 9시 5분 → "1월 5일 09:05"
+  function dateLabel(iso) {
+    var d = new Date(iso);
+    return dayLabel(iso) + " " + two(d.getHours()) + ":" + two(d.getMinutes());
+  }
+
+  // 시도 기록 목록. 최근(endedAt)이 먼저
+  // filter: "all"(없어도 됨) | 단어장 id | "deleted"(지운 단어장의 기록만)
+  // Row = { attempt, when, bookName, examLabel, stageLabel, passed, score }
+  // 예: 3과 5지선다 10개 중 9개 통과 → { when: "11월 29일 15:30", bookName: "3과", examLabel: "단어시험",
+  //     stageLabel: "5지선다", passed: true, score: "9 / 10" }
+  function list(data, filter) {
+    var f = filter || "all";
+    return data.attempts
+      .filter(function (a) {
+        if (f === "all") return true;
+        if (f === "deleted") return !Books.find(data, a.bookId);
+        return a.bookId === f;
+      })
+      .slice()
+      .sort(function (a, b) {
+        if (a.endedAt === b.endedAt) return 0;
+        return a.endedAt < b.endedAt ? 1 : -1;
+      })
+      .map(function (a) {
+        var book = Books.find(data, a.bookId);
+        return {
+          attempt: a,
+          when: dateLabel(a.endedAt),
+          bookName: book ? book.name : DELETED_BOOK,
+          examLabel: Books.EXAM_TITLE[a.mode] || a.mode,
+          stageLabel: STAGE_LABEL[a.stage] || a.stage,
+          passed: a.result === "pass",
+          score: a.correct + " / " + a.total
+        };
+      });
+  }
+
+  // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 기록이 있으면 (삭제된 단어장)
+  // 이름 뒤에 시험 종류를 붙여 같은 이름의 단어시험·백백시험 단어장을 구별한다
+  // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과 (단어시험), 3과 (단어시험), (삭제된 단어장)]
+  function bookOptions(data) {
+    var options = [{ value: "all", label: "모든 단어장" }];
+    data.books.slice()
+      .sort(function (a, b) { return a.name.localeCompare(b.name, "ko"); })
+      .forEach(function (b) { options.push({ value: b.id, label: b.name + " (" + Books.EXAM_TITLE[Books.examTypeOf(b.examType)] + ")" }); });
+    var hasDeleted = data.attempts.some(function (a) { return !Books.find(data, a.bookId); });
+    if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });
+    return options;
+  }
+
+  // ===== 오답노트 (S11) =====
+
+  // 오답노트 목록: 모든 시도의 틀린 문제를 영어(소문자)로 합친다 (05 문서 2장, 결정 J)
+  // Entry = { en(가장 최근 기록의 철자), meaning, count, lastAt }
+  // 정렬: 많이 틀린 순 → 최근에 틀린 순 → 영어 순
+  // 예: big 2번 + Big 1번 + run 1번 → [{ en: "big", count: 3 }, { en: "run", count: 1 }]
+  function wrongNote(data) {
+    var byKey = {};
+    var entries = [];
+    data.attempts.forEach(function (a) {
+      (a.wrongItems || []).forEach(function (item) {
+        if (!item || typeof item.en !== "string" || item.en === "") return;
+        var key = item.en.toLowerCase();
+        var e = byKey[key];
+        if (!e) {
+          e = byKey[key] = { en: item.en, count: 0, lastAt: "", seen: [] };
+          entries.push(e);
+        }
+        e.count++;
+        e.seen.push({ item: item, at: a.endedAt });
+        if (a.endedAt >= e.lastAt) {
+          e.lastAt = a.endedAt;
+          e.en = item.en;
+        }
+      });
+    });
+    return entries
+      .map(function (e) {
+        var items = e.seen.slice()
+          .sort(function (x, y) { return x.at < y.at ? -1 : x.at > y.at ? 1 : 0; })
+          .map(function (s) { return s.item; });
+        return { en: e.en, meaning: meaningOf(data, e.en, items), count: e.count, lastAt: e.lastAt };
+      })
+      .sort(function (x, y) {
+        if (x.count !== y.count) return y.count - x.count;
+        if (x.lastAt !== y.lastAt) return x.lastAt < y.lastAt ? 1 : -1;
+        return x.en.localeCompare(y.en);
+      });
+  }
+
+  // 오답노트 단어의 뜻 (05 문서 3장 S11)
+  // 1) 지금 단어장 가운데 그 영어(소문자)가 있는 단어장 중 가장 최근에 수정한(updatedAt) 단어장의 뜻
+  // 2) 없으면(단어장을 지움) 가장 최근 기록에서: 제시어가 영어면 정답 글(뜻), 아니면 제시어(뜻)
+  // items: 그 단어의 틀린 기록 (시간 순, 마지막이 가장 최근)
+  // 예: 단어장 없음, 기록 { prompt: "huge", expected: "큰, 거대한" } → "큰, 거대한"
+  //     기록 { prompt: "기쁜", expected: "glad" }(한→영) → "기쁜", 제거 단계 { prompt: "넓은" } → "넓은"
+  function meaningOf(data, en, items) {
+    var key = en.toLowerCase();
+    var best = null;
+    data.books.forEach(function (book) {
+      (book.words || []).forEach(function (w) {
+        if (w.en.toLowerCase() !== key) return;
+        if (!best || book.updatedAt > best.book.updatedAt) best = { book: book, word: w };
+      });
+    });
+    if (best) return best.word.meanings.join(", ");
+    var latest = items[items.length - 1];
+    if (!latest) return "";
+    var prompt = String(latest.prompt || "");
+    return prompt.toLowerCase() === key ? String(latest.expected || "") : prompt;
+  }
+
+  // 새 단어장 입력칸 글: "영어 - 뜻" 줄. 영어에 " - "나 ":"가 있으면 그 줄만 탭으로 나눈다 (탭이 가장 먼저 나뉘어서 영어가 그대로)
+  // 예: [{ en: "big", meaning: "큰" }, { en: "run", meaning: "달리다, 운영하다" }] → "big - 큰\nrun - 달리다, 운영하다"
+  //     { en: "well - known", meaning: "잘 알려진" } → "well - known\t잘 알려진"
+  function bookText(entries) {
+    return entries.map(function (e) {
+      return (/ - |:/.test(e.en) ? e.en + "\t" : e.en + " - ") + e.meaning;
+    }).join("\n");
+  }
+
+  return {
+    DELETED_BOOK: DELETED_BOOK,
+    dayLabel: dayLabel,
+    dateLabel: dateLabel,
+    list: list,
+    bookOptions: bookOptions,
+    wrongNote: wrongNote,
+    meaningOf: meaningOf,
+    bookText: bookText
+  };
+})();
