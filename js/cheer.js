@@ -76,25 +76,41 @@ var Cheer = (function () {
     return node;
   }
 
-  // 단계 통과: 친구 한 명 + 말풍선
-  // opts = { data, stage(단계 이름), rng }
+  // 단계 통과: 친구 한 명 + 말풍선. say가 있으면 speakDelay 뒤에 칭찬 말을 소리 내어 읽는다
+  // opts = { data, stage(단계 이름), rng, clock: { set, clear }, say(text, who, onDone), speakDelay(ms) }
   function one(opts) {
-    var f = FRIENDS[turn(opts.data)];
+    var who = turn(opts.data);
+    var f = FRIENDS[who];
     var rng = opts.rng || Math.random;
     var line = STAGE_LINES[Math.floor(rng() * STAGE_LINES.length)];
+    var text = f.word + " " + fill(line, { stage: opts.stage });
     var box = el("div", "cheer");
     box.id = "cheer";
     box.appendChild(friendNode(f));
-    var bubble = el("div", "cheer-bubble", f.word + " " + fill(line, { stage: opts.stage }));
+    var bubble = el("div", "cheer-bubble", text);
     bubble.setAttribute("role", "status");
     box.appendChild(bubble);
-    return { node: box, stop: function () {} };
+
+    var timer = null;
+    if (opts.say && opts.clock) {
+      timer = opts.clock.set(function () {
+        timer = null;
+        if (box.isConnected) opts.say(text, who);
+      }, opts.speakDelay || 0);
+    }
+    return {
+      node: box,
+      text: text,
+      stop: function () { if (timer !== null) opts.clock.clear(timer); timer = null; }
+    };
   }
 
   // 시험 완료: 다섯 명이 줄을 서고, 이번 차례 친구부터 돌아가며 한마디씩 (계속 반복)
-  // opts = { data, book(단어장 이름), clock: { set, clear } }
+  // say가 있으면 첫 바퀴(다섯 명)는 소리 내어 읽고, 다 읽으면 다음 친구로 넘어간다. 그 뒤로는 소리 없이 돈다
+  // opts = { data, book(단어장 이름), clock: { set, clear }, say(text, who, onDone), speakDelay(ms), now() }
   function all(opts) {
     var clock = opts.clock;
+    var now = opts.now || function () { return new Date().getTime(); };
     var start = turn(opts.data);
     var box = el("div", "cheer cheer-all");
     box.id = "cheer";
@@ -112,26 +128,54 @@ var Cheer = (function () {
 
     var step = 0;
     var timer = null;
+    var current = { text: "", who: 0 };
+    var spoken = opts.say ? FRIENDS.length : 0; // 소리 내어 읽을 말 수 (첫 바퀴)
+
     function show() {
       var i = (start + step) % FRIENDS.length;
       var f = FRIENDS[i];
       nodes.forEach(function (n, k) { n.classList.toggle("talking", k === i); });
-      bubble.textContent = f.word + " " + fill(COMPLETE_LINES[step % COMPLETE_LINES.length], { book: opts.book });
+      current = { text: f.word + " " + fill(COMPLETE_LINES[step % COMPLETE_LINES.length], { book: opts.book }), who: i };
+      bubble.textContent = current.text;
       // 말풍선 꼬리를 말하는 친구 쪽으로 (말풍선 너비 = 친구 줄 너비)
       bubble.style.setProperty("--tail-x", ((i + 0.5) * 100 / FRIENDS.length) + "%");
       bubble.classList.remove("swap");
       void bubble.offsetWidth; // 애니메이션을 다시 시작하게
       bubble.classList.add("swap");
     }
-    function next() {
-      timer = null;
+
+    function later(fn, ms) {
+      if (timer !== null) clock.clear(timer);
+      timer = clock.set(function () { timer = null; fn(); }, ms);
+    }
+
+    // 지금 친구의 말을 읽고(첫 바퀴만) 다음으로. 너무 빨리 넘어가지 않게 한 명당 최소 STEP_MS
+    function talk() {
       if (!box.isConnected) return; // 화면을 떠났으면 멈춘다
+      if (step >= spoken) {
+        later(next, STEP_MS);
+        return;
+      }
+      var started = now();
+      var moved = false;
+      var go = function () {
+        if (moved || !box.isConnected) return;
+        moved = true;
+        later(next, Math.max(600, STEP_MS - (now() - started)));
+      };
+      later(go, 9000); // 다 읽었다는 알림이 오지 않아도 넘어간다
+      opts.say(current.text, current.who, go);
+    }
+
+    function next() {
+      if (!box.isConnected) return;
       step++;
       show();
-      timer = clock.set(next, STEP_MS);
+      talk();
     }
+
     show();
-    timer = clock.set(next, STEP_MS + 700);
+    later(talk, opts.say ? (opts.speakDelay || 0) : 700);
     return {
       node: box,
       stop: function () { if (timer !== null) clock.clear(timer); timer = null; }

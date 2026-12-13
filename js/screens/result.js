@@ -66,6 +66,7 @@ Screens.result = (function () {
     function leave(screenName, screenParams) {
       if (timer !== null) api.clock.clear(timer);
       if (cheer) cheer.stop();
+      if (params.passed) Sound.stop(); // 읽던 칭찬 말을 멈춘다
       App.go(screenName, screenParams);
     }
     var label = STAGE_LABEL[params.stage] || params.stage;
@@ -80,12 +81,15 @@ Screens.result = (function () {
       Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
 
     // 통과하면 칭찬 친구: 단계 통과는 한 마리, 시험 완료는 다섯 마리가 돌아가며 (js/cheer.js)
+    // 소리: 효과음(🎵)으로 축하 음악을 먼저, 발음(🔊)이 켜져 있으면 음악이 끝날 즈음 칭찬 말을 한국어로 읽는다
     if (params.passed && typeof Cheer !== "undefined") {
+      var say = function (text, who, onDone) { Sound.cheer(text, who, onDone); };
       cheer = completed
-        ? Cheer.all({ data: App.data, book: book ? book.name : "", clock: api.clock })
-        : Cheer.one({ data: App.data, stage: label, rng: api.rng });
+        ? Cheer.all({ data: App.data, book: book ? book.name : "", clock: api.clock, say: say, speakDelay: 1500 })
+        : Cheer.one({ data: App.data, stage: label, rng: api.rng, clock: api.clock, say: say, speakDelay: 700 });
       box.appendChild(cheer.node);
     }
+    if (params.passed) Sound.effect(completed ? "complete" : "pass");
 
     var title = el("h1", "", params.passed ? "대단해요! " + label + " 통과! 🎉" : "아쉬워요! 처음부터 다시 해 봐요");
     title.id = "result-title";
