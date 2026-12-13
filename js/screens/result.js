@@ -9,8 +9,8 @@ Screens.result = (function () {
   var GIVEN_LABEL = { mcq: "고른 답", remove: "누른 단어" }; // 실패 목록의 "학생 답" 이름표 (그 밖은 "쓴 답")
   // 시험을 다 끝낸 표시: 그 시험의 마지막 단계와 저장된 통과 표시, 글
   var COMPLETE = {
-    word: { stage: "hard", key: "hardPassed", text: "단어시험 완료 ⭐" },
-    baekbaek: { stage: "write", key: "writePassed", text: "백백시험 완료 ⭐" }
+    word: { stage: "hard", key: "hardPassed", text: "단어시험 완료" },
+    baekbaek: { stage: "write", key: "writePassed", text: "백백시험 완료" }
   };
   // 통과하면 열리는 다음 단계 (시험마다 다름)
   var NEXT_STAGE = {
@@ -91,15 +91,23 @@ Screens.result = (function () {
     }
     if (params.passed) Sound.effect(completed ? "complete" : "pass");
 
-    var title = el("h1", "", params.passed ? "대단해요! " + label + " 통과! 🎉" : "아쉬워요! 처음부터 다시 해 봐요");
+    var title = el("h1", "", params.passed ? label + " 통과!" : "아쉬워요! 처음부터 다시 해 봐요");
     title.id = "result-title";
     box.appendChild(title);
 
     if (completed) {
-      var complete = el("p", "result-complete", done.text);
+      // 금색 배지 "★ 단어시험 완료" + "단어장 이름 · N번째 클리어 · 12월 13일"
+      var complete = el("p", "result-complete result-badge");
       complete.id = "result-complete";
+      complete.appendChild(Deco.icon("star", 28));
+      complete.appendChild(document.createTextNode(done.text));
       complete.classList.add("complete-pulse");
       box.appendChild(complete);
+      var clears = Records.clearDates(App.data, book, App.data.currentStudentId).length;
+      var info = el("p", "result-clear-info",
+        book.name + " · " + Math.max(clears, 1) + "번째 클리어 · " + Records.dayLabel(new Date().toISOString()));
+      info.id = "result-clear-info";
+      box.appendChild(info);
     }
 
     if (params.passed && params.newlyOpened && next) {
@@ -147,6 +155,14 @@ Screens.result = (function () {
     // 단계 → 화면 이름은 Progress.screenFor (백백 주관식 → 어려운 모드 화면), 그 화면이 이 시험을 지원해야 한다
     var nextScreen = next ? Progress.screenFor(params.mode, next) : null;
     var actions = el("div", "actions");
+    // 시험 완료: [다음 과 하러 가기] (같은 시험 종류에서 아직 완료 안 한 다음 과)
+    var nextBook = completed ? api.nextLesson(App.data, book) : null;
+    if (nextBook) {
+      var nextLessonBtn = el("button", "btn btn-primary", "다음 과 하러 가기");
+      nextLessonBtn.id = "btn-next-lesson";
+      nextLessonBtn.addEventListener("click", function () { leave("testSelect", { bookId: nextBook.id }); });
+      actions.appendChild(nextLessonBtn);
+    }
     if (params.passed && nextOpened && App.canOpen(nextScreen, params.mode)) {
       var nextBtn = el("button", "btn btn-primary", STAGE_LABEL[next] + " 시작하기");
       nextBtn.id = "btn-next-stage";
@@ -179,8 +195,25 @@ Screens.result = (function () {
     container.appendChild(screen);
   }
 
+  // 다음에 할 과의 단어장: 이름 끝 과 번호(1~40)가 있는 같은 시험 종류 단어장 가운데 아직 완료하지 않은 것
+  // 지금 과보다 뒤 번호 중 가장 앞 → 없으면 앞 번호 중 가장 앞 → 없으면 null
+  // 예: 지금 3과, 완료 안 한 과 [1, 5, 7] → 5과 / 지금 7과, [1, 2] → 1과
+  function nextLesson(data, book) {
+    if (!book || !Screens.home || !Screens.home.lessonOf) return null;
+    var current = Screens.home.lessonOf(book.name) || 0;
+    var split = Screens.home.splitByLesson(Books.sorted(data, Books.examTypeOf(book.examType)));
+    var candidates = Object.keys(split.byLesson)
+      .map(Number)
+      .filter(function (n) { return split.byLesson[n].id !== book.id && !Screens.home.isDone(split.byLesson[n]); })
+      .sort(function (a, b) { return a - b; });
+    var after = candidates.filter(function (n) { return n > current; });
+    var pick = after.length > 0 ? after[0] : candidates[0];
+    return pick === undefined ? null : split.byLesson[pick];
+  }
+
   var api = {
     render: render,
+    nextLesson: nextLesson,
     rng: Math.random, // 조각 위치·색 (테스트에서 바꿔 끼운다)
     // 시간 예약 (테스트에서 가짜 시계로 바꿔 끼운다)
     clock: {

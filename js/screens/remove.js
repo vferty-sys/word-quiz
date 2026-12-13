@@ -70,6 +70,8 @@ Screens.remove = (function () {
     topBar.appendChild(progress);
     topBar.appendChild(hearts);
     screen.appendChild(topBar);
+    var top = Deco.quizProgress(progress); // 진행 글 + 막대
+    var react = Deco.reactor(screen);       // 오른쪽 아래 친구 반응
 
     // 가운데: 뜻 + 찾은 개수
     var promptBox = el("div", "remove-prompt");
@@ -123,8 +125,8 @@ Screens.remove = (function () {
       clearTimers();
       locked = false;
       var question = QuizSession.current(session);
-      progress.textContent = "제거 단계 · 뜻 " + (session.index + 1) + " / " + session.total;
-      hearts.textContent = QuizSession.heartsText(session);
+      top.set("제거 단계 · 뜻", session.index, session.total);
+      Deco.hearts(hearts, session);
       meaning.textContent = question.label;
       count.textContent = countText(question.wordIds.length, 0);
       resetTiles();
@@ -150,6 +152,7 @@ Screens.remove = (function () {
           }, FOUND_HIDE);
         }
         if (result.meaningDone) {
+          react.show(true);
           count.textContent = countText(question.wordIds.length, question.wordIds.length);
           locked = true;
           later(function () {
@@ -164,7 +167,8 @@ Screens.remove = (function () {
 
       // 오답: 흔들림(빨강) + 하트 하나 감소
       Sound.effect("wrong");
-      hearts.textContent = QuizSession.heartsText(session);
+      react.show(false);
+      Deco.hearts(hearts, session);
       button.classList.add("shake");
       later(function () { button.classList.remove("shake"); }, SHAKE);
       if (result.failed) {

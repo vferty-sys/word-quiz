@@ -1,10 +1,29 @@
 // 시험 선택 화면 (S3)
-// 그 단어장 시험 종류(단어시험 또는 백백시험)의 카드 하나에 단계 버튼(▶ 열림 / 🔒 잠김 / ✅ 통과).
+// 그 단어장 시험 종류(단어시험 또는 백백시험)의 카드 하나에 단계 버튼(▶ 열림 / 자물쇠 잠김 / 체크 통과, 오른쪽에 상태 글).
+// 오른쪽에는 안내 친구가 지금 할 단계를 알려 준다 (Claude Design 캔버스 "시험 선택")
 // 열렸어도 그 화면이 없거나 그 시험을 아직 지원하지 않으면 "(준비 중)"을 붙이고 누를 수 없게 한다.
 // 백백시험 카드 맨 아래 작은 [같은 뜻 묶음 고치기]로 묶음 화면(S4)에 간다. 필요할 때만 쓴다 (2026-11-29 결정 25)
 
 Screens.testSelect = (function () {
-  var ICON = { open: "▶", locked: "🔒", passed: "✅" };
+  var ICON = { open: "play", locked: "lock", passed: "check" };       // 단계 상태 아이콘 (js/deco.js)
+  var STATUS = { open: "지금 할 차례", passed: "통과" };              // 단계 버튼 오른쪽 글
+
+  // 안내 친구의 말: 지금 할 단계(open)마다. 다 통과했으면 ALL_DONE
+  var GUIDE = {
+    flashcard: "먼저 플래시카드로 단어랑 친해지자! 모르는 카드는 다시 나와.",
+    mcq: "플래시카드 끝! 이제 5지선다야. 남은 기회 안에 끝까지 풀면 통과!",
+    hard: "5지선다 통과! 마지막은 어려운 모드야. 직접 써 보자!",
+    remove: "제거 단계야! 뜻을 보고 맞는 단어를 모두 찾아 눌러 봐.",
+    write: "마지막 주관식! 뜻을 보고 영어로 써 보자."
+  };
+  var ALL_DONE = "다 끝냈어! 별 초기화를 하면 처음부터 다시 연습할 수 있어.";
+
+  // 받침이 있으면 "을", 없으면 "를"
+  function objectParticle(word) {
+    var code = word.charCodeAt(word.length - 1) - 0xac00;
+    if (code < 0 || code >= 11172) return "를";
+    return code % 28 === 0 ? "를" : "을";
+  }
 
   // 시험 종류와 카드 제목 (단계 → 화면 이름은 Progress.screenFor)
   var MODES = [
@@ -20,12 +39,18 @@ Screens.testSelect = (function () {
   }
 
   // 단계 버튼 하나
-  function stageButton(book, mode, screenName, stage) {
+  // 버튼: [상태 아이콘] 단계 이름 ……… 상태 글 (통과 / 지금 할 차례 / ○○를 통과하면 열려요)
+  function stageButton(book, mode, screenName, stage, prevLabel) {
     var ready = App.canOpen(screenName, mode);
-    var text = ICON[stage.state] + " " + stage.label;
-    if (stage.state !== "locked" && !ready) text += " (준비 중)";
+    var status = STATUS[stage.state] || (prevLabel ? prevLabel + objectParticle(prevLabel) + " 통과하면 열려요" : "");
+    if (stage.state !== "locked" && !ready) status = "준비 중";
 
-    var btn = el("button", "btn stage stage-" + stage.state, text);
+    var btn = el("button", "btn stage stage-" + stage.state);
+    var badge = el("span", "stage-icon");
+    badge.appendChild(Deco.icon(ICON[stage.state], stage.state === "open" ? 18 : 20));
+    btn.appendChild(badge);
+    btn.appendChild(el("span", "stage-label", stage.label));
+    btn.appendChild(el("span", "stage-status", status));
     btn.setAttribute("data-stage", stage.stage);
     btn.disabled = stage.state === "locked" || !ready;
     btn.addEventListener("click", function () {
@@ -38,9 +63,11 @@ Screens.testSelect = (function () {
   function modeCard(book, info) {
     var card = el("div", "mode-card");
     card.setAttribute("data-mode", info.mode);
-    card.appendChild(el("h2", "", info.title));
-    Progress.stages(book, App.data.currentStudentId, info.mode).forEach(function (stage) {
-      card.appendChild(stageButton(book, info.mode, Progress.screenFor(info.mode, stage.stage), stage));
+    card.appendChild(el("h2", "", "단계"));
+    var stages = Progress.stages(book, App.data.currentStudentId, info.mode);
+    stages.forEach(function (stage, i) {
+      var prev = i > 0 ? stages[i - 1].label : null;
+      card.appendChild(stageButton(book, info.mode, Progress.screenFor(info.mode, stage.stage), stage, prev));
     });
     if (info.mode === "baekbaek" && Object.prototype.hasOwnProperty.call(Screens, "groups")) {
       card.appendChild(editGroupsButton(book));
@@ -73,7 +100,7 @@ Screens.testSelect = (function () {
     }
 
     if (Progress.hasAny(book, studentId)) {
-      var resetBtn = el("button", "btn btn-small btn-reset", "⭐ 별 초기화 (처음부터 다시)");
+      var resetBtn = el("button", "btn btn-small btn-reset", "별 초기화 (처음부터 다시)");
       resetBtn.id = "btn-reset-progress";
       resetBtn.addEventListener("click", function () {
         if (!App.confirm(RESET_CONFIRM)) return;
@@ -93,11 +120,39 @@ Screens.testSelect = (function () {
 
   var RESET_CONFIRM = "이 단어장의 별과 단계 통과를 처음으로 돌릴까요?\n클리어한 날짜 기록은 그대로 남아요.";
 
+  // 오른쪽 안내 친구: 말풍선 + 얼굴 + 이름 + 단계 점 (통과 초록 · 지금 주황 · 남은 회색)
+  function guideBox(book, info) {
+    var stages = Progress.stages(book, App.data.currentStudentId, info.mode);
+    var nowIndex = -1;
+    stages.some(function (s, i) { if (s.state === "open") { nowIndex = i; return true; } return false; });
+    var allDone = stages.every(function (s) { return s.state === "passed"; });
+    var who = ((nowIndex < 0 ? stages.length : nowIndex) + 3) % Cheer.FRIENDS.length; // 단계마다 다른 친구
+
+    var box = el("aside", "select-guide");
+    box.id = "select-guide";
+    var talk = Deco.bubble(allDone ? ALL_DONE : (GUIDE[nowIndex >= 0 ? stages[nowIndex].stage : ""] || ALL_DONE), "guide-bubble");
+    box.appendChild(talk);
+    box.appendChild(Deco.face(who, 200));
+    box.appendChild(el("p", "guide-name", Cheer.FRIENDS[who].name));
+
+    var dots = el("div", "stage-dots");
+    stages.forEach(function (s, i) {
+      if (i > 0) dots.appendChild(el("span", "stage-line" + (stages[i - 1].state === "passed" ? " on" : "")));
+      dots.appendChild(el("span", "stage-dot " + (s.state === "passed" ? "done" : i === nowIndex ? "now" : "")));
+    });
+    dots.appendChild(el("span", "stage-dots-text",
+      allDone ? "모두 통과" : stages.length + "단계 중 " + (nowIndex + 1) + "단계"));
+    box.appendChild(dots);
+    return box;
+  }
+
   function render(container, params) {
     var screen = el("div", "screen");
     var book = Books.find(App.data, params.bookId);
 
-    var homeBtn = el("button", "btn", "홈으로");
+    var homeBtn = el("button", "btn btn-icon");
+    homeBtn.appendChild(Deco.icon("back", 20));
+    homeBtn.appendChild(document.createTextNode("홈으로"));
     homeBtn.id = "btn-home";
     homeBtn.addEventListener("click", function () { App.go("home"); });
 
@@ -114,7 +169,9 @@ Screens.testSelect = (function () {
     // [홈으로]는 왼쪽 위에 (카드가 길어져도 늘 보이게). 제목: "이름 · 시험 종류"
     var topBar = el("div", "top-bar");
     topBar.appendChild(homeBtn);
-    topBar.appendChild(el("h1", "select-title", book.name + " · " + info.title));
+    var heading = el("h1", "select-title", book.name + " ");
+    heading.appendChild(el("span", "select-exam", "· " + info.title));
+    topBar.appendChild(heading);
     // 홈의 과 상자에는 [고치기]가 없어서 여기에 둔다
     if (Object.prototype.hasOwnProperty.call(Screens, "bookEdit")) {
       var editBtn = el("button", "btn btn-edit", "고치기");
@@ -123,10 +180,16 @@ Screens.testSelect = (function () {
       topBar.appendChild(editBtn);
     }
     screen.appendChild(topBar);
+    // 왼쪽: 단계 카드 + 클리어 기록 / 오른쪽: 안내 친구
+    var layout = el("div", "select-layout");
+    var main = el("div", "select-main");
     var cards = el("div", "mode-cards");
     cards.appendChild(modeCard(book, info));
-    screen.appendChild(cards);
-    screen.appendChild(clearBox(book));
+    main.appendChild(cards);
+    main.appendChild(clearBox(book));
+    layout.appendChild(main);
+    layout.appendChild(guideBox(book, info));
+    screen.appendChild(layout);
     container.appendChild(screen);
   }
 

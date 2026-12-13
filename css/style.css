@@ -1654,3 +1654,466 @@ h2 {
   margin: 4px 0 12px;
   text-align: left;
 }
+
+/* =====================================================================
+   Claude Design 캔버스 "영어 단어 외우기 — 캐릭터 꾸미기 디자인"을 옮긴 부분
+   (홈 인사 칸·칸 위 친구, 시험 선택 안내 친구, 문제 진행 막대·친구 반응, 완료 배지)
+   ===================================================================== */
+:root {
+  --ink: #141413;
+  --clay: #d97757;
+  --clay-dark: #b85c3c;
+}
+
+.icon {
+  display: inline-flex;
+  line-height: 0;
+  flex: 0 0 auto;
+}
+
+.btn.btn-icon,
+.btn.btn-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn.btn-toggle {
+  min-height: 48px;
+  padding: 0 20px;
+  font-size: 19px;
+  border-radius: 999px;
+}
+
+/* 친구 얼굴 동그라미 */
+.face {
+  flex: 0 0 auto;
+  width: 120px;
+  height: 120px;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.face img {
+  display: block;
+  width: 122%;
+  height: 122%;
+  margin: 3% 0 0 -11%;
+}
+
+/* 말풍선 */
+.bubble {
+  padding: 14px 22px;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.45;
+  word-break: keep-all;
+  color: var(--ink);
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+/* 홈: 인사 칸 */
+.home-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 28px;
+  padding: 28px 36px;
+  background: #fff;
+  border: 1px solid var(--color-border-soft);
+  border-radius: 28px;
+  box-shadow: var(--shadow-md);
+}
+
+.hero-faces {
+  display: flex;
+  flex: 0 0 auto;
+  padding-right: 18px;
+}
+
+.hero-faces .face {
+  margin-right: -18px;
+}
+
+.hero-text {
+  display: flex;
+  flex: 1 1 420px;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding-left: 8px;
+}
+
+.hero-bubble {
+  align-self: flex-start;
+}
+
+.hero-summary {
+  margin: 4px 0 0;
+  font-size: 19px;
+  color: #5f5c55;
+}
+
+.home-hero .home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+}
+
+.home-hero .home-actions .btn {
+  min-height: 56px;
+  margin: 0;
+  padding: 0 24px;
+  font-size: 21px;
+}
+
+/* 홈: 칸 위로 얼굴을 내민 친구 */
+.home-columns {
+  margin-top: 46px;
+  row-gap: 64px;
+}
+
+.book-column {
+  position: relative;
+}
+
+.column-peek {
+  position: absolute;
+  top: -46px;
+  right: 28px;
+}
+
+.book-column > .btn.btn-icon {
+  display: inline-flex;
+}
+
+.lesson-star {
+  top: 5px;
+  right: 5px;
+  font-size: 0;
+}
+
+.credit {
+  margin: 32px 0 0;
+  font-size: 15px;
+  color: #7a766d;
+}
+
+/* 시험 선택: 왼쪽 단계 + 오른쪽 안내 친구 */
+.select-exam {
+  font-weight: normal;
+  color: var(--color-muted);
+}
+
+.select-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.select-main {
+  display: flex;
+  flex: 999 1 520px;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.select-main .mode-cards,
+.select-main .mode-card,
+.select-main .clear-box {
+  max-width: none;
+  margin: 0;
+}
+
+.btn.stage {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 76px;
+  padding: 0 24px;
+  font-size: 26px;
+  border-radius: 18px;
+}
+
+.stage-icon {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #fff;
+  border-radius: 50%;
+}
+
+.stage-label {
+  flex: 1;
+}
+
+.stage-status {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.btn.stage-passed {
+  background: #f1f8f2;
+  border-color: var(--color-correct);
+}
+
+.stage-passed .stage-icon {
+  background: var(--color-correct);
+}
+
+.stage-passed .stage-status {
+  color: #2e7d49;
+}
+
+.btn.stage-open:not(:disabled) {
+  font-weight: bold;
+  background: var(--color-primary-soft);
+  border: 2px solid var(--clay);
+  box-shadow: 0 3px 0 var(--clay);
+}
+
+.stage-open .stage-icon {
+  background: var(--clay);
+}
+
+.stage-open .stage-status {
+  color: #a8502f;
+}
+
+.btn.stage-locked {
+  color: var(--color-muted);
+  background: #f4f1ea;
+  opacity: 1;
+}
+
+.stage-locked .stage-icon {
+  color: #6e6a61;
+  background: var(--color-border);
+}
+
+.stage-locked .stage-status {
+  color: #6e6a61;
+}
+
+.select-guide {
+  display: flex;
+  flex: 1 1 340px;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  padding: 32px 28px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 28px;
+}
+
+.guide-bubble {
+  position: relative;
+  margin-bottom: 6px;
+  font-size: 22px;
+}
+
+/* 말풍선 꼬리 (아래 친구를 향해) */
+.guide-bubble::before,
+.guide-bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  border-style: solid;
+  transform: translateX(-50%);
+}
+
+.guide-bubble::before {
+  bottom: -17px;
+  border-width: 16px 12px 0 12px;
+  border-color: var(--ink) transparent transparent transparent;
+}
+
+.guide-bubble::after {
+  bottom: -12px;
+  border-width: 13px 9px 0 9px;
+  border-color: #fff transparent transparent transparent;
+}
+
+.select-guide .face {
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.guide-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #5f5c55;
+}
+
+.stage-dots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 17px;
+  color: #5f5c55;
+}
+
+.stage-dot {
+  width: 12px;
+  height: 12px;
+  background: #d9d3c5;
+  border-radius: 50%;
+}
+
+.stage-dot.done {
+  background: var(--color-correct);
+}
+
+.stage-dot.now {
+  width: 14px;
+  height: 14px;
+  background: var(--clay);
+  box-shadow: 0 0 0 4px var(--color-primary-soft);
+}
+
+.stage-line {
+  width: 40px;
+  height: 3px;
+  background: #d9d3c5;
+}
+
+.stage-line.on {
+  background: var(--color-correct);
+}
+
+.stage-dots-text {
+  margin-left: 8px;
+}
+
+/* 문제 화면: 진행 글 + 막대, 하트 */
+.quiz-progress {
+  display: flex;
+  flex: 1 1 320px;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.progress-num {
+  font-weight: normal;
+  color: var(--color-muted);
+}
+
+.quiz-bar {
+  height: 10px;
+  overflow: hidden;
+  background: var(--color-border-soft);
+  border-radius: 999px;
+}
+
+.quiz-bar-fill {
+  width: 0;
+  height: 100%;
+  background: var(--clay);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.hearts {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #5f5c55;
+}
+
+/* 문제 화면: 오른쪽 아래 친구 반응 (클릭을 막지 않음) */
+.reactor {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  z-index: 5;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(24px) scale(0.9);
+  transition: opacity 0.2s, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.reactor.show {
+  opacity: 1;
+  transform: none;
+}
+
+.reactor-bubble {
+  margin-bottom: 40px;
+  padding: 12px 18px;
+  font-size: 20px;
+  border-radius: 18px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+/* 결과: 완료 배지 + 클리어 정보 */
+.result-box h1 {
+  margin: 8px 0 16px;
+  font-size: 46px;
+  letter-spacing: -0.02em;
+}
+
+.result-pass h1 {
+  color: #2e7d49;
+}
+
+.result-complete.result-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 10px 22px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #8a5a00;
+  background: #fbeabd;
+  border: 1.5px solid #d9a93a;
+  border-radius: 999px;
+}
+
+.result-clear-info {
+  margin: 0 0 16px;
+  font-size: 19px;
+  color: #5f5c55;
+}
+
+/* 결과: 말하는 친구는 크게, 나머지는 흐리게 */
+.cheer-all .cheer-friend {
+  opacity: 0.6;
+}
+
+.cheer-all .cheer-pic {
+  width: 104px;
+  height: 104px;
+}
+
+.cheer-all .cheer-friend.talking {
+  transform: translateY(-14px) scale(1.27);
+}
+
+.cheer-all .cheer-friend.talking .cheer-name {
+  color: var(--clay-dark);
+}
+
+.cheer-all .cheer-bubble {
+  margin-bottom: 44px;
+}

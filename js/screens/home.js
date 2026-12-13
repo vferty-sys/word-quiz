@@ -9,9 +9,20 @@ Screens.home = {
   EXAMS: [["word", Books.EXAM_TITLE.word], ["baekbaek", Books.EXAM_TITLE.baekbaek]],
   // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
   TOGGLES: [
-    { key: "ttsOn", id: "btn-tts", on: "🔊 발음 켜짐", off: "🔇 발음 꺼짐" },
-    { key: "soundOn", id: "btn-sound", on: "🎵 효과음 켜짐", off: "🎵 효과음 꺼짐" }
+    { key: "ttsOn", id: "btn-tts", on: "발음 켜짐", off: "발음 꺼짐", iconOn: "speaker", iconOff: "speakerOff" },
+    { key: "soundOn", id: "btn-sound", on: "효과음 켜짐", off: "효과음 꺼짐", iconOn: "music", iconOff: "musicOff" }
   ],
+  // 칸 위로 얼굴을 내민 친구 (Cheer.FRIENDS 번호): 단어시험 서진, 백백시험 도윤
+  PEEK: { word: 2, baekbaek: 4 },
+  // 홈 인사말 (날마다 바뀐다). 단어장이 없으면 NO_BOOK_LINE
+  GREETINGS: [
+    "오늘도 한 과씩 끝내 보자! 어떤 과부터 할래?",
+    "조금씩 매일 하는 게 제일 세. 오늘도 가 보자!",
+    "헷갈린 단어는 오답노트에 다 모여 있어!",
+    "어제 본 단어, 오늘 한 번 더 보면 확실히 외워져!",
+    "5분만 해도 충분해. 가볍게 시작하자!"
+  ],
+  NO_BOOK_LINE: "단어장을 하나 만들고 같이 시작해 보자!",
   // 버튼 줄: [화면 이름, 버튼 id, 글자]. 그 화면이 없으면 버튼을 그리지 않는다
   ACTIONS: [["records", "btn-records", "기록"], ["wrongNote", "btn-wrong-note", "오답노트"], ["backup", "btn-backup", "백업"]],
 
@@ -54,7 +65,8 @@ Screens.home = {
       var btn = document.createElement("button");
       btn.id = t.id;
       btn.className = "btn btn-toggle" + (on ? "" : " off");
-      btn.textContent = on ? t.on : t.off;
+      btn.appendChild(Deco.icon(on ? t.iconOn : t.iconOff, 22));
+      btn.appendChild(document.createTextNode(on ? t.on : t.off));
       btn.addEventListener("click", function () {
         var saved = App.changeAndSave(function () { App.data.settings[t.key] = !App.data.settings[t.key]; });
         if (saved) {
@@ -72,6 +84,30 @@ Screens.home = {
     titleRow.appendChild(toggles);
     screen.appendChild(titleRow);
 
+    // 인사 칸: 친구 얼굴 줄 + 오늘의 인사 말풍선 + 진행 요약 + [기록] [오답노트] [백업]
+    var hero = document.createElement("section");
+    hero.className = "home-hero";
+    var faces = document.createElement("div");
+    faces.className = "hero-faces";
+    Cheer.FRIENDS.forEach(function (f, i) { faces.appendChild(Deco.face(i, 92)); });
+    hero.appendChild(faces);
+    var heroText = document.createElement("div");
+    heroText.className = "hero-text";
+    var who = Deco.dayIndex(Screens.home.now(), Cheer.FRIENDS.length);
+    var line = App.data.books.length === 0
+      ? Screens.home.NO_BOOK_LINE
+      : Screens.home.GREETINGS[Deco.dayIndex(Screens.home.now(), Screens.home.GREETINGS.length)];
+    var greet = Deco.bubble(Cheer.FRIENDS[who].name + ": " + line, "hero-bubble");
+    greet.id = "home-greeting";
+    heroText.appendChild(greet);
+    Screens.home.summary(App.data).forEach(function (text) {
+      var p = document.createElement("p");
+      p.className = "hero-summary";
+      p.textContent = text;
+      heroText.appendChild(p);
+    });
+    hero.appendChild(heroText);
+
     var actions = document.createElement("div");
     actions.className = "home-actions";
     Screens.home.ACTIONS.forEach(function (a) {
@@ -83,7 +119,8 @@ Screens.home = {
       btn.addEventListener("click", function () { App.go(a[0]); });
       actions.appendChild(btn);
     });
-    screen.appendChild(actions);
+    hero.appendChild(actions);
+    screen.appendChild(hero);
 
     var backup = Screens.home.backupNotice(App.data, Screens.home.now());
     if (backup) {
@@ -111,7 +148,35 @@ Screens.home = {
     });
     screen.appendChild(columns);
 
+    var credit = document.createElement("p");
+    credit.className = "credit";
+    credit.textContent = "캐릭터 그림: Notionists by Zoish (CC0 1.0)";
+    screen.appendChild(credit);
+
     container.appendChild(screen);
+  },
+
+  // 홈 진행 요약 (시험 종류마다 한 줄, 단어장이 있는 종류만)
+  // 과 상자가 있으면: "단어시험 완료 1과 · 진행 중 4과 · 남은 과 35과" (남은 과 = 40 − 완료 − 진행 중)
+  // 과 상자가 없으면: "백백시험 완료 0개 · 진행 중 1개 · 단어장 2개"
+  summary: function (data) {
+    var studentId = data.currentStudentId;
+    var lines = [];
+    Screens.home.EXAMS.forEach(function (exam) {
+      var books = Books.sorted(data, exam[0]);
+      if (books.length === 0) return;
+      var split = Screens.home.splitByLesson(books);
+      var list = split.hasLesson ? Object.keys(split.byLesson).map(function (k) { return split.byLesson[k]; }) : books;
+      var done = 0, doing = 0;
+      list.forEach(function (book) {
+        if (Screens.home.isDone(book)) done++;
+        else if (Progress.hasAny(book, studentId)) doing++;
+      });
+      lines.push(split.hasLesson
+        ? exam[1] + " 완료 " + done + "과 · 진행 중 " + doing + "과 · 남은 과 " + (Screens.home.LESSON_COUNT - done - doing) + "과"
+        : exam[1] + " 완료 " + done + "개 · 진행 중 " + doing + "개 · 단어장 " + books.length + "개");
+    });
+    return lines;
   },
 
   // 시험 종류 칸 하나: 제목, [+ 새 단어장], 그 종류의 단어장 카드(새로 만든 것이 먼저) 또는 빈 안내
@@ -121,14 +186,19 @@ Screens.home = {
     column.className = "book-column";
     column.setAttribute("data-exam", examType);
 
+    var peek = Deco.face(Screens.home.PEEK[examType] || 0, 88);
+    peek.classList.add("column-peek");
+    column.appendChild(peek);
+
     var heading = document.createElement("h2");
     heading.textContent = title;
     column.appendChild(heading);
 
     var newBtn = document.createElement("button");
     newBtn.id = "btn-new-" + examType;
-    newBtn.className = "btn btn-primary";
-    newBtn.textContent = "+ 새 단어장";
+    newBtn.className = "btn btn-primary btn-icon";
+    newBtn.appendChild(Deco.icon("plus", 20));
+    newBtn.appendChild(document.createTextNode("새 단어장"));
     newBtn.addEventListener("click", function () { App.go("bookEdit", { examType: examType }); });
     column.appendChild(newBtn);
 
@@ -218,9 +288,8 @@ Screens.home = {
     tile.title = book.name + " · 단어 " + book.words.length + "개";
     if (Screens.home.isDone(book)) {
       tile.className += " done";
-      var star = document.createElement("span");
-      star.className = "lesson-star";
-      star.textContent = "⭐";
+      var star = Deco.icon("star", 16);
+      star.classList.add("lesson-star");
       tile.appendChild(star);
     }
     tile.addEventListener("click", function () { App.go("testSelect", { bookId: book.id }); });

@@ -60,6 +60,8 @@ Screens.hard = (function () {
     topBar.appendChild(progress);
     topBar.appendChild(hearts);
     screen.appendChild(topBar);
+    var top = Deco.quizProgress(progress); // 진행 글 + 막대
+    var react = Deco.reactor(screen);       // 오른쪽 아래 친구 반응
 
     var promptBox = el("div", "prompt");
     promptBox.id = "prompt";
@@ -123,8 +125,8 @@ Screens.hard = (function () {
       var question = QuizSession.current(session);
       var english = question.direction === "en-ko";
 
-      progress.textContent = title + " " + (session.index + 1) + " / " + session.total;
-      hearts.textContent = QuizSession.heartsText(session);
+      top.set(title, session.index, session.total);
+      Deco.hearts(hearts, session);
 
       promptBox.innerHTML = "";
       var text = el("div", "prompt-text " + (english ? "prompt-en" : "prompt-ko"), question.prompt);
@@ -183,8 +185,9 @@ Screens.hard = (function () {
       input.readOnly = true;
       submitBtn.disabled = true;
       var result = QuizSession.submit(session, text);
-      hearts.textContent = QuizSession.heartsText(session);
+      Deco.hearts(hearts, session);
       Sound.effect(result.correct ? "correct" : "wrong");
+      react.show(result.correct);
 
       if (result.correct) {
         input.classList.add("correct");

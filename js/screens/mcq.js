@@ -57,6 +57,8 @@ Screens.mcq = (function () {
     topBar.appendChild(progress);
     topBar.appendChild(hearts);
     screen.appendChild(topBar);
+    var top = Deco.quizProgress(progress); // 진행 글 + 막대
+    var react = Deco.reactor(screen);       // 오른쪽 아래 친구 반응
 
     var promptBox = el("div", "prompt");
     promptBox.id = "prompt";
@@ -95,8 +97,8 @@ Screens.mcq = (function () {
       later(function () { locked = false; }, CLICK_GUARD);
       onPromptDone = null;
       var question = QuizSession.current(session);
-      progress.textContent = title + " " + (session.index + 1) + " / " + session.total;
-      hearts.textContent = QuizSession.heartsText(session);
+      top.set(title, session.index, session.total);
+      Deco.hearts(hearts, session);
 
       promptBox.innerHTML = "";
       var english = question.direction === "en-ko";
@@ -132,8 +134,9 @@ Screens.mcq = (function () {
       buttons.forEach(function (b) { b.disabled = true; });
       buttons[index].classList.add(kind);
       if (!result.correct) buttons[result.correctIndex].classList.add("correct");
-      hearts.textContent = QuizSession.heartsText(session);
+      Deco.hearts(hearts, session);
       Sound.effect(kind);
+      react.show(result.correct);
 
       // 시간이 지나고 발음도 끝나면 넘어간다. 발음이 끝나지 않아도 최대 시간에는 넘어간다
       // A형: 문제 발음이 아직 읽히는 중이면 그것을 기다린다 / B형: 채점 뒤 정답 영어를 읽고 기다린다
