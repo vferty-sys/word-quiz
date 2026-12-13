@@ -1,5 +1,5 @@
 // 단계 결과 화면 (S9) — 5지선다·어려운 모드 등이 끝나면 보여 준다
-// 통과하면 화면 가득 별·색종이가 떨어지고 2.9초 뒤 사라진다 (단계 통과 40개, 시험 완료 80개. 클릭을 막지 않음, 05 문서 5장)
+// 통과하면 칭찬 친구(js/cheer.js)가 나오고 화면 가득 별·색종이가 떨어지고 2.9초 뒤 사라진다 (단계 통과 40개, 시험 완료 80개. 클릭을 막지 않음, 05 문서 5장)
 // 통과: 칭찬 + 처음 열린 단계 안내 + 한 번 더 볼 단어 + 다음 단계 버튼(그 화면이 있을 때만)
 // 실패: 틀린 문제와 정답 + [처음부터 다시]
 // params = { bookId, mode, stage, passed, wrongItems, newlyOpened, saveMessage }
@@ -20,7 +20,7 @@ Screens.result = (function () {
 
   var CELEBRATE_MS = 2900;                             // 칭찬 층을 지우기까지 (가장 늦은 조각: 2.2초 + 늦게 시작 0.6초)
   var PIECES = ["⭐", "🌟", "✨", "●", "■", "▲"];       // 별·색종이 조각
-  var COLORS = ["#f5b700", "#e8505b", "#3b6fd8", "#2e9e44", "#9b59b6", "#ff8c42"];
+  var COLORS = ["#e9b43c", "#d97757", "#6a9bcc", "#3a9a5c", "#b07cc6", "#f29b85"];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -62,8 +62,10 @@ Screens.result = (function () {
   function render(container, params) {
     var book = Books.find(App.data, params.bookId);
     var timer = null; // 칭찬 층을 지우는 예약 (화면을 떠나면 지운다)
+    var cheer = null; // 칭찬 친구들 (시험 완료 때는 차례로 말하는 예약이 있다)
     function leave(screenName, screenParams) {
       if (timer !== null) api.clock.clear(timer);
+      if (cheer) cheer.stop();
       App.go(screenName, screenParams);
     }
     var label = STAGE_LABEL[params.stage] || params.stage;
@@ -72,20 +74,23 @@ Screens.result = (function () {
     var screen = el("div", "screen");
     var box = el("div", "result-box " + (params.passed ? "result-pass" : "result-fail"));
 
-    if (params.passed) {
-      var stars = el("div", "result-stars");
-      ["⭐", "🌟", "⭐"].forEach(function (s) { stars.appendChild(el("span", "", s)); });
-      box.appendChild(stars);
+    // 시험 완료 ⭐: 그 시험의 마지막 단계를 통과했고 그 표시가 저장되었을 때 (02 문서 [3], 03 문서 [4])
+    var done = COMPLETE[params.mode];
+    var completed = params.passed && !!done && params.stage === done.stage && !!book &&
+      Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
+
+    // 통과하면 칭찬 친구: 단계 통과는 한 마리, 시험 완료는 다섯 마리가 돌아가며 (js/cheer.js)
+    if (params.passed && typeof Cheer !== "undefined") {
+      cheer = completed
+        ? Cheer.all({ data: App.data, book: book ? book.name : "", clock: api.clock })
+        : Cheer.one({ data: App.data, stage: label, rng: api.rng });
+      box.appendChild(cheer.node);
     }
 
     var title = el("h1", "", params.passed ? "대단해요! " + label + " 통과! 🎉" : "아쉬워요! 처음부터 다시 해 봐요");
     title.id = "result-title";
     box.appendChild(title);
 
-    // 시험 완료 ⭐: 그 시험의 마지막 단계를 통과했고 그 표시가 저장되었을 때 (02 문서 [3], 03 문서 [4])
-    var done = COMPLETE[params.mode];
-    var completed = params.passed && !!done && params.stage === done.stage && !!book &&
-      Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
     if (completed) {
       var complete = el("p", "result-complete", done.text);
       complete.id = "result-complete";
