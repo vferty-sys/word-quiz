@@ -56,6 +56,43 @@ Screens.testSelect = (function () {
     return btn;
   }
 
+  // 클리어 기록(날짜)과 [⭐ 별 초기화]. 초기화해도 날짜 기록(시도 기록)은 남는다
+  function clearBox(book) {
+    var studentId = App.data.currentStudentId;
+    var box = el("div", "clear-box");
+    box.id = "clear-box";
+    box.appendChild(el("h2", "", "클리어 기록"));
+
+    var dates = Records.clearDates(App.data, book, studentId);
+    if (dates.length === 0) {
+      box.appendChild(el("p", "empty", "아직 클리어한 적이 없어요"));
+    } else {
+      var list = el("ol", "clear-dates");
+      dates.forEach(function (d, i) { list.appendChild(el("li", "", (i + 1) + "번째 클리어 · " + d)); });
+      box.appendChild(list);
+    }
+
+    if (Progress.hasAny(book, studentId)) {
+      var resetBtn = el("button", "btn btn-small btn-reset", "⭐ 별 초기화 (처음부터 다시)");
+      resetBtn.id = "btn-reset-progress";
+      resetBtn.addEventListener("click", function () {
+        if (!App.confirm(RESET_CONFIRM)) return;
+        var saved = App.changeAndSave(function () { Progress.reset(Books.find(App.data, book.id), studentId); });
+        if (saved) {
+          App.go("testSelect", { bookId: book.id });
+          return;
+        }
+        var message = box.querySelector(".notice") || el("p", "notice");
+        message.textContent = App.saveFailMessage();
+        box.appendChild(message);
+      });
+      box.appendChild(resetBtn);
+    }
+    return box;
+  }
+
+  var RESET_CONFIRM = "이 단어장의 별과 단계 통과를 처음으로 돌릴까요?\n클리어한 날짜 기록은 그대로 남아요.";
+
   function render(container, params) {
     var screen = el("div", "screen");
     var book = Books.find(App.data, params.bookId);
@@ -89,6 +126,7 @@ Screens.testSelect = (function () {
     var cards = el("div", "mode-cards");
     cards.appendChild(modeCard(book, info));
     screen.appendChild(cards);
+    screen.appendChild(clearBox(book));
     container.appendChild(screen);
   }
 

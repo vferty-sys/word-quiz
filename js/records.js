@@ -139,7 +139,23 @@ var Records = (function () {
     }).join("\n");
   }
 
+  // 단어장을 클리어한(마지막 단계 통과) 날짜들. 오래된 것이 먼저. 별을 초기화해도 시도 기록에서 계산하므로 남는다
+  // 예: 단어시험 단어장, 어려운 모드 12월 1일·12월 10일 통과 → ["12월 1일 15:30", "12월 10일 09:05"]
+  function clearDates(data, book, studentId) {
+    var mode = Books.examTypeOf(book.examType);
+    var stage = Progress.FINAL_STAGE[mode];
+    return data.attempts
+      .filter(function (a) {
+        return a.bookId === book.id && a.mode === mode && a.stage === stage && a.result === "pass" &&
+          (!a.studentId || !studentId || a.studentId === studentId);
+      })
+      .map(function (a) { return a.endedAt; })
+      .sort()
+      .map(dateLabel);
+  }
+
   return {
+    clearDates: clearDates,
     DELETED_BOOK: DELETED_BOOK,
     dayLabel: dayLabel,
     dateLabel: dateLabel,

@@ -69,5 +69,22 @@ var Progress = (function () {
     return (SCREEN_OF[mode] && SCREEN_OF[mode][stage]) || stage;
   }
 
-  return { defaults: defaults, of: of, stages: stages, markFlashcardDone: markFlashcardDone, markPassed: markPassed, screenFor: screenFor };
+  // 시험 종류의 마지막 단계 (통과하면 시험 완료 ⭐)
+  var FINAL_STAGE = { word: "hard", baekbaek: "write" };
+
+  // 진행이 하나라도 있으면 true (별 초기화 버튼을 보일지)
+  function hasAny(book, studentId) {
+    var p = book.progress[studentId];
+    if (!p) return false;
+    return ["word", "baekbaek"].some(function (mode) {
+      return Object.keys(p[mode] || {}).some(function (k) { return p[mode][k] === true; });
+    });
+  }
+
+  // 학생의 진행(별·단계 통과)을 처음으로. 시도 기록(data.attempts)은 건드리지 않는다
+  function reset(book, studentId) {
+    book.progress[studentId] = defaults();
+  }
+
+  return { FINAL_STAGE: FINAL_STAGE, hasAny: hasAny, reset: reset, defaults: defaults, of: of, stages: stages, markFlashcardDone: markFlashcardDone, markPassed: markPassed, screenFor: screenFor };
 })();

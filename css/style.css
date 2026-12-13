@@ -1209,3 +1209,33 @@ h1 {
 .top-bar .select-title + .btn-edit {
   margin-left: auto;
 }
+
+/* ===== 시험 선택: 클리어 기록과 별 초기화 ===== */
+.clear-box {
+  max-width: 560px;
+  padding: 20px 32px;
+  background: #fff;
+  border: 2px solid #e3e5ee;
+  border-radius: 18px;
+}
+
+.clear-box h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.clear-dates {
+  margin: 0 0 12px;
+  padding-left: 0;
+  list-style: none;
+  color: #555;
+}
+
+.clear-dates li {
+  padding: 4px 0;
+}
+
+.btn.btn-reset {
+  color: var(--color-wrong);
+  border-color: #f0c4c4;
+}
