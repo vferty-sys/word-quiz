@@ -1,6 +1,7 @@
 // 홈 화면 (S1)
 // 제목 아래 두 칸: 왼쪽 단어시험, 오른쪽 백백시험 (2026-11-29 변경: 단어장은 시험 종류별로 따로 만든다)
 // 칸마다 [+ 새 단어장]과 그 종류의 단어장 카드 목록(이름, 단어 수, [고치기]). 카드를 누르면 시험 선택(S3)
+// 이름 끝이 "N과"(1~40)인 단어장은 카드 대신 5×8 작은 과 상자로 보인다 (고치기는 시험 선택 화면 위쪽 [고치기])
 // 제목 아래 [기록] [오답노트] [백업] 버튼 줄 (11단계). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
 
 Screens.home = {
@@ -137,13 +138,99 @@ Screens.home = {
       empty.className = "empty";
       empty.textContent = "아직 단어장이 없어요";
       column.appendChild(empty);
-    } else {
+      return column;
+    }
+
+    // 이름 끝이 "N과"(1~40)인 단어장은 5×8 과 상자에, 나머지는 아래에 예전 카드로
+    var split = Screens.home.splitByLesson(books);
+    if (split.hasLesson) column.appendChild(Screens.home.lessonGrid(examType, split.byLesson));
+    if (split.others.length > 0) {
+      if (split.hasLesson) {
+        var othersTitle = document.createElement("h3");
+        othersTitle.className = "lesson-others-title";
+        othersTitle.textContent = "그 밖의 단어장";
+        column.appendChild(othersTitle);
+      }
       var list = document.createElement("div");
       list.className = "book-list";
-      books.forEach(function (book) { list.appendChild(Screens.home.card(book)); });
+      split.others.forEach(function (book) { list.appendChild(Screens.home.card(book)); });
       column.appendChild(list);
     }
     return column;
+  },
+
+  LESSON_COUNT: 40,
+
+  // 단어장 이름 끝의 과 번호. 없거나 1~40 밖이면 null
+  // 예: "중2 영어 3과" → 3, "Lesson 12" → 12, "7" → 7, "제5과 " → 5, "기초 단어" → null, "41과" → null
+  lessonOf: function (name) {
+    var m = /(\d+)\s*과?\s*$/.exec(String(name || ""));
+    if (!m) return null;
+    var n = parseInt(m[1], 10);
+    return n >= 1 && n <= Screens.home.LESSON_COUNT ? n : null;
+  },
+
+  // books(새것이 먼저)를 과 번호별로 나눈다. 같은 과가 여럿이면 가장 새것만 상자에, 나머지는 others로
+  splitByLesson: function (books) {
+    var byLesson = {};
+    var others = [];
+    var hasLesson = false;
+    books.forEach(function (book) {
+      var n = Screens.home.lessonOf(book.name);
+      if (n === null || byLesson[n]) {
+        others.push(book);
+        return;
+      }
+      byLesson[n] = book;
+      hasLesson = true;
+    });
+    return { byLesson: byLesson, others: others, hasLesson: hasLesson };
+  },
+
+  // 1~40과 작은 상자 (5칸 × 8줄). 단어장이 있으면 누르면 시험 선택, 없으면 흐리게 + 누르면 그 과 새 단어장
+  lessonGrid: function (examType, byLesson) {
+    var grid = document.createElement("div");
+    grid.className = "lesson-grid";
+    for (var n = 1; n <= Screens.home.LESSON_COUNT; n++) {
+      grid.appendChild(Screens.home.lessonTile(examType, n, byLesson[n] || null));
+    }
+    return grid;
+  },
+
+  lessonTile: function (examType, n, book) {
+    var tile = document.createElement("button");
+    tile.className = "lesson-tile";
+    tile.setAttribute("data-lesson", String(n));
+    var label = document.createElement("span");
+    label.className = "lesson-label";
+    label.textContent = n + "과";
+    tile.appendChild(label);
+
+    if (!book) {
+      tile.className += " empty-lesson";
+      tile.title = n + "과 단어장 만들기";
+      tile.addEventListener("click", function () {
+        App.go("bookEdit", { examType: examType, prefill: { name: n + "과", text: "" } });
+      });
+      return tile;
+    }
+
+    tile.title = book.name + " · 단어 " + book.words.length + "개";
+    if (Screens.home.isDone(book)) {
+      tile.className += " done";
+      var star = document.createElement("span");
+      star.className = "lesson-star";
+      star.textContent = "⭐";
+      tile.appendChild(star);
+    }
+    tile.addEventListener("click", function () { App.go("testSelect", { bookId: book.id }); });
+    return tile;
+  },
+
+  // 시험 완료: 단어시험 단어장은 어려운 모드 통과, 백백시험 단어장은 주관식 통과
+  isDone: function (book) {
+    var progress = Progress.of(book, App.data.currentStudentId);
+    return Books.examTypeOf(book.examType) === "baekbaek" ? !!progress.baekbaek.writePassed : !!progress.word.hardPassed;
   },
 
   // 단어장 카드 하나: 이름, 단어 수, [고치기]. 카드를 누르면 시험 선택(S3)
@@ -163,10 +250,7 @@ Screens.home = {
     card.appendChild(count);
 
     // 시험 완료 ⭐: 단어시험 단어장은 어려운 모드 통과, 백백시험 단어장은 주관식 통과
-    var progress = Progress.of(book, App.data.currentStudentId);
-    var starText = Books.examTypeOf(book.examType) === "baekbaek"
-      ? (progress.baekbaek.writePassed ? "백백시험 완료 ⭐" : null)
-      : (progress.word.hardPassed ? "단어시험 완료 ⭐" : null);
+    var starText = Screens.home.isDone(book) ? Books.EXAM_TITLE[Books.examTypeOf(book.examType)] + " 완료 ⭐" : null;
     if (starText) {
       var stars = document.createElement("div");
       stars.className = "book-stars";

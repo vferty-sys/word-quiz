@@ -78,6 +78,13 @@ Screens.testSelect = (function () {
     var topBar = el("div", "top-bar");
     topBar.appendChild(homeBtn);
     topBar.appendChild(el("h1", "select-title", book.name + " · " + info.title));
+    // 홈의 과 상자에는 [고치기]가 없어서 여기에 둔다
+    if (Object.prototype.hasOwnProperty.call(Screens, "bookEdit")) {
+      var editBtn = el("button", "btn btn-edit", "고치기");
+      editBtn.id = "btn-edit-book";
+      editBtn.addEventListener("click", function () { App.go("bookEdit", { bookId: book.id }); });
+      topBar.appendChild(editBtn);
+    }
     screen.appendChild(topBar);
     var cards = el("div", "mode-cards");
     cards.appendChild(modeCard(book, info));
