@@ -5,6 +5,8 @@
 // Enter 또는 [제출]. 한글 조합 중 Enter와 빈 답은 제출하지 않는다.
 //   정답: 초록 → 0.8초 뒤 저절로 다음 (발음 중이면 끝날 때까지, 최대 2초)
 //   오답: 빨강 + 내가 쓴 답·정답 + 하트 감소 → [확인]을 눌러야 다음 (하트가 다 없어졌으면 결과 화면)
+// AI 채점 도우미(js/ai-check.js)가 설정돼 있으면: 영→한에서 단어장 뜻과 다른 한글 답일 때만 AI에게 묻는다
+//   같은 뜻이면 정답(AI 인정 표시), 아니면 오답. AI에게 묻지 못하면 지금처럼 오답 + "부모님 확인 필요" 표시
 
 Screens.hard = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
@@ -13,6 +15,9 @@ Screens.hard = (function () {
   var OK_GUARD = 700;  // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다 (정답을 보도록, 사용자 결정)
   var TITLE = { word: "어려운 모드", baekbaek: "백백시험 주관식" }; // 위 표시 (시험마다)
   var WRONG_SCRIPT = "한/영 키를 눌러 바꿔 쓰세요";
+  var AI_WAIT = "AI가 같은 뜻인지 확인하고 있어요…";
+  var AI_ACCEPTED = "AI가 같은 뜻으로 인정했어요";
+  var AI_REVIEW = "AI에게 확인하지 못해 오답으로 했어요. 부모님이 나중에 확인해요";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -171,7 +176,6 @@ Screens.hard = (function () {
       if (Grader.isBlank(text)) return; // 빈 답(기호만 있는 답 포함)은 제출하지 않는다 (04 문서 4장)
 
       var question = QuizSession.current(session);
-      var english = question.direction === "en-ko";
 
       // 한/영을 안 바꾸고 친 답은 채점하지 않고 알려 준다 (사용자 결정)
       if (Grader.wrongScript(text, question.direction, question.word)) {
@@ -184,7 +188,29 @@ Screens.hard = (function () {
       locked = true;
       input.readOnly = true;
       submitBtn.disabled = true;
-      var result = QuizSession.submit(session, text);
+
+      // 단어장 뜻과 다른 한글 답이면 AI에게 같은 뜻인지 묻고 나서 채점한다
+      if (!QuizSession.grade(question, text) && typeof AiCheck !== "undefined" && AiCheck.canAsk(question, text)) {
+        feedback.className = "feedback feedback-wait";
+        feedback.textContent = AI_WAIT;
+        input.classList.add("checking");
+        AiCheck.ask(question.word, text).then(function (verdict) {
+          if (!active || QuizSession.current(session) !== question) return; // 그만했거나 이미 넘어갔다
+          input.classList.remove("checking");
+          feedback.textContent = "";
+          if (verdict === "yes") judge(question, text, { correct: true, ai: "accepted" });
+          else if (verdict === "no") judge(question, text, { correct: false });
+          else judge(question, text, { correct: false, ai: "review" });
+        });
+        return;
+      }
+      judge(question, text, null);
+    }
+
+    // 채점 결과를 보여 준다. judged: AI 판단 (없으면 단어장 뜻·철자로 채점)
+    function judge(question, text, judged) {
+      var english = question.direction === "en-ko";
+      var result = QuizSession.submit(session, text, judged);
       Deco.hearts(hearts, session);
       Sound.effect(result.correct ? "correct" : "wrong");
       react.show(result.correct);
@@ -193,12 +219,22 @@ Screens.hard = (function () {
         input.classList.add("correct");
         feedback.className = "feedback feedback-correct";
         feedback.textContent = "정답!";
+        if (result.ai === "accepted") {
+          var note = el("div", "feedback-ai", AI_ACCEPTED + " (단어장 뜻: " + result.expected + ")");
+          note.id = "feedback-ai";
+          feedback.appendChild(note);
+        }
         waitThenNext(question, english);
       } else {
         input.classList.add("wrong");
         feedback.className = "feedback feedback-wrong";
         feedback.appendChild(el("div", "", "내가 쓴 답: " + text.trim()));
         feedback.appendChild(el("div", "feedback-answer", "정답: " + result.expected));
+        if (result.ai === "review") {
+          var review = el("div", "feedback-ai feedback-review", AI_REVIEW);
+          review.id = "feedback-ai";
+          feedback.appendChild(review);
+        }
         if (!english) Sound.speak(question.word.en);
         waitingOk = true;
         okBtn.hidden = false;
@@ -254,6 +290,7 @@ Screens.hard = (function () {
         stage: session.stage,
         passed: passed,
         wrongItems: session.wrongItems,
+        aiItems: session.aiItems,
         newlyOpened: false,
         saveMessage: saved ? null : App.saveFailMessage()
       });

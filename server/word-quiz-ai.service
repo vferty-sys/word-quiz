@@ -1,0 +1,25 @@
+# /etc/systemd/system/word-quiz-ai.service — 단어시험 앱 'AI 채점 도우미' 중간 서버
+# 키와 비밀번호는 /etc/word-quiz-ai.env (root만 읽을 수 있는 파일)에서 환경 변수로만 받는다.
+[Unit]
+Description=Word quiz AI answer checker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/word-quiz-ai.env
+ExecStart=/usr/bin/python3 /opt/word-quiz-ai/word_quiz_ai.py
+Restart=on-failure
+RestartSec=5
+# 작은 무료 VM이라 가볍게: 메모리 64MB, CPU 절반까지
+MemoryMax=64M
+CPUQuota=50%
+# 따로 만든 임시 사용자로, 시스템 파일은 읽기만
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+
+[Install]
+WantedBy=multi-user.target

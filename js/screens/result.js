@@ -2,7 +2,8 @@
 // 통과하면 칭찬 친구(js/cheer.js)가 나오고 화면 가득 별·색종이가 떨어지고 2.9초 뒤 사라진다 (단계 통과 40개, 시험 완료 80개. 클릭을 막지 않음, 05 문서 5장)
 // 통과: 칭찬 + 처음 열린 단계 안내 + 한 번 더 볼 단어 + 다음 단계 버튼(그 화면이 있을 때만)
 // 실패: 틀린 문제와 정답 + [처음부터 다시]
-// params = { bookId, mode, stage, passed, wrongItems, newlyOpened, saveMessage }
+// AI 채점 도우미가 판단한 답이 있으면 "AI가 확인한 답" 칸: AI 인정 / 부모님 확인 필요 (js/ai-check.js)
+// params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage }
 
 Screens.result = (function () {
   var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
@@ -142,11 +143,16 @@ Screens.result = (function () {
         var text = params.passed
           ? item.en + " — " + meaningsOf(book, item)
           : "문제: " + item.prompt + " / " + givenLabel + ": " + item.given + " / 정답: " + item.expected;
-        list.appendChild(el("li", "", text));
+        var li = el("li", "", text);
+        if (item.review) li.appendChild(el("span", "ai-badge ai-review", "부모님 확인 필요"));
+        list.appendChild(li);
       });
       wrong.appendChild(list);
       box.appendChild(wrong);
     }
+
+    var aiBox = api.aiList(params.aiItems);
+    if (aiBox) box.appendChild(aiBox);
 
     // 다음 단계 버튼: 통과했고, 그 단계가 저장된 진행에서 정말 열렸고, 그 화면이 있을 때만
     // (저장에 실패한 통과는 진행이 되돌려져서 열리지 않은 것으로 본다)
@@ -211,9 +217,32 @@ Screens.result = (function () {
     return pick === undefined ? null : split.byLesson[pick];
   }
 
+  // "AI가 확인한 답" 칸 (결과 화면·기록 화면 같이 씀). 판단한 답이 없으면 null
+  // 예: [{ en: "lend", given: "대여하다", expected: "빌려주다", kind: "accepted" }]
+  //     → "AI 인정  lend — 쓴 답: 대여하다 · 단어장 뜻: 빌려주다"
+  var AI_KIND = { accepted: ["ai-accepted", "AI 인정"], review: ["ai-review", "부모님 확인 필요"] };
+  function aiList(items) {
+    var list = (items || []).filter(function (item) { return item && AI_KIND[item.kind]; });
+    if (list.length === 0) return null;
+    var box = el("div", "result-ai");
+    box.id = "result-ai";
+    box.appendChild(el("h2", "", "AI가 확인한 답"));
+    var ul = el("ul", "");
+    list.forEach(function (item) {
+      var li = el("li", "");
+      li.appendChild(el("span", "ai-badge " + AI_KIND[item.kind][0], AI_KIND[item.kind][1]));
+      li.appendChild(document.createTextNode(item.en + " — 쓴 답: " + item.given + " · 단어장 뜻: " + item.expected));
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    box.appendChild(el("p", "hint", "AI 인정: AI가 같은 뜻으로 보고 정답으로 친 답 · 부모님 확인 필요: AI에게 묻지 못해 오답으로 친 답"));
+    return box;
+  }
+
   var api = {
     render: render,
     nextLesson: nextLesson,
+    aiList: aiList,
     rng: Math.random, // 조각 위치·색 (테스트에서 바꿔 끼운다)
     // 시간 예약 (테스트에서 가짜 시계로 바꿔 끼운다)
     clock: {

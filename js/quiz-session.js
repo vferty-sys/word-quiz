@@ -19,6 +19,7 @@ var QuizSession = (function () {
       heartsLeft: hearts,
       correctCount: 0,
       wrongItems: [],
+      aiItems: [],     // AI 채점 도우미가 판단한 답 (AiCheck): { wordId, en, given, expected, kind: "accepted" | "review" }
       startedAt: now(),
       finished: false,
       failed: false
@@ -110,16 +111,30 @@ var QuizSession = (function () {
     return { correct: chosen.correct, correctIndex: correctIndex, failed: session.failed, finished: session.finished };
   }
 
-  // 지금 문제에 답을 써서 냈다 (어려운 모드). 영→한은 한글 채점, 한→영은 철자 채점 (04 문서 4장)
-  // 결과: { correct, expected(정답 글), failed, finished }
-  // 예: run 영→한에 "운영 하다" → correct true / big 한→영에 "large" → correct false, expected "big"
-  function submit(session, text) {
-    var question = current(session);
-    var correct = question.direction === "en-ko"
+  // 단어장 뜻·철자로만 채점한 결과 (기록하지 않는다). 영→한은 한글 채점, 한→영은 철자 채점 (04 문서 4장)
+  // 예: run 영→한에 "운영 하다" → true / lend(빌려주다)에 "대여하다" → false
+  function grade(question, text) {
+    return question.direction === "en-ko"
       ? Grader.gradeKorean(text, question.word.meanings)
       : Grader.gradeEnglish(text, question.word.en);
-    record(session, question, correct, String(text).trim(), question.answerText);
-    return { correct: correct, expected: question.answerText, failed: session.failed, finished: session.finished };
+  }
+
+  // 지금 문제에 답을 써서 냈다 (어려운 모드)
+  // judged(없어도 됨): AI 채점 도우미의 판단 { correct, ai: "accepted"(AI가 정답으로 인정) | "review"(AI에게 묻지 못함 → 부모님 확인 필요) }
+  // 결과: { correct, expected(정답 글), ai, failed, finished }
+  // 예: run 영→한에 "운영 하다" → correct true / big 한→영에 "large" → correct false, expected "big"
+  //     lend에 "대여하다" + judged { correct: true, ai: "accepted" } → correct true, aiItems에 하나
+  function submit(session, text, judged) {
+    var question = current(session);
+    var correct = judged ? !!judged.correct : grade(question, text);
+    var given = String(text).trim();
+    record(session, question, correct, given, question.answerText);
+    var ai = judged && judged.ai ? judged.ai : null;
+    if (ai) {
+      session.aiItems.push({ wordId: question.word.id, en: question.word.en, given: given, expected: question.answerText, kind: ai });
+      if (!correct) session.wrongItems[session.wrongItems.length - 1].review = true;
+    }
+    return { correct: correct, expected: question.answerText, ai: ai, failed: session.failed, finished: session.finished };
   }
 
   // ===== 제거 단계 (03 문서 [3]) =====
@@ -243,7 +258,8 @@ var QuizSession = (function () {
       correct: session.correctCount,
       wrongCount: session.wrongItems.length,
       allowedWrong: session.allowedWrong,
-      wrongItems: session.wrongItems.slice()
+      wrongItems: session.wrongItems.slice(),
+      aiItems: (session.aiItems || []).slice()
     };
   }
 
@@ -254,6 +270,7 @@ var QuizSession = (function () {
     press: press,
     current: current,
     choose: choose,
+    grade: grade,
     submit: submit,
     heartsText: heartsText,
     passed: passed,

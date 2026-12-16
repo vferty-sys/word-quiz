@@ -2117,3 +2117,165 @@ h2 {
 .cheer-all .cheer-bubble {
   margin-bottom: 44px;
 }
+
+/* ===== AI 채점 도우미 (js/ai-check.js, js/screens/settings.js) ===== */
+.feedback-wait {
+  color: var(--color-muted);
+  font-weight: bold;
+}
+
+.answer-input.checking {
+  border-color: var(--color-gold);
+  animation: ai-checking 1.2s ease-in-out infinite;
+}
+
+@keyframes ai-checking {
+  50% { box-shadow: 0 0 0 6px rgba(201, 138, 18, 0.18); }
+}
+
+.feedback-ai {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: normal;
+  color: var(--color-gold);
+}
+
+.feedback-review {
+  color: #8a5a00;
+}
+
+.ai-badge {
+  display: inline-block;
+  margin: 0 8px 0 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: bold;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.ai-accepted {
+  color: #6b4a00;
+  background: #fbefd5;
+  border: 1px solid #f0d9a8;
+}
+
+.ai-review {
+  color: #fff;
+  background: #c47a16;
+}
+
+.result-ai {
+  margin-top: 20px;
+  padding: 16px 22px;
+  text-align: left;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 16px;
+}
+
+.result-ai h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.result-ai ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.result-ai li {
+  padding: 4px 0;
+}
+
+.result-ai li .ai-badge {
+  margin-left: 0;
+}
+
+.result-ai .hint {
+  font-size: 15px;
+}
+
+.record-ai-row td {
+  padding-top: 0;
+  background: var(--color-surface-2);
+}
+
+.record-ai-row .result-ai {
+  margin: 4px 0 8px;
+  font-size: 18px;
+}
+
+.settings-card {
+  max-width: 760px;
+  padding: 24px 32px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+}
+
+.settings-card h2 {
+  margin: 0 0 8px;
+}
+
+.settings-card .hint {
+  font-size: 17px;
+}
+
+.settings-status {
+  margin: 16px 0 8px;
+  font-weight: bold;
+  word-break: break-all;
+}
+
+.status-on {
+  color: var(--color-correct);
+}
+
+.status-off {
+  color: var(--color-muted);
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 14px 0;
+}
+
+.settings-label {
+  font-weight: bold;
+}
+
+.settings-input {
+  padding: 10px 14px;
+  font-size: 20px;
+  font-family: inherit;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.settings-input:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.settings-message {
+  min-height: 1.5em;
+  margin-top: 12px;
+}
+
+.message-ok {
+  color: var(--color-correct);
+  font-weight: bold;
+}
