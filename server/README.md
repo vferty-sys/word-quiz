@@ -55,11 +55,11 @@ sudo mkdir -p /opt/word-quiz-ai
 ```
 
 ```bash
-sudo curl -fsSL -o /opt/word-quiz-ai/word_quiz_ai.py https://raw.githubusercontent.com/vferty-sys/word-quiz/5608972094a95198304a0bb3e5faa03d2d028e17/server/word_quiz_ai.py
+sudo curl -fsSL -o /opt/word-quiz-ai/word_quiz_ai.py https://raw.githubusercontent.com/vferty-sys/word-quiz/9c7113ba43234d854700aa4cc578c844130921c2/server/word_quiz_ai.py
 ```
 
 ```bash
-sudo curl -fsSL -o /etc/systemd/system/word-quiz-ai.service https://raw.githubusercontent.com/vferty-sys/word-quiz/5608972094a95198304a0bb3e5faa03d2d028e17/server/word-quiz-ai.service
+sudo curl -fsSL -o /etc/systemd/system/word-quiz-ai.service https://raw.githubusercontent.com/vferty-sys/word-quiz/9c7113ba43234d854700aa4cc578c844130921c2/server/word-quiz-ai.service
 ```
 
 주소 가운데의 긴 숫자·글자는 이 안내서와 함께 검토한 코드 버전이에요. 나중에 코드가 바뀌어도 이 주소로 받으면 같은 파일이 내려와요.
