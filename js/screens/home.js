@@ -116,6 +116,12 @@ Screens.home = {
       btn.id = a[1];
       btn.className = "btn";
       btn.textContent = a[2];
+      if (a[0] === "settings" && typeof SettingsLock !== "undefined" && SettingsLock.isSet()) {
+        btn.className = "btn btn-icon"; // 잠긴 설정은 자물쇠 표시
+        btn.textContent = "";
+        btn.appendChild(Deco.icon("lock", 16));
+        btn.appendChild(document.createTextNode(a[2]));
+      }
       btn.addEventListener("click", function () { App.go(a[0]); });
       actions.appendChild(btn);
     });

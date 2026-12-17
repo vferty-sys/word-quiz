@@ -2,9 +2,15 @@
 // 부모님이 VM 중간 서버의 HTTPS 주소와 비밀번호를 한 번 입력해 이 브라우저에 저장한다
 // 비밀번호는 다시 보여 주지 않는다 (바꿀 때만 새로 입력). 백업 파일에는 들어가지 않는다
 // [저장]: 주소 검사 → 저장 → 연결 확인, [연결 확인]: 정해 둔 문제로 실제로 물어본다, [끄기]: 저장한 주소·비밀번호를 지운다
+// 설정 잠금(js/settings-lock.js): 잠가 두면 [설정]에 들어올 때마다 부모님 비밀번호를 묻는다
+//   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
 
 Screens.settings = (function () {
   var OFF_CONFIRM = "AI 채점 도우미를 끌까요? 저장한 주소와 비밀번호가 이 브라우저에서 지워져요.";
+  var FORGOT_CONFIRM = "설정 잠금을 없앨까요?\n이때 AI 채점 도우미의 서버 주소와 비밀번호도 함께 지워져요. 부모님이 다시 넣어야 해요.";
+  var REMOVE_CONFIRM = "설정 잠금을 없앨까요? 누구나 설정에 들어올 수 있게 돼요.";
+  var LOCK_ON = "잠겨 있어요 — [설정]에 들어올 때마다 이 비밀번호를 물어요";
+  var LOCK_OFF = "아직 잠금이 없어요 — 아이가 설정을 바꾸지 못하게 비밀번호를 만들어 두세요";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -21,9 +27,7 @@ Screens.settings = (function () {
     return wrap;
   }
 
-  function render(container) {
-    var screen = el("div", "screen settings-screen");
-
+  function topBarOf(screen) {
     var topBar = el("div", "top-bar");
     var homeBtn = el("button", "btn btn-icon");
     homeBtn.id = "btn-home";
@@ -33,6 +37,161 @@ Screens.settings = (function () {
     topBar.appendChild(homeBtn);
     topBar.appendChild(el("h1", "select-title", "설정"));
     screen.appendChild(topBar);
+  }
+
+  // 잠금 화면: 부모님 비밀번호를 맞게 넣으면 설정 화면으로
+  function renderLock(container) {
+    var screen = el("div", "screen settings-screen");
+    topBarOf(screen);
+    var card = el("section", "settings-card lock-card");
+    var head = el("h2", "lock-title");
+    head.appendChild(Deco.icon("lock", 24));
+    head.appendChild(document.createTextNode("설정이 잠겨 있어요"));
+    card.appendChild(head);
+    card.appendChild(el("p", "", "부모님 비밀번호를 넣어 주세요."));
+    var pin = el("input", "settings-input");
+    pin.id = "lock-pin";
+    pin.type = "password";
+    pin.setAttribute("autocomplete", "current-password");
+    pin.setAttribute("aria-label", "부모님 비밀번호");
+    card.appendChild(pin);
+    var actions = el("div", "settings-actions");
+    var openBtn = el("button", "btn btn-primary", "열기");
+    openBtn.id = "btn-unlock";
+    actions.appendChild(openBtn);
+    card.appendChild(actions);
+    var message = el("p", "settings-message", "");
+    message.id = "lock-message";
+    message.setAttribute("role", "status");
+    card.appendChild(message);
+    var forgot = el("button", "btn btn-small btn-link", "비밀번호를 잊었어요");
+    forgot.id = "btn-lock-forgot";
+    card.appendChild(forgot);
+    screen.appendChild(card);
+    container.appendChild(screen);
+
+    function tryOpen() {
+      if (!pin.value) return;
+      var r = SettingsLock.check(pin.value);
+      pin.value = "";
+      if (r.ok) {
+        App.go("settings", { unlocked: true });
+        return;
+      }
+      message.className = "settings-message message-error";
+      message.textContent = r.wait
+        ? "여러 번 틀려서 " + r.wait + "초 뒤에 다시 해 주세요"
+        : "비밀번호가 맞지 않아요 (남은 기회 " + r.left + "번)";
+      pin.focus();
+    }
+    openBtn.addEventListener("click", tryOpen);
+    pin.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter" || e.isComposing || e.keyCode === 229) return;
+      e.preventDefault();
+      tryOpen();
+    });
+    forgot.addEventListener("click", function () {
+      if (!App.confirm(FORGOT_CONFIRM)) return;
+      SettingsLock.clear();
+      AiCheck.clear();
+      App.go("settings", { unlocked: true, notice: "잠금과 AI 채점 설정을 지웠어요. 서버 주소·비밀번호와 새 잠금 비밀번호를 다시 넣어 주세요" });
+    });
+    pin.focus();
+  }
+
+  // 설정 잠금 칸: 만들기 · 바꾸기 · 없애기
+  function lockCard() {
+    var card = el("section", "settings-card lock-card");
+    card.id = "lock-card";
+    var head = el("h2", "lock-title");
+    head.appendChild(Deco.icon("lock", 24));
+    head.appendChild(document.createTextNode("설정 잠금 (부모님 비밀번호)"));
+    card.appendChild(head);
+    var status = el("p", "settings-status", "");
+    status.id = "lock-status";
+    card.appendChild(status);
+    card.appendChild(el("p", "hint", "AI 서버 비밀번호와 달라도 돼요. 4글자 이상이면 숫자·글자 모두 돼요. " +
+      "잊으면 잠금 화면의 [비밀번호를 잊었어요]로 풀 수 있지만, 그때 AI 채점 설정도 함께 지워져요."));
+    var pin1 = el("input", "settings-input");
+    pin1.id = "lock-new";
+    pin1.type = "password";
+    pin1.setAttribute("autocomplete", "new-password");
+    card.appendChild(field("새 비밀번호", pin1));
+    var pin2 = el("input", "settings-input");
+    pin2.id = "lock-confirm";
+    pin2.type = "password";
+    pin2.setAttribute("autocomplete", "new-password");
+    card.appendChild(field("한 번 더", pin2));
+    var actions = el("div", "settings-actions");
+    var saveBtn = el("button", "btn btn-primary", "");
+    saveBtn.id = "btn-lock-save";
+    var removeBtn = el("button", "btn btn-reset", "잠금 없애기");
+    removeBtn.id = "btn-lock-remove";
+    actions.appendChild(saveBtn);
+    actions.appendChild(removeBtn);
+    card.appendChild(actions);
+    var message = el("p", "settings-message", "");
+    message.id = "lock-set-message";
+    message.setAttribute("role", "status");
+    card.appendChild(message);
+
+    function refresh() {
+      var on = SettingsLock.isSet();
+      status.textContent = on ? LOCK_ON : LOCK_OFF;
+      status.className = "settings-status " + (on ? "status-on" : "status-warn");
+      saveBtn.textContent = on ? "비밀번호 바꾸기" : "잠금 만들기";
+      removeBtn.hidden = !on;
+    }
+    function say(text, kind) {
+      message.textContent = text;
+      message.className = "settings-message" + (kind ? " message-" + kind : "");
+    }
+    saveBtn.addEventListener("click", function () {
+      if (pin1.value.length < SettingsLock.MIN_LENGTH) {
+        say(SettingsLock.MIN_LENGTH + "글자 이상으로 정해 주세요", "error");
+        pin1.focus();
+        return;
+      }
+      if (pin1.value !== pin2.value) {
+        say("두 번 넣은 비밀번호가 달라요", "error");
+        pin2.value = "";
+        pin2.focus();
+        return;
+      }
+      var had = SettingsLock.isSet();
+      if (!SettingsLock.set(pin1.value)) {
+        say("저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요", "error");
+        return;
+      }
+      pin1.value = "";
+      pin2.value = "";
+      say(had ? "비밀번호를 바꿨어요" : "잠갔어요. 다음부터 [설정]에 들어올 때 이 비밀번호를 물어요", "ok");
+      refresh();
+    });
+    removeBtn.addEventListener("click", function () {
+      if (!App.confirm(REMOVE_CONFIRM)) return;
+      SettingsLock.clear();
+      say("잠금을 없앴어요", null);
+      refresh();
+    });
+    refresh();
+    return card;
+  }
+
+  function render(container, params) {
+    var opts = params || {};
+    if (SettingsLock.isSet() && !opts.unlocked) {
+      renderLock(container);
+      return;
+    }
+    var screen = el("div", "screen settings-screen");
+
+    topBarOf(screen);
+    if (opts.notice) {
+      var notice = el("p", "notice", opts.notice);
+      notice.id = "settings-notice";
+      screen.appendChild(notice);
+    }
 
     var card = el("section", "settings-card");
     card.appendChild(el("h2", "", "AI 채점 도우미 (부모님용)"));
@@ -81,6 +240,7 @@ Screens.settings = (function () {
     card.appendChild(message);
 
     screen.appendChild(card);
+    screen.appendChild(lockCard());
     container.appendChild(screen);
 
     function say(text, kind) {
