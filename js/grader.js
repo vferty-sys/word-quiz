@@ -68,23 +68,56 @@ var Grader = (function () {
     return out;
   }
 
+  // 아라비아 숫자를 한자어 수 읽기로 바꾼다. 정답 뜻과 학생 답 양쪽에 똑같이 써서 "10년"과 "십년"을 같게 본다
+  // 소수(0.5)·분수(1/2)·시각(3:30)·0으로 시작하는 수(007)·13자리 이상은 그대로 둔다
+  // 예: "10년" → "십년", "15세기" → "십오세기", "100" → "백", "2010" → "이천십", "10000" → "만", "1/2" → "1/2"
+  var DIGIT_READ = ["영", "일", "이", "삼", "사", "오", "육", "칠", "팔", "구"];
+  var SMALL_UNIT = ["", "십", "백", "천"];
+  var BIG_UNIT = ["", "만", "억"];
+  function readNumbers(text) {
+    return String(text).replace(/\d+(?:[.:\/]\d+)*/g, function (run) {
+      if (!/^\d+$/.test(run) || run.length > 12 || (run.length > 1 && run.charAt(0) === "0")) return run;
+      if (run === "0") return DIGIT_READ[0];
+      var out = "";
+      var groups = [];
+      for (var end = run.length; end > 0; end -= 4) groups.unshift(run.slice(Math.max(0, end - 4), end));
+      groups.forEach(function (group, i) {
+        var big = groups.length - 1 - i;
+        var value = Number(group);
+        if (value === 0) return;
+        var part = "";
+        var padded = ("0000" + group).slice(-4);
+        for (var p = 0; p < 4; p++) {
+          var d = Number(padded.charAt(p));
+          var unit = 3 - p;
+          if (d === 0) continue;
+          part += (d === 1 && unit > 0 ? "" : DIGIT_READ[d]) + SMALL_UNIT[unit];
+        }
+        if (big > 0 && value === 1) part = "";
+        out += part + BIG_UNIT[big];
+      });
+      return out;
+    });
+  }
+
   // 한글 답 채점. 정답 뜻 가운데 하나와 같으면 정답. 쉼표(또는 빗금)로 여러 개를 쓰면 쓴 것이 모두 맞아야 정답
   // 예 (정답 뜻 "달리다, 운영하다"):
   //   "달리다" → true, "운영 하다" → true, "달리다, 운영하다" → true, "달리다/운영하다" → true, "달리다." → true
   //   "뛰다" → false, "달린다" → false (어미 다름), "달리다, 뛰다" → false
   // 예 (정답 뜻 "(~을) 보다"): "보다", "을 보다", "~을 보다", "(~을) 보다" → true, "를 보다" → false
   // 예 (정답 뜻 "~을/를 좋아하다"): "을 좋아하다", "~를 좋아하다", "~을/를 좋아하다" → true, "좋아하다" → false (조사도 써야 함, 결정 26)
+  // 예 (정답 뜻 "10년"): "십년", "십 년", "10년" → true (숫자와 한자어 수 읽기는 같게 본다), "열 해" → false (AI에게 묻는다)
   function gradeKorean(answer, meanings) {
     var accepted = [];
     meanings.forEach(function (meaning) {
       [meaning].concat(meaningVariants(meaning)).forEach(function (m) {
-        acceptedForms(m).forEach(function (f) { if (f !== "") accepted.push(f); });
+        acceptedForms(m).forEach(function (f) { if (f !== "") accepted.push(readNumbers(f)); });
       });
     });
     // 답 전체가 정답 모양과 같으면 정답 (뜻을 그대로 옮겨 쓴 "~을/를 좋아하다" 같은 답)
-    var whole = stripAnswer(Parser.unify(answer));
+    var whole = readNumbers(stripAnswer(Parser.unify(answer)));
     if (whole !== "" && accepted.indexOf(whole) >= 0) return true;
-    var parts = Parser.unify(answer).split(/[,\/]/).map(stripAnswer).filter(function (p) { return p !== ""; });
+    var parts = Parser.unify(answer).split(/[,\/]/).map(stripAnswer).map(readNumbers).filter(function (p) { return p !== ""; });
     if (parts.length === 0) return false;
     return parts.every(function (p) { return accepted.indexOf(p) >= 0; });
   }
