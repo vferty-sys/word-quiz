@@ -10,7 +10,7 @@ var App = {
   loadProblem: null,   // 불러올 때 생긴 문제: null | "corrupt" | "newer" | "unavailable"
   safeToSave: true,    // false면 저장하지 않는다 (읽지 못한 원본을 지키기 위해)
   saveProblem: null,   // 마지막 저장이 실패한 이유: null | "conflict"(다른 창에서 바뀜) | "failed"
-  upgradeNotice: null, // 옛 백백시험 단어장을 단어시험 단어장으로 바꿨을 때 홈에 한 번 보일 안내: { names, rawBefore } (U1)
+  upgradeNotice: null, // 옛 자료를 바꿨을 때 홈에 한 번 보일 안내: { names(U1 바꾼 백백시험 단어장), moved·clash(U2 중1로 옮김), rawBefore }
   currentScreen: null, // 지금 보이는 화면 이름
   container: null,     // 화면을 그리는 상자 (#app)
 
@@ -20,7 +20,7 @@ var App = {
     App.data = result.data;
     App.loadProblem = result.problem;
     App.safeToSave = result.safeToSave;
-    App.upgradeNotice = result.converted;
+    App.upgradeNotice = result.upgrade;
     App.container = container;
     App.go("home");
   },

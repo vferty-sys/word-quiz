@@ -4,7 +4,8 @@
 
 var AppStorage = (function () {
   var KEY = "wordQuizApp";
-  var VERSION = 1;
+  // 2: 단어장에 학년(grade)·과(lesson)를 더했다 (U2, 2026-12-18). 옛 자료(1)는 불러올 때 바꾸고 지우지 않는다
+  var VERSION = 2;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -32,30 +33,78 @@ var AppStorage = (function () {
       currentStudentId: studentId,
       books: [],
       attempts: [],
-      settings: { ttsOn: true, soundOn: true },
+      settings: { ttsOn: true, soundOn: true, lastGrade: "m1" }, // lastGrade: 홈에서 마지막으로 본 학년 탭 (U2)
       lastBackupAt: null
     };
   }
 
-  // 옛 자료에서 빠진 필드만 기본값으로 채운다. 있는 값은 건드리지 않는다
-  // 예: { settings: { ttsOn: false } } → settings: { ttsOn: false, soundOn: true }
-  // converted(없어도 됨): 단어시험 단어장으로 바꾼 옛 백백시험 단어장 이름을 여기에 모은다 (U1)
-  function fillDefaults(data, converted) {
+  // 바꾼 것을 적어 둘 빈 기록 (fillDefaults가 채우고, 홈 안내에 쓴다)
+  // converted: 단어시험 단어장으로 바꾼 옛 백백시험 단어장 이름 (U1)
+  // moved: 중1로 옮긴 단어장 수, clash: 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장 이름 (U2, version 1 → 2)
+  function newReport() {
+    return { converted: [], moved: 0, clash: [] };
+  }
+
+  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
+  function upgradeOf(report, rawBefore) {
+    if (report.converted.length === 0 && report.moved === 0) return null;
+    return { names: report.converted, moved: report.moved, clash: report.clash, rawBefore: rawBefore };
+  }
+
+  // 옛 자료에서 빠진 필드는 기본값으로 채우고, 옛 모양은 지금 모양(VERSION)으로 바꾼다. 있는 값은 되도록 건드리지 않는다
+  // 예: { settings: { ttsOn: false } } → settings: { ttsOn: false, soundOn: true, lastGrade: "m1" }
+  // report(없어도 됨): 바꾼 것을 적는다 (newReport)
+  function fillDefaults(data, report) {
+    var r = report || newReport();
+    // version이 없던 아주 옛 자료도 1로 본다. 글자("1")도 숫자로 본다
+    var oldVersion = data.version === undefined ? 1 : Number(data.version);
     var def = createDefault();
     if (data.students === undefined) data.students = def.students;
     if (data.currentStudentId === undefined) {
       data.currentStudentId = data.students.length > 0 ? data.students[0].id : null;
     }
-    ["version", "books", "attempts", "settings", "lastBackupAt"].forEach(function (k) {
+    ["books", "attempts", "settings", "lastBackupAt"].forEach(function (k) {
       if (data[k] === undefined) data[k] = def[k];
     });
     Object.keys(def.settings).forEach(function (k) {
       if (data.settings[k] === undefined) data.settings[k] = def.settings[k];
     });
+    if (!Books.isGrade(data.settings.lastGrade)) data.settings.lastGrade = Books.DEFAULT_GRADE;
     data.books.forEach(function (book) {
-      if (normalizeBook(book) && converted) converted.push(String(book.name));
+      if (normalizeBook(book)) r.converted.push(String(book.name));
     });
+    placeBooks(data, !(oldVersion >= 2), r);
+    data.version = VERSION;
     return data;
+  }
+
+  // 단어장을 학년·과에 넣는다 (U2, 07 문서 3장)
+  // fromOld(version 1 자료): 모두 중1. 이름 끝이 "N과"(1~40)면 그 과, 아니면 과 없음(그 밖의 단어장)
+  //   같은 과가 여럿이면 가장 새로 만든 것만 그 과에 넣고 나머지는 과 없음 (지금까지 홈 과 상자와 같은 규칙)
+  // 지금 자료(version 2): 틀린 학년은 중1, 틀린 과는 과 없음으로 고치고, 한 칸에 여럿이면 가장 새것만 둔다
+  // 진행(⭐)과 기록은 건드리지 않는다
+  // 예: version 1, [2과(11월 1일), 2과(11월 5일), 기초 단어]
+  //     → 모두 grade "m1", 2과(11월 5일)만 lesson 2, 2과(11월 1일)·기초 단어는 lesson null, clash ["2과"], moved 3
+  function placeBooks(data, fromOld, report) {
+    var books = data.books.filter(isObject);
+    var newestFirst = books.slice().sort(function (a, b) {
+      if (a.createdAt === b.createdAt) return 0;
+      return a.createdAt < b.createdAt ? 1 : -1;
+    });
+    var taken = {};
+    newestFirst.forEach(function (book) {
+      if (!Books.isGrade(book.grade)) book.grade = Books.DEFAULT_GRADE;
+      if (!Books.isLesson(book.lesson)) book.lesson = fromOld ? Books.lessonOf(book.name) : null;
+      if (book.lesson === null) return;
+      var key = book.grade + " " + book.lesson;
+      if (!taken[key]) {
+        taken[key] = true;
+        return;
+      }
+      book.lesson = null;
+      if (fromOld) report.clash.push(String(book.name));
+    });
+    if (fromOld) report.moved += books.length;
   }
 
   // 단어장 하나를 다듬는다 (옛 자료·백업 파일을 읽을 때). 옛 백백시험 단어장을 바꿨으면 true
@@ -131,7 +180,7 @@ var AppStorage = (function () {
   // 결과: { data, problem, safeToSave, converted }
   //   problem: null(정상) | "corrupt"(깨짐) | "newer"(앱보다 새 버전) | "unavailable"(저장소 못 씀)
   //   safeToSave: false면 저장하면 안 된다 (읽지 못한 원본을 보관하지 못했거나 저장소를 못 씀)
-  //   converted: 옛 백백시험 단어장을 단어시험 단어장으로 바꿨으면 { names(바꾼 단어장 이름), rawBefore(바꾸기 전 원문) }, 아니면 null (U1)
+  //   upgrade: 옛 자료를 바꿨으면(U1 백백시험 단어장, U2 중1로 옮기기) 홈 안내용 { names, moved, clash, rawBefore }, 아니면 null
   function load() {
     var backend = api.backend;
     var raw;
@@ -139,26 +188,21 @@ var AppStorage = (function () {
       if (!backend) throw new Error("저장소 없음");
       raw = backend.getItem(KEY);
     } catch (e) {
-      return { data: createDefault(), problem: "unavailable", safeToSave: false };
+      return { data: createDefault(), problem: "unavailable", safeToSave: false, upgrade: null };
     }
     api.lastRaw = raw; // 다른 창에서 바뀌었는지 알아보려고 기억해 둔다
     if (raw === null || raw === undefined) {
-      return { data: createDefault(), problem: null, safeToSave: true, converted: null };
+      return { data: createDefault(), problem: null, safeToSave: true, upgrade: null };
     }
 
     var data = parseJson(raw);
     var problem = shapeProblem(data);
     if (problem) {
-      return { data: createDefault(), problem: problem, safeToSave: keepCopy(backend, raw), converted: null };
+      return { data: createDefault(), problem: problem, safeToSave: keepCopy(backend, raw), upgrade: null };
     }
-    var names = [];
-    fillDefaults(data, names);
-    return {
-      data: data,
-      problem: null,
-      safeToSave: true,
-      converted: names.length > 0 ? { names: names, rawBefore: raw } : null
-    };
+    var report = newReport();
+    fillDefaults(data, report);
+    return { data: data, problem: null, safeToSave: true, upgrade: upgradeOf(report, raw) };
   }
 
   // JSON 글을 읽는다. 읽지 못하면 null
@@ -178,17 +222,17 @@ var AppStorage = (function () {
     return null;
   }
 
-  // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", converted }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다
-  // converted: 옛 백백시험 단어장을 단어시험 단어장으로 바꿨으면 바꾼 단어장 이름 목록, 아니면 [] (U1)
-  // 예: "{" → corrupt, { version: 2 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1과 2 파일을 모두 받는다 (05 문서 2장)
+  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, rawBefore: null }, 아니면 null
+  // 예: "{" → corrupt, { version: 3 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
-    if (problem) return { data: null, problem: problem, converted: [] };
-    var names = [];
-    fillDefaults(data, names);
-    return { data: data, problem: null, converted: names };
+    if (problem) return { data: null, problem: problem, upgrade: null };
+    var report = newReport();
+    fillDefaults(data, report);
+    return { data: data, problem: null, upgrade: upgradeOf(report, null) };
   }
 
   function isObject(x) {

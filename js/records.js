@@ -58,7 +58,7 @@ var Records = (function () {
         return {
           attempt: a,
           when: dateLabel(a.endedAt),
-          bookName: book ? book.name : DELETED_BOOK,
+          bookName: book ? Books.title(book) : DELETED_BOOK,
           examLabel: EXAM_LABEL[a.mode] || EXAM_LABEL.word,
           stageLabel: STAGE_LABEL[a.stage] || a.stage,
           passed: a.result === "pass",
@@ -67,21 +67,30 @@ var Records = (function () {
       });
   }
 
-  // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 (보이는) 기록이 있으면 (삭제된 단어장)
-  // 이름이 같은 단어장이 여럿이면(옛 백백시험 단어장을 단어시험으로 바꾼 경우 등) 만든 날짜·시각을 붙여 구별한다
-  // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과, 3과, (삭제된 단어장)]
-  //     2과가 둘 → [모든 단어장, 2과 (11월 1일 15:30 만듦), 2과 (11월 5일 09:05 만듦)]
+  // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장 + 지운 단어장의 (보이는) 기록이 있으면 (삭제된 단어장)
+  // 단어장 순서(U2): 학년 순 → 과 번호 순 → 과 없는 단어장은 그 학년 끝에 이름순. 보이는 이름은 Books.title("중1 3과")
+  // 이름이 같은 단어장이 여럿이면(과 없는 단어장끼리 등) 만든 날짜·시각을 붙여 구별한다
+  // 예: 중1 [3과, 1과, 기초], 지운 단어장 기록 있음 → [모든 단어장, 중1 1과, 중1 3과, 기초, (삭제된 단어장)]
+  //     과 없는 "백백 1회"가 둘 → [모든 단어장, 백백 1회 (11월 1일 15:30 만듦), 백백 1회 (11월 5일 09:05 만듦)]
   function bookOptions(data) {
     var options = [{ value: "all", label: "모든 단어장" }];
-    var nameCount = {};
-    data.books.forEach(function (b) { nameCount[b.name] = (nameCount[b.name] || 0) + 1; });
+    var titleCount = {};
+    data.books.forEach(function (b) { var t = Books.title(b); titleCount[t] = (titleCount[t] || 0) + 1; });
+    function gradeIndex(b) {
+      for (var i = 0; i < Books.GRADES.length; i++) if (Books.GRADES[i].id === b.grade) return i;
+      return Books.GRADES.length;
+    }
     data.books.slice()
       .sort(function (a, b) {
-        return a.name.localeCompare(b.name, "ko") || (a.createdAt < b.createdAt ? -1 : a.createdAt > b.createdAt ? 1 : 0);
+        var la = Books.isLesson(a.lesson) ? a.lesson : Books.LESSON_COUNT + 1;
+        var lb = Books.isLesson(b.lesson) ? b.lesson : Books.LESSON_COUNT + 1;
+        return gradeIndex(a) - gradeIndex(b) || la - lb ||
+          Books.title(a).localeCompare(Books.title(b), "ko") || (a.createdAt < b.createdAt ? -1 : a.createdAt > b.createdAt ? 1 : 0);
       })
       .forEach(function (b) {
-        var made = nameCount[b.name] > 1 && b.createdAt ? " (" + dateLabel(b.createdAt) + " 만듦)" : "";
-        options.push({ value: b.id, label: b.name + made });
+        var t = Books.title(b);
+        var made = titleCount[t] > 1 && b.createdAt ? " (" + dateLabel(b.createdAt) + " 만듦)" : "";
+        options.push({ value: b.id, label: t + made });
       });
     var hasDeleted = data.attempts.some(function (a) { return shown(a) && !Books.find(data, a.bookId); });
     if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });

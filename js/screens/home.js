@@ -1,9 +1,10 @@
 // 홈 화면 (S1)
 // 제목 아래 단어시험 칸 하나 (U1, 2026-12-18: 백백시험 칸을 없앴다. 옛 백백시험 단어장은 단어시험 단어장으로 바뀌어 이 칸에 보인다)
-// 칸에 [+ 새 단어장]과 단어장 카드 목록(이름, 단어 수, [고치기]). 카드를 누르면 시험 선택(S3)
-// 이름 끝이 "N과"(1~40)인 단어장은 카드 대신 5×8 작은 과 상자로 보인다 (고치기는 시험 선택 화면 위쪽 [고치기])
+// 칸 안 (U2, 07 문서 4장): [+ 새 단어장], 학년 탭 6개(중1~고3, 완료 과 수), 고른 학년의 5×8 과 상자, 학년 요약 줄,
+//   그 학년의 과 없는 단어장 카드("그 밖의 단어장": 이름, 단어 수, [고치기]). 과 상자·카드를 누르면 시험 선택(S3)
+//   과 상자의 고치기는 시험 선택 화면 위쪽 [고치기]. 처음 열면 마지막으로 본 학년 탭(처음이면 중1)
 // 제목 아래 [기록] [오답노트] [백업] [설정] 버튼 줄 (11단계, 설정은 AI 채점 도우미). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
-// 옛 백백시험 단어장을 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (바꾼 단어장 이름, 바꾸기 전 자료 백업 받기, [알겠어요])
+// 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, 바꾸기 전 자료 백업 받기, [알겠어요])
 
 Screens.home = {
   // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
@@ -85,7 +86,7 @@ Screens.home = {
 
     if (App.upgradeNotice) screen.appendChild(Screens.home.upgradeBox(App.upgradeNotice));
 
-    // 인사 칸: 친구 얼굴 줄 + 오늘의 인사 말풍선 + 진행 요약 + [기록] [오답노트] [백업]
+    // 인사 칸: 친구 얼굴 줄 + 오늘의 인사 말풍선 + [기록] [오답노트] [백업] [설정] (진행 요약은 U2부터 과 상자 아래)
     var hero = document.createElement("section");
     hero.className = "home-hero";
     var faces = document.createElement("div");
@@ -101,12 +102,6 @@ Screens.home = {
     var greet = Deco.bubble(Cheer.FRIENDS[who].name + ": " + line, "hero-bubble");
     greet.id = "home-greeting";
     heroText.appendChild(greet);
-    Screens.home.summary(App.data).forEach(function (text) {
-      var p = document.createElement("p");
-      p.className = "hero-summary";
-      p.textContent = text;
-      heroText.appendChild(p);
-    });
     hero.appendChild(heroText);
 
     var actions = document.createElement("div");
@@ -161,29 +156,61 @@ Screens.home = {
     container.appendChild(screen);
   },
 
-  // 홈 진행 요약 (단어장이 있을 때 한 줄)
-  // 과 상자가 있으면: "단어시험 완료 1과 · 진행 중 4과 · 남은 과 35과" (남은 과 = 40 − 완료 − 진행 중)
-  // 과 상자가 없으면: "단어시험 완료 0개 · 진행 중 1개 · 단어장 2개"
-  summary: function (data) {
-    var studentId = data.currentStudentId;
-    var books = Books.sorted(data);
-    if (books.length === 0) return [];
-    var split = Screens.home.splitByLesson(books);
-    var list = split.hasLesson ? Object.keys(split.byLesson).map(function (k) { return split.byLesson[k]; }) : books;
-    var done = 0, doing = 0;
-    list.forEach(function (book) {
-      if (Screens.home.isDone(book)) done++;
-      else if (Progress.hasAny(book, studentId)) doing++;
-    });
-    var title = Books.EXAM_TITLE;
-    return [split.hasLesson
-      ? title + " 완료 " + done + "과 · 진행 중 " + doing + "과 · 남은 과 " + (Screens.home.LESSON_COUNT - done - doing) + "과"
-      : title + " 완료 " + done + "개 · 진행 중 " + doing + "개 · 단어장 " + books.length + "개"];
+  // 지금 보이는 학년 탭: 이 창에서만 기억한 학년(저장하지 못했을 때) → 마지막으로 본 학년(settings.lastGrade) → 중1
+  grade: null,
+  currentGrade: function () {
+    if (Books.isGrade(Screens.home.grade)) return Screens.home.grade;
+    var last = App.data && App.data.settings ? App.data.settings.lastGrade : null;
+    return Books.isGrade(last) ? last : Books.DEFAULT_GRADE;
   },
 
-  // 단어시험 칸: 제목, [+ 새 단어장], 단어장(새로 만든 것이 먼저) 또는 빈 안내
-  // 예: column("단어시험") → h2 "단어시험", #btn-new-word, 과 상자와 그 밖의 단어장 카드들
+  // 학년 탭을 고른다: 마지막으로 본 학년을 저장하고 다시 그린다. 저장하지 못하면 이 창에서만 기억한다
+  selectGrade: function (grade) {
+    var saved = App.changeAndSave(function () { App.data.settings.lastGrade = grade; });
+    Screens.home.grade = saved ? null : grade;
+    App.go("home");
+  },
+
+  // 그 학년의 과별 단어장 { 3: book, ... }. 한 칸에 여럿이면(생기면 안 됨) 가장 새것
+  lessonBooks: function (data, grade) {
+    var byLesson = {};
+    Books.sorted(data).forEach(function (book) {
+      if (book.grade !== grade || !Books.isLesson(book.lesson) || byLesson[book.lesson]) return;
+      byLesson[book.lesson] = book;
+    });
+    return byLesson;
+  },
+
+  // 그 학년의 과 없는 단어장 ("그 밖의 단어장"), 새로 만든 것이 먼저
+  otherBooks: function (data, grade) {
+    return Books.sorted(data).filter(function (book) { return book.grade === grade && !Books.isLesson(book.lesson); });
+  },
+
+  // 학년 진행: 과 상자에 있는 단어장 가운데 완료·진행 중 수
+  // 예: 중1에 1과(완료), 2과(진행 중), 3과(아직) → { done: 1, doing: 1 }
+  gradeProgress: function (data, grade) {
+    var byLesson = Screens.home.lessonBooks(data, grade);
+    var count = { done: 0, doing: 0 };
+    Object.keys(byLesson).forEach(function (n) {
+      var book = byLesson[n];
+      if (Screens.home.isDone(book)) count.done++;
+      else if (Progress.hasAny(book, data.currentStudentId)) count.doing++;
+    });
+    return count;
+  },
+
+  // 학년 요약 한 줄 (과 상자 아래, 07 문서 4장). 남은 과 = 40 − 완료 − 진행 중
+  // 예: 중1에 완료 12과, 진행 중 3과 → "중1 완료 12과 · 진행 중 3과 · 남은 과 25과"
+  summary: function (data, grade) {
+    var count = Screens.home.gradeProgress(data, grade);
+    return Books.gradeLabel(grade) + " 완료 " + count.done + "과 · 진행 중 " + count.doing + "과 · 남은 과 " +
+      (Books.LESSON_COUNT - count.done - count.doing) + "과";
+  },
+
+  // 단어시험 칸: 제목, [+ 새 단어장], 학년 탭, 그 학년의 과 상자와 요약, 그 밖의 단어장 카드
+  // 예: column("단어시험") → h2 "단어시험", #btn-new-word, #grade-tabs, .lesson-grid(40칸), #lesson-summary
   column: function (title) {
+    var grade = Screens.home.currentGrade();
     var column = document.createElement("div");
     column.className = "book-column";
     column.setAttribute("data-exam", "word");
@@ -201,75 +228,71 @@ Screens.home = {
     newBtn.className = "btn btn-primary btn-icon";
     newBtn.appendChild(Deco.icon("plus", 20));
     newBtn.appendChild(document.createTextNode("새 단어장"));
-    newBtn.addEventListener("click", function () { App.go("bookEdit", {}); });
+    newBtn.addEventListener("click", function () { App.go("bookEdit", { prefill: { grade: grade } }); });
     column.appendChild(newBtn);
 
-    var books = Books.sorted(App.data);
-    if (books.length === 0) {
-      var empty = document.createElement("p");
-      empty.className = "empty";
-      empty.textContent = "아직 단어장이 없어요";
-      column.appendChild(empty);
-      return column;
-    }
+    column.appendChild(Screens.home.gradeTabs(App.data, grade));
+    column.appendChild(Screens.home.lessonGrid(grade, Screens.home.lessonBooks(App.data, grade)));
 
-    // 이름 끝이 "N과"(1~40)인 단어장은 5×8 과 상자에, 나머지는 아래에 예전 카드로
-    var split = Screens.home.splitByLesson(books);
-    if (split.hasLesson) column.appendChild(Screens.home.lessonGrid(split.byLesson));
-    if (split.others.length > 0) {
-      if (split.hasLesson) {
-        var othersTitle = document.createElement("h3");
-        othersTitle.className = "lesson-others-title";
-        othersTitle.textContent = "그 밖의 단어장";
-        column.appendChild(othersTitle);
-      }
+    var summary = document.createElement("p");
+    summary.id = "lesson-summary";
+    summary.className = "lesson-summary";
+    summary.textContent = Screens.home.summary(App.data, grade);
+    column.appendChild(summary);
+
+    var others = Screens.home.otherBooks(App.data, grade);
+    if (others.length > 0) {
+      var othersTitle = document.createElement("h3");
+      othersTitle.className = "lesson-others-title";
+      othersTitle.textContent = "그 밖의 단어장";
+      column.appendChild(othersTitle);
       var list = document.createElement("div");
       list.className = "book-list";
-      split.others.forEach(function (book) { list.appendChild(Screens.home.card(book)); });
+      others.forEach(function (book) { list.appendChild(Screens.home.card(book)); });
       column.appendChild(list);
     }
     return column;
   },
 
-  LESSON_COUNT: 40,
-
-  // 단어장 이름 끝의 과 번호. 없거나 1~40 밖이면 null
-  // 예: "중2 영어 3과" → 3, "Lesson 12" → 12, "7" → 7, "제5과 " → 5, "기초 단어" → null, "41과" → null
-  lessonOf: function (name) {
-    var m = /(\d+)\s*과?\s*$/.exec(String(name || ""));
-    if (!m) return null;
-    var n = parseInt(m[1], 10);
-    return n >= 1 && n <= Screens.home.LESSON_COUNT ? n : null;
-  },
-
-  // books(새것이 먼저)를 과 번호별로 나눈다. 같은 과가 여럿이면 가장 새것만 상자에, 나머지는 others로
-  splitByLesson: function (books) {
-    var byLesson = {};
-    var others = [];
-    var hasLesson = false;
-    books.forEach(function (book) {
-      var n = Screens.home.lessonOf(book.name);
-      if (n === null || byLesson[n]) {
-        others.push(book);
-        return;
-      }
-      byLesson[n] = book;
-      hasLesson = true;
+  // 학년 탭 6개: "중1 12/40" (숫자는 완료 과 수). 고른 탭은 진하게, 누르면 그 학년
+  gradeTabs: function (data, current) {
+    var tabs = document.createElement("div");
+    tabs.id = "grade-tabs";
+    tabs.className = "grade-tabs";
+    Books.GRADES.forEach(function (g) {
+      var tab = document.createElement("button");
+      var active = g.id === current;
+      tab.className = "grade-tab" + (active ? " active" : "");
+      tab.setAttribute("data-grade", g.id);
+      tab.setAttribute("aria-pressed", active ? "true" : "false");
+      var name = document.createElement("span");
+      name.className = "grade-name";
+      name.textContent = g.label;
+      tab.appendChild(name);
+      var count = document.createElement("span");
+      count.className = "grade-count";
+      count.textContent = Screens.home.gradeProgress(data, g.id).done + "/" + Books.LESSON_COUNT;
+      tab.appendChild(count);
+      tab.addEventListener("click", function () {
+        if (!active) Screens.home.selectGrade(g.id);
+      });
+      tabs.appendChild(tab);
     });
-    return { byLesson: byLesson, others: others, hasLesson: hasLesson };
+    return tabs;
   },
 
-  // 1~40과 작은 상자 (5칸 × 8줄). 단어장이 있으면 누르면 시험 선택, 없으면 흐리게 + 누르면 그 과 새 단어장
-  lessonGrid: function (byLesson) {
+  // 그 학년의 1~40과 작은 상자 (5칸 × 8줄)
+  lessonGrid: function (grade, byLesson) {
     var grid = document.createElement("div");
     grid.className = "lesson-grid";
-    for (var n = 1; n <= Screens.home.LESSON_COUNT; n++) {
-      grid.appendChild(Screens.home.lessonTile(n, byLesson[n] || null));
+    for (var n = 1; n <= Books.LESSON_COUNT; n++) {
+      grid.appendChild(Screens.home.lessonTile(grade, n, byLesson[n] || null));
     }
     return grid;
   },
 
-  lessonTile: function (n, book) {
+  // 과 상자 하나: 없음(흐리게, 누르면 그 학년·과 새 단어장) / 있음 / 진행 중(점) / 완료(⭐). 있으면 누르면 시험 선택
+  lessonTile: function (grade, n, book) {
     var tile = document.createElement("button");
     tile.className = "lesson-tile";
     tile.setAttribute("data-lesson", String(n));
@@ -280,20 +303,26 @@ Screens.home = {
 
     if (!book) {
       tile.className += " empty-lesson";
-      tile.title = n + "과 단어장 만들기";
+      tile.title = Books.gradeLabel(grade) + " " + n + "과 단어장 만들기";
       tile.addEventListener("click", function () {
-        App.go("bookEdit", { prefill: { name: n + "과", text: "" } });
+        App.go("bookEdit", { prefill: { grade: grade, lesson: n } });
       });
       return tile;
     }
 
-    tile.title = book.name + " · 단어 " + book.words.length + "개";
+    var sub = Books.subName(book);
+    var state = "";
     if (Screens.home.isDone(book)) {
       tile.className += " done";
       var star = Deco.icon("star", 16);
       star.classList.add("lesson-star");
       tile.appendChild(star);
+      state = " · 완료";
+    } else if (Progress.hasAny(book, App.data.currentStudentId)) {
+      tile.className += " doing";
+      state = " · 진행 중";
     }
+    tile.title = Books.title(book) + (sub ? " · " + sub : "") + " · 단어 " + book.words.length + "개" + state;
     tile.addEventListener("click", function () { App.go("testSelect", { bookId: book.id }); });
     return tile;
   },
@@ -312,7 +341,7 @@ Screens.home = {
 
     var name = document.createElement("div");
     name.className = "book-name";
-    name.textContent = book.name;
+    name.textContent = Books.title(book);
     card.appendChild(name);
 
     var count = document.createElement("div");
@@ -341,27 +370,42 @@ Screens.home = {
     return card;
   },
 
-  // 옛 백백시험 단어장을 단어시험 단어장으로 바꾼 뒤 한 번 보여 주는 안내 (U1, 10 문서 "단계마다 지킬 것")
-  // notice = { names(바꾼 단어장 이름), rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
+  // 옛 자료를 바꾼 뒤 한 번 보여 주는 안내 (10 문서 "단계마다 지킬 것": 바꾸기 전 백업 권하기)
+  // notice = { names(U1 단어시험 단어장으로 바꾼 옛 백백시험 단어장), moved(U2 중1로 옮긴 단어장 수),
+  //            clash(U2 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장), rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
   upgradeBox: function (notice) {
     var box = document.createElement("section");
     box.id = "upgrade-notice";
     box.className = "notice upgrade-notice";
+    function heading(text) {
+      var h = document.createElement("h2");
+      h.textContent = text;
+      box.appendChild(h);
+    }
     function line(text) {
       var p = document.createElement("p");
       p.textContent = text;
       box.appendChild(p);
       return p;
     }
-    var title = document.createElement("h2");
-    title.textContent = "백백시험이 없어졌어요";
-    box.appendChild(title);
-    line("백백시험 단어장 " + notice.names.length + "개를 단어시험 단어장으로 바꿨어요: " + notice.names.join(", "));
-    line("바꾼 단어장은 진행(⭐)이 처음부터예요. 지난 백백시험 기록은 지우지 않고 저장해 두지만 [기록]에는 보이지 않아요.");
-    if (Screens.home.lessonClash(App.data, notice.names)) {
-      line("과 번호가 같은 단어장이 여럿이면 가장 새로 만든 것이 과 상자에 들어가고, 나머지는 아래 '그 밖의 단어장'에 있어요.");
+    var names = notice.names || [];
+    var clash = notice.clash || [];
+    if (names.length > 0) {
+      heading("백백시험이 없어졌어요");
+      line("백백시험 단어장 " + names.length + "개를 단어시험 단어장으로 바꿨어요: " + names.join(", "));
+      line("바꾼 단어장은 진행(⭐)이 처음부터예요. 지난 백백시험 기록은 지우지 않고 저장해 두지만 [기록]에는 보이지 않아요.");
+    }
+    if (notice.moved > 0) {
+      var grade = Books.gradeLabel(Books.DEFAULT_GRADE);
+      heading("단어장을 " + grade + "로 옮겼어요");
+      line("학년별 단어장이 생겼어요. 지금까지 만든 단어장 " + notice.moved + "개를 모두 " + grade + "에 넣었어요. " +
+        "다른 학년이면 단어장 고치기에서 학년을 바꿀 수 있어요.");
+      line("이름 끝에 과 번호가 있는 단어장은 그 과 상자에, 없는 단어장은 아래 '그 밖의 단어장'에 있어요. 진행(⭐)과 기록은 그대로예요.");
+      if (clash.length > 0) {
+        line("과 번호가 같은 단어장이 여럿이면 가장 새로 만든 것만 그 과에 넣었어요. 나머지는 '그 밖의 단어장'에 있어요: " + clash.join(", "));
+      }
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");
 
@@ -407,16 +451,6 @@ Screens.home = {
     actions.appendChild(okBtn);
     box.appendChild(actions);
     return box;
-  },
-
-  // 바꾼 단어장 가운데 과 번호가 다른 단어장과 겹치는 것이 있는지 (그러면 하나만 과 상자에 들어간다)
-  // 예: 단어장 [2과, 2과(바꾼 것), 백백 1회], names ["2과", "백백 1회"] → true / names ["백백 1회"] → false
-  lessonClash: function (data, names) {
-    return names.some(function (name) {
-      var n = Screens.home.lessonOf(name);
-      if (n === null) return false;
-      return data.books.filter(function (b) { return Screens.home.lessonOf(b.name) === n; }).length > 1;
-    });
   },
 
   // 바꾸기 전 원문을 백업 파일 글로 (들여쓰기). JSON으로 읽지 못하면 원문 그대로

@@ -149,10 +149,10 @@ Screens.testSelect = (function () {
 
     var info = INFO;
 
-    // [홈으로]는 왼쪽 위에 (카드가 길어져도 늘 보이게). 제목: "이름 · 단어시험"
+    // [홈으로]는 왼쪽 위에 (카드가 길어져도 늘 보이게). 제목: "중1 3과 · 단어시험" (과 없는 단어장은 "이름 · 단어시험", U2)
     var topBar = el("div", "top-bar");
     topBar.appendChild(homeBtn);
-    var heading = el("h1", "select-title", book.name + " ");
+    var heading = el("h1", "select-title", Books.title(book) + " ");
     heading.appendChild(el("span", "select-exam", "· " + info.title));
     topBar.appendChild(heading);
     // 홈의 과 상자에는 [고치기]가 없어서 여기에 둔다
@@ -163,6 +163,13 @@ Screens.testSelect = (function () {
       topBar.appendChild(editBtn);
     }
     screen.appendChild(topBar);
+    // 사람이 붙인 이름은 제목 아래 작게 (07 문서 2장)
+    var sub = Books.subName(book);
+    if (sub) {
+      var subLine = el("p", "select-subname", sub);
+      subLine.id = "select-subname";
+      screen.appendChild(subLine);
+    }
     // 왼쪽: 단계 카드 + 클리어 기록 / 오른쪽: 안내 친구
     var layout = el("div", "select-layout");
     var main = el("div", "select-main");

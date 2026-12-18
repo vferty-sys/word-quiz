@@ -1537,12 +1537,6 @@ h2 {
   align-self: flex-start;
 }
 
-.hero-summary {
-  margin: 4px 0 0;
-  font-size: 19px;
-  color: #5f5c55;
-}
-
 .home-hero .home-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2120,4 +2114,132 @@ h2 {
 
 .upgrade-actions .btn {
   margin: 0;
+}
+
+/* ===== U2: 홈 학년 탭 (07 문서 4장): 6개가 한 줄에, 학년 이름 위·완료 과 수 아래 ===== */
+.grade-tabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin: 20px 0 0;
+}
+
+.grade-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  margin: 0;
+  padding: 6px 4px;
+  font-family: inherit;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--color-text);
+  background: #fff;
+  border: 1.5px solid var(--color-border);
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.grade-tab:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.grade-tab .grade-name {
+  font-weight: bold;
+}
+
+.grade-tab .grade-count {
+  font-size: 16px;
+  color: var(--color-muted);
+}
+
+.grade-tab.active {
+  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.grade-tab.active .grade-count {
+  color: #fde9df;
+}
+
+.grade-tab:focus-visible {
+  outline: 3px solid var(--color-primary-dark);
+  outline-offset: 2px;
+}
+
+/* 과 상자: 진행 중은 아래에 작은 점 */
+.lesson-tile.doing {
+  border-color: var(--color-primary);
+}
+
+.lesson-tile.doing::after {
+  content: "";
+  position: absolute;
+  bottom: 9px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+/* 학년 요약 줄 (과 상자 아래) */
+.lesson-summary {
+  margin: 14px 0 0;
+  font-size: 20px;
+  color: #5f5c55;
+}
+
+/* 시험 선택: 사람이 붙인 이름은 제목 아래 작게 */
+.select-subname {
+  margin: -20px 0 24px;
+  font-size: 20px;
+  color: var(--color-muted);
+}
+
+/* 단어장 만들기: 학년·과 고르기 */
+.edit-place {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 8px;
+}
+
+/* 학년 칸은 좁게, 과 칸은 "과 없음 (그 밖의 단어장)"이 다 보이게 넓게 */
+.edit-place-item {
+  flex: 1 1 140px;
+}
+
+.edit-place-item + .edit-place-item {
+  flex: 2 1 280px;
+}
+
+/* 입력 안내는 낱말 중간에서 줄을 바꾸지 않는다 */
+.edit-input .hint {
+  word-break: keep-all;
+}
+
+#book-grade,
+#book-lesson {
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 22px;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+#book-grade:focus,
+#book-lesson:focus {
+  outline: none;
+  border-color: var(--color-primary);
 }

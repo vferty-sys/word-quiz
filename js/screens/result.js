@@ -80,7 +80,7 @@ Screens.result = (function () {
     if (params.passed && typeof Cheer !== "undefined") {
       var say = function (text, who, onDone) { Sound.cheer(text, who, onDone); };
       cheer = completed
-        ? Cheer.all({ data: App.data, book: book ? book.name : "", clock: api.clock, say: say, speakDelay: 1500 })
+        ? Cheer.all({ data: App.data, book: book ? Books.title(book) : "", clock: api.clock, say: say, speakDelay: 1500 })
         : Cheer.one({ data: App.data, stage: label, rng: api.rng, clock: api.clock, say: say, speakDelay: 700 });
       box.appendChild(cheer.node);
     }
@@ -100,7 +100,7 @@ Screens.result = (function () {
       box.appendChild(complete);
       var clears = Records.clearDates(App.data, book, App.data.currentStudentId).length;
       var info = el("p", "result-clear-info",
-        book.name + " · " + Math.max(clears, 1) + "번째 클리어 · " + Records.dayLabel(new Date().toISOString()));
+        Books.title(book) + " · " + Math.max(clears, 1) + "번째 클리어 · " + Records.dayLabel(new Date().toISOString()));
       info.id = "result-clear-info";
       box.appendChild(info);
     }
@@ -195,20 +195,20 @@ Screens.result = (function () {
     container.appendChild(screen);
   }
 
-  // 다음에 할 과의 단어장: 이름 끝 과 번호(1~40)가 있는 단어장 가운데 아직 완료하지 않은 것
-  // 지금 과보다 뒤 번호 중 가장 앞 → 없으면 앞 번호 중 가장 앞 → 없으면 null
-  // 예: 지금 3과, 완료 안 한 과 [1, 5, 7] → 5과 / 지금 7과, [1, 2] → 1과
+  // 다음에 할 과의 단어장: 같은 학년의 과 상자 단어장 가운데 아직 완료하지 않은 것 (U2: 학년별)
+  // 지금 과보다 뒤 번호 중 가장 앞 → 없으면 앞 번호 중 가장 앞 → 없으면 null. 과 없는 단어장이면 그 학년의 가장 앞 과부터
+  // 예: 중1 3과, 중1에서 완료 안 한 과 [1, 5, 7] → 중1 5과 / 중1 7과, [1, 2] → 중1 1과 / 중2 과는 고르지 않는다
   function nextLesson(data, book) {
-    if (!book || !Screens.home || !Screens.home.lessonOf) return null;
-    var current = Screens.home.lessonOf(book.name) || 0;
-    var split = Screens.home.splitByLesson(Books.sorted(data));
-    var candidates = Object.keys(split.byLesson)
+    if (!book || !Screens.home || !Screens.home.lessonBooks) return null;
+    var current = Books.isLesson(book.lesson) ? book.lesson : 0;
+    var byLesson = Screens.home.lessonBooks(data, book.grade);
+    var candidates = Object.keys(byLesson)
       .map(Number)
-      .filter(function (n) { return split.byLesson[n].id !== book.id && !Screens.home.isDone(split.byLesson[n]); })
+      .filter(function (n) { return byLesson[n].id !== book.id && !Screens.home.isDone(byLesson[n]); })
       .sort(function (a, b) { return a - b; });
     var after = candidates.filter(function (n) { return n > current; });
     var pick = after.length > 0 ? after[0] : candidates[0];
-    return pick === undefined ? null : split.byLesson[pick];
+    return pick === undefined ? null : byLesson[pick];
   }
 
   // "AI가 확인한 답" 칸 (결과 화면·기록 화면 같이 씀). 판단한 답이 없으면 null
