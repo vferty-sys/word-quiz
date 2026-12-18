@@ -1,6 +1,6 @@
 // 오답노트 화면 (S11) — docs/05_DATA_SCREENS.md 3장
 // 많이 틀린 단어 순으로 영어, 뜻, 틀린 횟수, 마지막 틀린 날을 보여 준다 (영어 소문자로 합침).
-// 체크한 단어로 [단어시험/백백시험 단어장으로 만들기] → 단어장 만들기 화면(S2)을 채운 채로 연다 (저장은 사람이).
+// 체크한 단어로 [단어시험 단어장으로 만들기] → 단어장 만들기 화면(S2)을 채운 채로 연다 (저장은 사람이).
 // 처음에는 위에서 50개까지 체크. 체크가 5개보다 적으면 만들 수 없다 (결정 K). 계산은 Records.wrongNote
 
 Screens.wrongNote = (function () {
@@ -40,12 +40,9 @@ Screens.wrongNote = (function () {
     var bar = el("div", "wrong-note-bar");
     var makeWord = el("button", "btn btn-primary", "단어시험 단어장으로 만들기");
     makeWord.id = "btn-make-word";
-    var makeBaek = el("button", "btn btn-primary", "백백시험 단어장으로 만들기");
-    makeBaek.id = "btn-make-baekbaek";
     var guide = el("span", "make-guide", "");
     guide.id = "make-guide";
     bar.appendChild(makeWord);
-    bar.appendChild(makeBaek);
     bar.appendChild(guide);
     screen.appendChild(bar);
 
@@ -83,13 +80,11 @@ Screens.wrongNote = (function () {
       var message = n < MIN_WORDS ? "틀린 단어가 5개 이상이면 만들 수 있어요"
         : n > MAX_WORDS ? "100개까지 고를 수 있어요" : "";
       makeWord.disabled = message !== "";
-      makeBaek.disabled = message !== "";
       guide.textContent = message;
     }
 
-    function make(examType) {
+    function make() {
       App.go("bookEdit", {
-        examType: examType,
         prefill: {
           name: "오답노트 " + Records.dayLabel(api.now().toISOString()),
           text: Records.bookText(checkedEntries())
@@ -100,8 +95,7 @@ Screens.wrongNote = (function () {
     }
 
     tbody.addEventListener("change", update);
-    makeWord.addEventListener("click", function () { make("word"); });
-    makeBaek.addEventListener("click", function () { make("baekbaek"); });
+    makeWord.addEventListener("click", make);
     update();
   }
 

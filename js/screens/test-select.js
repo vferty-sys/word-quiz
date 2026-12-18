@@ -1,8 +1,8 @@
 // 시험 선택 화면 (S3)
-// 그 단어장 시험 종류(단어시험 또는 백백시험)의 카드 하나에 단계 버튼(▶ 열림 / 자물쇠 잠김 / 체크 통과, 오른쪽에 상태 글).
+// 단어시험 카드 하나에 단계 버튼(▶ 열림 / 자물쇠 잠김 / 체크 통과, 오른쪽에 상태 글).
 // 오른쪽에는 안내 친구가 지금 할 단계를 알려 준다 (Claude Design 캔버스 "시험 선택")
 // 열렸어도 그 화면이 없거나 그 시험을 아직 지원하지 않으면 "(준비 중)"을 붙이고 누를 수 없게 한다.
-// 백백시험 카드 맨 아래 작은 [같은 뜻 묶음 고치기]로 묶음 화면(S4)에 간다. 필요할 때만 쓴다 (2026-11-29 결정 25)
+// 백백시험 카드와 [같은 뜻 묶음 고치기]는 U1(2026-12-18 백백시험 폐기)에 없앴다
 
 Screens.testSelect = (function () {
   var ICON = { open: "play", locked: "lock", passed: "check" };       // 단계 상태 아이콘 (js/deco.js)
@@ -12,9 +12,7 @@ Screens.testSelect = (function () {
   var GUIDE = {
     flashcard: "먼저 플래시카드로 단어랑 친해지자! 모르는 카드는 다시 나와.",
     mcq: "플래시카드 끝! 이제 5지선다야. 남은 기회 안에 끝까지 풀면 통과!",
-    hard: "5지선다 통과! 마지막은 어려운 모드야. 직접 써 보자!",
-    remove: "제거 단계야! 뜻을 보고 맞는 단어를 모두 찾아 눌러 봐.",
-    write: "마지막 주관식! 뜻을 보고 영어로 써 보자."
+    hard: "5지선다 통과! 마지막은 어려운 모드야. 직접 써 보자!"
   };
   var ALL_DONE = "다 끝냈어! 별 초기화를 하면 처음부터 다시 연습할 수 있어.";
 
@@ -25,11 +23,8 @@ Screens.testSelect = (function () {
     return code % 28 === 0 ? "를" : "을";
   }
 
-  // 시험 종류와 카드 제목 (단계 → 화면 이름은 Progress.screenFor)
-  var MODES = [
-    { mode: "word", title: Books.EXAM_TITLE.word },
-    { mode: "baekbaek", title: Books.EXAM_TITLE.baekbaek }
-  ];
+  // 시험과 카드 제목 (단계 이름이 곧 화면 이름: flashcard, mcq, hard)
+  var INFO = { mode: "word", title: Books.EXAM_TITLE };
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -67,20 +62,9 @@ Screens.testSelect = (function () {
     var stages = Progress.stages(book, App.data.currentStudentId, info.mode);
     stages.forEach(function (stage, i) {
       var prev = i > 0 ? stages[i - 1].label : null;
-      card.appendChild(stageButton(book, info.mode, Progress.screenFor(info.mode, stage.stage), stage, prev));
+      card.appendChild(stageButton(book, info.mode, stage.stage, stage, prev));
     });
-    if (info.mode === "baekbaek" && Object.prototype.hasOwnProperty.call(Screens, "groups")) {
-      card.appendChild(editGroupsButton(book));
-    }
     return card;
-  }
-
-  // 백백시험 카드 맨 아래 작은 버튼: 같은 뜻 묶음 고치기 (S4). 단계가 아니라서 진행과 상관없다
-  function editGroupsButton(book) {
-    var btn = el("button", "btn btn-small", "같은 뜻 묶음 고치기");
-    btn.id = "btn-edit-groups";
-    btn.addEventListener("click", function () { App.go("groups", { bookId: book.id }); });
-    return btn;
   }
 
   // 클리어 기록(날짜)과 [⭐ 별 초기화]. 초기화해도 날짜 기록(시도 기록)은 남는다
@@ -163,10 +147,9 @@ Screens.testSelect = (function () {
       return;
     }
 
-    // 그 단어장 시험 종류의 카드 하나만 (2026-11-29 변경: 단어장은 시험 종류별로 따로 만든다)
-    var info = MODES.filter(function (m) { return m.mode === Books.examTypeOf(book.examType); })[0];
+    var info = INFO;
 
-    // [홈으로]는 왼쪽 위에 (카드가 길어져도 늘 보이게). 제목: "이름 · 시험 종류"
+    // [홈으로]는 왼쪽 위에 (카드가 길어져도 늘 보이게). 제목: "이름 · 단어시험"
     var topBar = el("div", "top-bar");
     topBar.appendChild(homeBtn);
     var heading = el("h1", "select-title", book.name + " ");

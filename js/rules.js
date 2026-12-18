@@ -24,30 +24,22 @@ var Rules = (function () {
     return { level: "ok", message: null };
   }
 
-  // 단계별 허용 오답 수
-  // stage: "mcq"(5지선다) | "hard"(어려운 모드) | "write"(백백 주관식) | "remove"(제거 단계)
-  // 예: allowedWrong(30, "mcq") → 1, allowedWrong(31, "mcq") → 2, allowedWrong(10, "remove") → 2
+  // 단계별 허용 오답 수 (5지선다·어려운 모드 같음)
+  // stage: "mcq"(5지선다) | "hard"(어려운 모드)
+  // 예: allowedWrong(30, "mcq") → 1, allowedWrong(31, "mcq") → 2, allowedWrong(31, "hard") → 2
   function allowedWrong(wordCount, stage) {
-    if (stage === "remove") return 2;
     return wordCount <= 30 ? 1 : 2;
   }
 
   // 처음 하트 수 = 허용 오답 + 1 (하트는 남은 목숨. 다 없어지면 실패)
-  // 예: startHearts(10, "mcq") → 2, startHearts(31, "mcq") → 3, startHearts(10, "remove") → 3
+  // 예: startHearts(10, "mcq") → 2, startHearts(31, "mcq") → 3
   function startHearts(wordCount, stage) {
     return allowedWrong(wordCount, stage) + 1;
-  }
-
-  // 제거 단계 방해 단어 수: 단어 수의 20%를 반올림, 최소 5개·최대 15개 (03 문서 [3])
-  // 예: removeDistractorCount(10) → 5, (33) → 7 (6.6 반올림), (50) → 10, (100) → 15
-  function removeDistractorCount(wordCount) {
-    return Math.min(15, Math.max(5, Math.round(wordCount * 0.2)));
   }
 
   return {
     countCheck: countCheck,
     allowedWrong: allowedWrong,
-    startHearts: startHearts,
-    removeDistractorCount: removeDistractorCount
+    startHearts: startHearts
   };
 })();

@@ -39,7 +39,8 @@ var AppStorage = (function () {
 
   // 옛 자료에서 빠진 필드만 기본값으로 채운다. 있는 값은 건드리지 않는다
   // 예: { settings: { ttsOn: false } } → settings: { ttsOn: false, soundOn: true }
-  function fillDefaults(data) {
+  // converted(없어도 됨): 단어시험 단어장으로 바꾼 옛 백백시험 단어장 이름을 여기에 모은다 (U1)
+  function fillDefaults(data, converted) {
     var def = createDefault();
     if (data.students === undefined) data.students = def.students;
     if (data.currentStudentId === undefined) {
@@ -51,53 +52,51 @@ var AppStorage = (function () {
     Object.keys(def.settings).forEach(function (k) {
       if (data.settings[k] === undefined) data.settings[k] = def.settings[k];
     });
-    data.books.forEach(normalizeBook);
+    data.books.forEach(function (book) {
+      if (normalizeBook(book) && converted) converted.push(String(book.name));
+    });
     return data;
   }
 
-  // 단어장 하나를 다듬는다 (옛 자료·백업 파일을 읽을 때)
-  // - 시험 종류: "baekbaek"이 아니면(옛 단어장 포함) 단어시험 (2026-11-29 변경)
+  // 단어장 하나를 다듬는다 (옛 자료·백업 파일을 읽을 때). 옛 백백시험 단어장을 바꿨으면 true
   // - 학생 진행: 빠진 칸은 기본값 (11단계: 진행 일부가 빠진 백업도 시험 선택 화면이 멈추지 않게)
-  // - 묶음: 없는 단어 id·중복 id·빈 묶음·모양이 틀린 묶음을 뺀다
+  // - 시험 종류: 단어시험 하나만 (U1, 2026-12-18 백백시험 폐기). 옛 "baekbaek" 단어장은 단어시험 단어장으로 바꾸고 진행은 처음부터
+  //   옛 백백 진행(progress의 baekbaek 칸)과 같은 뜻 묶음(groups)은 지우지 않고 그대로 둔다 (쓰지 않음)
+  // 예: { examType: "baekbaek", progress: { s1: { baekbaek: { writePassed: true } } } }
+  //     → examType "word", progress.s1.word 모두 false, progress.s1.baekbaek은 그대로 → true
   function normalizeBook(book) {
-    if (!book || typeof book !== "object") return;
-    if (book.examType !== "baekbaek") book.examType = "word";
+    if (!book || typeof book !== "object") return false;
     if (!book.progress || typeof book.progress !== "object" || Array.isArray(book.progress)) book.progress = {};
     Object.keys(book.progress).forEach(function (studentId) {
       book.progress[studentId] = fillProgress(book.progress[studentId]);
     });
-    book.groups = cleanGroups(book.groups, book.words);
+    var wasBaekbaek = book.examType === "baekbaek";
+    book.examType = "word";
+    if (wasBaekbaek) {
+      Object.keys(book.progress).forEach(function (studentId) {
+        book.progress[studentId].word = Progress.defaults().word;
+      });
+    }
+    return wasBaekbaek;
   }
 
   // 학생 한 명의 진행을 기본 모양(Progress.defaults)으로 채운다. true였던 값만 그대로 둔다
-  // 예: { word: { mcqPassed: true } } → word { flashcardDone: false, mcqPassed: true, hardPassed: false } + baekbaek 기본값
+  // 앱이 모르는 칸(옛 백백시험 진행 baekbaek 등)은 지우지 않고 그대로 둔다 (U1)
+  // 예: { word: { mcqPassed: true } } → { word: { flashcardDone: false, mcqPassed: true, hardPassed: false } }
+  //     { baekbaek: { writePassed: true } } → { word: 모두 false, baekbaek: { writePassed: true } }
   function fillProgress(progress) {
-    var result = Progress.defaults();
-    var source = progress && typeof progress === "object" ? progress : {};
-    Object.keys(result).forEach(function (mode) {
-      var have = source[mode] && typeof source[mode] === "object" ? source[mode] : {};
-      Object.keys(result[mode]).forEach(function (key) {
+    var source = isObject(progress) ? progress : {};
+    var result = {};
+    Object.keys(source).forEach(function (key) { result[key] = source[key]; });
+    var def = Progress.defaults();
+    Object.keys(def).forEach(function (mode) {
+      var have = isObject(source[mode]) ? source[mode] : {};
+      result[mode] = def[mode];
+      Object.keys(def[mode]).forEach(function (key) {
         if (have[key] === true) result[mode][key] = true;
       });
     });
     return result;
-  }
-
-  // 묶음 다듬기. 단어장에 있는 단어 id만, 처음 나온 것만 남긴다. 남는 묶음이 없으면 null(자동 묶음)
-  // 예: [{ label: "큰", wordIds: ["w0", "w0", "zzz"] }, { label: "빈", wordIds: ["zzz"] }] → [{ label: "큰", wordIds: ["w0"] }]
-  //     "x"(배열이 아님) → null
-  function cleanGroups(groups, words) {
-    if (!Array.isArray(groups) || !Array.isArray(words)) return null;
-    var known = {};
-    words.forEach(function (w) { if (w && w.id) known[w.id] = true; });
-    var result = [];
-    groups.forEach(function (g) {
-      if (!g || typeof g !== "object" || typeof g.label !== "string" || !Array.isArray(g.wordIds)) return;
-      var ids = [];
-      g.wordIds.forEach(function (id) { if (known[id] && ids.indexOf(id) < 0) ids.push(id); });
-      if (ids.length > 0) result.push({ id: g.id, label: g.label, wordIds: ids });
-    });
-    return result.length > 0 ? result : null;
   }
 
   // 읽지 못한 원본을 따로 보관한다. 같은 내용의 사본이 이미 있으면 또 만들지 않는다
@@ -128,10 +127,11 @@ var AppStorage = (function () {
     return true;
   }
 
-  // 저장된 자료를 읽는다. 원래 키는 절대 덮어쓰지 않는다
-  // 결과: { data, problem, safeToSave }
+  // 저장된 자료를 읽는다. 원래 키는 절대 덮어쓰지 않는다 (바꾼 자료는 화면에서 저장할 때 저장된다)
+  // 결과: { data, problem, safeToSave, converted }
   //   problem: null(정상) | "corrupt"(깨짐) | "newer"(앱보다 새 버전) | "unavailable"(저장소 못 씀)
   //   safeToSave: false면 저장하면 안 된다 (읽지 못한 원본을 보관하지 못했거나 저장소를 못 씀)
+  //   converted: 옛 백백시험 단어장을 단어시험 단어장으로 바꿨으면 { names(바꾼 단어장 이름), rawBefore(바꾸기 전 원문) }, 아니면 null (U1)
   function load() {
     var backend = api.backend;
     var raw;
@@ -143,15 +143,22 @@ var AppStorage = (function () {
     }
     api.lastRaw = raw; // 다른 창에서 바뀌었는지 알아보려고 기억해 둔다
     if (raw === null || raw === undefined) {
-      return { data: createDefault(), problem: null, safeToSave: true };
+      return { data: createDefault(), problem: null, safeToSave: true, converted: null };
     }
 
     var data = parseJson(raw);
     var problem = shapeProblem(data);
     if (problem) {
-      return { data: createDefault(), problem: problem, safeToSave: keepCopy(backend, raw) };
+      return { data: createDefault(), problem: problem, safeToSave: keepCopy(backend, raw), converted: null };
     }
-    return { data: fillDefaults(data), problem: null, safeToSave: true };
+    var names = [];
+    fillDefaults(data, names);
+    return {
+      data: data,
+      problem: null,
+      safeToSave: true,
+      converted: names.length > 0 ? { names: names, rawBefore: raw } : null
+    };
   }
 
   // JSON 글을 읽는다. 읽지 못하면 null
@@ -171,13 +178,17 @@ var AppStorage = (function () {
     return null;
   }
 
-  // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer" }
+  // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", converted }
   // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다
+  // converted: 옛 백백시험 단어장을 단어시험 단어장으로 바꿨으면 바꾼 단어장 이름 목록, 아니면 [] (U1)
   // 예: "{" → corrupt, { version: 2 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
-    return problem ? { data: null, problem: problem } : { data: fillDefaults(data), problem: null };
+    if (problem) return { data: null, problem: problem, converted: [] };
+    var names = [];
+    fillDefaults(data, names);
+    return { data: data, problem: null, converted: names };
   }
 
   function isObject(x) {
@@ -212,11 +223,13 @@ var AppStorage = (function () {
     return booksOk && attemptsOk && studentsOk && backupDateOk ? null : "corrupt";
   }
 
-  // 백업 파일 이름: 그 날의 현지 날짜
+  // 백업 파일 이름: 그 날의 현지 날짜 (+ 붙일 말)
   // 예: 2026년 11월 29일 → "단어앱백업_2026-11-29.json"
-  function backupFileName(date) {
+  //     2026년 12월 18일, "바꾸기전" → "단어앱백업_2026-12-18_바꾸기전.json"
+  function backupFileName(date, suffix) {
     function two(n) { return (n < 10 ? "0" : "") + n; }
-    return "단어앱백업_" + date.getFullYear() + "-" + two(date.getMonth() + 1) + "-" + two(date.getDate()) + ".json";
+    var day = date.getFullYear() + "-" + two(date.getMonth() + 1) + "-" + two(date.getDate());
+    return "단어앱백업_" + day + (suffix ? "_" + suffix : "") + ".json";
   }
 
   // 백업 파일 내용 (사람이 열어 봐도 읽을 수 있게 들여쓰기)

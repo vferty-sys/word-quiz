@@ -2,8 +2,8 @@
 // 모든 함수는 AppData(data)를 직접 바꾼다. 저장(App.save)은 화면에서 부른다.
 
 var Books = (function () {
-  // 시험 종류 이름 (홈·단어장 만들기·시험 선택·기록이 같이 쓴다)
-  var EXAM_TITLE = { word: "단어시험", baekbaek: "백백시험" };
+  // 시험 이름 (홈·단어장 만들기·시험 선택이 같이 쓴다). 백백시험은 U1(2026-12-18)에 없앴다
+  var EXAM_TITLE = "단어시험";
 
   function now() {
     return new Date().toISOString();
@@ -32,25 +32,17 @@ var Books = (function () {
       .join("\n");
   }
 
-  // 시험 종류 값 맞추기: "baekbaek"이 아니면 모두 단어시험 (2026-11-29 변경, 옛 단어장은 단어시험)
-  // 예: examTypeOf("baekbaek") → "baekbaek", examTypeOf(undefined) → "word", examTypeOf("x") → "word"
-  function examTypeOf(value) {
-    return value === "baekbaek" ? "baekbaek" : "word";
-  }
-
-  // 새 단어장을 만들어 data.books에 넣고 돌려준다
-  // examType(없어도 됨): "word"(단어시험) | "baekbaek"(백백시험). 만든 뒤에는 바꾸지 않는다
-  function create(data, name, rawText, parsedWords, examType) {
+  // 새 단어장을 만들어 data.books에 넣고 돌려준다 (시험 종류는 단어시험 하나, 05 문서 2장)
+  function create(data, name, rawText, parsedWords) {
     var time = now();
     var book = {
       id: AppStorage.newId(),
-      examType: examTypeOf(examType),
+      examType: "word",
       name: name,
       createdAt: time,
       updatedAt: time,
       rawText: rawText,
       words: toWords(parsedWords, null),
-      groups: null,
       progress: {}
     };
     data.books.push(book);
@@ -70,13 +62,14 @@ var Books = (function () {
     return signature(book.words) !== signature(parsedWords);
   }
 
-  // 단어가 바뀌어 지울 진행(progress, groups)이 있으면 true → 확인 창을 띄운다
+  // 단어가 바뀌어 지울 진행(progress)이 있으면 true → 확인 창을 띄운다
   function needsResetConfirm(book, parsedWords) {
-    var hasProgress = Object.keys(book.progress).length > 0 || book.groups !== null;
+    var hasProgress = Object.keys(book.progress).length > 0;
     return hasProgress && wordsChanged(book, parsedWords);
   }
 
-  // 단어장을 고친다. 단어가 바뀌면 진행과 묶음을 처음으로 → { reset: true }
+  // 단어장을 고친다. 단어가 바뀌면 진행을 처음으로 → { reset: true }
+  // (옛 백백시험 단어장의 같은 뜻 묶음 groups는 U1부터 쓰지 않아서 건드리지 않는다)
   function update(data, bookId, name, rawText, parsedWords) {
     var book = find(data, bookId);
     var reset = wordsChanged(book, parsedWords);
@@ -84,10 +77,7 @@ var Books = (function () {
     book.rawText = rawText;
     book.words = toWords(parsedWords, book.words);
     book.updatedAt = now();
-    if (reset) {
-      book.progress = {};
-      book.groups = null;
-    }
+    if (reset) book.progress = {};
     return { reset: reset };
   }
 
@@ -96,11 +86,10 @@ var Books = (function () {
     data.books = data.books.filter(function (b) { return b.id !== bookId; });
   }
 
-  // 새로 만든 단어장이 먼저 오는 새 배열. examType을 주면 그 시험 종류만
-  // 예: 단어시험 2개 + 백백 1개 → sorted(data, "baekbaek")는 1개, sorted(data)는 3개
-  function sorted(data, examType) {
-    var list = examType ? data.books.filter(function (b) { return examTypeOf(b.examType) === examType; }) : data.books.slice();
-    return list.sort(function (a, b) {
+  // 새로 만든 단어장이 먼저 오는 새 배열
+  // 예: 1과(11월 1일), 2과(11월 5일) → [2과, 1과]
+  function sorted(data) {
+    return data.books.slice().sort(function (a, b) {
       if (a.createdAt === b.createdAt) return 0;
       return a.createdAt < b.createdAt ? 1 : -1;
     });
@@ -108,7 +97,6 @@ var Books = (function () {
 
   return {
     EXAM_TITLE: EXAM_TITLE,
-    examTypeOf: examTypeOf,
     create: create,
     find: find,
     wordsChanged: wordsChanged,

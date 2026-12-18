@@ -1,5 +1,4 @@
 // 어려운 모드 화면 (S7, 주관식) — docs/02_MODE_WORD.md [3], 채점은 docs/04_QUIZ_RULES.md 4장
-// 백백시험 주관식도 이 화면을 쓴다 (docs/03_MODE_BAEKBAEK.md [4]): 늘 영→한, 힌트 없음, 기록 단계 "write"
 // 영→한: 영어를 보고 뜻을 한글로 쓴다 (문제가 나올 때 영어를 읽어 줌)
 // 한→영: 뜻을 보고 영어 철자를 쓴다 (단어장에 뜻이 겹치는 단어가 있으면 첫 글자 힌트, 채점 뒤 정답 영어를 읽어 줌)
 // Enter 또는 [제출]. 한글 조합 중 Enter와 빈 답은 제출하지 않는다.
@@ -13,7 +12,7 @@ Screens.hard = (function () {
   var DELAY = 800;     // 정답 뒤 넘어가기까지
   var MAX_WAIT = 2000; // 발음이 끝나지 않아도 넘어가는 때
   var OK_GUARD = 700;  // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다 (정답을 보도록, 사용자 결정)
-  var TITLE = { word: "어려운 모드", baekbaek: "백백시험 주관식" }; // 위 표시 (시험마다)
+  var TITLE = "어려운 모드"; // 위 표시
   var WRONG_SCRIPT = "한/영 키를 눌러 바꿔 쓰세요";
   var AI_WAIT = "AI가 같은 뜻인지 확인하고 있어요…";
   var AI_ACCEPTED = "AI가 같은 뜻으로 인정했어요";
@@ -39,11 +38,8 @@ Screens.hard = (function () {
     }
 
     var bookId = book.id;
-    var title = TITLE[mode] || TITLE.word;
-    // 백백시험: 실제 시험처럼 영어를 보고 뜻을 쓰는 방향만, 기록·통과 표시는 "write" 단계로
-    var session = mode === "baekbaek"
-      ? QuizSession.createHard(book.words, api.rng, { direction: "en-ko", stage: "write" })
-      : QuizSession.createHard(book.words, api.rng);
+    var title = TITLE;
+    var session = QuizSession.createHard(book.words, api.rng);
     var clock = api.clock;
     var timers = [];
     var active = true;       // 이 화면을 떠나면 false
@@ -333,7 +329,7 @@ Screens.hard = (function () {
 
   var api = {
     render: render,
-    modes: ["word", "baekbaek"], // 지원하는 시험 (백백시험은 주관식 단계)
+    modes: ["word"], // 지원하는 시험
     rng: Math.random, // 테스트에서 정해진 값을 주는 함수로 바꿔 끼운다
     clock: {
       set: function (fn, ms) { return setTimeout(fn, ms); },

@@ -1,11 +1,11 @@
 // progress.js — 학생별 진행과 단계 열림 (docs/04_QUIZ_RULES.md 2장 "단계 열림", docs/05_DATA_SCREENS.md 2장)
-// 진행은 book.progress[studentId]에 저장한다.
+// 진행은 book.progress[studentId].word에 저장한다.
+// 옛 백백시험 진행(baekbaek 칸)은 U1(2026-12-18 백백시험 폐기)부터 쓰지 않는다. 옛 자료에 있으면 지우지 않고 그대로 둔다.
 
 var Progress = (function () {
   function defaults() {
     return {
-      word: { flashcardDone: false, mcqPassed: false, hardPassed: false },
-      baekbaek: { flashcardDone: false, mcqPassed: false, removePassed: false, writePassed: false }
+      word: { flashcardDone: false, mcqPassed: false, hardPassed: false }
     };
   }
 
@@ -27,20 +27,10 @@ var Progress = (function () {
   }
 
   // 단계 목록과 상태 (04 문서 2장 "단계 열림")
-  // 단어시험 예: 진행 없음 → [플래시카드 open, 5지선다 locked, 어려운 모드 locked]
-  //              플래시카드 끝 → [passed, open, locked]
-  // 백백시험 예: 진행 없음 → [플래시카드 open, 5지선다 locked, 제거 단계 locked, 주관식 locked]
-  //              (묶음 확인 단계는 없다. 묶음은 자동 묶음을 쓰고 필요할 때만 고친다 — 2026-11-29 결정 25)
+  // 예: 진행 없음 → [플래시카드 open, 5지선다 locked, 어려운 모드 locked]
+  //     플래시카드 끝 → [passed, open, locked]
   function stages(book, studentId, mode) {
     var p = of(book, studentId)[mode];
-    if (mode === "baekbaek") {
-      return [
-        { stage: "flashcard", label: "플래시카드", state: stateOf(p.flashcardDone, true) },
-        { stage: "mcq", label: "5지선다", state: stateOf(p.mcqPassed, p.flashcardDone) },
-        { stage: "remove", label: "제거 단계", state: stateOf(p.removePassed, p.mcqPassed) },
-        { stage: "write", label: "주관식", state: stateOf(p.writePassed, p.removePassed) }
-      ];
-    }
     return [
       { stage: "flashcard", label: "플래시카드", state: stateOf(p.flashcardDone, true) },
       { stage: "mcq", label: "5지선다", state: stateOf(p.mcqPassed, p.flashcardDone) },
@@ -54,7 +44,7 @@ var Progress = (function () {
   }
 
   // 단계 → 통과 표시 이름
-  var PASSED_KEY = { mcq: "mcqPassed", hard: "hardPassed", remove: "removePassed", write: "writePassed" };
+  var PASSED_KEY = { mcq: "mcqPassed", hard: "hardPassed" };
 
   // 단계를 통과했다고 표시한다 (한 번 통과하면 다시 하다 실패해도 그대로 — 04 문서 2장)
   // 예: markPassed(book, "s1", "word", "mcq") → book.progress.s1.word.mcqPassed = true
@@ -62,29 +52,21 @@ var Progress = (function () {
     ensure(book, studentId)[mode][PASSED_KEY[stage]] = true;
   }
 
-  // 단계 → 화면 이름. 백백시험 주관식(write)은 어려운 모드 화면을 같이 쓴다 (그 밖은 단계 이름 그대로)
-  // 예: screenFor("baekbaek", "write") → "hard", screenFor("baekbaek", "remove") → "remove"
-  var SCREEN_OF = { baekbaek: { write: "hard" } };
-  function screenFor(mode, stage) {
-    return (SCREEN_OF[mode] && SCREEN_OF[mode][stage]) || stage;
-  }
+  // 시험의 마지막 단계 (통과하면 시험 완료 ⭐)
+  var FINAL_STAGE = { word: "hard" };
 
-  // 시험 종류의 마지막 단계 (통과하면 시험 완료 ⭐)
-  var FINAL_STAGE = { word: "hard", baekbaek: "write" };
-
-  // 진행이 하나라도 있으면 true (별 초기화 버튼을 보일지)
+  // 단어시험 진행이 하나라도 있으면 true (별 초기화 버튼을 보일지)
+  // 예: word { flashcardDone: true } → true, 옛 백백 진행만 있음 → false
   function hasAny(book, studentId) {
     var p = book.progress[studentId];
-    if (!p) return false;
-    return ["word", "baekbaek"].some(function (mode) {
-      return Object.keys(p[mode] || {}).some(function (k) { return p[mode][k] === true; });
-    });
+    if (!p || !p.word) return false;
+    return Object.keys(p.word).some(function (k) { return p.word[k] === true; });
   }
 
-  // 학생의 진행(별·단계 통과)을 처음으로. 시도 기록(data.attempts)은 건드리지 않는다
+  // 학생의 단어시험 진행(별·단계 통과)을 처음으로. 시도 기록(data.attempts)과 옛 백백 진행은 건드리지 않는다
   function reset(book, studentId) {
-    book.progress[studentId] = defaults();
+    ensure(book, studentId).word = defaults().word;
   }
 
-  return { FINAL_STAGE: FINAL_STAGE, hasAny: hasAny, reset: reset, defaults: defaults, of: of, stages: stages, markFlashcardDone: markFlashcardDone, markPassed: markPassed, screenFor: screenFor };
+  return { FINAL_STAGE: FINAL_STAGE, hasAny: hasAny, reset: reset, defaults: defaults, of: of, stages: stages, markFlashcardDone: markFlashcardDone, markPassed: markPassed };
 })();

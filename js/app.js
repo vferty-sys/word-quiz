@@ -10,6 +10,7 @@ var App = {
   loadProblem: null,   // 불러올 때 생긴 문제: null | "corrupt" | "newer" | "unavailable"
   safeToSave: true,    // false면 저장하지 않는다 (읽지 못한 원본을 지키기 위해)
   saveProblem: null,   // 마지막 저장이 실패한 이유: null | "conflict"(다른 창에서 바뀜) | "failed"
+  upgradeNotice: null, // 옛 백백시험 단어장을 단어시험 단어장으로 바꿨을 때 홈에 한 번 보일 안내: { names, rawBefore } (U1)
   currentScreen: null, // 지금 보이는 화면 이름
   container: null,     // 화면을 그리는 상자 (#app)
 
@@ -19,6 +20,7 @@ var App = {
     App.data = result.data;
     App.loadProblem = result.problem;
     App.safeToSave = result.safeToSave;
+    App.upgradeNotice = result.converted;
     App.container = container;
     App.go("home");
   },
@@ -34,7 +36,7 @@ var App = {
   },
 
   // 그 화면이 있고 이 시험(mode)을 지원하는지. modes가 없는 화면은 모든 시험을 지원한다
-  // 예: canOpen("mcq", "baekbaek") → true, canOpen("remove", "word") → false, 없는 화면 → false
+  // 예: canOpen("mcq", "word") → true, canOpen("hard", "x") → false, 없는 화면 → false
   canOpen: function (screenName, mode) {
     if (!Object.prototype.hasOwnProperty.call(Screens, screenName)) return false;
     var modes = Screens[screenName].modes;

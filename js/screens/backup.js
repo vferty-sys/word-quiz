@@ -1,6 +1,7 @@
 // 백업 화면 (S12) — docs/05_DATA_SCREENS.md 1장(백업 필수), 2장(새 버전 파일은 가져오지 않음), 3장 S12
 // [백업 파일 내보내기]: 지금 자료를 단어앱백업_YYYY-MM-DD.json으로 내려받고 마지막 백업 날짜를 저장한다
 // [백업 파일 가져오기]: 파일을 고르면 검사 → 확인 창 → 지금 자료를 그 파일 자료로 바꾸고 홈으로
+//   옛 백백시험 단어장이 든 파일이면 단어시험 단어장으로 바꿔서 넣고, 홈에서 바꾼 단어장을 한 번 알려 준다 (U1)
 // 파일 글 만들기·검사는 AppStorage(backupText, backupFileName, parseBackup). 파일 내려받기·읽기는 api에서 바꿔 끼운다
 
 Screens.backup = (function () {
@@ -95,6 +96,8 @@ Screens.backup = (function () {
         return;
       }
       App.loadProblem = null; // 처음 불러올 때의 문제 안내는 이제 맞지 않는다
+      // 바꾼 단어장 안내 (가져온 파일이 곧 바꾸기 전 자료라서 백업 받기 버튼은 없다)
+      App.upgradeNotice = parsed.converted.length > 0 ? { names: parsed.converted, rawBefore: null } : null;
       App.go("home");
     }
     api.importText = importText;

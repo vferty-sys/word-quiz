@@ -4,14 +4,13 @@
 //   오답: 고른 보기 빨강·정답 초록 + 오답 소리 + 하트 하나 감소 → 2초 뒤 (발음 중이면 최대 3초)
 //   하트가 다 없어지면 다음 문제 대신 결과 화면(실패)
 // 발음: A형(영→한)은 문제가 나올 때(채점 뒤 아직 읽는 중이면 기다림), B형(한→영)은 채점 뒤 정답 영어
-// 백백시험(docs/03_MODE_BAEKBAEK.md [2]): 늘 A형(영어를 보고 뜻 고르기), 같은 묶음 단어의 뜻은 오답 보기에 넣지 않는다
 
 Screens.mcq = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
   var DELAY = { correct: 800, wrong: 2000 };     // 넘어가기까지
   var MAX_WAIT = { correct: 2000, wrong: 3000 }; // 발음이 끝나지 않아도 넘어가는 때
   var CLICK_GUARD = 300; // 새 문제가 나온 뒤 이 시간 동안은 눌러도 무시 (급하게 눌러 읽기 전에 답하는 것 막기, 사용자 결정)
-  var TITLE = { word: "5지선다", baekbaek: "백백시험 5지선다" }; // 위 표시 (시험마다)
+  var TITLE = "5지선다"; // 위 표시
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -34,10 +33,8 @@ Screens.mcq = (function () {
 
     var bookId = book.id;
     var wasPassed = Progress.of(book, studentId)[mode].mcqPassed;
-    var title = TITLE[mode] || TITLE.word;
-    var session = mode === "baekbaek"
-      ? QuizSession.createMcq(book.words, api.rng, { direction: "en-ko", groups: Grouping.groupsOf(book) })
-      : QuizSession.createMcq(book.words, api.rng);
+    var title = TITLE;
+    var session = QuizSession.createMcq(book.words, api.rng);
     var clock = api.clock;
     var timers = [];
     var active = true;   // 이 화면을 떠나면 false (남은 예약이 움직이지 않게)
@@ -199,7 +196,7 @@ Screens.mcq = (function () {
 
   var api = {
     render: render,
-    modes: ["word", "baekbaek"], // 지원하는 시험
+    modes: ["word"], // 지원하는 시험
     rng: Math.random, // 테스트에서 정해진 값을 주는 함수로 바꿔 끼운다
     // 시간 예약. 테스트에서 가짜 시계로 바꿔 끼운다
     clock: {

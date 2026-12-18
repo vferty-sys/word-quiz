@@ -2,7 +2,10 @@
 // 화면과 따로, 저장된 시도 기록(data.attempts)에서 목록을 만든다.
 
 var Records = (function () {
+  // 단계 이름. 제거 단계·주관식은 옛 백백시험 기록에만 있다 (U1부터 보기만)
   var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
+  // 기록의 시험 이름. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 "백백시험(지난 기록)"으로 보여 준다 (05 문서 2장, U1)
+  var EXAM_LABEL = { word: "단어시험", baekbaek: "백백시험(지난 기록)" };
   var DELETED_BOOK = "(삭제된 단어장)";
 
   function two(n) {
@@ -25,9 +28,10 @@ var Records = (function () {
 
   // 시도 기록 목록. 최근(endedAt)이 먼저
   // filter: "all"(없어도 됨) | 단어장 id | "deleted"(지운 단어장의 기록만)
-  // Row = { attempt, when, bookName, examLabel, stageLabel, passed, score }
+  // Row = { attempt, when, bookName, examLabel, stageLabel, passed, score, past }
   // 예: 3과 5지선다 10개 중 9개 통과 → { when: "11월 29일 15:30", bookName: "3과", examLabel: "단어시험",
-  //     stageLabel: "5지선다", passed: true, score: "9 / 10" }
+  //     stageLabel: "5지선다", passed: true, score: "9 / 10", past: false }
+  //     옛 백백시험 제거 단계 기록 → { examLabel: "백백시험(지난 기록)", stageLabel: "제거 단계", past: true }
   function list(data, filter) {
     var f = filter || "all";
     return data.attempts
@@ -47,22 +51,31 @@ var Records = (function () {
           attempt: a,
           when: dateLabel(a.endedAt),
           bookName: book ? book.name : DELETED_BOOK,
-          examLabel: Books.EXAM_TITLE[a.mode] || a.mode,
+          examLabel: EXAM_LABEL[a.mode] || EXAM_LABEL.word,
           stageLabel: STAGE_LABEL[a.stage] || a.stage,
           passed: a.result === "pass",
-          score: a.correct + " / " + a.total
+          score: a.correct + " / " + a.total,
+          past: a.mode === "baekbaek"
         };
       });
   }
 
   // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 기록이 있으면 (삭제된 단어장)
-  // 이름 뒤에 시험 종류를 붙여 같은 이름의 단어시험·백백시험 단어장을 구별한다
-  // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과 (단어시험), 3과 (단어시험), (삭제된 단어장)]
+  // 이름이 같은 단어장이 여럿이면(옛 백백시험 단어장을 단어시험으로 바꾼 경우 등) 만든 날을 붙여 구별한다
+  // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과, 3과, (삭제된 단어장)]
+  //     2과가 둘 → [모든 단어장, 2과 (11월 1일 만듦), 2과 (11월 5일 만듦)]
   function bookOptions(data) {
     var options = [{ value: "all", label: "모든 단어장" }];
+    var nameCount = {};
+    data.books.forEach(function (b) { nameCount[b.name] = (nameCount[b.name] || 0) + 1; });
     data.books.slice()
-      .sort(function (a, b) { return a.name.localeCompare(b.name, "ko"); })
-      .forEach(function (b) { options.push({ value: b.id, label: b.name + " (" + Books.EXAM_TITLE[Books.examTypeOf(b.examType)] + ")" }); });
+      .sort(function (a, b) {
+        return a.name.localeCompare(b.name, "ko") || (a.createdAt < b.createdAt ? -1 : a.createdAt > b.createdAt ? 1 : 0);
+      })
+      .forEach(function (b) {
+        var made = nameCount[b.name] > 1 && b.createdAt ? " (" + dayLabel(b.createdAt) + " 만듦)" : "";
+        options.push({ value: b.id, label: b.name + made });
+      });
     var hasDeleted = data.attempts.some(function (a) { return !Books.find(data, a.bookId); });
     if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });
     return options;
@@ -139,10 +152,11 @@ var Records = (function () {
     }).join("\n");
   }
 
-  // 단어장을 클리어한(마지막 단계 통과) 날짜들. 오래된 것이 먼저. 별을 초기화해도 시도 기록에서 계산하므로 남는다
-  // 예: 단어시험 단어장, 어려운 모드 12월 1일·12월 10일 통과 → ["12월 1일 15:30", "12월 10일 09:05"]
+  // 단어장을 클리어한(단어시험 마지막 단계 통과) 날짜들. 오래된 것이 먼저. 별을 초기화해도 시도 기록에서 계산하므로 남는다
+  // 옛 백백시험 기록은 단어시험 클리어로 세지 않는다 (U1: 바꾼 단어장의 진행은 처음부터)
+  // 예: 어려운 모드 12월 1일·12월 10일 통과 → ["12월 1일 15:30", "12월 10일 09:05"]
   function clearDates(data, book, studentId) {
-    var mode = Books.examTypeOf(book.examType);
+    var mode = "word";
     var stage = Progress.FINAL_STAGE[mode];
     return data.attempts
       .filter(function (a) {

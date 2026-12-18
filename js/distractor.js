@@ -108,11 +108,7 @@ var Distractor = (function () {
   // 정답 1개 + 오답 4개(단어장 2 + 내장 2, 모자라면 서로 채움)를 섞어서 돌려준다
   // Option = { text, correct, source: "answer" | "book" | "builtin", word }
   // 예: 테스트 단어장의 big, A형 → ["큰"(정답), 단어장 오답 2개, 내장 오답 2개] — "큰, 넓은"·"큰, 거대한"은 나오지 않는다
-  // excludeIds(없어도 됨): 단어장 오답 후보에서 뺄 단어 id (백백시험: 정답과 같은 묶음의 단어, 03 문서 [2])
-  //   예: 단어장 [big(큰), enormous(커다란), library, borrow, run, tree], 정답 big, A형
-  //       excludeIds 없음 → "커다란"이 오답 보기로 나올 수 있음 / excludeIds [enormous의 id] → "커다란"은 나오지 않음
-  function buildOptions(answer, bookWords, direction, rng, builtins, excludeIds) {
-    var excluded = excludeIds || [];
+  function buildOptions(answer, bookWords, direction, rng, builtins) {
     var english = direction === "ko-en";
     var usedTexts = {};
     // 같은 글 판단: 영어는 대소문자 무시, 한글은 비교용 정규화 (전에 / ~ 전에, 보다 / (~을) 보다는 같은 글)
@@ -127,7 +123,7 @@ var Distractor = (function () {
 
     var options = [makeOption(answer, "answer")];
     var bookPool = bookWords.filter(function (w) {
-      return !isSameWord(w, answer) && !overlaps(w, answer) && excluded.indexOf(w.id) < 0;
+      return !isSameWord(w, answer) && !overlaps(w, answer);
     });
     var builtinPool = usableBuiltins(bookWords, builtins).filter(function (b) { return !overlaps(b, answer); });
 
@@ -148,22 +144,12 @@ var Distractor = (function () {
     return Random.shuffle(options.concat(wrong), rng);
   }
 
-  // ===== 제거 단계 방해 단어 (03 문서 [3]) =====
-
-  // 판에 깔 방해 단어 count개. 쓸 수 있는 내장 단어(7장)를 섞어서 앞에서부터, 모자라면 있는 만큼
-  // 예: 테스트 단어장, count 5 → big·large와 영어가 같거나 "큰" 등 뜻이 겹치는 것은 빼고 내장 단어 5개
-  //     쓸 수 있는 내장 단어가 [apple, tree]뿐이면 count 5여도 2개
-  function boardDistractors(bookWords, count, rng, builtins) {
-    return Random.shuffle(usableBuiltins(bookWords, builtins), rng).slice(0, count);
-  }
-
   return {
     estimatePos: estimatePos,
     samePos: samePos,
     overlaps: overlaps,
     optionText: optionText,
     usableBuiltins: usableBuiltins,
-    buildOptions: buildOptions,
-    boardDistractors: boardDistractors
+    buildOptions: buildOptions
   };
 })();

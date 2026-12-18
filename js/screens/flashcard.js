@@ -1,12 +1,10 @@
 // 플래시카드 화면 (S5) — docs/02_MODE_WORD.md [1]
 // 카드를 누르면 뒤집힌다. 영어 면이 보이는 순간 자동으로 읽어 준다(🔊로 다시 듣기).
 // 처음 뒤집은 뒤 [알아요]/[몰라요]. 모든 카드를 [알아요]로 끝내면 다음 단계(5지선다)가 열린다.
-// 백백시험(docs/03_MODE_BAEKBAEK.md [1]): 같은 묶음 단어가 연달아 나오고, 앞면은 늘 영어,
-//   뒷면에 뜻과 함께 같은 묶음의 다른 단어("같은 뜻: large, huge")를 보여 준다.
 
 Screens.flashcard = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 넘긴 카드는 저장되지 않아요.";
-  var TITLE = { word: "플래시카드", baekbaek: "백백시험 플래시카드" }; // 위 표시 (시험마다)
+  var TITLE = "플래시카드"; // 위 표시
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -16,9 +14,8 @@ Screens.flashcard = (function () {
   }
 
   // 카드의 한 면. side가 "en"이면 영어 + 🔊, "ko"면 뜻 전체
-  // sameEn(백백시험): 같은 묶음의 다른 단어 영어. 있으면 뜻 아래에 "같은 뜻: …"
-  // 예: big 뒷면, sameEn ["large", "huge"] → "큰" + "같은 뜻: large, huge" / sameEn [] → "큰"만
-  function face(word, side, className, sameEn) {
+  // 예: big 영어 면 → "big" + 🔊 / 뜻 면 → "큰"
+  function face(word, side, className) {
     var node = el("div", "card-face " + className);
     if (side === "en") {
       node.appendChild(el("div", "card-en", word.en));
@@ -33,18 +30,8 @@ Screens.flashcard = (function () {
       }
     } else {
       node.appendChild(el("div", "card-ko", word.meanings.join(", ")));
-      if (sameEn && sameEn.length > 0) node.appendChild(el("div", "card-same", "같은 뜻: " + sameEn.join(", ")));
     }
     return node;
-  }
-
-  // 같은 묶음의 다른 단어 영어 (단어장 순서가 아니라 묶음 순서대로)
-  // 예: 테스트 단어장 자동 묶음에서 big → ["large", "huge"], library → []
-  function sameMeaningEn(word, groups, words) {
-    return Grouping.sameMeaningWords(word, groups).map(function (id) {
-      var found = words.filter(function (w) { return w.id === id; })[0];
-      return found ? found.en : null;
-    }).filter(function (en) { return en !== null; });
   }
 
   function render(container, params) {
@@ -61,12 +48,8 @@ Screens.flashcard = (function () {
 
     var bookId = book.id;
     var wasDone = Progress.of(book, studentId)[mode].flashcardDone;
-    var title = TITLE[mode] || TITLE.word;
-    // 백백시험은 묶음(저장된 것, 없으면 자동 묶음) 순서로, 앞면은 늘 영어
-    var groups = mode === "baekbaek" ? Grouping.groupsOf(book) : null;
-    var deck = groups
-      ? Flashcard.createDeck(book.words, api.rng, { groups: groups, front: "en" })
-      : Flashcard.createDeck(book.words, api.rng);
+    var title = TITLE;
+    var deck = Flashcard.createDeck(book.words, api.rng);
 
     // 위쪽: [그만하기] + 진행
     var topBar = el("div", "top-bar");
@@ -95,13 +78,12 @@ Screens.flashcard = (function () {
 
       area.innerHTML = "";
       progress.textContent = title + " · 남은 카드 " + Flashcard.remaining(deck) + " / " + deck.total;
-      var sameEn = groups ? sameMeaningEn(card.word, groups, book.words) : null;
 
       var cardEl = el("div", "card");
       cardEl.id = "card";
       var inner = el("div", "card-inner");
-      inner.appendChild(face(card.word, card.front, "card-front", sameEn));
-      inner.appendChild(face(card.word, backSide, "card-back", sameEn));
+      inner.appendChild(face(card.word, card.front, "card-front"));
+      inner.appendChild(face(card.word, backSide, "card-back"));
       cardEl.appendChild(inner);
 
       var actions = el("div", "card-actions");
@@ -190,7 +172,7 @@ Screens.flashcard = (function () {
 
   var api = {
     render: render,
-    modes: ["word", "baekbaek"], // 지원하는 시험
+    modes: ["word"], // 지원하는 시험
     rng: Math.random // 테스트에서 정해진 값을 주는 함수로 바꿔 끼운다
   };
   return api;

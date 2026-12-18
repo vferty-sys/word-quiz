@@ -44,7 +44,6 @@ word-quiz/
 │   ├── builtin-words.js// 내장 중학 기본 단어
 │   ├── distractor.js   // 5지선다 오답 보기 생성
 │   ├── grader.js       // 주관식 채점
-│   ├── grouping.js     // 백백시험 같은 뜻 묶기 (폐기 예정, U1에서 정리)
 │   ├── rules.js        // 단어 수 규칙, 허용 오답 수 계산
 │   ├── ai-check.js     // AI 채점 도우미 (서버에 묻기)
 │   ├── settings-lock.js// [설정] 부모님 비밀번호

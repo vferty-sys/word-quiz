@@ -6,18 +6,12 @@
 // params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage }
 
 Screens.result = (function () {
-  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
-  var GIVEN_LABEL = { mcq: "고른 답", remove: "누른 단어" }; // 실패 목록의 "학생 답" 이름표 (그 밖은 "쓴 답")
-  // 시험을 다 끝낸 표시: 그 시험의 마지막 단계와 저장된 통과 표시, 글
-  var COMPLETE = {
-    word: { stage: "hard", key: "hardPassed", text: "단어시험 완료" },
-    baekbaek: { stage: "write", key: "writePassed", text: "백백시험 완료" }
-  };
-  // 통과하면 열리는 다음 단계 (시험마다 다름)
-  var NEXT_STAGE = {
-    word: { mcq: "hard" },
-    baekbaek: { mcq: "remove", remove: "write" }
-  };
+  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드" };
+  var GIVEN_LABEL = { mcq: "고른 답" }; // 실패 목록의 "학생 답" 이름표 (그 밖은 "쓴 답")
+  // 시험을 다 끝낸 표시: 마지막 단계와 저장된 통과 표시, 글
+  var COMPLETE = { stage: "hard", key: "hardPassed", text: "단어시험 완료" };
+  // 통과하면 열리는 다음 단계 (단계 이름이 곧 화면 이름)
+  var NEXT_STAGE = { mcq: "hard" };
 
   var CELEBRATE_MS = 2900;                             // 칭찬 층을 지우기까지 (가장 늦은 조각: 2.2초 + 늦게 시작 0.6초)
   var PIECES = ["⭐", "🌟", "✨", "●", "■", "▲"];       // 별·색종이 조각
@@ -71,15 +65,15 @@ Screens.result = (function () {
       App.go(screenName, screenParams);
     }
     var label = STAGE_LABEL[params.stage] || params.stage;
-    var next = (NEXT_STAGE[params.mode] || NEXT_STAGE.word)[params.stage];
+    var next = NEXT_STAGE[params.stage];
 
     var screen = el("div", "screen");
     var box = el("div", "result-box " + (params.passed ? "result-pass" : "result-fail"));
 
-    // 시험 완료 ⭐: 그 시험의 마지막 단계를 통과했고 그 표시가 저장되었을 때 (02 문서 [3], 03 문서 [4])
-    var done = COMPLETE[params.mode];
-    var completed = params.passed && !!done && params.stage === done.stage && !!book &&
-      Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
+    // 시험 완료 ⭐: 마지막 단계(어려운 모드)를 통과했고 그 표시가 저장되었을 때 (02 문서 [3])
+    var done = COMPLETE;
+    var completed = params.passed && params.stage === done.stage && !!book &&
+      !!Progress.of(book, App.data.currentStudentId)[params.mode][done.key];
 
     // 통과하면 칭찬 친구: 단계 통과는 한 마리, 시험 완료는 다섯 마리가 돌아가며 (js/cheer.js)
     // 소리: 효과음(🎵)으로 축하 음악을 먼저, 발음(🔊)이 켜져 있으면 음악이 끝날 즈음 칭찬 말을 한국어로 읽는다
@@ -125,13 +119,13 @@ Screens.result = (function () {
     }
 
     var items = params.wrongItems || [];
-    var givenLabel = GIVEN_LABEL[params.stage] || "쓴 답"; // 5지선다는 고르고, 제거 단계는 누르고, 주관식은 쓴다
+    var givenLabel = GIVEN_LABEL[params.stage] || "쓴 답"; // 5지선다는 고르고, 어려운 모드는 쓴다
     if (items.length > 0) {
       var wrong = el("div", "result-wrong");
       wrong.id = "result-wrong";
       wrong.appendChild(el("h2", "", params.passed ? "이 단어는 한 번 더 보세요" : "틀린 문제"));
       var list = el("ul", "");
-      // 통과 화면의 "한 번 더 보세요"는 같은 단어를 한 번만 (제거 단계는 한 뜻에서 여러 번 틀릴 수 있다)
+      // 통과 화면의 "한 번 더 보세요"는 같은 단어를 한 번만
       var seen = {};
       var shown = params.passed ? items.filter(function (item) {
         var key = item.wordId || String(item.en).toLowerCase();
@@ -158,10 +152,10 @@ Screens.result = (function () {
     // (저장에 실패한 통과는 진행이 되돌려져서 열리지 않은 것으로 본다)
     var nextOpened = !!(book && next) && Progress.stages(book, App.data.currentStudentId, params.mode)
       .some(function (s) { return s.stage === next && s.state !== "locked"; });
-    // 단계 → 화면 이름은 Progress.screenFor (백백 주관식 → 어려운 모드 화면), 그 화면이 이 시험을 지원해야 한다
-    var nextScreen = next ? Progress.screenFor(params.mode, next) : null;
+    // 단계 이름이 곧 화면 이름. 그 화면이 이 시험을 지원해야 한다
+    var nextScreen = next || null;
     var actions = el("div", "actions");
-    // 시험 완료: [다음 과 하러 가기] (같은 시험 종류에서 아직 완료 안 한 다음 과)
+    // 시험 완료: [다음 과 하러 가기] (아직 완료 안 한 다음 과)
     var nextBook = completed ? api.nextLesson(App.data, book) : null;
     if (nextBook) {
       var nextLessonBtn = el("button", "btn btn-primary", "다음 과 하러 가기");
@@ -179,7 +173,7 @@ Screens.result = (function () {
       var retryBtn = el("button", "btn btn-primary", "처음부터 다시");
       retryBtn.id = "btn-retry";
       retryBtn.addEventListener("click", function () {
-        leave(Progress.screenFor(params.mode, params.stage), { bookId: params.bookId, mode: params.mode });
+        leave(params.stage, { bookId: params.bookId, mode: params.mode });
       });
       actions.appendChild(retryBtn);
     }
@@ -201,13 +195,13 @@ Screens.result = (function () {
     container.appendChild(screen);
   }
 
-  // 다음에 할 과의 단어장: 이름 끝 과 번호(1~40)가 있는 같은 시험 종류 단어장 가운데 아직 완료하지 않은 것
+  // 다음에 할 과의 단어장: 이름 끝 과 번호(1~40)가 있는 단어장 가운데 아직 완료하지 않은 것
   // 지금 과보다 뒤 번호 중 가장 앞 → 없으면 앞 번호 중 가장 앞 → 없으면 null
   // 예: 지금 3과, 완료 안 한 과 [1, 5, 7] → 5과 / 지금 7과, [1, 2] → 1과
   function nextLesson(data, book) {
     if (!book || !Screens.home || !Screens.home.lessonOf) return null;
     var current = Screens.home.lessonOf(book.name) || 0;
-    var split = Screens.home.splitByLesson(Books.sorted(data, Books.examTypeOf(book.examType)));
+    var split = Screens.home.splitByLesson(Books.sorted(data));
     var candidates = Object.keys(split.byLesson)
       .map(Number)
       .filter(function (n) { return split.byLesson[n].id !== book.id && !Screens.home.isDone(split.byLesson[n]); })
