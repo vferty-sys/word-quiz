@@ -5,7 +5,7 @@
 
 var AiCheck = (function () {
   var KEY = "wordQuizAiHelper";
-  var TIMEOUT_MS = 8000;   // 한 번 물을 때 기다리는 최대 시간
+  var TIMEOUT_MS = 15000;  // 한 번 물을 때 기다리는 최대 시간. 서버가 Gemini를 기다리는 12초보다 길게 (2026-12-18: 8초는 느린 답을 놓쳤다)
   var RETRY_MS = 4000;     // 다시 묻기 전에 기다리는 시간 (서버가 알려 주면 그 시간, 2~8초)
   var MIN_RETRY_MS = 2000;
   var MAX_RETRY_MS = 8000;
