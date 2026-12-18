@@ -61,9 +61,9 @@ var Records = (function () {
   }
 
   // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 기록이 있으면 (삭제된 단어장)
-  // 이름이 같은 단어장이 여럿이면(옛 백백시험 단어장을 단어시험으로 바꾼 경우 등) 만든 날을 붙여 구별한다
+  // 이름이 같은 단어장이 여럿이면(옛 백백시험 단어장을 단어시험으로 바꾼 경우 등) 만든 날짜·시각을 붙여 구별한다
   // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과, 3과, (삭제된 단어장)]
-  //     2과가 둘 → [모든 단어장, 2과 (11월 1일 만듦), 2과 (11월 5일 만듦)]
+  //     2과가 둘 → [모든 단어장, 2과 (11월 1일 15:30 만듦), 2과 (11월 5일 09:05 만듦)]
   function bookOptions(data) {
     var options = [{ value: "all", label: "모든 단어장" }];
     var nameCount = {};
@@ -73,7 +73,7 @@ var Records = (function () {
         return a.name.localeCompare(b.name, "ko") || (a.createdAt < b.createdAt ? -1 : a.createdAt > b.createdAt ? 1 : 0);
       })
       .forEach(function (b) {
-        var made = nameCount[b.name] > 1 && b.createdAt ? " (" + dayLabel(b.createdAt) + " 만듦)" : "";
+        var made = nameCount[b.name] > 1 && b.createdAt ? " (" + dateLabel(b.createdAt) + " 만듦)" : "";
         options.push({ value: b.id, label: b.name + made });
       });
     var hasDeleted = data.attempts.some(function (a) { return !Books.find(data, a.bookId); });
