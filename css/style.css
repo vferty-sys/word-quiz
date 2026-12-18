@@ -2121,9 +2121,3 @@ h2 {
 .upgrade-actions .btn {
   margin: 0;
 }
-
-/* 기록: 옛 백백시험 기록은 보기만 (흐리게) */
-.records-table tr.record-past td {
-  color: #8a857b;
-  background: #faf8f3;
-}

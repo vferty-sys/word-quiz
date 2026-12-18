@@ -359,7 +359,7 @@ Screens.home = {
     title.textContent = "백백시험이 없어졌어요";
     box.appendChild(title);
     line("백백시험 단어장 " + notice.names.length + "개를 단어시험 단어장으로 바꿨어요: " + notice.names.join(", "));
-    line("바꾼 단어장은 진행(⭐)이 처음부터예요. 지난 백백시험 기록은 [기록]에서 '백백시험(지난 기록)'으로 볼 수 있어요.");
+    line("바꾼 단어장은 진행(⭐)이 처음부터예요. 지난 백백시험 기록은 지우지 않고 저장해 두지만 [기록]에는 보이지 않아요.");
     if (Screens.home.lessonClash(App.data, notice.names)) {
       line("과 번호가 같은 단어장이 여럿이면 가장 새로 만든 것이 과 상자에 들어가고, 나머지는 아래 '그 밖의 단어장'에 있어요.");
     }

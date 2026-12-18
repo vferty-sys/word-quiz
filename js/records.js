@@ -2,11 +2,18 @@
 // 화면과 따로, 저장된 시도 기록(data.attempts)에서 목록을 만든다.
 
 var Records = (function () {
-  // 단계 이름. 제거 단계·주관식은 옛 백백시험 기록에만 있다 (U1부터 보기만)
-  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드", remove: "제거 단계", write: "주관식" };
-  // 기록의 시험 이름. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 "백백시험(지난 기록)"으로 보여 준다 (05 문서 2장, U1)
-  var EXAM_LABEL = { word: "단어시험", baekbaek: "백백시험(지난 기록)" };
+  // 단계 이름 (단어시험)
+  var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드" };
+  // 기록의 시험 이름
+  var EXAM_LABEL = { word: "단어시험" };
   var DELETED_BOOK = "(삭제된 단어장)";
+
+  // 기록 화면에 보이는 시도인지. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 저장해 두지만(백업 파일에도 남는다)
+  // 기록 화면에는 보이지 않는다 (2026-12-18 사용자 결정, U1)
+  // 예: { mode: "word" } → true, { mode: "baekbaek" } → false
+  function shown(a) {
+    return a.mode !== "baekbaek";
+  }
 
   function two(n) {
     return (n < 10 ? "0" : "") + n;
@@ -26,16 +33,17 @@ var Records = (function () {
     return dayLabel(iso) + " " + two(d.getHours()) + ":" + two(d.getMinutes());
   }
 
-  // 시도 기록 목록. 최근(endedAt)이 먼저
+  // 시도 기록 목록. 최근(endedAt)이 먼저. 옛 백백시험 기록은 빠진다 (shown)
   // filter: "all"(없어도 됨) | 단어장 id | "deleted"(지운 단어장의 기록만)
-  // Row = { attempt, when, bookName, examLabel, stageLabel, passed, score, past }
+  // Row = { attempt, when, bookName, examLabel, stageLabel, passed, score }
   // 예: 3과 5지선다 10개 중 9개 통과 → { when: "11월 29일 15:30", bookName: "3과", examLabel: "단어시험",
-  //     stageLabel: "5지선다", passed: true, score: "9 / 10", past: false }
-  //     옛 백백시험 제거 단계 기록 → { examLabel: "백백시험(지난 기록)", stageLabel: "제거 단계", past: true }
+  //     stageLabel: "5지선다", passed: true, score: "9 / 10" }
+  //     옛 백백시험 기록(mode "baekbaek") → 목록에 없음
   function list(data, filter) {
     var f = filter || "all";
     return data.attempts
       .filter(function (a) {
+        if (!shown(a)) return false;
         if (f === "all") return true;
         if (f === "deleted") return !Books.find(data, a.bookId);
         return a.bookId === f;
@@ -54,13 +62,12 @@ var Records = (function () {
           examLabel: EXAM_LABEL[a.mode] || EXAM_LABEL.word,
           stageLabel: STAGE_LABEL[a.stage] || a.stage,
           passed: a.result === "pass",
-          score: a.correct + " / " + a.total,
-          past: a.mode === "baekbaek"
+          score: a.correct + " / " + a.total
         };
       });
   }
 
-  // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 기록이 있으면 (삭제된 단어장)
+  // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장(이름순) + 지운 단어장의 (보이는) 기록이 있으면 (삭제된 단어장)
   // 이름이 같은 단어장이 여럿이면(옛 백백시험 단어장을 단어시험으로 바꾼 경우 등) 만든 날짜·시각을 붙여 구별한다
   // 예: 단어장 [3과, 1과], 지운 단어장 기록 있음 → [모든 단어장, 1과, 3과, (삭제된 단어장)]
   //     2과가 둘 → [모든 단어장, 2과 (11월 1일 15:30 만듦), 2과 (11월 5일 09:05 만듦)]
@@ -76,7 +83,7 @@ var Records = (function () {
         var made = nameCount[b.name] > 1 && b.createdAt ? " (" + dateLabel(b.createdAt) + " 만듦)" : "";
         options.push({ value: b.id, label: b.name + made });
       });
-    var hasDeleted = data.attempts.some(function (a) { return !Books.find(data, a.bookId); });
+    var hasDeleted = data.attempts.some(function (a) { return shown(a) && !Books.find(data, a.bookId); });
     if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });
     return options;
   }
@@ -84,6 +91,7 @@ var Records = (function () {
   // ===== 오답노트 (S11) =====
 
   // 오답노트 목록: 모든 시도의 틀린 문제를 영어(소문자)로 합친다 (05 문서 2장, 결정 J)
+  // 옛 백백시험 기록의 틀린 단어도 모은다 (기록 화면에서는 숨기지만 단어 공부에는 쓴다)
   // Entry = { en(가장 최근 기록의 철자), meaning, count, lastAt }
   // 정렬: 많이 틀린 순 → 최근에 틀린 순 → 영어 순
   // 예: big 2번 + Big 1번 + run 1번 → [{ en: "big", count: 3 }, { en: "run", count: 1 }]

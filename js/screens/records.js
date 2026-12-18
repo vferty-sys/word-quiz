@@ -1,7 +1,7 @@
 // 기록 화면 (S10) — docs/05_DATA_SCREENS.md 3장
 // 지금까지 푼 시험을 최근 순으로 보여 준다: 날짜, 단어장, 시험, 단계, 통과/실패, 맞힌 수. 단어장별로 거를 수 있다.
 // 계산은 Records.list / Records.bookOptions (js/records.js)
-// 옛 백백시험 기록은 지우지 않고 "백백시험(지난 기록)"으로 흐리게 보여 준다 (U1, 보기만)
+// 옛 백백시험 기록은 지우지 않고 저장해 두지만 이 화면에는 보이지 않는다 (U1, 2026-12-18 사용자 결정)
 // AI 채점 도우미가 판단한 답이 있는 기록은 결과 칸에 표시(AI 인정 N · 부모님 확인 N)를 달고, 그 줄 아래에 답 목록을 펼쳐 보여 준다
 
 Screens.records = (function () {
@@ -23,7 +23,7 @@ Screens.records = (function () {
 
   // 표 한 줄 (+ AI가 판단한 답이 있으면 그 아래 펼친 줄)
   function rowsOf(r) {
-    var tr = el("tr", r.past ? "record-past" : "");
+    var tr = el("tr");
     [r.when, r.bookName, r.examLabel, r.stageLabel].forEach(function (text) { tr.appendChild(el("td", "", text)); });
     var result = el("td");
     result.appendChild(el("span", r.passed ? "record-pass" : "record-fail", r.passed ? "통과" : "실패"));
