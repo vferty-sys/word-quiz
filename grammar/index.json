@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "grade": "중1",
+  "testPlan": {
+    "mc": 6,
+    "short": 2,
+    "writing": 2
+  },
+  "units": [
+    {
+      "id": "m1-g01",
+      "order": 1,
+      "title": "be동사",
+      "topics": [
+        "be동사 현재형 am/are/is",
+        "be동사 부정문·의문문",
+        "There is / There are"
+      ],
+      "file": "m1-g01.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g02",
+      "order": 2,
+      "title": "일반동사 현재형",
+      "topics": [
+        "3인칭 단수 현재형 -s/-es",
+        "일반동사 부정문 don't/doesn't",
+        "일반동사 의문문 Do/Does"
+      ],
+      "file": "m1-g02.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g03",
+      "order": 3,
+      "title": "명사와 관사",
+      "topics": [
+        "셀 수 있는 명사의 복수형",
+        "셀 수 없는 명사와 세는 단위",
+        "부정관사 a/an과 정관사 the"
+      ],
+      "file": "m1-g03.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g04",
+      "order": 4,
+      "title": "대명사",
+      "topics": [
+        "인칭대명사의 격(주격·소유격·목적격)",
+        "소유대명사 mine/yours",
+        "지시대명사 this/that/these/those",
+        "비인칭 주어 it"
+      ],
+      "file": "m1-g04.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g05",
+      "order": 5,
+      "title": "형용사와 부사",
+      "topics": [
+        "형용사와 부사의 쓰임",
+        "부사 만드는 법",
+        "빈도부사의 위치",
+        "수량 형용사 many/much/a few/a little, some/any"
+      ],
+      "file": "m1-g05.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g06",
+      "order": 6,
+      "title": "현재진행형",
+      "topics": [
+        "be동사 + -ing",
+        "-ing형 만드는 법",
+        "현재진행형 부정문·의문문",
+        "진행형으로 쓰지 않는 동사"
+      ],
+      "file": "m1-g06.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g07",
+      "order": 7,
+      "title": "과거시제",
+      "topics": [
+        "be동사 과거 was/were",
+        "일반동사 과거형(규칙·불규칙)",
+        "과거 부정문 didn't",
+        "과거 의문문 Did"
+      ],
+      "file": "m1-g07.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g08",
+      "order": 8,
+      "title": "미래 표현",
+      "topics": [
+        "will + 동사원형",
+        "will 부정문 won't·의문문",
+        "be going to + 동사원형",
+        "미래를 나타내는 말"
+      ],
+      "file": "m1-g08.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g09",
+      "order": 9,
+      "title": "조동사",
+      "topics": [
+        "can / be able to (능력·허락)",
+        "may (허락·추측)",
+        "must / have to (의무)",
+        "must not vs don't have to",
+        "should (충고)"
+      ],
+      "file": "m1-g09.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m1-g10",
+      "order": 10,
+      "title": "의문사 의문문",
+      "topics": [
+        "who, what, which, whose",
+        "when, where, why, how",
+        "how many / how much / how old / how often",
+        "의문사 의문문의 어순"
+      ],
+      "file": "m1-g10.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    }
+  ]
+}

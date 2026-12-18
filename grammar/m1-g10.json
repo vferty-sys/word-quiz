@@ -1,0 +1,676 @@
+{
+  "id": "m1-g10",
+  "grade": "중1",
+  "order": 10,
+  "title": "의문사 의문문",
+  "topics": [
+    "who, what, which, whose",
+    "when, where, why, how",
+    "how many / how much / how old / how often",
+    "의문사 의문문의 어순"
+  ],
+  "concept": {
+    "summary": "의문사는 '누가, 무엇을, 언제, 어디서, 왜, 어떻게'를 묻는 말이고, 문장 맨 앞에 와요.",
+    "points": [
+      "who 누구 / what 무엇 / which 어느 것 / whose 누구의",
+      "when 언제 / where 어디서 / why 왜(대답은 Because ~) / how 어떻게, 어떤",
+      "how many + 셀 수 있는 명사 복수(개수) / how much(양, 가격)",
+      "how old 몇 살 / how tall 키가 얼마 / how often 얼마나 자주 / how long 얼마나 오래",
+      "be동사: 의문사 + be동사 + 주어 ~? (Where is the bathroom?)",
+      "일반동사: 의문사 + do/does/did + 주어 + 동사원형 ~? (What did you eat?)",
+      "의문사가 주어일 때: 의문사 + 동사 ~? (Who lives here?) — who는 단수로 취급해요",
+      "의문사 의문문은 Yes나 No로 대답하지 않아요"
+    ],
+    "examples": [
+      {
+        "en": "Where do you live?",
+        "ko": "너는 어디에 사니?"
+      },
+      {
+        "en": "What did you do yesterday?",
+        "ko": "너는 어제 무엇을 했니?"
+      },
+      {
+        "en": "How many brothers do you have?",
+        "ko": "너는 남자 형제가 몇 명이니?"
+      },
+      {
+        "en": "Who broke the window?",
+        "ko": "누가 창문을 깼니?"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m1-g10-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ is your name?\nB: My name is Jiho.",
+      "options": [
+        "How",
+        "Where",
+        "Who",
+        "What"
+      ],
+      "answer": 3,
+      "explanation": "이름은 What으로 물어요."
+    },
+    {
+      "id": "m1-g10-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ is that man?\nB: He is my uncle.",
+      "options": [
+        "Why",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "answer": 3,
+      "explanation": "사람이 누구인지는 Who로 물어요."
+    },
+    {
+      "id": "m1-g10-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ do you live?\nB: I live in Daegu.",
+      "options": [
+        "When",
+        "Who",
+        "What",
+        "Where"
+      ],
+      "answer": 3,
+      "explanation": "사는 곳은 Where로 물어요."
+    },
+    {
+      "id": "m1-g10-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ is your birthday?\nB: It's May 5th.",
+      "options": [
+        "How",
+        "Where",
+        "When",
+        "Who"
+      ],
+      "answer": 2,
+      "explanation": "날짜, 때는 When으로 물어요."
+    },
+    {
+      "id": "m1-g10-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ are you sad?\nB: Because I lost my dog.",
+      "options": [
+        "Why",
+        "Where",
+        "What",
+        "How"
+      ],
+      "answer": 0,
+      "explanation": "Because로 이유를 말하니 Why로 물어요."
+    },
+    {
+      "id": "m1-g10-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ do you go to school?\nB: By bus.",
+      "options": [
+        "When",
+        "How",
+        "Why",
+        "Where"
+      ],
+      "answer": 1,
+      "explanation": "교통수단(방법)은 How로 물어요."
+    },
+    {
+      "id": "m1-g10-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ brothers do you have?\nB: I have two.",
+      "options": [
+        "much",
+        "many",
+        "long",
+        "old"
+      ],
+      "answer": 1,
+      "explanation": "셀 수 있는 brothers의 개수는 How many로 물어요."
+    },
+    {
+      "id": "m1-g10-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ is this shirt?\nB: It's 20 dollars.",
+      "options": [
+        "old",
+        "long",
+        "much",
+        "many"
+      ],
+      "answer": 2,
+      "explanation": "가격은 How much로 물어요."
+    },
+    {
+      "id": "m1-g10-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ are you?\nB: I'm 13 years old.",
+      "options": [
+        "many",
+        "much",
+        "old",
+        "tall"
+      ],
+      "answer": 2,
+      "explanation": "나이는 How old로 물어요."
+    },
+    {
+      "id": "m1-g10-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ do you play tennis?\nB: Twice a week.",
+      "options": [
+        "often",
+        "much",
+        "long",
+        "old"
+      ],
+      "answer": 0,
+      "explanation": "얼마나 자주 하는지는 How often으로 물어요."
+    },
+    {
+      "id": "m1-g10-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ bag is this?\nB: It's Mina's.",
+      "options": [
+        "Who's",
+        "Who",
+        "Whose",
+        "Where"
+      ],
+      "answer": 2,
+      "explanation": "'누구의 가방'은 Whose bag이에요. Who's는 Who is의 줄임말이에요."
+    },
+    {
+      "id": "m1-g10-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ do you like better, apples or bananas?\nB: I like apples better.",
+      "options": [
+        "Which",
+        "Why",
+        "Where",
+        "Who"
+      ],
+      "answer": 0,
+      "explanation": "정해진 것 중에서 고를 때는 Which를 써요."
+    },
+    {
+      "id": "m1-g10-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What time is it?\nB: ___",
+      "options": [
+        "It's 3:30.",
+        "I'm fine.",
+        "It's Monday.",
+        "Yes, it is."
+      ],
+      "answer": 0,
+      "explanation": "시각을 물었으니 It's 3:30.이 알맞아요."
+    },
+    {
+      "id": "m1-g10-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Where is the bathroom?\nB: ___",
+      "options": [
+        "Yes, it is.",
+        "Because it's clean.",
+        "It's 5 o'clock.",
+        "It's next to the kitchen."
+      ],
+      "answer": 3,
+      "explanation": "장소를 물었으니 위치로 대답해요."
+    },
+    {
+      "id": "m1-g10-mc15",
+      "type": "mc",
+      "instruction": "다음 중 어순이 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Where does she work?",
+        "Where does she works?",
+        "Where she does work?",
+        "Where she works does?"
+      ],
+      "answer": 0,
+      "explanation": "의문사 + does + 주어 + 동사원형 순서예요."
+    },
+    {
+      "id": "m1-g10-mc16",
+      "type": "mc",
+      "instruction": "다음 중 어순이 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What do you ate for lunch?",
+        "What did you eat for lunch?",
+        "What you did eat for lunch?",
+        "What did you ate for lunch?"
+      ],
+      "answer": 1,
+      "explanation": "의문사 + did + 주어 + 동사원형 순서예요."
+    },
+    {
+      "id": "m1-g10-mc17",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Where you are going?",
+        "Where are you going?",
+        "What are you doing?",
+        "Who is singing?"
+      ],
+      "answer": 0,
+      "explanation": "be동사 의문문은 의문사 + be동사 + 주어 순서라서 Where are you going?이 맞아요."
+    },
+    {
+      "id": "m1-g10-mc18",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "When did you come home?",
+        "When did you came home?",
+        "When is the party?",
+        "When do you get up?"
+      ],
+      "answer": 1,
+      "explanation": "did 뒤에는 동사원형 come을 써야 해요."
+    },
+    {
+      "id": "m1-g10-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ teaches you English?\nB: Ms. Lee does.",
+      "options": [
+        "Who",
+        "What",
+        "Where",
+        "Whose"
+      ],
+      "answer": 0,
+      "explanation": "가르치는 사람(주어)을 물으니 Who예요. Who가 주어라 teaches가 바로 와요."
+    },
+    {
+      "id": "m1-g10-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What ___ your favorite subject?\nB: It's music.",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "your favorite subject는 단수라서 is를 써요."
+    },
+    {
+      "id": "m1-g10-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Where ___ your parents from?\nB: They're from Canada.",
+      "options": [
+        "is",
+        "does",
+        "are",
+        "do"
+      ],
+      "answer": 2,
+      "explanation": "your parents는 복수라서 are를 써요."
+    },
+    {
+      "id": "m1-g10-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What does your dad do?\nB: ___",
+      "options": [
+        "Yes, he does.",
+        "He is 45 years old.",
+        "He is a pilot.",
+        "He is fine, thanks."
+      ],
+      "answer": 2,
+      "explanation": "What does ~ do?는 직업을 묻는 말이에요."
+    },
+    {
+      "id": "m1-g10-mc23",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How is the weather today?\nB: ___",
+      "options": [
+        "It's 10 o'clock.",
+        "Yes, it is.",
+        "It's sunny.",
+        "It's Monday."
+      ],
+      "answer": 2,
+      "explanation": "날씨를 물었으니 It's sunny.가 알맞아요."
+    },
+    {
+      "id": "m1-g10-mc24",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Why did you go to the store?\nB: ___",
+      "options": [
+        "Yesterday.",
+        "By bike.",
+        "Because I needed some milk.",
+        "With my mom."
+      ],
+      "answer": 2,
+      "explanation": "Why로 물으면 Because로 이유를 말해요."
+    },
+    {
+      "id": "m1-g10-mc25",
+      "type": "mc",
+      "instruction": "대답으로 알맞지 않은 것을 고르세요.\nA: How was your trip?",
+      "text": "",
+      "options": [
+        "It was great.",
+        "It was fun.",
+        "It was a little boring.",
+        "Yes, it was."
+      ],
+      "answer": 3,
+      "explanation": "의문사 의문문에는 Yes나 No로 대답하지 않아요."
+    },
+    {
+      "id": "m1-g10-mc26",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ does it take to get there?\nB: About 30 minutes.",
+      "options": [
+        "much",
+        "long",
+        "often",
+        "many"
+      ],
+      "answer": 1,
+      "explanation": "걸리는 시간은 How long으로 물어요."
+    },
+    {
+      "id": "m1-g10-mc27",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ is your brother?\nB: He is 170 cm tall.",
+      "options": [
+        "many",
+        "much",
+        "tall",
+        "old"
+      ],
+      "answer": 2,
+      "explanation": "키는 How tall로 물어요."
+    },
+    {
+      "id": "m1-g10-mc28",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ time do you go to bed?\nB: At 11 p.m.",
+      "options": [
+        "Who",
+        "What",
+        "How",
+        "When"
+      ],
+      "answer": 1,
+      "explanation": "몇 시인지는 What time으로 물어요."
+    },
+    {
+      "id": "m1-g10-mc29",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ did you meet yesterday?\nB: I met Junho.",
+      "options": [
+        "Who",
+        "Where",
+        "Whose",
+        "When"
+      ],
+      "answer": 0,
+      "explanation": "만난 사람을 물으니 Who예요."
+    },
+    {
+      "id": "m1-g10-mc30",
+      "type": "mc",
+      "instruction": "다음 대답에 알맞은 질문을 고르세요.\nB: I'm reading a book.",
+      "text": "",
+      "options": [
+        "Who are you?",
+        "Where are you going?",
+        "What are you doing?",
+        "How are you?"
+      ],
+      "answer": 2,
+      "explanation": "하고 있는 일을 말하니 What are you doing?이 알맞아요."
+    },
+    {
+      "id": "m1-g10-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ is your teacher?\nB: Mr. Kim is. (의문사)",
+      "answers": [
+        "Who"
+      ],
+      "explanation": "사람을 물으니 Who예요."
+    },
+    {
+      "id": "m1-g10-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ are you from?\nB: I'm from Korea. (의문사)",
+      "answers": [
+        "Where"
+      ],
+      "explanation": "출신지는 Where로 물어요."
+    },
+    {
+      "id": "m1-g10-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ is the concert?\nB: It's next Friday. (의문사)",
+      "answers": [
+        "When"
+      ],
+      "explanation": "때는 When으로 물어요."
+    },
+    {
+      "id": "m1-g10-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ were you late?\nB: Because I missed the bus. (의문사)",
+      "answers": [
+        "Why"
+      ],
+      "explanation": "이유는 Why로 물어요."
+    },
+    {
+      "id": "m1-g10-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: How ___ pencils do you need?\nB: Five.",
+      "answers": [
+        "many"
+      ],
+      "explanation": "개수는 How many예요."
+    },
+    {
+      "id": "m1-g10-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: How ___ is this cap?\nB: It's 10,000 won.",
+      "answers": [
+        "much"
+      ],
+      "explanation": "가격은 How much예요."
+    },
+    {
+      "id": "m1-g10-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ book is this?\nB: It's mine. (의문사)",
+      "answers": [
+        "Whose"
+      ],
+      "explanation": "'누구의 책'은 Whose book이에요."
+    },
+    {
+      "id": "m1-g10-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: What ___ you do last weekend?\nB: I went fishing. (do를 알맞은 형태로)",
+      "answers": [
+        "did"
+      ],
+      "explanation": "과거의 일을 물으니 did예요."
+    },
+    {
+      "id": "m1-g10-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Where ___ he live?\nB: He lives in Seoul. (do를 알맞은 형태로)",
+      "answers": [
+        "does"
+      ],
+      "explanation": "he는 3인칭 단수이고 현재라서 does예요."
+    },
+    {
+      "id": "m1-g10-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: How ___ is your grandfather?\nB: He is 70 years old.",
+      "answers": [
+        "old"
+      ],
+      "explanation": "나이는 How old예요."
+    },
+    {
+      "id": "m1-g10-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 어디에 사니?",
+      "hint": "Where, live",
+      "modelAnswers": [
+        "Where do you live?"
+      ],
+      "explanation": "의문사 + do + 주어 + 동사원형 순서예요."
+    },
+    {
+      "id": "m1-g10-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 언제 일어나니?",
+      "hint": "When, get up",
+      "modelAnswers": [
+        "When does she get up?"
+      ],
+      "explanation": "she는 3인칭 단수라서 does를 쓰고 get은 원형이에요."
+    },
+    {
+      "id": "m1-g10-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 왜 화가 났니?",
+      "hint": "Why, angry",
+      "modelAnswers": [
+        "Why are you angry?",
+        "Why were you angry?"
+      ],
+      "explanation": "angry는 형용사라서 be동사를 써요."
+    },
+    {
+      "id": "m1-g10-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 점심으로 무엇을 먹었니?",
+      "hint": "What, eat, for lunch",
+      "modelAnswers": [
+        "What did you eat for lunch?"
+      ],
+      "explanation": "과거라서 did를 쓰고 eat은 원형이에요."
+    },
+    {
+      "id": "m1-g10-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 가방은 얼마니?",
+      "hint": "How much, this bag",
+      "modelAnswers": [
+        "How much is this bag?"
+      ],
+      "explanation": "가격은 How much is ~?로 물어요."
+    },
+    {
+      "id": "m1-g10-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 연필을 몇 자루 가지고 있니?",
+      "hint": "How many, pencils",
+      "modelAnswers": [
+        "How many pencils do you have?"
+      ],
+      "explanation": "How many + 복수 명사 + do you have 순서예요."
+    },
+    {
+      "id": "m1-g10-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것은 누구의 자전거니?",
+      "hint": "Whose, bike",
+      "modelAnswers": [
+        "Whose bike is this?"
+      ],
+      "explanation": "Whose + 명사 + is this? 순서예요."
+    },
+    {
+      "id": "m1-g10-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 얼마나 자주 운동하니?",
+      "hint": "How often, exercise",
+      "modelAnswers": [
+        "How often do you exercise?"
+      ],
+      "explanation": "How often + do + 주어 + 동사원형이에요."
+    },
+    {
+      "id": "m1-g10-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "누가 그 창문을 깼니?",
+      "hint": "Who, break, the window",
+      "modelAnswers": [
+        "Who broke the window?"
+      ],
+      "explanation": "Who가 주어라서 did 없이 과거형 broke를 바로 써요."
+    },
+    {
+      "id": "m1-g10-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 어떻게 학교에 가니?",
+      "hint": "How, go to school",
+      "modelAnswers": [
+        "How do you go to school?"
+      ],
+      "explanation": "방법은 How + do + 주어 + 동사원형이에요."
+    }
+  ]
+}

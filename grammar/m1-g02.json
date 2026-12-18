@@ -1,0 +1,685 @@
+{
+  "id": "m1-g02",
+  "grade": "중1",
+  "order": 2,
+  "title": "일반동사 현재형",
+  "topics": [
+    "3인칭 단수 현재형 -s/-es",
+    "일반동사 부정문 don't/doesn't",
+    "일반동사 의문문 Do/Does"
+  ],
+  "concept": {
+    "summary": "주어가 3인칭 단수(he, she, it, Tom 등)이면 현재형 동사 끝에 -s나 -es를 붙여요.",
+    "points": [
+      "대부분 +s: play → plays, like → likes",
+      "-s, -sh, -ch, -x, -o로 끝나면 +es: watch → watches, go → goes",
+      "자음 + y로 끝나면 y를 i로 바꾸고 +es: study → studies (모음 + y는 +s: play → plays)",
+      "have는 has로 바뀌어요",
+      "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
+      "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
+    ],
+    "examples": [
+      {
+        "en": "She watches TV every evening.",
+        "ko": "그녀는 매일 저녁 TV를 본다."
+      },
+      {
+        "en": "My dad has a car.",
+        "ko": "우리 아빠는 차를 가지고 계신다."
+      },
+      {
+        "en": "He doesn't eat meat.",
+        "ko": "그는 고기를 먹지 않는다."
+      },
+      {
+        "en": "Do you like music?",
+        "ko": "너는 음악을 좋아하니?"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m1-g02-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My brother ___ soccer every day.",
+      "options": [
+        "playes",
+        "play",
+        "playing",
+        "plays"
+      ],
+      "answer": 3,
+      "explanation": "주어가 3인칭 단수이고, 모음+y로 끝나는 play는 s만 붙여요."
+    },
+    {
+      "id": "m1-g02-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ to school by bus.",
+      "options": [
+        "going",
+        "go",
+        "gos",
+        "goes"
+      ],
+      "answer": 3,
+      "explanation": "-o로 끝나는 go는 es를 붙여 goes가 돼요."
+    },
+    {
+      "id": "m1-g02-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tom ___ his homework after dinner.",
+      "options": [
+        "does",
+        "dos",
+        "doing",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "do는 3인칭 단수에서 does가 돼요."
+    },
+    {
+      "id": "m1-g02-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The baby ___ a lot at night.",
+      "options": [
+        "cry",
+        "crys",
+        "cries",
+        "cryes"
+      ],
+      "answer": 2,
+      "explanation": "자음+y로 끝나는 cry는 y를 i로 바꾸고 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My dad ___ the dishes on weekends.",
+      "options": [
+        "wash",
+        "washes",
+        "washing",
+        "washs"
+      ],
+      "answer": 1,
+      "explanation": "-sh로 끝나는 wash는 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina ___ a new phone.",
+      "options": [
+        "having",
+        "haves",
+        "have",
+        "has"
+      ],
+      "answer": 3,
+      "explanation": "have의 3인칭 단수 현재형은 has예요."
+    },
+    {
+      "id": "m1-g02-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My friends ___ to K-pop every day.",
+      "options": [
+        "listenes",
+        "listen",
+        "listens",
+        "is listen"
+      ],
+      "answer": 1,
+      "explanation": "My friends는 복수라서 동사원형 listen을 그대로 써요."
+    },
+    {
+      "id": "m1-g02-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The store ___ at 9 a.m. every day.",
+      "options": [
+        "to open",
+        "open",
+        "opens",
+        "opening"
+      ],
+      "answer": 2,
+      "explanation": "The store는 3인칭 단수라서 opens예요."
+    },
+    {
+      "id": "m1-g02-mc09",
+      "type": "mc",
+      "instruction": "다음 중 3인칭 단수 현재형이 바르지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "study - studys",
+        "fly - flies",
+        "fix - fixes",
+        "watch - watches"
+      ],
+      "answer": 0,
+      "explanation": "study는 자음+y로 끝나서 studies가 맞아요."
+    },
+    {
+      "id": "m1-g02-mc10",
+      "type": "mc",
+      "instruction": "다음 중 3인칭 단수 현재형이 바르지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "play - plays",
+        "have - haves",
+        "teach - teaches",
+        "go - goes"
+      ],
+      "answer": 1,
+      "explanation": "have의 3인칭 단수형은 has예요."
+    },
+    {
+      "id": "m1-g02-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He ___ like carrots. (그는 당근을 좋아하지 않는다.)",
+      "options": [
+        "isn't",
+        "not",
+        "don't",
+        "doesn't"
+      ],
+      "answer": 3,
+      "explanation": "주어가 3인칭 단수인 일반동사 부정문은 doesn't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g02-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ eat breakfast. (나는 아침을 먹지 않는다.)",
+      "options": [
+        "doesn't",
+        "not",
+        "am not",
+        "don't"
+      ],
+      "answer": 3,
+      "explanation": "주어가 I인 일반동사 부정문은 don't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g02-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My parents ___ watch TV at night.",
+      "options": [
+        "doesn't",
+        "aren't",
+        "don't",
+        "isn't"
+      ],
+      "answer": 2,
+      "explanation": "My parents는 복수라서 don't를 써요."
+    },
+    {
+      "id": "m1-g02-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Jisu doesn't ___ coffee.",
+      "options": [
+        "drinks",
+        "drinking",
+        "drank",
+        "drink"
+      ],
+      "answer": 3,
+      "explanation": "doesn't 뒤에는 항상 동사원형이 와요."
+    },
+    {
+      "id": "m1-g02-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ your sister play the piano?",
+      "options": [
+        "Do",
+        "Are",
+        "Is",
+        "Does"
+      ],
+      "answer": 3,
+      "explanation": "your sister는 3인칭 단수, 일반동사 의문문이라 Does를 써요."
+    },
+    {
+      "id": "m1-g02-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you know his name?",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "answer": 2,
+      "explanation": "주어 you의 일반동사 의문문은 Do you ~?예요."
+    },
+    {
+      "id": "m1-g02-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Does he ___ in Seoul?",
+      "options": [
+        "living",
+        "lives",
+        "live",
+        "lived"
+      ],
+      "answer": 2,
+      "explanation": "Does 의문문에서 동사는 원형으로 써요."
+    },
+    {
+      "id": "m1-g02-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Do you like cats?\nB: Yes, ___.",
+      "options": [
+        "I do",
+        "I does",
+        "I like",
+        "I am"
+      ],
+      "answer": 0,
+      "explanation": "Do you ~?로 물으면 Yes, I do.로 대답해요."
+    },
+    {
+      "id": "m1-g02-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Does your mom work at a hospital?\nB: No, ___.",
+      "options": [
+        "she isn't",
+        "she doesn't",
+        "she don't",
+        "she not"
+      ],
+      "answer": 1,
+      "explanation": "Does ~?로 물으면 No, she doesn't.로 대답해요."
+    },
+    {
+      "id": "m1-g02-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Do your brothers play baseball?\nB: Yes, ___.",
+      "options": [
+        "he does",
+        "they does",
+        "they are",
+        "they do"
+      ],
+      "answer": 3,
+      "explanation": "your brothers는 they로 받고, Do로 물었으니 do로 대답해요."
+    },
+    {
+      "id": "m1-g02-mc21",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She doesn't has a pet.",
+        "She not has a pet.",
+        "She doesn't have a pet.",
+        "She don't have a pet."
+      ],
+      "answer": 2,
+      "explanation": "3인칭 단수 부정은 doesn't + 동사원형(have)이에요."
+    },
+    {
+      "id": "m1-g02-mc22",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "We go to the library.",
+        "The cat sleeps on the sofa.",
+        "They study English.",
+        "He watchs TV every night."
+      ],
+      "answer": 3,
+      "explanation": "watch는 -ch로 끝나서 watches가 맞아요."
+    },
+    {
+      "id": "m1-g02-mc23",
+      "type": "mc",
+      "instruction": "다음 문장을 의문문으로 바르게 바꾼 것을 고르세요.\nKevin speaks Korean.",
+      "text": "",
+      "options": [
+        "Do Kevin speak Korean?",
+        "Does Kevin speaks Korean?",
+        "Does Kevin speak Korean?",
+        "Is Kevin speak Korean?"
+      ],
+      "answer": 2,
+      "explanation": "Does + 주어 + 동사원형으로 바꿔요. speaks는 speak로 돌아가요."
+    },
+    {
+      "id": "m1-g02-mc24",
+      "type": "mc",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nSora reads comic books.",
+      "text": "",
+      "options": [
+        "Sora don't read comic books.",
+        "Sora isn't read comic books.",
+        "Sora doesn't read comic books.",
+        "Sora doesn't reads comic books."
+      ],
+      "answer": 2,
+      "explanation": "doesn't + 동사원형(read)으로 바꿔요."
+    },
+    {
+      "id": "m1-g02-mc25",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Water ___ at 100°C.",
+      "options": [
+        "boiling",
+        "is boil",
+        "boil",
+        "boils"
+      ],
+      "answer": 3,
+      "explanation": "변하지 않는 사실은 현재형으로 쓰고, Water는 단수라서 boils예요."
+    },
+    {
+      "id": "m1-g02-mc26",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Everybody ___ him.",
+      "options": [
+        "liking",
+        "likes",
+        "like",
+        "are like"
+      ],
+      "answer": 1,
+      "explanation": "everybody는 단수 취급해서 likes를 써요."
+    },
+    {
+      "id": "m1-g02-mc27",
+      "type": "mc",
+      "instruction": "빈칸에 Does가 들어가야 하는 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "___ they live near here?",
+        "___ your dad cook well?",
+        "___ we need an umbrella?",
+        "___ you have a pencil?"
+      ],
+      "answer": 1,
+      "explanation": "your dad는 3인칭 단수라서 Does, 나머지는 Do예요."
+    },
+    {
+      "id": "m1-g02-mc28",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My cat and my dog ___ together.",
+      "options": [
+        "sleep",
+        "sleepes",
+        "is sleep",
+        "sleeps"
+      ],
+      "answer": 0,
+      "explanation": "My cat and my dog는 복수라서 sleep을 그대로 써요."
+    },
+    {
+      "id": "m1-g02-mc29",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He ___ his teeth after meals.",
+      "options": [
+        "brushs",
+        "brushing",
+        "brush",
+        "brushes"
+      ],
+      "answer": 3,
+      "explanation": "-sh로 끝나는 brush는 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-mc30",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ math at a middle school.",
+      "options": [
+        "is teach",
+        "teaches",
+        "teach",
+        "teachs"
+      ],
+      "answer": 1,
+      "explanation": "-ch로 끝나는 teach는 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My mom ___ to work at 8. (go)",
+      "answers": [
+        "goes"
+      ],
+      "explanation": "3인칭 단수이고 -o로 끝나서 goes예요."
+    },
+    {
+      "id": "m1-g02-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Minho ___ English every day. (study)",
+      "answers": [
+        "studies"
+      ],
+      "explanation": "자음+y라서 y를 i로 바꾸고 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The bus ___ here. (stop)",
+      "answers": [
+        "stops"
+      ],
+      "explanation": "The bus는 3인칭 단수라서 stops예요."
+    },
+    {
+      "id": "m1-g02-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He ___ two sisters. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "have의 3인칭 단수형은 has예요."
+    },
+    {
+      "id": "m1-g02-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She ___ computers. (fix)",
+      "answers": [
+        "fixes"
+      ],
+      "explanation": "-x로 끝나는 fix는 es를 붙여요."
+    },
+    {
+      "id": "m1-g02-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My sister ___ spicy food. (not, like)",
+      "answers": [
+        "doesn't like",
+        "does not like"
+      ],
+      "explanation": "3인칭 단수 부정은 doesn't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g02-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "They ___ meat. (not, eat)",
+      "answers": [
+        "don't eat",
+        "do not eat"
+      ],
+      "explanation": "They의 부정은 don't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g02-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ he walk to school? (do를 알맞은 형태로)",
+      "answers": [
+        "Does"
+      ],
+      "explanation": "he는 3인칭 단수라서 Does로 물어요."
+    },
+    {
+      "id": "m1-g02-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Do you play the guitar?\nB: No, I ___.",
+      "answers": [
+        "don't",
+        "do not"
+      ],
+      "explanation": "Do you ~?에 대한 부정 대답은 No, I don't.예요."
+    },
+    {
+      "id": "m1-g02-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Does your brother ___ glasses? (wear)",
+      "answers": [
+        "wear"
+      ],
+      "explanation": "Does 의문문에서는 동사원형을 써요."
+    },
+    {
+      "id": "m1-g02-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 매일 아침 우유를 마신다.",
+      "hint": "drink, every morning",
+      "modelAnswers": [
+        "She drinks milk every morning."
+      ],
+      "explanation": "주어 She에 맞게 drinks를 써야 해요."
+    },
+    {
+      "id": "m1-g02-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 남동생은 컴퓨터 게임을 좋아한다.",
+      "hint": "My brother, like, computer games",
+      "modelAnswers": [
+        "My brother likes computer games.",
+        "My little brother likes computer games.",
+        "My younger brother likes computer games."
+      ],
+      "explanation": "My brother는 3인칭 단수라서 likes를 써요."
+    },
+    {
+      "id": "m1-g02-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 토요일에는 학교에 가지 않는다.",
+      "hint": "go to school, on Saturdays",
+      "modelAnswers": [
+        "We don't go to school on Saturdays.",
+        "We do not go to school on Saturdays."
+      ],
+      "explanation": "We의 부정은 don't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g02-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 고양이를 키우지 않는다.",
+      "hint": "have, a cat",
+      "modelAnswers": [
+        "He doesn't have a cat.",
+        "He does not have a cat."
+      ],
+      "explanation": "doesn't 뒤에는 has가 아니라 have를 써요."
+    },
+    {
+      "id": "m1-g02-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 매일 영어를 공부하니?",
+      "hint": "study, every day",
+      "modelAnswers": [
+        "Do you study English every day?"
+      ],
+      "explanation": "Do + you + 동사원형 순서로 물어요."
+    },
+    {
+      "id": "m1-g02-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "네 아빠는 요리를 잘하시니?",
+      "hint": "your dad, cook, well",
+      "modelAnswers": [
+        "Does your dad cook well?"
+      ],
+      "explanation": "your dad는 3인칭 단수라서 Does로 시작하고 cook은 원형이에요."
+    },
+    {
+      "id": "m1-g02-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "민수는 버스를 타고 학교에 간다.",
+      "hint": "Minsu, go to school, by bus",
+      "modelAnswers": [
+        "Minsu goes to school by bus."
+      ],
+      "explanation": "Minsu는 3인칭 단수라서 goes를 써요."
+    },
+    {
+      "id": "m1-g02-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 가게는 10시에 문을 닫는다.",
+      "hint": "The store, close, at 10",
+      "modelAnswers": [
+        "The store closes at 10.",
+        "The store closes at ten.",
+        "The store closes at 10 o'clock.",
+        "The store closes at ten o'clock."
+      ],
+      "explanation": "The store는 3인칭 단수라서 closes를 써요."
+    },
+    {
+      "id": "m1-g02-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 여동생은 수학을 공부하지 않는다.",
+      "hint": "My sister, study, math",
+      "modelAnswers": [
+        "My sister doesn't study math.",
+        "My sister does not study math.",
+        "My little sister doesn't study math.",
+        "My younger sister doesn't study math."
+      ],
+      "explanation": "doesn't + 동사원형 study를 써요."
+    },
+    {
+      "id": "m1-g02-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그들은 공원에서 축구를 하니?",
+      "hint": "they, play soccer, in the park",
+      "modelAnswers": [
+        "Do they play soccer in the park?"
+      ],
+      "explanation": "they는 복수라서 Do로 물어요."
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "id": "m1-g08",
+  "grade": "중1",
+  "order": 8,
+  "title": "미래 표현",
+  "topics": [
+    "will + 동사원형",
+    "will 부정문 won't·의문문",
+    "be going to + 동사원형",
+    "미래를 나타내는 말"
+  ],
+  "concept": {
+    "summary": "앞으로 일어날 일은 will이나 be going to 뒤에 동사원형을 써서 나타내요.",
+    "points": [
+      "will + 동사원형: 주어가 무엇이든 will 모양은 그대로예요 (He will go. ○ / He wills go. ×)",
+      "부정: will not = won't + 동사원형",
+      "의문: Will + 주어 + 동사원형 ~? → Yes, I will. / No, I won't.",
+      "be going to + 동사원형: 이미 정해 둔 계획이나 예정 (I'm going to visit my uncle.)",
+      "be going to의 부정: be동사 + not + going to / 의문: Be동사 + 주어 + going to ~?",
+      "미래를 나타내는 말: tomorrow, next week, next year, soon, someday",
+      "Yes 대답에서는 I'll처럼 줄이지 않아요 (Yes, I will. ○)"
+    ],
+    "examples": [
+      {
+        "en": "I will call you tomorrow.",
+        "ko": "내일 너에게 전화할게."
+      },
+      {
+        "en": "It won't rain this weekend.",
+        "ko": "이번 주말에는 비가 오지 않을 것이다."
+      },
+      {
+        "en": "We are going to have a picnic.",
+        "ko": "우리는 소풍을 갈 예정이다."
+      },
+      {
+        "en": "Are you going to join the club?",
+        "ko": "너는 그 동아리에 들어갈 거니?"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m1-g08-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ you tomorrow.",
+      "options": [
+        "will calls",
+        "will calling",
+        "will call",
+        "call will"
+      ],
+      "answer": 2,
+      "explanation": "will 뒤에는 동사원형이 와요."
+    },
+    {
+      "id": "m1-g08-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She will ___ a doctor someday.",
+      "options": [
+        "is",
+        "to be",
+        "being",
+        "be"
+      ],
+      "answer": 3,
+      "explanation": "will 뒤에는 동사원형이 오니 be동사는 be를 써요."
+    },
+    {
+      "id": "m1-g08-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It ___ rain tomorrow.",
+      "options": [
+        "does",
+        "was",
+        "will",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "tomorrow가 있으니 미래, will + 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "They ___ come to the party. (오지 않을 것이다)",
+      "options": [
+        "won't",
+        "willn't",
+        "aren't",
+        "don't"
+      ],
+      "answer": 0,
+      "explanation": "will not의 줄임말은 won't예요."
+    },
+    {
+      "id": "m1-g08-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you help me tomorrow?",
+      "options": [
+        "Do",
+        "Did",
+        "Will",
+        "Are"
+      ],
+      "answer": 2,
+      "explanation": "tomorrow가 있으니 미래, Will로 물어요."
+    },
+    {
+      "id": "m1-g08-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Will he ___ the test?",
+      "options": [
+        "passing",
+        "passed",
+        "pass",
+        "passes"
+      ],
+      "answer": 2,
+      "explanation": "Will 의문문에서도 동사원형을 써요."
+    },
+    {
+      "id": "m1-g08-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Will you go to the concert?\nB: Yes, ___.",
+      "options": [
+        "I will",
+        "I do",
+        "I'll",
+        "I am"
+      ],
+      "answer": 0,
+      "explanation": "Will로 물으면 Yes, I will.로 대답해요. Yes 대답에서는 I'll로 줄이지 않아요."
+    },
+    {
+      "id": "m1-g08-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Will it be sunny tomorrow?\nB: No, ___.",
+      "options": [
+        "it doesn't",
+        "it won't",
+        "it willn't",
+        "it isn't"
+      ],
+      "answer": 1,
+      "explanation": "Will로 물으면 No, it won't.로 대답해요."
+    },
+    {
+      "id": "m1-g08-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I am going ___ visit my uncle.",
+      "options": [
+        "will",
+        "at",
+        "for",
+        "to"
+      ],
+      "answer": 3,
+      "explanation": "be going to + 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We ___ going to have a picnic.",
+      "options": [
+        "will",
+        "do",
+        "are",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "We에 맞는 be동사 are를 써요."
+    },
+    {
+      "id": "m1-g08-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He is going to ___ a new computer.",
+      "options": [
+        "buy",
+        "buys",
+        "buying",
+        "bought"
+      ],
+      "answer": 0,
+      "explanation": "be going to 뒤에는 동사원형이 와요."
+    },
+    {
+      "id": "m1-g08-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ going to take the bus. (타지 않을 예정이다)",
+      "options": [
+        "aren't",
+        "won't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": 3,
+      "explanation": "be going to의 부정은 be동사 + not이에요. She에는 isn't예요."
+    },
+    {
+      "id": "m1-g08-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you going to watch the game tonight?",
+      "options": [
+        "Is",
+        "Will",
+        "Are",
+        "Do"
+      ],
+      "answer": 2,
+      "explanation": "be going to 의문문은 be동사로 시작해요. you에는 Are예요."
+    },
+    {
+      "id": "m1-g08-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Is Jiho going to join the club?\nB: Yes, ___.",
+      "options": [
+        "he will",
+        "he going",
+        "he does",
+        "he is"
+      ],
+      "answer": 3,
+      "explanation": "Is로 물으면 Yes, he is.로 대답해요."
+    },
+    {
+      "id": "m1-g08-mc15",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He won't go to Seoul.",
+        "He will go to Seoul.",
+        "He is going to go to Seoul.",
+        "He will goes to Seoul."
+      ],
+      "answer": 3,
+      "explanation": "will 뒤에는 동사원형 go를 써야 해요."
+    },
+    {
+      "id": "m1-g08-mc16",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "They will visit Paris.",
+        "They won't visit Paris.",
+        "They are going to visit Paris.",
+        "They are going to visiting Paris."
+      ],
+      "answer": 3,
+      "explanation": "be going to 뒤에는 동사원형 visit을 써야 해요."
+    },
+    {
+      "id": "m1-g08-mc17",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I will meet her tomorrow.",
+        "I met her yesterday.",
+        "I will meet her yesterday.",
+        "I am going to meet her next week."
+      ],
+      "answer": 2,
+      "explanation": "yesterday는 과거라서 will과 함께 쓸 수 없어요."
+    },
+    {
+      "id": "m1-g08-mc18",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 가장 가까운 것을 고르세요.\nI will study tonight.",
+      "text": "",
+      "options": [
+        "I study every night.",
+        "I'm going to study tonight.",
+        "I studied last night.",
+        "I'm studying last night."
+      ],
+      "answer": 1,
+      "explanation": "will과 be going to는 둘 다 미래를 나타내요."
+    },
+    {
+      "id": "m1-g08-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Next year, my sister ___ 15 years old.",
+      "options": [
+        "be",
+        "was",
+        "is going be",
+        "will be"
+      ],
+      "answer": 3,
+      "explanation": "Next year가 있으니 will be예요. is going be는 to가 빠져서 틀려요."
+    },
+    {
+      "id": "m1-g08-mc20",
+      "type": "mc",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nHe will be late.",
+      "text": "",
+      "options": [
+        "He won't be late.",
+        "He will not is late.",
+        "He willn't be late.",
+        "He doesn't will be late."
+      ],
+      "answer": 0,
+      "explanation": "will 부정은 won't + 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-mc21",
+      "type": "mc",
+      "instruction": "다음 문장을 의문문으로 바르게 바꾼 것을 고르세요.\nThey are going to move.",
+      "text": "",
+      "options": [
+        "Will they going to move?",
+        "Do they going to move?",
+        "Are they go to move?",
+        "Are they going to move?"
+      ],
+      "answer": 3,
+      "explanation": "be동사 Are를 주어 앞으로 옮겨요."
+    },
+    {
+      "id": "m1-g08-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look at those dark clouds. It ___ rain.",
+      "options": [
+        "will to",
+        "is going",
+        "is going to",
+        "going to"
+      ],
+      "answer": 2,
+      "explanation": "be going to + 동사원형이에요. to를 빠뜨리지 않아요."
+    },
+    {
+      "id": "m1-g08-mc23",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 수 없는 것을 고르세요.\nI will visit my grandparents ___.",
+      "text": "",
+      "options": [
+        "next Sunday",
+        "this weekend",
+        "last week",
+        "tomorrow"
+      ],
+      "answer": 2,
+      "explanation": "last week는 과거라서 will과 함께 쓸 수 없어요."
+    },
+    {
+      "id": "m1-g08-mc24",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What will you do this weekend?\nB: I ___ my room.",
+      "options": [
+        "will clean",
+        "cleaned",
+        "am clean",
+        "clean will"
+      ],
+      "answer": 0,
+      "explanation": "will로 물었으니 will + 동사원형으로 대답해요."
+    },
+    {
+      "id": "m1-g08-mc25",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He ___ here soon.",
+      "options": [
+        "is will",
+        "will be",
+        "will is",
+        "be will"
+      ],
+      "answer": 1,
+      "explanation": "will 뒤에는 be동사 원형 be를 써요."
+    },
+    {
+      "id": "m1-g08-mc26",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We are going to ___ dinner at 7.",
+      "options": [
+        "had",
+        "have",
+        "having",
+        "has"
+      ],
+      "answer": 1,
+      "explanation": "be going to 뒤에는 동사원형이 와요."
+    },
+    {
+      "id": "m1-g08-mc27",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I think she ___ like this gift.",
+      "options": [
+        "will",
+        "is going",
+        "is",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "앞으로의 일을 예상하므로 will + 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-mc28",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Are you going to stay home?\nB: No, ___.",
+      "options": [
+        "I not",
+        "I amn't",
+        "I don't",
+        "I'm not"
+      ],
+      "answer": 3,
+      "explanation": "Are you ~?로 물으면 No, I'm not.으로 대답해요."
+    },
+    {
+      "id": "m1-g08-mc29",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My dad ___ going to buy a car next month.",
+      "options": [
+        "is",
+        "will",
+        "are",
+        "does"
+      ],
+      "answer": 0,
+      "explanation": "My dad에 맞는 be동사 is를 써요."
+    },
+    {
+      "id": "m1-g08-mc30",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Will they ___ us?",
+      "options": [
+        "visited",
+        "visits",
+        "visit",
+        "to visit"
+      ],
+      "answer": 2,
+      "explanation": "Will 의문문에서는 동사원형을 써요."
+    },
+    {
+      "id": "m1-g08-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ 14 next year. (be, will을 써서)",
+      "answers": [
+        "will be"
+      ],
+      "explanation": "will + 동사원형 be예요."
+    },
+    {
+      "id": "m1-g08-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She will ___ back soon. (come)",
+      "answers": [
+        "come"
+      ],
+      "explanation": "will 뒤에는 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We ___ late. (not, be, will을 써서)",
+      "answers": [
+        "won't be",
+        "will not be"
+      ],
+      "explanation": "will not(won't) + be예요."
+    },
+    {
+      "id": "m1-g08-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ you be at home tomorrow? (조동사)",
+      "answers": [
+        "Will"
+      ],
+      "explanation": "미래 의문문은 Will로 시작해요."
+    },
+    {
+      "id": "m1-g08-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He is going ___ play baseball.",
+      "answers": [
+        "to"
+      ],
+      "explanation": "be going to + 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "They ___ going to watch a movie. (be동사)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "They에 맞는 be동사는 are예요."
+    },
+    {
+      "id": "m1-g08-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ going to eat out tonight. (be동사의 부정형)",
+      "answers": [
+        "am not"
+      ],
+      "explanation": "I의 be동사 부정은 am not이에요."
+    },
+    {
+      "id": "m1-g08-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Is she going to ___ the test? (take)",
+      "answers": [
+        "take"
+      ],
+      "explanation": "be going to 뒤에는 동사원형이에요."
+    },
+    {
+      "id": "m1-g08-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Will you call him?\nB: Yes, I ___.",
+      "answers": [
+        "will"
+      ],
+      "explanation": "Will로 물으면 Yes, I will.로 대답해요."
+    },
+    {
+      "id": "m1-g08-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "It ___ tomorrow. (snow, will을 써서)",
+      "answers": [
+        "will snow"
+      ],
+      "explanation": "will + 동사원형 snow예요."
+    },
+    {
+      "id": "m1-g08-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 내일 일찍 일어날 것이다.",
+      "hint": "will, get up early, tomorrow",
+      "modelAnswers": [
+        "I will get up early tomorrow.",
+        "I'll get up early tomorrow."
+      ],
+      "explanation": "will + 동사원형 get을 써요."
+    },
+    {
+      "id": "m1-g08-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 다음 주에 파리를 방문할 예정이다.",
+      "hint": "be going to, visit Paris, next week",
+      "modelAnswers": [
+        "He is going to visit Paris next week.",
+        "He's going to visit Paris next week."
+      ],
+      "explanation": "is going to + 동사원형 visit을 써요."
+    },
+    {
+      "id": "m1-g08-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 늦지 않을 것이다.",
+      "hint": "will, late",
+      "modelAnswers": [
+        "I won't be late.",
+        "I will not be late."
+      ],
+      "explanation": "won't 뒤에 be를 꼭 써요 (I won't late. ×)."
+    },
+    {
+      "id": "m1-g08-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 그 파티에 올 거니?",
+      "hint": "will, come to the party",
+      "modelAnswers": [
+        "Will you come to the party?"
+      ],
+      "explanation": "Will + 주어 + 동사원형 순서예요."
+    },
+    {
+      "id": "m1-g08-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 이번 주말에 캠핑을 갈 예정이다.",
+      "hint": "be going to, go camping, this weekend",
+      "modelAnswers": [
+        "We are going to go camping this weekend.",
+        "We're going to go camping this weekend."
+      ],
+      "explanation": "are going to + go camping이에요."
+    },
+    {
+      "id": "m1-g08-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내일은 추울 것이다.",
+      "hint": "It, will, cold",
+      "modelAnswers": [
+        "It will be cold tomorrow.",
+        "It'll be cold tomorrow."
+      ],
+      "explanation": "형용사 cold 앞에 be를 꼭 써요."
+    },
+    {
+      "id": "m1-g08-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 버스를 타지 않을 예정이다.",
+      "hint": "be going to, take the bus",
+      "modelAnswers": [
+        "She is not going to take the bus.",
+        "She isn't going to take the bus.",
+        "She's not going to take the bus."
+      ],
+      "explanation": "be going to 부정은 is not going to예요."
+    },
+    {
+      "id": "m1-g08-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 새 휴대폰을 살 거니?",
+      "hint": "be going to, buy a new phone",
+      "modelAnswers": [
+        "Are you going to buy a new phone?"
+      ],
+      "explanation": "Are + you + going to + 동사원형 순서예요."
+    },
+    {
+      "id": "m1-g08-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그들은 곧 여기에 도착할 것이다.",
+      "hint": "will, arrive here, soon",
+      "modelAnswers": [
+        "They will arrive here soon.",
+        "They'll arrive here soon."
+      ],
+      "explanation": "will + 동사원형 arrive예요."
+    },
+    {
+      "id": "m1-g08-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 형은 다음 달에 열여섯 살이 될 것이다.",
+      "hint": "My brother, will, sixteen, next month",
+      "modelAnswers": [
+        "My brother will be sixteen next month.",
+        "My brother will be 16 next month.",
+        "My older brother will be sixteen next month.",
+        "My older brother will be 16 next month."
+      ],
+      "explanation": "나이를 말할 때도 will 뒤에 be를 써요."
+    }
+  ]
+}

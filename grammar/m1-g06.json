@@ -1,0 +1,686 @@
+{
+  "id": "m1-g06",
+  "grade": "중1",
+  "order": 6,
+  "title": "현재진행형",
+  "topics": [
+    "be동사 + -ing",
+    "-ing형 만드는 법",
+    "현재진행형 부정문·의문문",
+    "진행형으로 쓰지 않는 동사"
+  ],
+  "concept": {
+    "summary": "지금 하고 있는 일은 'be동사(am/are/is) + 동사-ing'로 나타내요. '~하고 있다'라는 뜻이에요.",
+    "points": [
+      "대부분 +ing: read → reading, play → playing",
+      "-e로 끝나면 e를 빼고 +ing: make → making, come → coming",
+      "-ie로 끝나면 ie를 y로 바꾸고 +ing: lie → lying, die → dying",
+      "단모음 + 단자음으로 끝나면 자음을 한 번 더 쓰고 +ing: run → running, swim → swimming, sit → sitting",
+      "부정문: be동사 + not + -ing (He isn't sleeping.)",
+      "의문문: Be동사 + 주어 + -ing ~? (Are you listening?)",
+      "Look!, Listen!, now가 있으면 진행형을 떠올려요",
+      "소유·감정·생각을 나타내는 have(가지다), like, love, want, know는 진행형으로 쓰지 않아요 (have가 '먹다'일 때는 가능)"
+    ],
+    "examples": [
+      {
+        "en": "She is cooking dinner now.",
+        "ko": "그녀는 지금 저녁을 요리하고 있다."
+      },
+      {
+        "en": "They are swimming in the pool.",
+        "ko": "그들은 수영장에서 수영하고 있다."
+      },
+      {
+        "en": "He isn't watching TV.",
+        "ko": "그는 TV를 보고 있지 않다."
+      },
+      {
+        "en": "Is it raining outside?",
+        "ko": "밖에 비가 오고 있니?"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m1-g06-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ a book now.",
+      "options": [
+        "reading",
+        "is reading",
+        "am reading",
+        "am read"
+      ],
+      "answer": 2,
+      "explanation": "현재진행형은 be동사 + -ing예요. 주어 I에는 am을 써요."
+    },
+    {
+      "id": "m1-g06-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ dinner now.",
+      "options": [
+        "is cook",
+        "are cooking",
+        "cooking",
+        "is cooking"
+      ],
+      "answer": 3,
+      "explanation": "She에는 is, 그 뒤에 cooking을 써요."
+    },
+    {
+      "id": "m1-g06-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "They ___ in the pool.",
+      "options": [
+        "are swimming",
+        "are swiming",
+        "is swimming",
+        "swimming"
+      ],
+      "answer": 0,
+      "explanation": "swim은 단모음+단자음이라 m을 한 번 더 써서 swimming이에요."
+    },
+    {
+      "id": "m1-g06-mc04",
+      "type": "mc",
+      "instruction": "다음 중 동사원형과 -ing형이 바르게 짝지어지지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "make - making",
+        "come - comeing",
+        "lie - lying",
+        "run - running"
+      ],
+      "answer": 1,
+      "explanation": "-e로 끝나는 come은 e를 빼고 coming이 돼요."
+    },
+    {
+      "id": "m1-g06-mc05",
+      "type": "mc",
+      "instruction": "다음 중 동사원형과 -ing형이 바르게 짝지어지지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "study - studying",
+        "sit - siting",
+        "stop - stopping",
+        "die - dying"
+      ],
+      "answer": 1,
+      "explanation": "sit은 t를 한 번 더 써서 sitting이에요."
+    },
+    {
+      "id": "m1-g06-mc06",
+      "type": "mc",
+      "instruction": "다음 중 동사원형과 -ing형이 바르게 짝지어지지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "cut - cutting",
+        "write - writing",
+        "lie - lieing",
+        "play - playing"
+      ],
+      "answer": 2,
+      "explanation": "-ie로 끝나는 lie는 ie를 y로 바꿔 lying이에요."
+    },
+    {
+      "id": "m1-g06-mc07",
+      "type": "mc",
+      "instruction": "다음 중 동사원형과 -ing형이 바르게 짝지어지지 않은 것을 고르세요.",
+      "text": "",
+      "options": [
+        "eat - eating",
+        "run - runing",
+        "get - getting",
+        "have - having"
+      ],
+      "answer": 1,
+      "explanation": "run은 n을 한 번 더 써서 running이에요."
+    },
+    {
+      "id": "m1-g06-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look! The dog ___.",
+      "options": [
+        "runs",
+        "running",
+        "is running",
+        "run"
+      ],
+      "answer": 2,
+      "explanation": "Look!은 지금 일어나는 일을 보라는 말이라 현재진행형을 써요."
+    },
+    {
+      "id": "m1-g06-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Listen! Someone ___ the piano.",
+      "options": [
+        "is playing",
+        "plays",
+        "playing",
+        "play"
+      ],
+      "answer": 0,
+      "explanation": "Listen!이 있으니 지금 일어나는 일, 현재진행형이에요. someone은 단수라 is예요."
+    },
+    {
+      "id": "m1-g06-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Be quiet. The baby ___.",
+      "options": [
+        "is sleeping",
+        "are sleeping",
+        "sleeps",
+        "sleep"
+      ],
+      "answer": 0,
+      "explanation": "지금 자고 있으니 조용히 하라는 뜻이라 현재진행형이에요."
+    },
+    {
+      "id": "m1-g06-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He ___ TV now. (그는 지금 TV를 보고 있지 않다.)",
+      "options": [
+        "isn't watching",
+        "not watching",
+        "doesn't watching",
+        "isn't watch"
+      ],
+      "answer": 0,
+      "explanation": "진행형의 부정은 be동사 + not + -ing예요."
+    },
+    {
+      "id": "m1-g06-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We ___ now. (우리는 지금 공부하고 있지 않다.)",
+      "options": [
+        "don't studying",
+        "aren't studying",
+        "isn't studying",
+        "aren't study"
+      ],
+      "answer": 1,
+      "explanation": "We에는 are not, 그 뒤에 studying이에요."
+    },
+    {
+      "id": "m1-g06-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you listening to me?",
+      "options": [
+        "Is",
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "answer": 2,
+      "explanation": "진행형 의문문은 be동사로 시작해요. 주어 you에는 Are예요."
+    },
+    {
+      "id": "m1-g06-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ Minji taking a shower?",
+      "options": [
+        "Does",
+        "Is",
+        "Do",
+        "Are"
+      ],
+      "answer": 1,
+      "explanation": "Minji는 3인칭 단수라서 Is로 시작해요."
+    },
+    {
+      "id": "m1-g06-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Are they playing soccer?\nB: Yes, ___.",
+      "options": [
+        "they playing",
+        "they're",
+        "they are",
+        "they do"
+      ],
+      "answer": 2,
+      "explanation": "Are로 물으면 are로 대답하고, Yes 대답에서는 줄임말을 쓰지 않아요."
+    },
+    {
+      "id": "m1-g06-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Is your mom working now?\nB: No, ___.",
+      "options": [
+        "she not",
+        "she isn't",
+        "she doesn't",
+        "she aren't"
+      ],
+      "answer": 1,
+      "explanation": "Is로 물었으니 No, she isn't.로 대답해요."
+    },
+    {
+      "id": "m1-g06-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What are you doing?\nB: I ___ my room.",
+      "options": [
+        "is cleaning",
+        "clean",
+        "am cleaning",
+        "cleaning"
+      ],
+      "answer": 2,
+      "explanation": "지금 하고 있는 일을 물었으니 현재진행형으로 대답해요."
+    },
+    {
+      "id": "m1-g06-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What is he doing?\nB: ___",
+      "options": [
+        "He is washing the dishes.",
+        "He washing the dishes.",
+        "He is wash the dishes.",
+        "He washes the dishes."
+      ],
+      "answer": 0,
+      "explanation": "What is he doing?에는 He is + -ing로 대답해요."
+    },
+    {
+      "id": "m1-g06-mc19",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I am eating lunch.",
+        "They are dancing.",
+        "I am knowing his name.",
+        "She is drinking juice."
+      ],
+      "answer": 2,
+      "explanation": "know(알다)는 진행형으로 쓰지 않아요. I know his name.이 맞아요."
+    },
+    {
+      "id": "m1-g06-mc20",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She is having a red bag.",
+        "She is having lunch.",
+        "We are making a cake.",
+        "He is taking a walk."
+      ],
+      "answer": 0,
+      "explanation": "have가 '가지고 있다'일 때는 진행형으로 쓰지 않아요. '먹다'일 때는 가능해요."
+    },
+    {
+      "id": "m1-g06-mc21",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The kids are flying kites.",
+        "The kids is flying kites.",
+        "The kids flying kites.",
+        "The kids are fly kites."
+      ],
+      "answer": 0,
+      "explanation": "복수 주어 + are + -ing가 맞아요."
+    },
+    {
+      "id": "m1-g06-mc22",
+      "type": "mc",
+      "instruction": "다음 문장을 현재진행형으로 바르게 바꾼 것을 고르세요.\nHe writes a letter.",
+      "text": "",
+      "options": [
+        "He writing a letter.",
+        "He are writing a letter.",
+        "He is writing a letter.",
+        "He is writeing a letter."
+      ],
+      "answer": 2,
+      "explanation": "write는 e를 빼고 writing이에요."
+    },
+    {
+      "id": "m1-g06-mc23",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mom and Dad ___ coffee now.",
+      "options": [
+        "drinks",
+        "are drinking",
+        "is drinking",
+        "drinking"
+      ],
+      "answer": 1,
+      "explanation": "Mom and Dad는 복수라서 are drinking이에요."
+    },
+    {
+      "id": "m1-g06-mc24",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ a pen. (나는 펜을 가지고 있다.)",
+      "options": [
+        "have",
+        "having",
+        "am having",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "소유의 have는 진행형으로 쓰지 않아요."
+    },
+    {
+      "id": "m1-g06-mc25",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ ice cream very much.",
+      "options": [
+        "liking",
+        "like",
+        "likes",
+        "is liking"
+      ],
+      "answer": 2,
+      "explanation": "like는 진행형으로 쓰지 않고, She에 맞게 likes예요."
+    },
+    {
+      "id": "m1-g06-mc26",
+      "type": "mc",
+      "instruction": "다음 문장을 의문문으로 바르게 바꾼 것을 고르세요.\nTom is riding a bike.",
+      "text": "",
+      "options": [
+        "Does Tom riding a bike?",
+        "Tom is riding a bike?",
+        "Is Tom ride a bike?",
+        "Is Tom riding a bike?"
+      ],
+      "answer": 3,
+      "explanation": "be동사 Is를 주어 앞으로 옮기고 riding은 그대로 둬요."
+    },
+    {
+      "id": "m1-g06-mc27",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "What ___ you looking at?",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "looking이 있으니 진행형이고, you에는 are예요."
+    },
+    {
+      "id": "m1-g06-mc28",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Who ___ singing on the stage?",
+      "options": [
+        "do",
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 2,
+      "explanation": "의문사 who가 주어일 때는 단수로 취급해서 is를 써요."
+    },
+    {
+      "id": "m1-g06-mc29",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The birds ___ in the sky.",
+      "options": [
+        "flies",
+        "are flying",
+        "flying",
+        "is flying"
+      ],
+      "answer": 1,
+      "explanation": "The birds는 복수라서 are flying이에요."
+    },
+    {
+      "id": "m1-g06-mc30",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It ___ outside now. Take an umbrella.",
+      "options": [
+        "rain",
+        "raining",
+        "rains",
+        "is raining"
+      ],
+      "answer": 3,
+      "explanation": "now가 있고 지금 비가 오고 있으니 현재진행형이에요."
+    },
+    {
+      "id": "m1-g06-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She is ___ a sandwich. (make)",
+      "answers": [
+        "making"
+      ],
+      "explanation": "e로 끝나서 e를 빼고 ing를 붙여요."
+    },
+    {
+      "id": "m1-g06-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The boys are ___ in the river. (swim)",
+      "answers": [
+        "swimming"
+      ],
+      "explanation": "단모음+단자음이라 m을 한 번 더 써요."
+    },
+    {
+      "id": "m1-g06-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My cat is ___ on the sofa. (lie)",
+      "answers": [
+        "lying"
+      ],
+      "explanation": "ie를 y로 바꾸고 ing를 붙여요."
+    },
+    {
+      "id": "m1-g06-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Look! The bus is ___. (come)",
+      "answers": [
+        "coming"
+      ],
+      "explanation": "e를 빼고 ing를 붙여요."
+    },
+    {
+      "id": "m1-g06-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ dinner now. (eat, 현재진행형으로)",
+      "answers": [
+        "am eating"
+      ],
+      "explanation": "I + am + eating이에요."
+    },
+    {
+      "id": "m1-g06-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "They ___ games now. (not, play, 현재진행형으로)",
+      "answers": [
+        "aren't playing",
+        "are not playing"
+      ],
+      "explanation": "They + are not + playing이에요."
+    },
+    {
+      "id": "m1-g06-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ he sleeping now? (be동사)",
+      "answers": [
+        "Is"
+      ],
+      "explanation": "진행형 의문문은 be동사로 시작하고, he에는 Is예요."
+    },
+    {
+      "id": "m1-g06-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We are ___ on the bench. (sit)",
+      "answers": [
+        "sitting"
+      ],
+      "explanation": "sit은 t를 한 번 더 써요."
+    },
+    {
+      "id": "m1-g06-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Are you doing your homework?\nB: No, ___.",
+      "answers": [
+        "I'm not",
+        "I am not"
+      ],
+      "explanation": "Are you ~?에 대한 부정 대답은 No, I'm not.이에요."
+    },
+    {
+      "id": "m1-g06-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Dad is ___ the cake. (cut)",
+      "answers": [
+        "cutting"
+      ],
+      "explanation": "cut은 t를 한 번 더 써요."
+    },
+    {
+      "id": "m1-g06-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 지금 음악을 듣고 있다.",
+      "hint": "listen to music, now",
+      "modelAnswers": [
+        "I am listening to music now.",
+        "I'm listening to music now."
+      ],
+      "explanation": "am + listening 형태로 써야 해요."
+    },
+    {
+      "id": "m1-g06-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 편지를 쓰고 있다.",
+      "hint": "write, a letter",
+      "modelAnswers": [
+        "She is writing a letter.",
+        "She's writing a letter."
+      ],
+      "explanation": "write는 e를 빼고 writing이에요."
+    },
+    {
+      "id": "m1-g06-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "아이들이 공원에서 뛰고 있다.",
+      "hint": "The children, run, in the park",
+      "modelAnswers": [
+        "The children are running in the park."
+      ],
+      "explanation": "복수 주어라서 are, run은 running이에요."
+    },
+    {
+      "id": "m1-g06-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 지금 자고 있지 않다.",
+      "hint": "sleep, now",
+      "modelAnswers": [
+        "He is not sleeping now.",
+        "He isn't sleeping now.",
+        "He's not sleeping now."
+      ],
+      "explanation": "진행형 부정은 is not + -ing예요."
+    },
+    {
+      "id": "m1-g06-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 무엇을 하고 있니?",
+      "hint": "What, do",
+      "modelAnswers": [
+        "What are you doing?"
+      ],
+      "explanation": "의문사 + be동사 + 주어 + -ing 순서예요."
+    },
+    {
+      "id": "m1-g06-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "비가 오고 있니?",
+      "hint": "it, rain",
+      "modelAnswers": [
+        "Is it raining?"
+      ],
+      "explanation": "날씨는 it을 주어로 쓰고, Is로 시작해요."
+    },
+    {
+      "id": "m1-g06-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 저녁을 먹고 있다.",
+      "hint": "have, dinner",
+      "modelAnswers": [
+        "We are having dinner.",
+        "We're having dinner."
+      ],
+      "explanation": "have가 '먹다'일 때는 진행형으로 쓸 수 있어요."
+    },
+    {
+      "id": "m1-g06-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그들은 수영하고 있니?",
+      "hint": "they, swim",
+      "modelAnswers": [
+        "Are they swimming?"
+      ],
+      "explanation": "Are로 시작하고 swim은 swimming이에요."
+    },
+    {
+      "id": "m1-g06-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "엄마는 부엌에서 요리하고 계신다.",
+      "hint": "Mom, cook, in the kitchen",
+      "modelAnswers": [
+        "Mom is cooking in the kitchen.",
+        "My mom is cooking in the kitchen."
+      ],
+      "explanation": "Mom은 단수라 is cooking이에요."
+    },
+    {
+      "id": "m1-g06-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 남동생은 TV를 보고 있지 않다.",
+      "hint": "My brother, watch TV",
+      "modelAnswers": [
+        "My brother is not watching TV.",
+        "My brother isn't watching TV.",
+        "My little brother isn't watching TV.",
+        "My younger brother isn't watching TV."
+      ],
+      "explanation": "is not + watching 형태예요."
+    }
+  ]
+}
