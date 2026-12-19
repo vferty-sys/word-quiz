@@ -3,9 +3,14 @@
 // 계산은 Records.list / Records.bookOptions (js/records.js)
 // 옛 백백시험 기록은 지우지 않고 저장해 두지만 이 화면에는 보이지 않는다 (U1, 2026-12-18 사용자 결정)
 // AI 채점 도우미가 판단한 답이 있는 기록은 결과 칸에 표시(AI 인정 N · 부모님 확인 N)를 달고, 그 줄 아래에 답 목록을 펼쳐 보여 준다
+// 위에 [단어] [문법] 탭 (U4). 문법 칸: 날짜, 단원, 시험(시험·오답 다시 풀기), 결과, 점수
+//   채점 보류인 영작은 그 줄 아래에 펼치고 [맞음] [틀림]으로 부모님이 판정한다 (결과 화면과 같은 판정 칸, 09 문서 2장 5)
+// params = { tab: "word" | "grammar", unlocked(문법 판정 비밀번호를 이 화면에서 이미 넣음) }
 
 Screens.records = (function () {
   var HEADERS = ["날짜", "단어장", "시험", "단계", "결과", "맞힌 수"];
+  var GRAMMAR_HEADERS = ["날짜", "단원", "시험", "결과", "점수"];
+  var TABS = [{ id: "word", label: "단어" }, { id: "grammar", label: "문법" }];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -48,7 +53,81 @@ Screens.records = (function () {
     return rows;
   }
 
-  function render(container) {
+  // 문법이 있는지 (문법 로직과 문제은행이 있을 때만 탭을 둔다)
+  function hasGrammar() {
+    return typeof Grammar !== "undefined" && Grammar.allUnits().length > 0;
+  }
+
+  // 위쪽 탭 줄 (기록·오답노트 같이 씀). tabs = [{ id, label }], current: 지금 탭 id, onPick(id)
+  // 예: tabBar("records-tabs", [{ id: "word", label: "단어" }, { id: "grammar", label: "문법" }], "word", fn)
+  function tabBar(id, tabs, current, onPick) {
+    var bar = el("div", "tab-bar");
+    bar.id = id;
+    bar.setAttribute("role", "tablist");
+    tabs.forEach(function (t) {
+      var on = t.id === current;
+      var btn = el("button", "tab-btn" + (on ? " active" : ""), t.label);
+      btn.setAttribute("data-tab", t.id);
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+      btn.addEventListener("click", function () { if (!on) onPick(t.id); });
+      bar.appendChild(btn);
+    });
+    return bar;
+  }
+
+  // 문법 기록 한 줄 (+ 채점 보류가 있으면 그 아래 판정 줄)
+  function grammarRowsOf(r, ctx) {
+    var tr = el("tr");
+    [r.when, r.unitName, r.kindLabel].forEach(function (text) { tr.appendChild(el("td", "", text)); });
+    var result = el("td");
+    result.appendChild(el("span", r.attempt.retry ? "record-done" : r.passed ? "record-pass" : "record-fail", r.resultLabel));
+    if (r.pending) result.appendChild(el("span", "ai-badge ai-review", "채점 보류 " + r.pending));
+    if (r.judged) result.appendChild(el("span", "ai-badge judged-badge", "부모님 판정 " + r.judged));
+    tr.appendChild(result);
+    tr.appendChild(el("td", "", r.score));
+    var rows = [tr];
+    if (r.pending) {
+      var more = el("tr", "record-ai-row record-pending-row");
+      var cell = el("td");
+      cell.colSpan = GRAMMAR_HEADERS.length;
+      var list = el("ol", "review-list");
+      r.attempt.items.forEach(function (it, i) {
+        if (it && it.correct === null) list.appendChild(Screens.grammarResult.reviewItem(r.attempt, i, ctx));
+      });
+      cell.appendChild(list);
+      more.appendChild(cell);
+      rows.push(more);
+    }
+    return rows;
+  }
+
+  // [문법] 칸: 문법 기록 표
+  function renderGrammar(screen, opts) {
+    var rows = Records.grammarList(App.data);
+    if (rows.length === 0) {
+      screen.appendChild(el("p", "empty", "아직 문법 기록이 없어요"));
+      return;
+    }
+    var ctx = {
+      unlocked: !!opts.unlocked,
+      done: function () { App.go("records", { tab: "grammar", unlocked: ctx.unlocked, keepScroll: true }); }
+    };
+    var table = el("table", "records-table grammar-records-table");
+    table.id = "grammar-records-table";
+    var headRow = el("tr");
+    GRAMMAR_HEADERS.forEach(function (h) { headRow.appendChild(el("th", "", h)); });
+    var thead = el("thead");
+    thead.appendChild(headRow);
+    table.appendChild(thead);
+    var tbody = el("tbody");
+    rows.forEach(function (r) { grammarRowsOf(r, ctx).forEach(function (row) { tbody.appendChild(row); }); });
+    table.appendChild(tbody);
+    screen.appendChild(table);
+  }
+
+  function render(container, params) {
+    var opts = params || {};
     var screen = el("div", "screen records-screen");
 
     var topBar = el("div", "top-bar");
@@ -58,6 +137,16 @@ Screens.records = (function () {
     topBar.appendChild(homeBtn);
     topBar.appendChild(el("h1", "select-title", "기록"));
     screen.appendChild(topBar);
+
+    if (hasGrammar()) {
+      var tab = opts.tab === "grammar" ? "grammar" : "word";
+      screen.appendChild(tabBar("records-tabs", TABS, tab, function (t) { App.go("records", { tab: t }); }));
+      if (tab === "grammar") {
+        renderGrammar(screen, opts);
+        container.appendChild(screen);
+        return;
+      }
+    }
 
     var select = el("select", "records-filter");
     select.id = "records-filter";
@@ -98,5 +187,5 @@ Screens.records = (function () {
     show();
   }
 
-  return { render: render };
+  return { render: render, tabBar: tabBar, hasGrammar: hasGrammar };
 })();

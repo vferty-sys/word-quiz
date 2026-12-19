@@ -26,13 +26,18 @@ var App = {
   },
 
   // 상자를 비우고 이름에 맞는 화면을 그린다
+  // 새 화면은 맨 위부터 보여 준다 (U4: 홈 문법 칸 아래쪽 단원을 눌러도 개념 카드가 위에서 시작하게)
+  // params.keepScroll이면 보던 자리 그대로 (문법 채점 보류를 판정한 뒤 같은 화면을 다시 그릴 때)
+  //   상자를 비우는 동안 페이지가 짧아져 스크롤이 맨 위로 갈 수 있어서, 비우기 전 자리를 기억했다가 되돌린다
   go: function (name, params) {
     if (!Object.prototype.hasOwnProperty.call(Screens, name)) {
       throw new Error("없는 화면: " + name);
     }
+    var y = params && params.keepScroll ? (window.pageYOffset || 0) : 0;
     App.container.innerHTML = "";
     Screens[name].render(App.container, params || {});
     App.currentScreen = name;
+    if (typeof window.scrollTo === "function") window.scrollTo(0, y);
   },
 
   // 그 화면이 있고 이 시험(mode)을 지원하는지. modes가 없는 화면은 모든 시험을 지원한다

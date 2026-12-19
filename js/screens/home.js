@@ -4,8 +4,10 @@
 //   그 학년의 과 없는 단어장 카드("그 밖의 단어장": 이름, 단어 수, [고치기]). 과 상자·카드를 누르면 시험 선택(S3)
 //   요약 줄 아래 CSV 줄 (U3, 07 문서 5장): [CSV로 한 번에 넣기](S14) · CSV로 내보내기 [중1](보는 학년) [전체]
 //   과 상자의 고치기는 시험 선택 화면 위쪽 [고치기]. 처음 열면 마지막으로 본 학년 탭(처음이면 중1)
+// 단어시험 칸 옆에 문법 칸 (U4, 08 문서 6장): 학년 탭(문제은행이 없는 학년은 "준비 중"), 그 학년 단원 목록, 요약 줄
+//   단원 줄을 누르면 개념 카드(S15). 시험을 본 단원은 [바로 시험]으로 개념 카드를 건너뛴다
 // 제목 아래 [기록] [오답노트] [백업] [설정] 버튼 줄 (11단계, 설정은 AI 채점 도우미). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
-// 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, 바꾸기 전 자료 백업 받기, [알겠어요])
+// 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, U4 문법 칸, 바꾸기 전 자료 백업 받기, [알겠어요])
 
 Screens.home = {
   // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
@@ -13,8 +15,9 @@ Screens.home = {
     { key: "ttsOn", id: "btn-tts", on: "발음 켜짐", off: "발음 꺼짐", iconOn: "speaker", iconOff: "speakerOff" },
     { key: "soundOn", id: "btn-sound", on: "효과음 켜짐", off: "효과음 꺼짐", iconOn: "music", iconOff: "musicOff" }
   ],
-  // 칸 위로 얼굴을 내민 친구 (Cheer.FRIENDS 번호): 서진
+  // 칸 위로 얼굴을 내민 친구 (Cheer.FRIENDS 번호): 단어 칸 서진, 문법 칸 도윤
   PEEK: 2,
+  GRAMMAR_PEEK: 4,
   // 홈 인사말 (날마다 바뀐다). 단어장이 없으면 NO_BOOK_LINE
   GREETINGS: [
     "오늘도 한 과씩 끝내 보자! 어떤 과부터 할래?",
@@ -51,7 +54,7 @@ Screens.home = {
 
   render: function (container) {
     var screen = document.createElement("div");
-    screen.className = "screen";
+    screen.className = "screen home-screen";
 
     // 제목 줄: 왼쪽 제목, 오른쪽 🔊 발음 / 🎵 효과음 켜기·끄기 (05 문서 5장)
     var titleRow = document.createElement("div");
@@ -145,8 +148,10 @@ Screens.home = {
     });
 
     var columns = document.createElement("div");
-    columns.className = "home-columns";
+    var grammar = Screens.home.hasGrammar();
+    columns.className = "home-columns" + (grammar ? " two" : "");
     columns.appendChild(Screens.home.column(Books.EXAM_TITLE));
+    if (grammar) columns.appendChild(Screens.home.grammarColumn());
     screen.appendChild(columns);
 
     var credit = document.createElement("p");
@@ -258,13 +263,16 @@ Screens.home = {
     box.className = "lesson-csv";
     var row = document.createElement("div");
     row.className = "lesson-csv-row";
-    function button(id, text, onClick) {
+    // "CSV로 내보내기 [중1] [전체]"는 한 묶음 (칸이 좁으면 묶음째 다음 줄로, U4 홈 두 칸)
+    var exportGroup = document.createElement("span");
+    exportGroup.className = "lesson-csv-export";
+    function button(id, text, onClick, parent) {
       var btn = document.createElement("button");
       btn.id = id;
       btn.className = "btn btn-small";
       btn.textContent = text;
       btn.addEventListener("click", onClick);
-      row.appendChild(btn);
+      (parent || row).appendChild(btn);
       return btn;
     }
     var message = document.createElement("p");
@@ -279,9 +287,10 @@ Screens.home = {
     var label = document.createElement("span");
     label.className = "lesson-csv-label";
     label.textContent = "CSV로 내보내기";
-    row.appendChild(label);
-    button("btn-csv-export-grade", Books.gradeLabel(grade), function () { exportCsv(grade); });
-    button("btn-csv-export-all", "전체", function () { exportCsv(null); });
+    exportGroup.appendChild(label);
+    button("btn-csv-export-grade", Books.gradeLabel(grade), function () { exportCsv(grade); }, exportGroup);
+    button("btn-csv-export-all", "전체", function () { exportCsv(null); }, exportGroup);
+    row.appendChild(exportGroup);
     box.appendChild(row);
     box.appendChild(message);
     return box;
@@ -403,9 +412,161 @@ Screens.home = {
     return card;
   },
 
+  // ===== 문법 칸 (U4, 08 문서 6장) =====
+
+  // 문법 칸을 그릴 수 있는지 (문법 로직·문제은행·개념 카드 화면이 있을 때)
+  hasGrammar: function () {
+    return typeof Grammar !== "undefined" && Grammar.allUnits().length > 0 &&
+      Object.prototype.hasOwnProperty.call(Screens, "grammarUnit");
+  },
+
+  // 지금 보이는 문법 학년 탭: 이 창에서만 기억한 학년 → 마지막으로 본 학년(settings.lastGrammarGrade) → 문제은행이 있는 첫 학년
+  // 문제은행이 없는 학년("준비 중")은 고를 수 없다
+  grammarGradeMemo: null,
+  grammarGrade: function () {
+    var last = App.data && App.data.settings ? App.data.settings.lastGrammarGrade : null;
+    var tries = [Screens.home.grammarGradeMemo, last];
+    for (var i = 0; i < tries.length; i++) {
+      if (Books.isGrade(tries[i]) && Grammar.hasGrade(tries[i])) return tries[i];
+    }
+    for (var k = 0; k < Books.GRADES.length; k++) {
+      if (Grammar.hasGrade(Books.GRADES[k].id)) return Books.GRADES[k].id;
+    }
+    return Books.DEFAULT_GRADE;
+  },
+
+  // 문법 학년 탭을 고른다: 마지막으로 본 학년을 저장하고 다시 그린다. 저장하지 못하면 이 창에서만 기억한다
+  selectGrammarGrade: function (grade) {
+    var saved = App.changeAndSave(function () { App.data.settings.lastGrammarGrade = grade; });
+    Screens.home.grammarGradeMemo = saved ? null : grade;
+    App.go("home");
+  },
+
+  // 문법 칸: 제목, 학년 탭, 단원 목록, 요약 줄
+  // 예: 중1 → h2 "문법", #grammar-tabs(6칸, 중2~고3은 "준비 중"), #unit-list(단원 10줄), #grammar-summary
+  grammarColumn: function () {
+    var grade = Screens.home.grammarGrade();
+    var studentId = App.data.currentStudentId;
+    var column = document.createElement("div");
+    column.className = "book-column grammar-column";
+    column.setAttribute("data-exam", "grammar");
+
+    var peek = Deco.face(Screens.home.GRAMMAR_PEEK, 88);
+    peek.classList.add("column-peek");
+    column.appendChild(peek);
+
+    var heading = document.createElement("h2");
+    heading.textContent = "문법";
+    column.appendChild(heading);
+    var guide = document.createElement("p");
+    guide.className = "grammar-guide";
+    guide.textContent = "단원을 누르면 개념 카드를 보고 시험을 봐요. " + Grammar.PASS_SCORE + "점 이상이면 ⭐";
+    column.appendChild(guide);
+
+    column.appendChild(Screens.home.grammarTabs(App.data, grade));
+
+    var list = document.createElement("div");
+    list.id = "unit-list";
+    list.className = "unit-list";
+    Grammar.units(grade).forEach(function (u) { list.appendChild(Screens.home.unitRow(u)); });
+    column.appendChild(list);
+
+    var count = Grammar.gradeStats(App.data, studentId, grade);
+    var summary = document.createElement("p");
+    summary.id = "grammar-summary";
+    summary.className = "lesson-summary";
+    summary.textContent = Books.gradeLabel(grade) + " 통과 " + count.passed + "단원 · 남은 단원 " + (count.total - count.passed) + "단원";
+    column.appendChild(summary);
+    return column;
+  },
+
+  // 문법 학년 탭 6개: "중1 3/10"(통과 단원 수/단원 수), 문제은행이 없는 학년은 "준비 중"(누를 수 없음)
+  grammarTabs: function (data, current) {
+    var tabs = document.createElement("div");
+    tabs.id = "grammar-tabs";
+    tabs.className = "grade-tabs grammar-tabs";
+    Books.GRADES.forEach(function (g) {
+      var tab = document.createElement("button");
+      var ready = Grammar.hasGrade(g.id);
+      var active = ready && g.id === current;
+      tab.className = "grade-tab" + (active ? " active" : "") + (ready ? "" : " not-ready");
+      tab.setAttribute("data-grade", g.id);
+      tab.setAttribute("aria-pressed", active ? "true" : "false");
+      tab.disabled = !ready;
+      var name = document.createElement("span");
+      name.className = "grade-name";
+      name.textContent = g.label;
+      tab.appendChild(name);
+      var count = document.createElement("span");
+      count.className = "grade-count";
+      if (ready) {
+        var stats = Grammar.gradeStats(data, data.currentStudentId, g.id);
+        count.textContent = stats.passed + "/" + stats.total;
+      } else {
+        count.textContent = "준비 중";
+      }
+      tab.appendChild(count);
+      tab.addEventListener("click", function () {
+        if (ready && !active) Screens.home.selectGrammarGrade(g.id);
+      });
+      tabs.appendChild(tab);
+    });
+    return tabs;
+  },
+
+  // 단원 줄 하나: 번호 · 제목 · 다루는 내용 · 최근/최고 점수 · ⭐(통과). 시험을 본 단원은 [바로 시험]
+  // 예: 1단원 be동사, 점수 [60, 90] → "1 be동사 / be동사 현재형 am/are/is · … / 최근 90점 · 최고 90점" + ⭐ + [바로 시험]
+  unitRow: function (u) {
+    var stats = Grammar.unitStats(App.data, App.data.currentStudentId, u.id);
+    var row = document.createElement("div");
+    row.className = "unit-row" + (stats.passed ? " passed" : "") + (stats.tested ? " tested" : "");
+    row.setAttribute("data-unit", u.id);
+
+    var open = document.createElement("button");
+    open.className = "unit-open";
+    var num = document.createElement("span");
+    num.className = "unit-num";
+    num.textContent = String(u.order);
+    open.appendChild(num);
+    var main = document.createElement("span");
+    main.className = "unit-main";
+    var title = document.createElement("span");
+    title.className = "unit-title";
+    title.textContent = u.title;
+    main.appendChild(title);
+    var topics = document.createElement("span");
+    topics.className = "unit-topics";
+    topics.textContent = u.topics.join(" · ");
+    main.appendChild(topics);
+    var score = document.createElement("span");
+    score.className = "unit-score";
+    score.textContent = stats.tested ? "최근 " + stats.last + "점 · 최고 " + stats.best + "점" : "아직 시험 전";
+    main.appendChild(score);
+    open.appendChild(main);
+    if (stats.passed) {
+      var star = Deco.icon("star", 26);
+      star.classList.add("unit-star");
+      open.appendChild(star);
+    }
+    open.title = Books.gradeLabel(u.grade) + " 문법 " + Grammar.unitTitle(u) + " · 개념 카드 보기";
+    open.addEventListener("click", function () { App.go("grammarUnit", { unitId: u.id }); });
+    row.appendChild(open);
+
+    if (stats.tested && Object.prototype.hasOwnProperty.call(Screens, "grammarTest")) {
+      var quick = document.createElement("button");
+      quick.className = "btn btn-small unit-quick";
+      quick.textContent = "바로 시험";
+      quick.title = "개념 카드를 건너뛰고 바로 시험 보기";
+      quick.addEventListener("click", function () { App.go("grammarTest", { unitId: u.id, from: "home" }); }); // 그만두면 홈으로
+      row.appendChild(quick);
+    }
+    return row;
+  },
+
   // 옛 자료를 바꾼 뒤 한 번 보여 주는 안내 (10 문서 "단계마다 지킬 것": 바꾸기 전 백업 권하기)
   // notice = { names(U1 단어시험 단어장으로 바꾼 옛 백백시험 단어장), moved(U2 중1로 옮긴 단어장 수),
-  //            clash(U2 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장), rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
+  //            clash(U2 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장), grammar(U4 문법 칸을 더함, 저장된 자료를 바꿀 때만),
+  //            rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
   upgradeBox: function (notice) {
@@ -439,6 +600,11 @@ Screens.home = {
       if (clash.length > 0) {
         line("과 번호가 같은 단어장이 여럿이면 가장 새로 만든 것만 그 과에 넣었어요. 나머지는 '그 밖의 단어장'에 있어요: " + clash.join(", "));
       }
+    }
+    if (notice.grammar) {
+      heading("문법 공부가 생겼어요");
+      line("단어시험 칸 옆에 [문법] 칸이 생겼어요. 단원마다 개념 카드를 보고 시험을 볼 수 있어요. 단어장·진행(⭐)·기록은 그대로예요.");
+      line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");
 

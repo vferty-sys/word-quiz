@@ -77,12 +77,14 @@ var Cheer = (function () {
   }
 
   // 단계 통과: 친구 한 명 + 말풍선. say가 있으면 speakDelay 뒤에 칭찬 말을 소리 내어 읽는다
-  // opts = { data, stage(단계 이름), rng, clock: { set, clear }, say(text, who, onDone), speakDelay(ms) }
+  // opts = { data, stage(단계 이름), rng, clock: { set, clear }, say(text, who, onDone), speakDelay(ms), lines(칭찬 말 목록, 없으면 단어시험 말) }
+  // 예: 문법 결과 화면은 "단어 실력" 대신 "문법 실력"이 들어간 말 목록을 준다 (U4)
   function one(opts) {
     var who = turn(opts.data);
     var f = FRIENDS[who];
     var rng = opts.rng || Math.random;
-    var line = STAGE_LINES[Math.floor(rng() * STAGE_LINES.length)];
+    var lines = opts.lines && opts.lines.length > 0 ? opts.lines : STAGE_LINES;
+    var line = lines[Math.floor(rng() * lines.length)];
     var text = f.word + " " + fill(line, { stage: opts.stage });
     var box = el("div", "cheer");
     box.id = "cheer";

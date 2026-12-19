@@ -5,7 +5,8 @@
 var AppStorage = (function () {
   var KEY = "wordQuizApp";
   // 2: 단어장에 학년(grade)·과(lesson)를 더했다 (U2, 2026-12-18). 옛 자료(1)는 불러올 때 바꾸고 지우지 않는다
-  var VERSION = 2;
+  // 3: 문법 칸(grammar)과 문법 학년 탭(settings.lastGrammarGrade)을 더했다 (U4, 2026-12-19). 옛 자료(1·2)는 빈 칸을 채운다
+  var VERSION = 3;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -33,26 +34,32 @@ var AppStorage = (function () {
       currentStudentId: studentId,
       books: [],
       attempts: [],
-      settings: { ttsOn: true, soundOn: true, lastGrade: "m1" }, // lastGrade: 홈에서 마지막으로 본 학년 탭 (U2)
-      lastBackupAt: null
+      // lastGrade: 홈 단어 칸에서 마지막으로 본 학년 탭 (U2), lastGrammarGrade: 홈 문법 칸에서 마지막으로 본 학년 탭 (U4)
+      settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1" },
+      lastBackupAt: null,
+      grammar: {} // 문법: { [학생 id]: { history, scores, wrong } } (U4, 08 문서 7장. 계산은 js/grammar.js)
     };
   }
 
   // 바꾼 것을 적어 둘 빈 기록 (fillDefaults가 채우고, 홈 안내에 쓴다)
   // converted: 단어시험 단어장으로 바꾼 옛 백백시험 단어장 이름 (U1)
   // moved: 중1로 옮긴 단어장 수, clash: 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장 이름 (U2, version 1 → 2)
+  // grammar: 문법 칸을 새로 더했다 (U4, version 1·2 → 3)
   function newReport() {
-    return { converted: [], moved: 0, clash: [] };
+    return { converted: [], moved: 0, clash: [], grammar: false };
   }
 
-  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
+  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
+  // 문법 칸 안내(grammar)는 저장된 자료를 바꿀 때만 (예전 앱으로 못 여는 것을 알리고 바꾸기 전 백업을 권한다).
+  // 옛 백업 파일을 가져올 때는 그 파일이 곧 바꾸기 전 자료라서 문법 안내를 하지 않는다
   function upgradeOf(report, rawBefore) {
-    if (report.converted.length === 0 && report.moved === 0) return null;
-    return { names: report.converted, moved: report.moved, clash: report.clash, rawBefore: rawBefore };
+    var grammar = report.grammar && typeof rawBefore === "string";
+    if (report.converted.length === 0 && report.moved === 0 && !grammar) return null;
+    return { names: report.converted, moved: report.moved, clash: report.clash, grammar: grammar, rawBefore: rawBefore };
   }
 
   // 옛 자료에서 빠진 필드는 기본값으로 채우고, 옛 모양은 지금 모양(VERSION)으로 바꾼다. 있는 값은 되도록 건드리지 않는다
-  // 예: { settings: { ttsOn: false } } → settings: { ttsOn: false, soundOn: true, lastGrade: "m1" }
+  // 예: { settings: { ttsOn: false } } → settings: { ttsOn: false, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1" }, grammar: {}
   // report(없어도 됨): 바꾼 것을 적는다 (newReport)
   function fillDefaults(data, report) {
     var r = report || newReport();
@@ -63,13 +70,17 @@ var AppStorage = (function () {
     if (data.currentStudentId === undefined) {
       data.currentStudentId = data.students.length > 0 ? data.students[0].id : null;
     }
-    ["books", "attempts", "settings", "lastBackupAt"].forEach(function (k) {
+    ["books", "attempts", "settings", "lastBackupAt", "grammar"].forEach(function (k) {
       if (data[k] === undefined) data[k] = def[k];
     });
     Object.keys(def.settings).forEach(function (k) {
       if (data.settings[k] === undefined) data.settings[k] = def.settings[k];
     });
     if (!Books.isGrade(data.settings.lastGrade)) data.settings.lastGrade = Books.DEFAULT_GRADE;
+    if (!Books.isGrade(data.settings.lastGrammarGrade)) data.settings.lastGrammarGrade = Books.DEFAULT_GRADE;
+    // 문법 칸 (U4): 모양이 틀리면(생기면 안 됨) 빈 칸으로. 학생별 안쪽 칸은 js/grammar.js가 읽을 때 다듬는다
+    if (!isObject(data.grammar)) data.grammar = {};
+    if (!(oldVersion >= 3)) r.grammar = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
     });
@@ -180,7 +191,7 @@ var AppStorage = (function () {
   // 결과: { data, problem, safeToSave, converted }
   //   problem: null(정상) | "corrupt"(깨짐) | "newer"(앱보다 새 버전) | "unavailable"(저장소 못 씀)
   //   safeToSave: false면 저장하면 안 된다 (읽지 못한 원본을 보관하지 못했거나 저장소를 못 씀)
-  //   upgrade: 옛 자료를 바꿨으면(U1 백백시험 단어장, U2 중1로 옮기기) 홈 안내용 { names, moved, clash, rawBefore }, 아니면 null
+  //   upgrade: 옛 자료를 바꿨으면(U1 백백시험 단어장, U2 중1로 옮기기, U4 문법 칸) 홈 안내용 { names, moved, clash, grammar, rawBefore }, 아니면 null
   function load() {
     var backend = api.backend;
     var raw;
@@ -223,9 +234,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1과 2 파일을 모두 받는다 (05 문서 2장)
-  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, rawBefore: null }, 아니면 null
-  // 예: "{" → corrupt, { version: 3 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1·2·3 파일을 모두 받는다 (05 문서 2장)
+  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, rawBefore: null }, 아니면 null
+  // 예: "{" → corrupt, { version: 4 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
@@ -245,9 +256,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 자료의 문제 (11단계 검토 반영: 다른 앱의 JSON이나 속이 깨진 파일로 자료를 지우거나, 가져온 뒤 화면이 멈추지 않게)
-  // 새 버전 → "newer". version 숫자, books·attempts 배열, 단어(en 글자, meanings 글자 배열), 기록(객체, 시각, wrongItems 배열),
-  // 학생(객체), 마지막 백업 날짜(없거나 날짜 글)가 아니면 → "corrupt"
-  // 예: "{}" → corrupt, { name: "my-app", version: "1.0.0" } → corrupt, attempts [null] → corrupt
+  // 새 버전 → "newer". version 숫자, books·attempts 배열, 단어(en 글자, meanings 글자 배열), 기록(객체, 시각, wrongItems 배열,
+  // 문법 기록이면 items 배열), 학생(객체), 마지막 백업 날짜(없거나 날짜 글), 문법 칸(없거나 객체, U4)이 아니면 → "corrupt"
+  // 예: "{}" → corrupt, { name: "my-app", version: "1.0.0" } → corrupt, attempts [null] → corrupt, grammar [] → corrupt
   function backupProblem(data) {
     if (!isObject(data)) return "corrupt";
     if (typeof data.version === "number" && data.version > VERSION) return "newer";
@@ -260,11 +271,13 @@ var AppStorage = (function () {
       });
     });
     var attemptsOk = data.attempts.every(function (a) {
-      return isObject(a) && isDateText(a.endedAt) && (a.wrongItems === undefined || Array.isArray(a.wrongItems));
+      return isObject(a) && isDateText(a.endedAt) && (a.wrongItems === undefined || Array.isArray(a.wrongItems)) &&
+        (a.kind !== "grammar" || Array.isArray(a.items));
     });
     var studentsOk = data.students === undefined || data.students.every(isObject);
     var backupDateOk = data.lastBackupAt === undefined || data.lastBackupAt === null || isDateText(data.lastBackupAt);
-    return booksOk && attemptsOk && studentsOk && backupDateOk ? null : "corrupt";
+    var grammarOk = data.grammar === undefined || isObject(data.grammar);
+    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk ? null : "corrupt";
   }
 
   // 백업 파일 이름: 그 날의 현지 날짜 (+ 붙일 말)

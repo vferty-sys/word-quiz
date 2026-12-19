@@ -2,12 +2,16 @@
 // 많이 틀린 단어 순으로 영어, 뜻, 틀린 횟수, 마지막 틀린 날을 보여 준다 (영어 소문자로 합침).
 // 체크한 단어로 [단어시험 단어장으로 만들기] → 단어장 만들기 화면(S2)을 채운 채로 연다 (저장은 사람이).
 // 처음에는 위에서 50개까지 체크. 체크가 5개보다 적으면 만들 수 없다 (결정 K). 계산은 Records.wrongNote
+// 위에 [단어] [문법·영작] 탭 (U4, 08 문서 8장). 문법·영작 칸: 단원별로 틀린 문제(오답 목록)와 [오답 다시 풀기]
+//   오답 다시 풀기는 그 단원 오답 목록에서만 최대 10문제. 맞히면 목록에서 지운다 (js/grammar.js)
+// params = { tab: "word" | "grammar", checked(단어 칸: 체크해 둘 영어 목록) }
 
 Screens.wrongNote = (function () {
   var FIRST_CHECKED = 50; // 처음 체크해 두는 개수 (한 단어장 권장 개수)
   var MIN_WORDS = 5;      // 단어장 최소 단어 수 (Rules.countCheck와 같음)
   var MAX_WORDS = 100;    // 단어장 최대 단어 수 (Rules.countCheck와 같음)
   var HEADERS = ["고르기", "영어", "뜻", "틀린 횟수", "마지막 틀린 날"];
+  var TABS = [{ id: "word", label: "단어" }, { id: "grammar", label: "문법·영작" }];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -16,9 +20,64 @@ Screens.wrongNote = (function () {
     return node;
   }
 
+  // [문법·영작] 칸: 틀린 문제가 있는 단원마다 제목 · 틀린 문제 수 · [오답 다시 풀기] · 틀린 문제와 정답·해설
+  function renderGrammar(screen) {
+    var studentId = App.data.currentStudentId;
+    // 단원마다 오답 목록의 문제 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 남는 문제가 없는 단원은 보이지 않는다
+    var groups = [];
+    Grammar.allUnits().forEach(function (u) {
+      var seen = {};
+      var questions = [];
+      Grammar.wrongOf(App.data, studentId, u.id).forEach(function (id) {
+        var q = seen[id] ? null : Grammar.questionOf(u, id);
+        seen[id] = true;
+        if (q) questions.push(q);
+      });
+      if (questions.length > 0) groups.push({ unit: u, questions: questions });
+    });
+    if (groups.length === 0) {
+      screen.appendChild(el("p", "empty", "아직 틀린 문법 문제가 없어요"));
+      return;
+    }
+    screen.appendChild(el("p", "hint", "문법 시험에서 틀린 문제가 단원별로 모여요. [오답 다시 풀기]에서 맞히면 여기서 지워져요."));
+    var area = el("div", "wrong-units");
+    area.id = "wrong-units";
+    groups.forEach(function (g) {
+      var u = g.unit;
+      var section = el("section", "wrong-unit");
+      section.setAttribute("data-unit", u.id);
+      var head = el("div", "wrong-unit-head");
+      head.appendChild(el("h2", "", Grammar.unitLabel(u.id)));
+      head.appendChild(el("span", "wrong-unit-count", "틀린 문제 " + g.questions.length + "개"));
+      var retryBtn = el("button", "btn btn-primary btn-unit-retry",
+        "오답 다시 풀기 (" + Math.min(g.questions.length, Grammar.RETRY_MAX) + "문제)");
+      retryBtn.addEventListener("click", function () {
+        App.go("grammarTest", { unitId: u.id, retry: true, from: "wrongNote" });
+      });
+      head.appendChild(retryBtn);
+      section.appendChild(head);
+      var list = el("ol", "review-list wrong-questions");
+      g.questions.forEach(function (q) {
+        var li = el("li", "review-item review-wrong");
+        li.setAttribute("data-question", q.id);
+        var top = el("div", "review-head");
+        top.appendChild(el("span", "review-type", Grammar.TYPE_LABEL[q.type]));
+        li.appendChild(top);
+        li.appendChild(Screens.grammarTest.questionView(q, false));
+        li.appendChild(el("p", "review-answer", (q.type === "writing" ? "모범답안: " : "정답: ") + Grammar.answerText(q)));
+        if (q.explanation) li.appendChild(el("p", "review-explain", "해설: " + q.explanation));
+        list.appendChild(li);
+      });
+      section.appendChild(list);
+      area.appendChild(section);
+    });
+    screen.appendChild(area);
+  }
+
   // params.checked(없어도 됨): 체크해 둘 영어(소문자) 목록 — 단어장 만들기에서 [취소]로 돌아올 때
   function render(container, params) {
-    var preset = params && Array.isArray(params.checked) ? params.checked : null;
+    var opts = params || {};
+    var preset = Array.isArray(opts.checked) ? opts.checked : null;
     var screen = el("div", "screen wrong-note-screen");
 
     var topBar = el("div", "top-bar");
@@ -29,6 +88,15 @@ Screens.wrongNote = (function () {
     topBar.appendChild(el("h1", "select-title", "오답노트"));
     screen.appendChild(topBar);
     container.appendChild(screen);
+
+    if (Screens.records.hasGrammar()) {
+      var tab = opts.tab === "grammar" ? "grammar" : "word";
+      screen.appendChild(Screens.records.tabBar("wrong-tabs", TABS, tab, function (t) { App.go("wrongNote", { tab: t }); }));
+      if (tab === "grammar") {
+        renderGrammar(screen);
+        return;
+      }
+    }
 
     var entries = Records.wrongNote(App.data);
     if (entries.length === 0) {

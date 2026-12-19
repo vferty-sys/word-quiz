@@ -50,10 +50,11 @@ word-quiz/
 │   ├── settings-lock.js// [설정] 부모님 비밀번호
 │   ├── sound.js        // 효과음, 발음(TTS)
 │   ├── grammar-data.js // (U4) grammar/*.json을 묶은 파일, tools/로 다시 만든다
-│   ├── screens/*.js    // 화면별 코드
+│   ├── grammar.js      // (U4) 문법 출제·채점·점수·오답·판정 로직
+│   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정)
 │   └── app.js          // 화면 전환, 시작점
 ├── grammar/            // 문법 문제은행 JSON + README (문제 내용은 고치지 않음)
-├── tools/              // (U4) 문법 문제은행 묶는 스크립트
+├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만)
 ├── server/             // AI 채점 중간 서버 (VM에서 실행, 설치 안내 README)
 ├── docs/ (md 문서들)
 └── CLAUDE.md

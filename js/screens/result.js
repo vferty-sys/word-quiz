@@ -237,6 +237,8 @@ Screens.result = (function () {
     render: render,
     nextLesson: nextLesson,
     aiList: aiList,
+    celebrate: celebrate,       // 별·색종이 층 (문법 결과 화면도 같이 씀, U4)
+    CELEBRATE_MS: CELEBRATE_MS, // 칭찬 층을 지우기까지
     rng: Math.random, // 조각 위치·색 (테스트에서 바꿔 끼운다)
     // 시간 예약 (테스트에서 가짜 시계로 바꿔 끼운다)
     clock: {

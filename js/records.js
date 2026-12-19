@@ -1,5 +1,6 @@
 // records.js — 기록(S10)·오답노트(S11) 계산 (docs/05_DATA_SCREENS.md 2장 Attempt, 3장 S10·S11)
 // 화면과 따로, 저장된 시도 기록(data.attempts)에서 목록을 만든다.
+// 문법 기록(kind "grammar", U4)은 단어 기록 목록에 넣지 않고 grammarList로 따로 만든다
 
 var Records = (function () {
   // 단계 이름 (단어시험)
@@ -8,11 +9,11 @@ var Records = (function () {
   var EXAM_LABEL = { word: "단어시험" };
   var DELETED_BOOK = "(삭제된 단어장)";
 
-  // 기록 화면에 보이는 시도인지. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 저장해 두지만(백업 파일에도 남는다)
-  // 기록 화면에는 보이지 않는다 (2026-12-18 사용자 결정, U1)
-  // 예: { mode: "word" } → true, { mode: "baekbaek" } → false
+  // 기록 화면 [단어] 칸에 보이는 시도인지. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 저장해 두지만(백업 파일에도 남는다)
+  // 기록 화면에는 보이지 않는다 (2026-12-18 사용자 결정, U1). 문법 기록은 [문법] 칸에 따로 보인다 (U4)
+  // 예: { mode: "word" } → true, { mode: "baekbaek" } → false, { kind: "grammar" } → false
   function shown(a) {
-    return a.mode !== "baekbaek";
+    return a.mode !== "baekbaek" && a.kind !== "grammar";
   }
 
   function two(n) {
@@ -95,6 +96,40 @@ var Records = (function () {
     var hasDeleted = data.attempts.some(function (a) { return shown(a) && !Books.find(data, a.bookId); });
     if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });
     return options;
+  }
+
+  // ===== 문법 기록 (U4) =====
+
+  // 문법 기록 목록. 최근(endedAt)이 먼저
+  // Row = { attempt, when, unitName, kindLabel, resultLabel, passed, score, pending(채점 보류 수), judged(부모님이 판정한 수) }
+  // 예: 중1 2단원 시험 10문제 중 8개 → { unitName: "중1 문법 2. 일반동사 현재형", kindLabel: "시험", resultLabel: "통과",
+  //     passed: true, score: "80점 (8 / 10)" }
+  //     오답 다시 풀기 5문제 중 3개 → { kindLabel: "오답 다시 풀기", resultLabel: "끝", passed: false, score: "3 / 5" }
+  function grammarList(data) {
+    // 끝난 시각이 같으면 나중에 저장한 것이 위로
+    return data.attempts
+      .filter(function (a) { return !!a && a.kind === "grammar" && Array.isArray(a.items); })
+      .map(function (a, i) { return { a: a, i: i }; })
+      .sort(function (x, y) {
+        if (x.a.endedAt === y.a.endedAt) return y.i - x.i;
+        return x.a.endedAt < y.a.endedAt ? 1 : -1;
+      })
+      .map(function (x) {
+        var a = x.a;
+        var retry = !!a.retry;
+        var hasGrammar = typeof Grammar !== "undefined";
+        return {
+          attempt: a,
+          when: dateLabel(a.endedAt),
+          unitName: hasGrammar ? Grammar.unitLabel(a.unitId) : "문법 " + a.unitId,
+          kindLabel: retry ? "오답 다시 풀기" : "시험",
+          resultLabel: retry ? "끝" : a.result === "pass" ? "통과" : "실패",
+          passed: !retry && a.result === "pass",
+          score: retry ? a.correct + " / " + a.total : a.score + "점 (" + a.correct + " / " + a.total + ")",
+          pending: a.items.filter(function (it) { return !!it && it.correct === null; }).length,
+          judged: a.items.filter(function (it) { return !!it && !!it.judged; }).length
+        };
+      });
   }
 
   // ===== 오답노트 (S11) =====
@@ -192,6 +227,7 @@ var Records = (function () {
     dateLabel: dateLabel,
     list: list,
     bookOptions: bookOptions,
+    grammarList: grammarList,
     wrongNote: wrongNote,
     meaningOf: meaningOf,
     bookText: bookText

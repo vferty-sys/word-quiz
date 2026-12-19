@@ -1,0 +1,181 @@
+// 문법 단원 화면 (S15, U4) — docs/08_MODE_GRAMMAR.md 6장, grammar/README.md 4장
+// 단원을 누르면 개념 카드(concept의 summary, points, examples)를 먼저 보여 주고 [시험 시작]
+// 예문 옆 🔊는 지금 발음(🔊) 설정을 따른다 (발음이 꺼져 있거나 영어 목소리가 없으면 버튼이 없다)
+// 틀린 문제가 있으면 [오답 다시 풀기 (N문제)] (08 문서 8장)
+// 왼쪽은 개념 카드, 오른쪽은 안내 친구와 점수·[시험 시작] (개념 카드를 내려 읽어도 오른쪽이 따라와서 버튼이 늘 보인다)
+// params = { unitId }
+
+Screens.grammarUnit = (function () {
+  // 안내 친구의 말
+  var GUIDE = {
+    fresh: "개념 카드를 먼저 읽어 봐! 다 읽었으면 [시험 시작]. {pass}개 이상 맞히면 ⭐",
+    again: "지난번 최고 {best}점! 개념 카드를 한 번 더 보고 다시 도전해 보자",
+    passed: "이미 ⭐ 받았어! 다시 보면 안 나온 문제부터 나와",
+    wrong: " 틀린 문제는 [오답 다시 풀기]로 따로 연습할 수 있어"
+  };
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function fill(text, vars) {
+    return text.replace(/\{(\w+)\}/g, function (_, k) { return String(vars[k]); });
+  }
+
+  // 시험 구성 글: "객관식 6 · 주관식 2 · 영작 2"
+  function planText(plan) {
+    return Grammar.TYPES.filter(function (t) { return plan[t] > 0; })
+      .map(function (t) { return Grammar.TYPE_LABEL[t] + " " + plan[t]; }).join(" · ");
+  }
+
+  // 통과하려면 맞혀야 하는 개수. 예: 10문제 → 8개
+  function passNeed(total) {
+    return Math.ceil(total * Grammar.PASS_SCORE / 100);
+  }
+
+  function planTotal(plan) {
+    return Grammar.TYPES.reduce(function (sum, t) { return sum + plan[t]; }, 0);
+  }
+
+  // 개념 카드: 요약 · 핵심 · 예문 (예문마다 🔊)
+  function conceptCard(u) {
+    var card = el("section", "concept-card");
+    card.id = "concept-card";
+    card.appendChild(el("h2", "", "개념 카드"));
+    if (u.concept.summary) card.appendChild(el("p", "concept-summary", u.concept.summary));
+    if (u.concept.points.length > 0) {
+      var points = el("ul", "concept-points");
+      u.concept.points.forEach(function (p) { points.appendChild(el("li", "", p)); });
+      card.appendChild(points);
+    }
+    if (u.concept.examples.length > 0) {
+      card.appendChild(el("h3", "", "예문"));
+      var list = el("ul", "concept-examples");
+      var canSpeak = Sound.enabled() && Sound.status() !== "none";
+      u.concept.examples.forEach(function (ex) {
+        var li = el("li", "concept-example");
+        var line = el("div", "example-en-line");
+        line.appendChild(el("span", "example-en", ex.en));
+        if (canSpeak) {
+          var speakBtn = el("button", "btn btn-speak btn-speak-small", "🔊");
+          speakBtn.setAttribute("aria-label", "예문 읽어 주기: " + ex.en);
+          speakBtn.addEventListener("click", function () { Sound.speak(ex.en); });
+          line.appendChild(speakBtn);
+        }
+        li.appendChild(line);
+        if (ex.ko) li.appendChild(el("div", "example-ko", ex.ko));
+        list.appendChild(li);
+      });
+      card.appendChild(list);
+    }
+    return card;
+  }
+
+  // 점수와 [시험 시작] · [오답 다시 풀기]
+  function startBox(u, leave) {
+    var studentId = App.data.currentStudentId;
+    var stats = Grammar.unitStats(App.data, studentId, u.id);
+    var box = el("section", "grammar-start");
+    box.id = "grammar-start";
+
+    var stat = el("p", "unit-stat");
+    stat.id = "unit-stat";
+    if (stats.tested) {
+      stat.appendChild(document.createTextNode("최근 " + stats.last + "점 · 최고 " + stats.best + "점"));
+      if (stats.passed) {
+        var badge = el("span", "unit-passed");
+        badge.appendChild(Deco.icon("star", 24));
+        badge.appendChild(document.createTextNode("통과"));
+        stat.appendChild(badge);
+      }
+    } else {
+      stat.textContent = "아직 시험을 보지 않았어요";
+    }
+    box.appendChild(stat);
+
+    var total = planTotal(u.testPlan);
+    box.appendChild(el("p", "hint", "시험: " + planText(u.testPlan) + " (" + total + "문제) · " +
+      passNeed(total) + "개 이상 맞히면 ⭐"));
+
+    var actions = el("div", "actions");
+    var startBtn = el("button", "btn btn-primary btn-grammar-start", "시험 시작");
+    startBtn.id = "btn-grammar-start";
+    startBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, from: "unit" }); });
+    actions.appendChild(startBtn);
+    var wrong = Grammar.wrongCount(App.data, studentId, u.id);
+    if (wrong > 0) {
+      var retryBtn = el("button", "btn", "오답 다시 풀기 (" + Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
+      retryBtn.id = "btn-grammar-retry";
+      retryBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, retry: true, from: "unit" }); });
+      actions.appendChild(retryBtn);
+    }
+    box.appendChild(actions);
+    return box;
+  }
+
+  // 오른쪽 안내 친구: 말풍선 + 얼굴 + 이름 (단원마다 다른 친구)
+  function guideBox(u) {
+    var studentId = App.data.currentStudentId;
+    var stats = Grammar.unitStats(App.data, studentId, u.id);
+    var text = stats.passed ? GUIDE.passed
+      : stats.tested ? fill(GUIDE.again, { best: stats.best })
+      : fill(GUIDE.fresh, { pass: passNeed(planTotal(u.testPlan)) });
+    if (Grammar.wrongCount(App.data, studentId, u.id) > 0) text += GUIDE.wrong;
+    var who = (u.order + 1) % Cheer.FRIENDS.length;
+    var box = el("aside", "select-guide");
+    box.id = "select-guide";
+    box.appendChild(Deco.bubble(text, "guide-bubble"));
+    box.appendChild(Deco.face(who, 150));
+    box.appendChild(el("p", "guide-name", Cheer.FRIENDS[who].name));
+    return box;
+  }
+
+  function render(container, params) {
+    var screen = el("div", "screen grammar-unit-screen");
+    var u = Grammar.unit(params.unitId);
+
+    function leave(name, nextParams) {
+      Sound.stop();
+      App.go(name, nextParams);
+    }
+
+    var homeBtn = el("button", "btn btn-icon");
+    homeBtn.appendChild(Deco.icon("back", 20));
+    homeBtn.appendChild(document.createTextNode("홈으로"));
+    homeBtn.id = "btn-home";
+    homeBtn.addEventListener("click", function () { leave("home"); });
+
+    var topBar = el("div", "top-bar");
+    topBar.appendChild(homeBtn);
+    screen.appendChild(topBar);
+
+    if (!u) {
+      screen.appendChild(el("p", "notice", "문법 단원을 찾을 수 없어요"));
+      container.appendChild(screen);
+      return;
+    }
+
+    // 제목: "2. 일반동사 현재형 · 중1 문법"
+    var heading = el("h1", "select-title", Grammar.unitTitle(u) + " ");
+    heading.id = "grammar-unit-title";
+    heading.appendChild(el("span", "select-exam", "· " + Books.gradeLabel(u.grade) + " 문법"));
+    topBar.appendChild(heading);
+    if (u.topics.length > 0) screen.appendChild(el("p", "select-subname", u.topics.join(" · ")));
+
+    var layout = el("div", "select-layout");
+    var main = el("div", "select-main");
+    main.appendChild(conceptCard(u));
+    layout.appendChild(main);
+    var side = el("div", "grammar-side");
+    side.appendChild(guideBox(u));
+    side.appendChild(startBox(u, leave));
+    layout.appendChild(side);
+    screen.appendChild(layout);
+    container.appendChild(screen);
+  }
+
+  return { render: render, planText: planText };
+})();

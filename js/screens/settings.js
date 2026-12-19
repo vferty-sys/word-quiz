@@ -4,6 +4,7 @@
 // [저장]: 주소 검사 → 저장 → 연결 확인, [연결 확인]: 정해 둔 문제로 실제로 물어본다, [끄기]: 저장한 주소·비밀번호를 지운다
 // 설정 잠금(js/settings-lock.js): 잠가 두면 [설정]에 들어올 때마다 부모님 비밀번호를 묻는다
 //   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
+// 문법 출제 기록 초기화 (U4, 08 문서 4장 7): 단원 하나 또는 모든 단원. 점수·⭐·오답노트·시험 기록은 그대로
 
 Screens.settings = (function () {
   var OFF_CONFIRM = "AI 채점 도우미를 끌까요? 저장한 주소와 비밀번호가 이 브라우저에서 지워져요.";
@@ -11,6 +12,7 @@ Screens.settings = (function () {
   var REMOVE_CONFIRM = "설정 잠금을 없앨까요? 누구나 설정에 들어올 수 있게 돼요.";
   var LOCK_ON = "잠겨 있어요 — [설정]에 들어올 때마다 이 비밀번호를 물어요";
   var LOCK_OFF = "아직 잠금이 없어요 — 아이가 설정을 바꾸지 못하게 비밀번호를 만들어 두세요";
+  var GRAMMAR_RESET_CONFIRM = "{what}의 문법 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·오답노트·시험 기록은 그대로예요.";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -97,6 +99,56 @@ Screens.settings = (function () {
       App.go("settings", { unlocked: true, notice: "잠금과 AI 채점 설정을 지웠어요. 서버 주소·비밀번호와 새 잠금 비밀번호를 다시 넣어 주세요" });
     });
     pin.focus();
+  }
+
+  // 문법 출제 기록 칸 (U4): 고른 단원(또는 모든 단원)의 출제 기록을 지운다
+  // 예: "중1 문법 2. 일반동사 현재형 (출제 기록 20문제)" 고르고 [출제 기록 초기화] → 그 단원 문제가 다시 처음부터 나온다
+  function grammarCard() {
+    var studentId = App.data.currentStudentId;
+    var card = el("section", "settings-card grammar-reset-card");
+    card.id = "grammar-reset-card";
+    card.appendChild(el("h2", "", "문법 출제 기록"));
+    card.appendChild(el("p", "", "문법 시험은 아직 안 나온 문제부터 내요. 출제 기록을 지우면 그 단원의 모든 문제가 처음부터 다시 나와요."));
+    card.appendChild(el("p", "hint", "점수·⭐·오답노트·시험 기록은 지우지 않아요."));
+    var select = el("select", "settings-input grammar-reset-select");
+    select.id = "grammar-reset-unit";
+    card.appendChild(field("지울 단원", select));
+    var actions = el("div", "settings-actions");
+    var resetBtn = el("button", "btn btn-reset", "출제 기록 초기화");
+    resetBtn.id = "btn-grammar-reset";
+    actions.appendChild(resetBtn);
+    card.appendChild(actions);
+    var message = el("p", "settings-message", "");
+    message.id = "grammar-reset-message";
+    message.setAttribute("role", "status");
+    card.appendChild(message);
+
+    // 고르기 칸: 모든 단원 + 단원마다 (출제 기록 N문제)
+    function fill() {
+      var keep = select.value || "all";
+      select.innerHTML = "";
+      var all = el("option", "", "모든 단원 (출제 기록 " + Grammar.shownCount(App.data, studentId, null) + "문제)");
+      all.value = "all";
+      select.appendChild(all);
+      Grammar.allUnits().forEach(function (u) {
+        var option = el("option", "", Grammar.unitLabel(u.id) + " (출제 기록 " + Grammar.shownCount(App.data, studentId, u.id) + "문제)");
+        option.value = u.id;
+        select.appendChild(option);
+      });
+      select.value = keep;
+    }
+
+    resetBtn.addEventListener("click", function () {
+      var unitId = select.value === "all" ? null : select.value;
+      var what = unitId ? Grammar.unitLabel(unitId) : "모든 단원";
+      if (!App.confirm(GRAMMAR_RESET_CONFIRM.replace("{what}", what))) return;
+      var saved = App.changeAndSave(function () { Grammar.resetHistory(App.data, studentId, unitId); });
+      message.textContent = saved ? what + "의 출제 기록을 지웠어요" : App.saveFailMessage();
+      message.className = "settings-message " + (saved ? "message-ok" : "message-error");
+      fill();
+    });
+    fill();
+    return card;
   }
 
   // 설정 잠금 칸: 만들기 · 바꾸기 · 없애기
@@ -241,6 +293,7 @@ Screens.settings = (function () {
 
     screen.appendChild(card);
     screen.appendChild(lockCard());
+    if (typeof Grammar !== "undefined" && Grammar.allUnits().length > 0) screen.appendChild(grammarCard());
     container.appendChild(screen);
 
     function say(text, kind) {
