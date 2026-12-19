@@ -1,0 +1,287 @@
+{
+  "unitId": "m1-g02",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "일반동사 현재형 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g02-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Each room in this hotel ___ a TV.",
+      "options": [
+        "have",
+        "has",
+        "haves",
+        "having"
+      ],
+      "answer": 1,
+      "explanation": "each(각각의) 뒤에는 단수 명사가 와서 동사도 3인칭 단수 has를 써요.",
+      "trap": "'방마다'를 여러 개로 생각해 have 고르기, haves 같은 없는 모양"
+    },
+    {
+      "id": "m1-g02-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The boy between the two girls ___ English very well.",
+      "options": [
+        "speak",
+        "speaks",
+        "speaking",
+        "is speak"
+      ],
+      "answer": 1,
+      "explanation": "주어는 the two girls가 아니라 The boy(단수)라서 speaks예요.",
+      "trap": "빈칸 바로 앞 the two girls(복수)에 맞춰 speak 고르기"
+    },
+    {
+      "id": "m1-g02-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My uncle and my aunt ___ in Busan.",
+      "options": [
+        "lives",
+        "live",
+        "living",
+        "is live"
+      ],
+      "answer": 1,
+      "explanation": "My uncle and my aunt는 두 사람(복수)이라 -s를 붙이지 않은 live예요.",
+      "trap": "빈칸 바로 앞 my aunt(단수)에 맞춰 lives 고르기"
+    },
+    {
+      "id": "m1-g02-amc04",
+      "type": "mc",
+      "instruction": "다음 중 3인칭 단수 현재형이 둘 다 바른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "buy - buys, fly - flies",
+        "stay - staies, try - tries",
+        "enjoy - enjoys, carry - carrys",
+        "pay - paies, worry - worries"
+      ],
+      "answer": 0,
+      "explanation": "모음+y(buy, stay, enjoy, pay)는 s만, 자음+y(fly, try, carry, worry)는 y를 i로 바꾸고 es예요.",
+      "trap": "모음+y와 자음+y를 헷갈려 staies·paies·carrys로 쓰기"
+    },
+    {
+      "id": "m1-g02-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Does she ___ her homework after school?",
+      "options": [
+        "does",
+        "do",
+        "doing",
+        "to do"
+      ],
+      "answer": 1,
+      "explanation": "Does 뒤에는 동사원형이 와요. 여기서 do는 '(숙제를) 하다'라는 일반동사라서 do 그대로 써요.",
+      "trap": "앞의 Does를 따라 does를 한 번 더 쓰기"
+    },
+    {
+      "id": "m1-g02-amc06",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Does your sister happy today?",
+        "Is your brother like soccer?",
+        "My uncle doesn't has a car.",
+        "Do your parents work on Saturdays?"
+      ],
+      "answer": 3,
+      "explanation": "your parents는 복수라 Do로 묻고 work는 원형이에요. happy 앞엔 Is, like 앞엔 Does, doesn't 뒤엔 have예요.",
+      "trap": "be동사 문장과 일반동사 문장 섞어 쓰기, doesn't 뒤에 has 쓰기"
+    },
+    {
+      "id": "m1-g02-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My dog and cat don't sleep in my room.",
+        "He doesn't do his homework at night.",
+        "She watches TV and studies after dinner.",
+        "Jun fixs bikes in his free time."
+      ],
+      "answer": 3,
+      "explanation": "x로 끝나는 fix는 es를 붙여 fixes예요. doesn't do는 '하지 않는다'라는 맞는 표현이에요.",
+      "trap": "doesn't do를 틀렸다고 생각하기, fix에 s만 붙이기"
+    },
+    {
+      "id": "m1-g02-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Do you and your brother walk to school?\nB: Yes, ___.",
+      "options": [
+        "we do",
+        "I do",
+        "we are",
+        "he does"
+      ],
+      "answer": 0,
+      "explanation": "you and your brother(너와 네 형)는 두 사람이라 we로, Do로 물었으니 do로 대답해요.",
+      "trap": "you를 보고 I로 대답하기, 일반동사 질문에 be동사로 대답하기"
+    },
+    {
+      "id": "m1-g02-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Does your brother like math?\nB: No, he doesn't. He ___ science.",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "is like"
+      ],
+      "answer": 1,
+      "explanation": "He likes science.는 긍정문이라 3인칭 단수 likes예요. 앞 문장의 doesn't는 여기까지 이어지지 않아요.",
+      "trap": "앞 문장 doesn't에 이끌려 동사원형 like 고르기"
+    },
+    {
+      "id": "m1-g02-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ your parents speak English?",
+        "___ Mina and Jisu go to the same school?",
+        "___ everyone in your family like pizza?",
+        "___ you and your friends play games?"
+      ],
+      "answer": 2,
+      "explanation": "everyone은 단수라서 Does예요. 나머지는 모두 복수 주어라서 Do예요.",
+      "trap": "everyone을 '모두'라서 복수로 생각하기, and로 이은 주어를 단수로 생각하기"
+    },
+    {
+      "id": "m1-g02-amc11",
+      "type": "mc",
+      "instruction": "다음 문장을 의문문으로 바르게 바꾼 것을 고르세요.\nYour aunt has a big dog.",
+      "text": "",
+      "options": [
+        "Does your aunt has a big dog?",
+        "Does your aunt have a big dog?",
+        "Do your aunt have a big dog?",
+        "Is your aunt have a big dog?"
+      ],
+      "answer": 1,
+      "explanation": "Does로 물으면 동사는 원형이 돼서 has가 have로 바뀌어요.",
+      "trap": "Does를 붙이고도 has를 그대로 두기"
+    },
+    {
+      "id": "m1-g02-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina's brothers ___ soccer after school.",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "is play"
+      ],
+      "answer": 1,
+      "explanation": "주어는 Mina가 아니라 Mina's brothers(미나의 오빠들, 복수)라서 play예요.",
+      "trap": "Mina's를 보고 주어를 Mina(단수)로 착각해 plays 고르기"
+    },
+    {
+      "id": "m1-g02-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My mom ___ about me every day. (worry)",
+      "answers": [
+        "worries"
+      ],
+      "explanation": "worry는 자음+y로 끝나서 y를 i로 바꾸고 es를 붙여 worries예요.",
+      "trap": "worrys처럼 s만 붙이기"
+    },
+    {
+      "id": "m1-g02-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Tom ___ at his grandma's house on weekends. (stay)",
+      "answers": [
+        "stays"
+      ],
+      "explanation": "stay는 모음+y로 끝나서 s만 붙여 stays예요.",
+      "trap": "study처럼 생각해 staies로 쓰기"
+    },
+    {
+      "id": "m1-g02-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Each child ___ home at three o'clock. (go)",
+      "answers": [
+        "goes"
+      ],
+      "explanation": "each 뒤는 단수라서 3인칭 단수이고, o로 끝나는 go는 es를 붙여 goes예요.",
+      "trap": "'아이들마다'를 복수로 생각해 go 쓰기, gos로 쓰기"
+    },
+    {
+      "id": "m1-g02-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My friends and I ___ to the park on Sundays. (not, go)",
+      "answers": [
+        "don't go",
+        "do not go"
+      ],
+      "explanation": "My friends and I는 복수라서 don't를 쓰고, 그 뒤에는 동사원형 go가 와요.",
+      "trap": "바로 앞 I만 보고 am not 쓰기, doesn't 쓰기"
+    },
+    {
+      "id": "m1-g02-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 학교의 모든 학생은 영어를 공부한다.",
+      "hint": "Every student, study, English",
+      "modelAnswers": [
+        "Every student in our school studies English.",
+        "Every student in my school studies English."
+      ],
+      "explanation": "every 뒤는 단수라서 3인칭 단수예요. study는 자음+y라서 studies로 써요.",
+      "trap": "'모든'을 복수로 생각해 study 쓰기, studys로 쓰기"
+    },
+    {
+      "id": "m1-g02-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "아들이 셋 있는 그 남자는 큰 차를 가지고 있다.",
+      "hint": "The man with three sons, have, a big car",
+      "modelAnswers": [
+        "The man with three sons has a big car."
+      ],
+      "explanation": "주어는 three sons가 아니라 The man(단수)이라서 has를 써요.",
+      "trap": "바로 앞 three sons(복수)에 맞춰 have 쓰기"
+    },
+    {
+      "id": "m1-g02-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너와 네 여동생은 같은 방을 쓰니?",
+      "hint": "you and your sister, use, the same room",
+      "modelAnswers": [
+        "Do you and your sister use the same room?",
+        "Do you and your little sister use the same room?",
+        "Do you and your younger sister use the same room?"
+      ],
+      "explanation": "you and your sister는 복수라서 Do로 묻고, Do 뒤에는 동사원형 use를 써요.",
+      "trap": "be동사로 Are you ~ use? 만들기, sister를 보고 Does 쓰기"
+    },
+    {
+      "id": "m1-g02-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 할머니는 휴대 전화를 가지고 계시지 않다.",
+      "hint": "My grandma, have, a cell phone",
+      "modelAnswers": [
+        "My grandma doesn't have a cell phone.",
+        "My grandma does not have a cell phone.",
+        "My grandmother doesn't have a cell phone.",
+        "My grandmother does not have a cell phone."
+      ],
+      "explanation": "주어가 3인칭 단수라 doesn't를 쓰고, doesn't 뒤에는 has가 아니라 have를 써요.",
+      "trap": "doesn't has처럼 has를 그대로 쓰기"
+    }
+  ]
+}
