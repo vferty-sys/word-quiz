@@ -1,0 +1,287 @@
+{
+  "unitId": "m1-g07",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "과거시제 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g07-amc01",
+      "type": "mc",
+      "instruction": "다음 중 과거형이 둘 다 바르게 짝지어진 것을 고르세요.",
+      "text": "",
+      "options": [
+        "stay - stayed, cry - cried",
+        "enjoy - enjoied, plan - planned",
+        "stop - stoped, try - tried",
+        "study - studied, hope - hopeed"
+      ],
+      "answer": 0,
+      "explanation": "모음+y는 ed만(stayed, enjoyed), 자음+y는 -ied(cried), 단모음+단자음은 자음을 겹쳐요(stopped). -e로 끝나면 d만 붙여요.",
+      "trap": "모음+y와 자음+y 헷갈리기, 자음 겹치기 빼먹기, -e 뒤에 ed 붙이기"
+    },
+    {
+      "id": "m1-g07-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 be동사가 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "My grandparents ___ in Jeju last summer.",
+        "You ___ late for the class yesterday.",
+        "Everyone in my class ___ happy last Friday.",
+        "Tom and his sister ___ at the park an hour ago."
+      ],
+      "answer": 2,
+      "explanation": "Everyone은 단수라서 was예요. 나머지(복수 주어, you)는 모두 were예요.",
+      "trap": "Everyone을 '모두'라서 복수로 생각하기, you에 was 쓰기"
+    },
+    {
+      "id": "m1-g07-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We ___ any fish in the river yesterday.",
+      "options": [
+        "didn't caught",
+        "didn't catch",
+        "don't catch",
+        "weren't catch"
+      ],
+      "answer": 1,
+      "explanation": "과거 부정은 didn't + 동사원형이에요. caught(과거형)가 아니라 catch예요.",
+      "trap": "yesterday라서 didn't 뒤에도 과거형 caught 쓰기"
+    },
+    {
+      "id": "m1-g07-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Last night, my sister ___ a book and went to bed early.",
+      "options": [
+        "reads",
+        "read",
+        "readed",
+        "is reading"
+      ],
+      "answer": 1,
+      "explanation": "어젯밤 일이라 과거예요. read의 과거형은 모양이 같은 read[레드]예요.",
+      "trap": "read를 현재형으로만 생각해 reads 고르기, readed 쓰기"
+    },
+    {
+      "id": "m1-g07-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The flowers in the garden ___ very pretty last spring.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "주어는 the garden이 아니라 The flowers(복수)이고 지난봄 일이라 were예요.",
+      "trap": "빈칸 바로 앞 the garden(단수)에 맞춰 was 고르기"
+    },
+    {
+      "id": "m1-g07-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Did you and Mina go to the concert?\nB: Yes, ___.",
+      "options": [
+        "we did",
+        "I did",
+        "we were",
+        "we do"
+      ],
+      "answer": 0,
+      "explanation": "you and Mina는 두 사람이라 we로, Did로 물었으니 did로 대답해요.",
+      "trap": "you를 보고 I로 대답하기, Did 질문에 were·do로 대답하기"
+    },
+    {
+      "id": "m1-g07-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ your parents at home last night?",
+      "options": [
+        "Did",
+        "Were",
+        "Was",
+        "Do"
+      ],
+      "answer": 1,
+      "explanation": "at home(집에 있다)은 be동사 문장이에요. 과거이고 your parents가 복수라 Were예요.",
+      "trap": "과거 의문문은 늘 Did라고 생각하기, your를 보고 Was 쓰기"
+    },
+    {
+      "id": "m1-g07-amc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I put my bag on the desk yesterday.",
+        "She didn't come to school yesterday.",
+        "My dad cutted the cake last night.",
+        "They were very hungry after the game."
+      ],
+      "answer": 2,
+      "explanation": "cut은 과거형도 cut이에요. put도 과거형이 put이라서 첫 번째 문장은 맞아요.",
+      "trap": "put을 현재형으로 생각해 틀렸다고 고르기, cut에 -ed 붙이기"
+    },
+    {
+      "id": "m1-g07-amc09",
+      "type": "mc",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nHe went to the library yesterday.",
+      "text": "",
+      "options": [
+        "He didn't went to the library yesterday.",
+        "He didn't go to the library yesterday.",
+        "He wasn't go to the library yesterday.",
+        "He doesn't go to the library yesterday."
+      ],
+      "answer": 1,
+      "explanation": "과거 부정은 didn't + 동사원형이라 went가 go로 바뀌어요.",
+      "trap": "didn't 뒤에 과거형 went를 그대로 두기, wasn't 쓰기"
+    },
+    {
+      "id": "m1-g07-amc10",
+      "type": "mc",
+      "instruction": "다음 문장을 의문문으로 바르게 바꾼 것을 고르세요.\nThe test was easy.",
+      "text": "",
+      "options": [
+        "Did the test easy?",
+        "Was the test easy?",
+        "Did the test was easy?",
+        "Were the test easy?"
+      ],
+      "answer": 1,
+      "explanation": "be동사 문장은 Did가 아니라 be동사를 주어 앞으로 옮겨요. the test는 단수라 Was예요.",
+      "trap": "과거 의문문은 늘 Did라고 생각하기, Were 쓰기"
+    },
+    {
+      "id": "m1-g07-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Yesterday, my sister ___ for the test until midnight.",
+      "options": [
+        "studies",
+        "studied",
+        "studyed",
+        "study"
+      ],
+      "answer": 1,
+      "explanation": "어제 일이라 과거형이고, 자음+y로 끝나는 study는 y를 i로 바꿔 studied예요.",
+      "trap": "my sister를 보고 현재형 studies 고르기, studyed 쓰기"
+    },
+    {
+      "id": "m1-g07-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you have a good time at the party last night?",
+      "options": [
+        "Were",
+        "Did",
+        "Do",
+        "Was"
+      ],
+      "answer": 1,
+      "explanation": "have는 일반동사라서 과거 의문문은 Did + 주어 + 동사원형이에요.",
+      "trap": "과거라서 Were를 고르기, have가 있으니 Do 쓰기"
+    },
+    {
+      "id": "m1-g07-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ my bag on the chair an hour ago. (put)",
+      "answers": [
+        "put"
+      ],
+      "explanation": "put은 과거형도 put이에요. an hour ago(한 시간 전)라서 과거예요.",
+      "trap": "putted처럼 -ed 붙이기"
+    },
+    {
+      "id": "m1-g07-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We ___ a party for Mom last week. (plan)",
+      "answers": [
+        "planned"
+      ],
+      "explanation": "단모음 + 단자음으로 끝나는 plan은 n을 한 번 더 쓰고 -ed를 붙여 planned예요.",
+      "trap": "planed처럼 n을 한 번만 쓰기"
+    },
+    {
+      "id": "m1-g07-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My friends and I ___ at the beach last summer. (be)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "My friends and I는 복수라서 was가 아니라 were예요.",
+      "trap": "바로 앞 I에 맞춰 was 쓰기"
+    },
+    {
+      "id": "m1-g07-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She ___ anything at the store yesterday. (not, buy)",
+      "answers": [
+        "didn't buy",
+        "did not buy"
+      ],
+      "explanation": "과거 부정은 didn't + 동사원형이라 didn't buy예요.",
+      "trap": "didn't bought처럼 과거형 쓰기"
+    },
+    {
+      "id": "m1-g07-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 영화는 재미있었고, 우리는 팝콘을 많이 먹었다.",
+      "hint": "The movie, fun, eat, a lot of popcorn",
+      "modelAnswers": [
+        "The movie was fun, and we ate a lot of popcorn.",
+        "The movie was fun and we ate a lot of popcorn.",
+        "The movie was interesting, and we ate a lot of popcorn."
+      ],
+      "explanation": "지난 일이라 was와 eat의 과거형 ate를 써요.",
+      "trap": "eated처럼 -ed 붙이기, is 쓰기"
+    },
+    {
+      "id": "m1-g07-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 어제 그 책을 읽었니?",
+      "hint": "read, the book, yesterday",
+      "modelAnswers": [
+        "Did you read the book yesterday?"
+      ],
+      "explanation": "과거 의문문은 Did + 주어 + 동사원형이에요. 원형 read를 써요.",
+      "trap": "Did you readed ~?처럼 과거형 쓰기"
+    },
+    {
+      "id": "m1-g07-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 남동생과 나는 지난 주말에 집에 없었다.",
+      "hint": "My brother and I, at home, last weekend",
+      "modelAnswers": [
+        "My brother and I were not at home last weekend.",
+        "My brother and I weren't at home last weekend.",
+        "My little brother and I weren't at home last weekend.",
+        "My younger brother and I weren't at home last weekend."
+      ],
+      "explanation": "My brother and I는 복수라서 were not(weren't)이에요.",
+      "trap": "바로 앞 I에 맞춰 wasn't 쓰기, didn't 쓰기"
+    },
+    {
+      "id": "m1-g07-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 어젯밤에 숙제를 하지 않았다.",
+      "hint": "do, homework, last night",
+      "modelAnswers": [
+        "She didn't do her homework last night.",
+        "She did not do her homework last night."
+      ],
+      "explanation": "과거 부정은 didn't + 동사원형이라 didn't do예요.",
+      "trap": "didn't did처럼 과거형 쓰기"
+    }
+  ]
+}

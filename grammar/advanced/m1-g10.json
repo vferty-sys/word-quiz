@@ -1,0 +1,283 @@
+{
+  "unitId": "m1-g10",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "의문사 의문문 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g10-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Who ___ the piano in your family?\nB: My sister does.",
+      "options": [
+        "play",
+        "plays",
+        "do play",
+        "playing"
+      ],
+      "answer": 1,
+      "explanation": "who가 주어일 때는 3인칭 단수로 봐서 plays예요. do/does를 따로 쓰지 않아요.",
+      "trap": "의문문이라 do를 넣기, who를 복수로 생각해 play 쓰기"
+    },
+    {
+      "id": "m1-g10-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Who ___ yesterday?\nB: I called my grandma.",
+      "options": [
+        "called you",
+        "did you call",
+        "you called",
+        "did you called"
+      ],
+      "answer": 1,
+      "explanation": "'네가 누구에게 전화했니?'라서 who가 목적어예요. 그래서 did you call이에요.",
+      "trap": "who가 주어인 질문(Who called you?)과 헷갈리기, did 뒤에 called 쓰기"
+    },
+    {
+      "id": "m1-g10-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ milk do you drink every day?\nB: Two glasses.",
+      "options": [
+        "many",
+        "much",
+        "often",
+        "long"
+      ],
+      "answer": 1,
+      "explanation": "milk는 셀 수 없는 명사라서 how much예요. 대답의 glasses(잔)는 세는 단위일 뿐이에요.",
+      "trap": "대답의 Two glasses만 보고 how many 고르기"
+    },
+    {
+      "id": "m1-g10-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How many students ___ in your class?\nB: There are 25.",
+      "options": [
+        "is there",
+        "are there",
+        "there are",
+        "do there"
+      ],
+      "answer": 1,
+      "explanation": "how many students(복수)를 묻고 There are로 대답하니 are there예요. 의문문이라 순서가 바뀌어요.",
+      "trap": "평서문 순서 there are 쓰기, is 쓰기"
+    },
+    {
+      "id": "m1-g10-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ shoes are these?\nB: They're my brother's.",
+      "options": [
+        "Who's",
+        "Whose",
+        "Who",
+        "Which's"
+      ],
+      "answer": 1,
+      "explanation": "'누구의'는 whose예요. who's는 who is의 줄임말이에요.",
+      "trap": "소리가 같은 Who's 고르기"
+    },
+    {
+      "id": "m1-g10-amc06",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What time does your dad gets up?",
+        "What time your dad gets up?",
+        "What time does your dad get up?",
+        "What time do your dad get up?"
+      ],
+      "answer": 2,
+      "explanation": "의문사 + does + 주어 + 동사원형이에요. does 뒤라서 gets가 아니라 get이에요.",
+      "trap": "does 뒤에 gets 쓰기, does를 빼기, do 쓰기"
+    },
+    {
+      "id": "m1-g10-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Where ___ the keys to my room?",
+      "options": [
+        "is",
+        "are",
+        "do",
+        "does"
+      ],
+      "answer": 1,
+      "explanation": "주어는 my room이 아니라 the keys(복수)라서 are예요.",
+      "trap": "빈칸에서 먼 주어 대신 my room(단수)에 맞춰 is 고르기"
+    },
+    {
+      "id": "m1-g10-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How long did you stay in Busan?\nB: ___",
+      "options": [
+        "By train.",
+        "For three days.",
+        "Last summer.",
+        "Yes, I did."
+      ],
+      "answer": 1,
+      "explanation": "how long은 '얼마나 오래'라서 기간(for three days)으로 대답해요.",
+      "trap": "how(어떻게)·when(언제)으로 생각하기, 의문사 질문에 Yes로 대답하기"
+    },
+    {
+      "id": "m1-g10-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Why didn't you come to the party?\nB: ___",
+      "options": [
+        "Yes, I did.",
+        "Because I was sick.",
+        "At my house.",
+        "With my friends."
+      ],
+      "answer": 1,
+      "explanation": "why로 물으면 이유(Because ~)로 대답해요. 의문사 의문문에는 Yes/No로 대답하지 않아요.",
+      "trap": "didn't를 보고 Yes/No로 대답하기"
+    },
+    {
+      "id": "m1-g10-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: How ___ is the river?\nB: It's 500 kilometers long.",
+      "options": [
+        "many",
+        "long",
+        "far",
+        "often"
+      ],
+      "answer": 1,
+      "explanation": "길이가 '얼마나 긴지'는 how long으로 물어요. 대답의 long이 힌트예요.",
+      "trap": "kilometers를 보고 how far 고르기"
+    },
+    {
+      "id": "m1-g10-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Who ___ this cake? It's delicious.\nB: My mom did.",
+      "options": [
+        "is made",
+        "made",
+        "did made",
+        "make"
+      ],
+      "answer": 1,
+      "explanation": "who가 주어인 과거 질문이라 Who made ~?예요. 대답도 My mom did.(과거)예요.",
+      "trap": "did를 넣어 did made 쓰기, 현재형 make 쓰기"
+    },
+    {
+      "id": "m1-g10-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 do와 does 중 알맞은 것을 넣을 때, 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Where ___ your sister work?",
+        "What ___ Tom want for his birthday?",
+        "How ___ you get to school?",
+        "When ___ the bus leave?"
+      ],
+      "answer": 2,
+      "explanation": "주어가 you라서 do예요. 나머지는 모두 3인칭 단수 주어라 does예요.",
+      "trap": "주어를 보지 않고 의문사만 보고 고르기"
+    },
+    {
+      "id": "m1-g10-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Who ___ next to you in class?\nB: Jisu sits next to me. (sit)",
+      "answers": [
+        "sits"
+      ],
+      "explanation": "who가 주어일 때는 단수로 봐서 sits예요.",
+      "trap": "의문문이라 동사원형 sit 쓰기"
+    },
+    {
+      "id": "m1-g10-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: How ___ times a week do you swim?\nB: Three times. (의문사와 함께 쓰는 말)",
+      "answers": [
+        "many"
+      ],
+      "explanation": "times(횟수)는 셀 수 있는 명사의 복수라서 how many times예요.",
+      "trap": "'얼마나 자주'라서 often 쓰기"
+    },
+    {
+      "id": "m1-g10-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Where ___ you and your sister last night?\nB: We were at the library. (be동사)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "you and your sister는 복수이고 어젯밤 일이라 were예요.",
+      "trap": "바로 앞 your sister만 보고 was 쓰기"
+    },
+    {
+      "id": "m1-g10-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ is your cat?\nB: She is two years old. (How를 포함한 두 단어)",
+      "answers": [
+        "How old"
+      ],
+      "explanation": "나이는 how old로 물어요.",
+      "trap": "two를 보고 How many 쓰기"
+    },
+    {
+      "id": "m1-g10-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "누가 이 방을 청소하니?",
+      "hint": "Who, clean, this room",
+      "modelAnswers": [
+        "Who cleans this room?"
+      ],
+      "explanation": "who가 주어일 때는 단수로 봐서 cleans예요. do/does를 쓰지 않아요.",
+      "trap": "Who clean ~?, Who does clean ~?처럼 쓰기"
+    },
+    {
+      "id": "m1-g10-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너의 남동생은 몇 시에 자니?",
+      "hint": "What time, your brother, go to bed",
+      "modelAnswers": [
+        "What time does your brother go to bed?",
+        "What time does your little brother go to bed?",
+        "What time does your younger brother go to bed?"
+      ],
+      "explanation": "의문사 + does + 주어 + 동사원형이라 does your brother go예요.",
+      "trap": "does 뒤에 goes 쓰기, do 쓰기"
+    },
+    {
+      "id": "m1-g10-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 어제 왜 학교에 늦었니?",
+      "hint": "Why, late for school, yesterday",
+      "modelAnswers": [
+        "Why were you late for school yesterday?"
+      ],
+      "explanation": "late는 형용사라서 be동사 문장이에요. 과거이고 you라서 were예요.",
+      "trap": "Why did you late ~?처럼 did 쓰기"
+    },
+    {
+      "id": "m1-g10-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 박물관에는 그림이 몇 점 있니?",
+      "hint": "How many, paintings, there, the museum",
+      "modelAnswers": [
+        "How many paintings are there in the museum?",
+        "How many pictures are there in the museum?"
+      ],
+      "explanation": "how many + 복수 명사이고, 복수라서 are there예요.",
+      "trap": "How much paintings, is there처럼 쓰기"
+    }
+  ]
+}

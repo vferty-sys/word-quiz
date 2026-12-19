@@ -1,0 +1,291 @@
+{
+  "unitId": "m1-g08",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "미래 표현 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g08-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "There will ___ a school festival next week.",
+      "options": [
+        "is",
+        "be",
+        "are",
+        "being"
+      ],
+      "answer": 1,
+      "explanation": "will 뒤에는 동사원형이 와요. There is의 is도 will 뒤에서는 be가 돼요.",
+      "trap": "There is에 익숙해서 will is·will are로 쓰기"
+    },
+    {
+      "id": "m1-g08-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The students in my class ___ going to clean the park this Saturday.",
+      "options": [
+        "is",
+        "are",
+        "will",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "주어는 my class가 아니라 The students(복수)라서 are going to예요.",
+      "trap": "빈칸 바로 앞 my class(단수)에 맞춰 is 고르기, will going to 쓰기"
+    },
+    {
+      "id": "m1-g08-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She will happy at the party.",
+        "She will be happy at the party.",
+        "She wills be happy at the party.",
+        "She will is happy at the party."
+      ],
+      "answer": 1,
+      "explanation": "happy(형용사) 앞에는 be동사가 필요해요. will 뒤라서 원형 be를 써요.",
+      "trap": "will 뒤에 be를 빼먹기, will is로 쓰기"
+    },
+    {
+      "id": "m1-g08-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tomorrow, Minsu ___ his grandmother in Busan.",
+      "options": [
+        "visited",
+        "will visit",
+        "will visits",
+        "is going visit"
+      ],
+      "answer": 1,
+      "explanation": "내일 일이라 will + 동사원형이에요. 주어가 3인칭 단수여도 will 뒤에 -s를 붙이지 않아요.",
+      "trap": "Minsu를 보고 will visits 쓰기, going 뒤에 to 빼기"
+    },
+    {
+      "id": "m1-g08-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ late for the meeting tomorrow.",
+      "options": [
+        "won't be",
+        "won't",
+        "won't am",
+        "am not will"
+      ],
+      "answer": 0,
+      "explanation": "late(형용사) 앞에는 be가 필요하고, won't 뒤에는 원형 be가 와요.",
+      "trap": "won't late처럼 be를 빼기, won't am 쓰기"
+    },
+    {
+      "id": "m1-g08-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Will you and your sister come to my birthday party?\nB: Yes, ___.",
+      "options": [
+        "we will",
+        "I will",
+        "we'll",
+        "we are"
+      ],
+      "answer": 0,
+      "explanation": "you and your sister는 두 사람이라 we로, Will로 물었으니 will로 대답해요. Yes 대답은 줄이지 않아요.",
+      "trap": "you를 보고 I로 대답하기, Yes 뒤에 we'll로 줄이기"
+    },
+    {
+      "id": "m1-g08-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Are your parents going to buy a new car?\nB: No, ___.",
+      "options": [
+        "they not",
+        "they aren't",
+        "they don't",
+        "they isn't"
+      ],
+      "answer": 1,
+      "explanation": "Are ~ going to?로 물으면 be동사로 대답해요. your parents는 they이고 부정은 aren't예요.",
+      "trap": "일반동사처럼 don't로 대답하기, isn't 쓰기"
+    },
+    {
+      "id": "m1-g08-amc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "We are going to have lunch at one.",
+        "It will be sunny this afternoon.",
+        "He is going to plays tennis tomorrow.",
+        "I won't watch TV tonight."
+      ],
+      "answer": 2,
+      "explanation": "be going to 뒤에는 동사원형이 와요. plays가 아니라 play예요.",
+      "trap": "주어 He를 보고 going to 뒤에 plays 쓰기"
+    },
+    {
+      "id": "m1-g08-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "There ___ going to be a big concert in the park.",
+      "options": [
+        "is",
+        "are",
+        "will",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "There is going to be ~(~이 있을 예정이다)예요. a big concert가 단수라 is를 써요.",
+      "trap": "will going to처럼 섞어 쓰기, are 쓰기"
+    },
+    {
+      "id": "m1-g08-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ your brother be at home this evening?",
+      "options": [
+        "Is",
+        "Will",
+        "Does",
+        "Do"
+      ],
+      "answer": 1,
+      "explanation": "뒤에 동사원형 be가 있으니 Will로 물어요. Is·Does 뒤에는 be가 올 수 없어요.",
+      "trap": "your brother를 보고 Is·Does 고르기"
+    },
+    {
+      "id": "m1-g08-amc11",
+      "type": "mc",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nMy dad will come home early tonight.",
+      "text": "",
+      "options": [
+        "My dad won't comes home early tonight.",
+        "My dad won't come home early tonight.",
+        "My dad doesn't will come home early tonight.",
+        "My dad will don't come home early tonight."
+      ],
+      "answer": 1,
+      "explanation": "will의 부정은 will not(won't) + 동사원형이에요. comes가 아니라 come이에요.",
+      "trap": "My dad를 보고 comes 쓰기, doesn't·don't를 will과 같이 쓰기"
+    },
+    {
+      "id": "m1-g08-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 be동사가 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "My mom ___ going to cook dinner.",
+        "The weather ___ going to be cold.",
+        "Everyone in my family ___ going to go camping.",
+        "My friends ___ going to play soccer."
+      ],
+      "answer": 3,
+      "explanation": "My friends는 복수라 are예요. 나머지는 모두 단수라 is예요(Everyone도 단수).",
+      "trap": "Everyone을 복수로 생각하기, my family를 보고 헷갈리기"
+    },
+    {
+      "id": "m1-g08-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He ___ his homework after dinner. (do, be going to를 써서)",
+      "answers": [
+        "is going to do"
+      ],
+      "explanation": "be going to 뒤에는 동사원형이 와요. He라서 is going to do예요.",
+      "trap": "is going to does처럼 -es 붙이기, is 빼기"
+    },
+    {
+      "id": "m1-g08-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We ___ TV tonight. (not, watch, be going to를 써서)",
+      "answers": [
+        "aren't going to watch",
+        "are not going to watch"
+      ],
+      "explanation": "be going to의 부정은 be동사 + not + going to예요. We라서 aren't going to watch예요.",
+      "trap": "don't going to처럼 don't 쓰기"
+    },
+    {
+      "id": "m1-g08-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Will your parents come to the school concert?\nB: No, they ___.",
+      "answers": [
+        "won't",
+        "will not"
+      ],
+      "explanation": "Will로 물으면 will로 대답해요. 부정은 won't(will not)예요.",
+      "trap": "don't·aren't로 대답하기"
+    },
+    {
+      "id": "m1-g08-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The new library ___ next month. (open, will을 써서)",
+      "answers": [
+        "will open"
+      ],
+      "explanation": "will 뒤에는 동사원형이에요. 주어가 단수여도 will opens가 아니에요.",
+      "trap": "will opens처럼 -s 붙이기"
+    },
+    {
+      "id": "m1-g08-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내일 운동장에서 축구 시합이 있을 것이다.",
+      "hint": "There, will, a soccer game, playground, tomorrow",
+      "modelAnswers": [
+        "There will be a soccer game on the playground tomorrow.",
+        "There will be a soccer game in the playground tomorrow.",
+        "Tomorrow there will be a soccer game on the playground."
+      ],
+      "explanation": "There is의 미래는 There will be예요. will 뒤에는 원형 be를 써요.",
+      "trap": "There will is처럼 쓰기, be 빼기"
+    },
+    {
+      "id": "m1-g08-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 부모님은 이번 주말에 할머니를 찾아뵐 예정이다.",
+      "hint": "My parents, be going to, visit, grandmother, this weekend",
+      "modelAnswers": [
+        "My parents are going to visit my grandmother this weekend.",
+        "My parents are going to visit my grandma this weekend.",
+        "My parents are going to visit my grandmother's house this weekend.",
+        "My parents are going to visit my grandma's house this weekend."
+      ],
+      "explanation": "My parents는 복수라 are going to이고, 뒤에 동사원형 visit을 써요.",
+      "trap": "is going to 쓰기, going to visiting 쓰기"
+    },
+    {
+      "id": "m1-g08-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 내일 바쁘지 않을 것이다.",
+      "hint": "busy, tomorrow",
+      "modelAnswers": [
+        "He won't be busy tomorrow.",
+        "He will not be busy tomorrow."
+      ],
+      "explanation": "busy(형용사) 앞에는 be가 필요해요. won't 뒤라서 원형 be를 써요.",
+      "trap": "He won't busy처럼 be 빼기"
+    },
+    {
+      "id": "m1-g08-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너의 언니는 내년에 대학생이 될 거니?",
+      "hint": "your sister, be, a college student, next year",
+      "modelAnswers": [
+        "Will your sister be a college student next year?",
+        "Will your sister be a university student next year?",
+        "Will your older sister be a college student next year?",
+        "Will your older sister be a university student next year?"
+      ],
+      "explanation": "Will + 주어 + 동사원형이라 Will your sister be ~?예요.",
+      "trap": "Will your sister is ~?·Is your sister will ~?처럼 쓰기"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "unitId": "m1-g04",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "대명사 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g04-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ is very hot today.",
+        "___ is ten o'clock now.",
+        "___ is Saturday today.",
+        "The baby bird is in ___ nest."
+      ],
+      "answer": 3,
+      "explanation": "날씨·시간·요일은 주어 It, '그것의'는 its예요. it's(it is)와 its를 헷갈리지 마세요.",
+      "trap": "its(그것의)와 it·it's를 같은 말로 생각하기"
+    },
+    {
+      "id": "m1-g04-amc02",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "These are my sister's dolls.",
+        "Those boxes are very heavy.",
+        "This cookies are delicious.",
+        "That is our new teacher."
+      ],
+      "answer": 2,
+      "explanation": "cookies는 복수라서 This가 아니라 These를 써야 해요. this·that은 단수, these·those는 복수예요.",
+      "trap": "복수 명사 앞에 단수 This 쓰기"
+    },
+    {
+      "id": "m1-g04-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This present is for you and ___. (나)",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "answer": 1,
+      "explanation": "for(~을 위해) 뒤에는 목적격이 와요. you and 뒤라도 I가 아니라 me예요.",
+      "trap": "and 뒤라서 주격 I를 고르기"
+    },
+    {
+      "id": "m1-g04-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Your hair is long, but ___ is short. (그녀의 것)",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "she's"
+      ],
+      "answer": 2,
+      "explanation": "'그녀의 것'은 소유대명사 hers예요. her는 뒤에 명사가 있어야 해요(her hair).",
+      "trap": "her(그녀의)와 hers(그녀의 것)를 헷갈리기"
+    },
+    {
+      "id": "m1-g04-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My parents love ___ garden.",
+      "options": [
+        "there",
+        "their",
+        "they're",
+        "them"
+      ],
+      "answer": 1,
+      "explanation": "'그들의'는 their예요. there(거기)와 they're(they are)는 소리만 같아요.",
+      "trap": "소리가 같은 there·they're 고르기"
+    },
+    {
+      "id": "m1-g04-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "These are not your socks. Yours ___ in the drawer.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Yours는 '너의 양말들'을 뜻해서 복수예요. 그래서 are를 써요.",
+      "trap": "Yours를 한 단어라서 단수로 생각해 is 고르기"
+    },
+    {
+      "id": "m1-g04-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have two new books. I like ___ a lot.",
+      "options": [
+        "it",
+        "them",
+        "they",
+        "their"
+      ],
+      "answer": 1,
+      "explanation": "two new books(복수)를 받는 목적격은 them이에요. 물건이라도 여러 개면 it이 아니에요.",
+      "trap": "물건이라서 it 고르기, 주격 they 고르기"
+    },
+    {
+      "id": "m1-g04-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The trees lose ___ leaves in fall.",
+      "options": [
+        "its",
+        "their",
+        "it's",
+        "they"
+      ],
+      "answer": 1,
+      "explanation": "The trees는 복수라서 '그것들의'인 their를 써요.",
+      "trap": "나무는 물건이라 its 고르기"
+    },
+    {
+      "id": "m1-g04-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Is this your umbrella?\nB: No, it isn't. ___ is over there. (내 것)",
+      "options": [
+        "My",
+        "Mine",
+        "Me",
+        "I"
+      ],
+      "answer": 1,
+      "explanation": "'내 것'은 mine이에요. 문장 맨 앞이라 Mine으로 써요. My는 뒤에 명사가 있어야 해요.",
+      "trap": "My와 Mine을 헷갈리기"
+    },
+    {
+      "id": "m1-g04-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Him is my best friend.",
+        "This book is her.",
+        "Mina and he are in the same class.",
+        "Please tell they the news."
+      ],
+      "answer": 2,
+      "explanation": "주어 자리에는 주격(he), '그녀의 것'은 hers, tell 뒤에는 목적격(them)을 써요.",
+      "trap": "and 뒤 주어를 목적격 him으로 바꿔 생각하기"
+    },
+    {
+      "id": "m1-g04-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina and Jisu are sisters. ___ mom is a doctor.",
+      "options": [
+        "Her",
+        "Their",
+        "They're",
+        "Theirs"
+      ],
+      "answer": 1,
+      "explanation": "Mina and Jisu 두 사람의 엄마라서 their를 써요.",
+      "trap": "바로 앞 Jisu(한 사람)에 맞춰 Her 고르기"
+    },
+    {
+      "id": "m1-g04-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ water is very cold. (이)",
+      "options": [
+        "This",
+        "These",
+        "Those",
+        "They"
+      ],
+      "answer": 0,
+      "explanation": "water는 셀 수 없어서 단수로 써요. 그래서 '이'는 This예요.",
+      "trap": "물은 양이 많으니 복수로 생각해 These 고르기"
+    },
+    {
+      "id": "m1-g04-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My sister and I share a room. It is ___ room. (우리의)",
+      "answers": [
+        "our"
+      ],
+      "explanation": "'우리의'는 소유격 our예요. 뒤에 room이 있어서 ours가 아니에요.",
+      "trap": "ours(우리의 것)나 we 쓰기"
+    },
+    {
+      "id": "m1-g04-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is not your umbrella. ___ is blue. (너의 것)",
+      "answers": [
+        "Yours"
+      ],
+      "explanation": "'너의 것'은 소유대명사 yours예요. 뒤에 명사가 없어서 your가 아니에요.",
+      "trap": "your(너의)를 쓰기"
+    },
+    {
+      "id": "m1-g04-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The tree is very old. ___ leaves are yellow. (그것의)",
+      "answers": [
+        "Its"
+      ],
+      "explanation": "'그것의'는 its예요. it's는 it is의 줄임말이라 여기에 쓸 수 없어요.",
+      "trap": "it's(it is)를 쓰기"
+    },
+    {
+      "id": "m1-g04-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I don't know those girls. Do you know ___? (그들을)",
+      "answers": [
+        "them"
+      ],
+      "explanation": "know 뒤 '그들을'은 목적격 them이에요.",
+      "trap": "앞의 those를 따라 쓰기, 주격 they 쓰기"
+    },
+    {
+      "id": "m1-g04-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 신발은 너의 것이니?",
+      "hint": "shoes, yours",
+      "modelAnswers": [
+        "Are these shoes yours?",
+        "Are these yours?"
+      ],
+      "explanation": "shoes는 복수라서 these와 Are를 써요. '너의 것'은 yours예요.",
+      "trap": "Is this shoes ~?처럼 단수로 쓰기, your 쓰기"
+    },
+    {
+      "id": "m1-g04-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 새들은 자기 둥지에 있다.",
+      "hint": "The birds, in, nests",
+      "modelAnswers": [
+        "The birds are in their nests.",
+        "The birds are in their nest."
+      ],
+      "explanation": "The birds는 복수라서 their를 써요. are도 복수 주어에 맞춰요.",
+      "trap": "새는 동물이라 its 쓰기, is 쓰기"
+    },
+    {
+      "id": "m1-g04-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "미나와 그는 내 가장 친한 친구들이다.",
+      "hint": "Mina, he, best friends",
+      "modelAnswers": [
+        "Mina and he are my best friends.",
+        "He and Mina are my best friends."
+      ],
+      "explanation": "주어 자리라서 주격 he를 써요. 두 사람이라 are예요.",
+      "trap": "Mina and him처럼 목적격 쓰기"
+    },
+    {
+      "id": "m1-g04-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "지금 밖은 춥고 어둡다.",
+      "hint": "cold, dark, outside",
+      "modelAnswers": [
+        "It is cold and dark outside now.",
+        "It's cold and dark outside now.",
+        "It is cold and dark outside.",
+        "It's cold and dark outside."
+      ],
+      "explanation": "날씨나 밝기를 말할 때는 뜻이 없는 주어 It을 써요.",
+      "trap": "주어 없이 Is cold ~ 쓰기, This/That을 주어로 쓰기"
+    }
+  ]
+}

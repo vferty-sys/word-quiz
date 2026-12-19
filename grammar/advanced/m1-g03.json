@@ -1,0 +1,283 @@
+{
+  "unitId": "m1-g03",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "명사와 관사 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g03-amc01",
+      "type": "mc",
+      "instruction": "다음 중 관사가 바르게 쓰인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "a hour",
+        "an uniform",
+        "a useful book",
+        "an university"
+      ],
+      "answer": 2,
+      "explanation": "a/an은 철자가 아니라 첫소리로 정해요. useful·uniform·university는 [유] 소리라 a, hour는 [아] 소리라 an이에요.",
+      "trap": "u·h 철자만 보고 an/a를 고르기"
+    },
+    {
+      "id": "m1-g03-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I walk for ___ hour every day.",
+        "She has ___ uncle in Canada.",
+        "He is ___ honest man.",
+        "We need ___ uniform for the club."
+      ],
+      "answer": 3,
+      "explanation": "uniform은 [유] 소리로 시작해서 a예요. hour·honest는 h 소리가 안 나고, uncle은 [어] 소리라 an이에요.",
+      "trap": "u로 시작하는 uniform에 an, h로 시작하는 hour·honest에 a 쓰기"
+    },
+    {
+      "id": "m1-g03-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I need some ___ about this city.",
+      "options": [
+        "informations",
+        "information",
+        "an information",
+        "a information"
+      ],
+      "answer": 1,
+      "explanation": "information은 셀 수 없는 명사라서 a/an도 붙이지 않고 -s도 붙이지 않아요.",
+      "trap": "some을 보고 복수형 informations 고르기"
+    },
+    {
+      "id": "m1-g03-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Two bottles of juice ___ in the fridge.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "juice는 셀 수 없지만 주어는 Two bottles(병 두 개, 복수)라서 are예요.",
+      "trap": "셀 수 없는 juice만 보고 is 고르기"
+    },
+    {
+      "id": "m1-g03-amc05",
+      "type": "mc",
+      "instruction": "다음 중 단수형과 복수형이 둘 다 바르게 짝지어진 것을 고르세요.",
+      "text": "",
+      "options": [
+        "potato - potatoes, piano - pianos",
+        "photo - photoes, tomato - tomatoes",
+        "leaf - leafs, knife - knives",
+        "tooth - teeth, child - childs"
+      ],
+      "answer": 0,
+      "explanation": "potato·tomato는 -es, piano·photo는 -s만 붙여요. leaf는 leaves, child는 children이에요.",
+      "trap": "o로 끝나면 늘 -es라고 생각하기(photoes), -f를 -ves로 안 바꾸기, child에 -s 붙이기"
+    },
+    {
+      "id": "m1-g03-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 관사(a, an, the)가 꼭 들어가야 하는 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "We play ___ basketball after school.",
+        "I have ___ dinner at seven.",
+        "She goes to work by ___ taxi.",
+        "My brother plays ___ drums in his free time."
+      ],
+      "answer": 3,
+      "explanation": "악기 앞에는 the를 써요(play the drums). 운동, 식사, by + 교통수단 앞에는 관사를 쓰지 않아요.",
+      "trap": "운동·악기를 똑같이 생각하기, by the taxi·have the dinner처럼 관사 붙이기"
+    },
+    {
+      "id": "m1-g03-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I drink a glass of milk every morning.",
+        "There are two pieces of bread on the plate.",
+        "I have a lot of homeworks today.",
+        "The sun is very hot today."
+      ],
+      "answer": 2,
+      "explanation": "homework(숙제)는 셀 수 없는 명사라서 -s를 붙이지 않아요. a lot of homework가 맞아요.",
+      "trap": "a lot of를 보고 homework에 -s 붙이기"
+    },
+    {
+      "id": "m1-g03-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The bread on the plates ___ fresh.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "주어는 the plates가 아니라 The bread예요. bread는 셀 수 없는 명사라서 is를 써요.",
+      "trap": "빈칸 바로 앞 the plates(복수)에 맞춰 are 고르기"
+    },
+    {
+      "id": "m1-g03-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It is ___ old uniform.",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 1,
+      "explanation": "관사는 바로 뒤 단어의 첫소리로 정해요. 바로 뒤가 old[오]라서 an이에요.",
+      "trap": "명사 uniform만 보고 a 고르기"
+    },
+    {
+      "id": "m1-g03-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The womans in the picture are my aunts.",
+        "There are three fishs in the pond.",
+        "The children in my class like science.",
+        "My dog has white tooths."
+      ],
+      "answer": 2,
+      "explanation": "children은 child의 복수형이라 like가 맞아요. women, fish(복수도 fish), teeth가 바른 모양이에요.",
+      "trap": "불규칙 복수형에 -s 붙이기(womans, fishs, tooths)"
+    },
+    {
+      "id": "m1-g03-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Every ___ in this school wears a uniform.",
+      "options": [
+        "students",
+        "student",
+        "a student",
+        "the students"
+      ],
+      "answer": 1,
+      "explanation": "every 뒤에는 관사 없이 단수 명사가 와요. 그래서 동사도 wears예요.",
+      "trap": "'모든'이라서 복수형 students 고르기, every 뒤에 a를 또 붙이기"
+    },
+    {
+      "id": "m1-g03-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Her hair ___ very long.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "머리카락 전체를 말하는 hair는 셀 수 없는 명사로 써서 is예요.",
+      "trap": "머리카락이 많으니 복수로 생각해 are 고르기"
+    },
+    {
+      "id": "m1-g03-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Two ___ of water are on the table. (glass)",
+      "answers": [
+        "glasses"
+      ],
+      "explanation": "glass는 s로 끝나서 -es를 붙여 glasses예요. water는 셀 수 없어서 잔을 복수로 세요.",
+      "trap": "glasss처럼 s만 붙이기, waters로 쓰기"
+    },
+    {
+      "id": "m1-g03-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "There are a lot of ___ on the ground. (leaf)",
+      "answers": [
+        "leaves"
+      ],
+      "explanation": "-f로 끝나는 leaf는 f를 v로 바꾸고 -es를 붙여 leaves예요.",
+      "trap": "leafs처럼 s만 붙이기"
+    },
+    {
+      "id": "m1-g03-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is ___ useful map. (알맞은 관사)",
+      "answers": [
+        "a"
+      ],
+      "explanation": "useful은 u로 시작하지만 [유] 소리라서 a를 써요.",
+      "trap": "u 철자만 보고 an 쓰기"
+    },
+    {
+      "id": "m1-g03-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My mom buys five ___ every week. (potato)",
+      "answers": [
+        "potatoes"
+      ],
+      "explanation": "자음 + o로 끝나는 potato는 -es를 붙여 potatoes예요.",
+      "trap": "potatos처럼 s만 붙이기"
+    },
+    {
+      "id": "m1-g03-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 매일 아침 물 두 병을 마신다.",
+      "hint": "two bottles, water, every morning",
+      "modelAnswers": [
+        "I drink two bottles of water every morning."
+      ],
+      "explanation": "water는 셀 수 없어서 bottle(병)을 복수로 세요. two bottles of water가 맞아요.",
+      "trap": "two bottles of waters처럼 water에 -s 붙이기, two bottle 쓰기"
+    },
+    {
+      "id": "m1-g03-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 한 시간 동안 피아노를 친다.",
+      "hint": "play, piano, for, hour",
+      "modelAnswers": [
+        "He plays the piano for an hour.",
+        "He plays the piano for one hour."
+      ],
+      "explanation": "악기 앞에는 the를 써요. hour는 h 소리가 안 나서 an hour예요.",
+      "trap": "play piano처럼 the 빼기, a hour 쓰기"
+    },
+    {
+      "id": "m1-g03-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 버스를 타고 학교에 가고, 점심을 함께 먹는다.",
+      "hint": "go to school, bus, have, lunch, together",
+      "modelAnswers": [
+        "We go to school by bus and have lunch together.",
+        "We go to school by bus and eat lunch together."
+      ],
+      "explanation": "by + 교통수단(by bus)과 식사(have lunch) 앞에는 관사를 쓰지 않아요.",
+      "trap": "by the bus, have a lunch처럼 관사 붙이기"
+    },
+    {
+      "id": "m1-g03-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 정보는 아주 유용하다.",
+      "hint": "information, useful",
+      "modelAnswers": [
+        "The information is very useful.",
+        "That information is very useful."
+      ],
+      "explanation": "information은 셀 수 없는 명사라서 is를 쓰고 -s를 붙이지 않아요.",
+      "trap": "informations are처럼 복수로 쓰기"
+    }
+  ]
+}

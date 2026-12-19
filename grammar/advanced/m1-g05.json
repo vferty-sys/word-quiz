@@ -1,0 +1,286 @@
+{
+  "unitId": "m1-g05",
+  "level": "advanced",
+  "grade": "중1",
+  "title": "형용사와 부사 · 고난이도",
+  "questions": [
+    {
+      "id": "m1-g05-amc01",
+      "type": "mc",
+      "instruction": "다음 중 부사를 고르세요.",
+      "text": "",
+      "options": [
+        "friendly",
+        "lovely",
+        "ugly",
+        "slowly"
+      ],
+      "answer": 3,
+      "explanation": "slowly만 부사예요. friendly·lovely·ugly는 -ly로 끝나도 형용사예요(a friendly boy).",
+      "trap": "-ly로 끝나면 모두 부사라고 생각하기"
+    },
+    {
+      "id": "m1-g05-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He works ___, so he is tired every evening. (열심히)",
+      "options": [
+        "hardly",
+        "hard",
+        "hardy",
+        "hards"
+      ],
+      "answer": 1,
+      "explanation": "'열심히'는 hard예요. hardly는 '거의 ~않다'라는 전혀 다른 뜻이에요.",
+      "trap": "부사니까 -ly를 붙여 hardly 고르기"
+    },
+    {
+      "id": "m1-g05-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Mina always walks to school.",
+        "Mina walks always to school.",
+        "Mina always walk to school.",
+        "Mina is always walks to school."
+      ],
+      "answer": 0,
+      "explanation": "빈도부사는 일반동사 앞에 와요. 주어가 3인칭 단수라 walks예요.",
+      "trap": "빈도부사를 동사 뒤에 두기, always 뒤라고 동사원형 쓰기, is를 넣기"
+    },
+    {
+      "id": "m1-g05-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 be동사가 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "There ___ a few apples in the box.",
+        "There ___ many people in the room.",
+        "There ___ a little water in the glass.",
+        "There ___ some eggs in the fridge."
+      ],
+      "answer": 2,
+      "explanation": "a little 뒤의 water는 셀 수 없어서 is예요. 나머지는 복수 명사라 are예요.",
+      "trap": "'조금'이라는 뜻만 보고 a few와 a little을 같게 생각하기"
+    },
+    {
+      "id": "m1-g05-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I need a little sugar.",
+        "He has a few good friends.",
+        "There is a little bread on the table.",
+        "She drinks a few water every day."
+      ],
+      "answer": 3,
+      "explanation": "water는 셀 수 없는 명사라서 a few가 아니라 a little을 써요.",
+      "trap": "a few와 a little을 '조금'이라는 뜻으로만 생각하기"
+    },
+    {
+      "id": "m1-g05-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "There aren't ___ chairs in this room.",
+      "options": [
+        "some",
+        "any",
+        "much",
+        "a little"
+      ],
+      "answer": 1,
+      "explanation": "부정문에는 any를 써요. chairs는 셀 수 있어서 much·a little도 쓸 수 없어요.",
+      "trap": "부정문에 some 쓰기, 셀 수 있는 명사에 much 쓰기"
+    },
+    {
+      "id": "m1-g05-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Be ___! The floor is wet.",
+      "options": [
+        "careful",
+        "carefully",
+        "care",
+        "carefulness"
+      ],
+      "answer": 0,
+      "explanation": "be 뒤에는 상태를 말하는 형용사가 와요. Be careful!(조심해!)이 맞아요.",
+      "trap": "조심해서 '행동하라'는 뜻이라 부사 carefully 고르기"
+    },
+    {
+      "id": "m1-g05-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He goes to bed ___ on weekends. (늦게)",
+      "options": [
+        "lately",
+        "late",
+        "lateness",
+        "lated"
+      ],
+      "answer": 1,
+      "explanation": "'늦게'는 형용사와 모양이 같은 부사 late예요. lately는 '최근에'라는 다른 뜻이에요.",
+      "trap": "부사니까 -ly를 붙여 lately 고르기"
+    },
+    {
+      "id": "m1-g05-amc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He is a good swimmer.",
+        "He swims well.",
+        "She speaks English good.",
+        "The weather is good today."
+      ],
+      "answer": 2,
+      "explanation": "speaks(동사)를 꾸미는 말은 부사라서 good이 아니라 well을 써요.",
+      "trap": "'잘'이라는 뜻이라 형용사 good을 동사 뒤에 쓰기"
+    },
+    {
+      "id": "m1-g05-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A few students ___ in the classroom.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "a few students는 '몇 명의 학생들', 복수라서 are예요.",
+      "trap": "'적은'이라는 뜻만 보고 단수 is 고르기"
+    },
+    {
+      "id": "m1-g05-amc11",
+      "type": "mc",
+      "instruction": "다음 중 형용사와 부사가 둘 다 바르게 짝지어진 것을 고르세요.",
+      "text": "",
+      "options": [
+        "easy - easily, gentle - gently",
+        "happy - happyly, simple - simply",
+        "busy - busily, true - truely",
+        "heavy - heavily, terrible - terribley"
+      ],
+      "answer": 0,
+      "explanation": "자음+y는 y를 i로 바꾸고 ly(easily), -le는 e를 y로 바꿔요(gently). true는 truly예요.",
+      "trap": "자음+y에 그냥 ly 붙이기(happyly), -le·-e에 ly를 그대로 붙이기(terribley, truely)"
+    },
+    {
+      "id": "m1-g05-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you usually walk to school?",
+        "Usually do you walk to school?",
+        "Do usually you walk to school?",
+        "Do you walk usually to school?"
+      ],
+      "answer": 0,
+      "explanation": "의문문에서도 빈도부사는 일반동사(walk) 바로 앞에 와요.",
+      "trap": "빈도부사를 문장 맨 앞이나 주어 앞, 동사 뒤에 두기"
+    },
+    {
+      "id": "m1-g05-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My sister ___ her room. (often, clean을 알맞은 순서와 형태로)",
+      "answers": [
+        "often cleans"
+      ],
+      "explanation": "빈도부사 often은 일반동사 앞에 오고, 주어가 3인칭 단수라 cleans예요.",
+      "trap": "cleans often처럼 동사 뒤에 두기, often clean처럼 -s 빼기"
+    },
+    {
+      "id": "m1-g05-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Please close the door ___. (gentle)",
+      "answers": [
+        "gently"
+      ],
+      "explanation": "-le로 끝나는 형용사는 e를 y로 바꿔 부사를 만들어요. gentle → gently예요.",
+      "trap": "gentlely처럼 ly를 그대로 붙이기"
+    },
+    {
+      "id": "m1-g05-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I have ___ questions for you. (a few / a little 중 하나)",
+      "answers": [
+        "a few"
+      ],
+      "explanation": "questions는 셀 수 있는 명사의 복수라서 a few를 써요.",
+      "trap": "'조금'이라는 뜻만 보고 a little 쓰기"
+    },
+    {
+      "id": "m1-g05-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She is a very ___ person. (friend를 형용사로)",
+      "answers": [
+        "friendly"
+      ],
+      "explanation": "friend의 형용사는 friendly(친절한)예요. -ly로 끝나지만 형용사예요.",
+      "trap": "friendlily처럼 부사로 바꾸기, friend를 그대로 쓰기"
+    },
+    {
+      "id": "m1-g05-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 보통 일요일에 늦게 일어난다.",
+      "hint": "usually, get up, late, Sundays",
+      "modelAnswers": [
+        "She usually gets up late on Sundays.",
+        "She usually wakes up late on Sundays.",
+        "She usually gets up late on Sunday."
+      ],
+      "explanation": "usually는 일반동사 앞, 주어가 3인칭 단수라 gets, '늦게'는 late예요.",
+      "trap": "lately 쓰기, usually를 동사 뒤에 두기, get에 -s 빼기"
+    },
+    {
+      "id": "m1-g05-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 이 도시에 친구가 몇 명 있다.",
+      "hint": "a few, friends, this city",
+      "modelAnswers": [
+        "I have a few friends in this city."
+      ],
+      "explanation": "friends는 셀 수 있는 명사의 복수라서 a few를 써요.",
+      "trap": "a little friends처럼 쓰기"
+    },
+    {
+      "id": "m1-g05-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 아기는 조용히 잔다.",
+      "hint": "The baby, sleep, quiet",
+      "modelAnswers": [
+        "The baby sleeps quietly."
+      ],
+      "explanation": "동사 sleeps를 꾸미니까 부사 quietly를 써요. 주어가 3인칭 단수라 sleeps예요.",
+      "trap": "형용사 quiet를 그대로 쓰기, sleep에 -s 빼기"
+    },
+    {
+      "id": "m1-g05-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 집에는 의자가 하나도 없다.",
+      "hint": "There, any, chairs, my house",
+      "modelAnswers": [
+        "There aren't any chairs in my house.",
+        "There are not any chairs in my house.",
+        "There are no chairs in my house.",
+        "There aren't any chairs in our house.",
+        "There are no chairs in our house."
+      ],
+      "explanation": "부정문이라 any를 쓰고, chairs가 복수라서 There aren't예요.",
+      "trap": "부정문에 some 쓰기, There isn't 쓰기"
+    }
+  ]
+}
