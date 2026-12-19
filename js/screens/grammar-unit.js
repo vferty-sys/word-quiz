@@ -3,6 +3,8 @@
 // 예문 옆 🔊는 지금 발음(🔊) 설정을 따른다 (발음이 꺼져 있거나 영어 목소리가 없으면 버튼이 없다)
 // 틀린 문제가 있으면 [오답 다시 풀기 (N문제)] (08 문서 8장)
 // 왼쪽은 개념 카드, 오른쪽은 안내 친구와 점수·[시험 시작] (개념 카드를 내려 읽어도 오른쪽이 따라와서 버튼이 늘 보인다)
+// 고난이도 줄(U6, 08 문서 11장): 왼쪽 개념 카드 바로 위 (오른쪽 칸 아래에 두면 첫 화면 밖으로 밀려서. 오른쪽 칸은 그대로)
+//   기본 시험 ⭐가 없으면 🔒 안내, 있으면 고난이도 점수·🏆·[고난이도 시험 시작]·고난이도 틀린 문제가 있으면 [고난이도 오답 다시 풀기 (N문제)]
 // params = { unitId }
 
 Screens.grammarUnit = (function () {
@@ -11,6 +13,8 @@ Screens.grammarUnit = (function () {
     fresh: "개념 카드를 먼저 읽어 봐! 다 읽었으면 [시험 시작]. {pass}개 이상 맞히면 ⭐",
     again: "지난번 최고 {best}점! 개념 카드를 한 번 더 보고 다시 도전해 보자",
     passed: "이미 ⭐ 받았어! 다시 보면 안 나온 문제부터 나와",
+    advanced: "⭐ 받았으니 고난이도가 열렸어! 함정 문제야, {need}개 이상 맞히면 🏆",
+    trophy: "⭐에 🏆까지! 이 단원은 정말 잘 알고 있구나",
     wrong: " 틀린 문제는 [오답 다시 풀기]로 따로 연습할 수 있어"
   };
 
@@ -31,9 +35,9 @@ Screens.grammarUnit = (function () {
       .map(function (t) { return Grammar.TYPE_LABEL[t] + " " + plan[t]; }).join(" · ");
   }
 
-  // 통과하려면 맞혀야 하는 개수. 예: 10문제 → 8개
-  function passNeed(total) {
-    return Math.ceil(total * Grammar.PASS_SCORE / 100);
+  // 통과하려면 맞혀야 하는 개수. 예: 10문제 → 8개, 10문제·고난이도(90점) → 9개
+  function passNeed(total, score) {
+    return Math.ceil(total * (score || Grammar.PASS_SCORE) / 100);
   }
 
   function planTotal(plan) {
@@ -116,11 +120,77 @@ Screens.grammarUnit = (function () {
     return box;
   }
 
+  // 고난이도 줄 (U6): 잠겼으면 🔒 "기본 시험 ⭐를 받으면 열려요", 열렸으면 점수·🏆·[고난이도 시험 시작]·[고난이도 오답 다시 풀기]
+  // 왼쪽(제목·점수·안내)과 오른쪽(버튼)으로 나눈다
+  function advancedBox(u, leave) {
+    var studentId = App.data.currentStudentId;
+    var total = planTotal(u.testPlan);
+    var need = passNeed(total, Grammar.ADVANCED_PASS_SCORE);
+    var box = el("section", "grammar-advanced");
+    box.id = "grammar-advanced";
+    var info = el("div", "advanced-info");
+    box.appendChild(info);
+    var head = el("h2", "advanced-title");
+    head.appendChild(Deco.icon("trophy", 30));
+    head.appendChild(document.createTextNode("고난이도"));
+    info.appendChild(head);
+
+    if (!Grammar.advancedOpen(App.data, studentId, u.id)) {
+      box.classList.add("locked");
+      var lock = el("p", "advanced-lock");
+      lock.id = "advanced-lock";
+      lock.appendChild(Deco.icon("lock", 22));
+      lock.appendChild(document.createTextNode("기본 시험 ⭐를 받으면 열려요"));
+      info.appendChild(lock);
+      info.appendChild(el("p", "hint", "함정이 있는 어려운 문제 " + total + "문제 · " + need + "개 이상 맞히면 🏆"));
+      return box;
+    }
+
+    var stats = Grammar.unitStats(App.data, studentId, u.id, "advanced");
+    var stat = el("p", "unit-stat");
+    stat.id = "advanced-stat";
+    if (stats.tested) {
+      stat.appendChild(document.createTextNode("최근 " + stats.last + "점 · 최고 " + stats.best + "점"));
+      if (stats.passed) {
+        var badge = el("span", "unit-passed advanced-passed");
+        badge.appendChild(Deco.icon("trophy", 24));
+        badge.appendChild(document.createTextNode("통과"));
+        stat.appendChild(badge);
+      }
+    } else {
+      stat.textContent = "아직 고난이도 시험을 보지 않았어요";
+    }
+    info.appendChild(stat);
+    info.appendChild(el("p", "hint", "함정이 있는 어려운 문제 · " + planText(u.testPlan) + " (" + total + "문제) · " +
+      need + "개 이상 맞히면 🏆"));
+
+    var actions = el("div", "actions");
+    var startBtn = el("button", "btn btn-primary btn-grammar-start btn-advanced-start", "고난이도 시험 시작");
+    startBtn.id = "btn-advanced-start";
+    startBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, level: "advanced", from: "unit" }); });
+    actions.appendChild(startBtn);
+    var wrong = Grammar.wrongCount(App.data, studentId, u.id, "advanced");
+    if (wrong > 0) {
+      var retryBtn = el("button", "btn", "고난이도 오답 다시 풀기 (" + Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
+      retryBtn.id = "btn-advanced-retry";
+      retryBtn.addEventListener("click", function () {
+        leave("grammarTest", { unitId: u.id, retry: true, level: "advanced", from: "unit" });
+      });
+      actions.appendChild(retryBtn);
+    }
+    box.appendChild(actions);
+    return box;
+  }
+
   // 오른쪽 안내 친구: 말풍선 + 얼굴 + 이름 (단원마다 다른 친구)
+  // ⭐를 받은 단원에 고난이도가 있으면 고난이도를 권하고, 🏆까지 받았으면 칭찬한다 (U6)
   function guideBox(u) {
     var studentId = App.data.currentStudentId;
     var stats = Grammar.unitStats(App.data, studentId, u.id);
-    var text = stats.passed ? GUIDE.passed
+    var trophy = Grammar.unitStats(App.data, studentId, u.id, "advanced").passed;
+    var text = stats.passed && trophy ? GUIDE.trophy
+      : stats.passed && Grammar.hasAdvanced(u) ? fill(GUIDE.advanced, { need: passNeed(planTotal(u.testPlan), Grammar.ADVANCED_PASS_SCORE) })
+      : stats.passed ? GUIDE.passed
       : stats.tested ? fill(GUIDE.again, { best: stats.best })
       : fill(GUIDE.fresh, { pass: passNeed(planTotal(u.testPlan)) });
     if (Grammar.wrongCount(App.data, studentId, u.id) > 0) text += GUIDE.wrong;
@@ -167,6 +237,7 @@ Screens.grammarUnit = (function () {
 
     var layout = el("div", "select-layout");
     var main = el("div", "select-main");
+    if (Grammar.hasAdvanced(u)) main.appendChild(advancedBox(u, leave));
     main.appendChild(conceptCard(u));
     layout.appendChild(main);
     var side = el("div", "grammar-side");

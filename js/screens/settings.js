@@ -108,8 +108,9 @@ Screens.settings = (function () {
     var card = el("section", "settings-card grammar-reset-card");
     card.id = "grammar-reset-card";
     card.appendChild(el("h2", "", "문법 출제 기록"));
-    card.appendChild(el("p", "", "문법 시험은 아직 안 나온 문제부터 내요. 출제 기록을 지우면 그 단원의 모든 문제가 처음부터 다시 나와요."));
-    card.appendChild(el("p", "hint", "점수·⭐·오답노트·시험 기록은 지우지 않아요."));
+    card.appendChild(el("p", "", "문법 시험은 아직 안 나온 문제부터 내요. 출제 기록을 지우면 그 단원의 모든 문제가 처음부터 다시 나와요. " +
+      "고난이도 출제 기록도 함께 지워져요."));
+    card.appendChild(el("p", "hint", "점수·⭐·🏆·오답노트·시험 기록은 지우지 않아요."));
     var select = el("select", "settings-input grammar-reset-select");
     select.id = "grammar-reset-unit";
     card.appendChild(field("지울 단원", select));

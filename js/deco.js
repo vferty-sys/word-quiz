@@ -16,6 +16,12 @@ var Deco = (function () {
     check: '<path d="M5 12.5l4.5 4.5L19 7.5" ' + STROKE + ' stroke-width="3"/>',
     play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
     lock: '<g ' + STROKE + ' stroke-width="2.2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g>',
+    // 고난이도 통과(U6) 트로피: 컵 · 손잡이 · 받침 (코드로 그린 도형)
+    trophy: '<g stroke="#8A5A0B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">' +
+      '<path d="M7.5 6H4.5v1.2a3.6 3.6 0 0 0 3.6 3.6M16.5 6h3v1.2a3.6 3.6 0 0 1-3.6 3.6" fill="none"/>' +
+      '<path d="M7 3.5h10v5a5 5 0 0 1-10 0z" fill="#E0A82E"/>' +
+      '<path d="M10.6 13.4h2.8l.5 3.6h-3.8z" fill="#E0A82E"/>' +
+      '<rect x="7.5" y="17" width="9" height="3.5" rx="1" fill="#C98F1E"/></g>',
     heart: '<path d="' + HEART + '" fill="#E0564A"/>',
     heartEmpty: '<path d="' + HEART + '" fill="none" stroke="#C9C2B3" stroke-width="1.8"/>'
   };

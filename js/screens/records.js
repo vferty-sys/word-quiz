@@ -91,7 +91,7 @@ Screens.records = (function () {
 
   // 문법 기록 한 줄 (+ 채점 보류가 있으면 그 아래 판정 줄)
   function grammarRowsOf(r, ctx) {
-    var tr = el("tr");
+    var tr = el("tr", r.advanced ? "record-advanced" : "");
     [r.when, r.unitName, r.kindLabel].forEach(function (text) { tr.appendChild(el("td", "", text)); });
     var result = el("td");
     result.appendChild(el("span", r.attempt.retry ? "record-done" : r.passed ? "record-pass" : "record-fail", r.resultLabel));

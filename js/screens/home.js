@@ -475,7 +475,9 @@ Screens.home = {
     var summary = document.createElement("p");
     summary.id = "grammar-summary";
     summary.className = "lesson-summary";
-    summary.textContent = Books.gradeLabel(grade) + " 통과 " + count.passed + "단원 · 남은 단원 " + (count.total - count.passed) + "단원";
+    // 고난이도(U6)를 통과한 단원이 있으면 끝에 "· 🏆 고난이도 N단원"
+    summary.textContent = Books.gradeLabel(grade) + " 통과 " + count.passed + "단원 · 남은 단원 " + (count.total - count.passed) + "단원" +
+      (count.advanced > 0 ? " · 🏆 고난이도 " + count.advanced + "단원" : "");
     column.appendChild(summary);
     return column;
   },
@@ -514,12 +516,14 @@ Screens.home = {
     return tabs;
   },
 
-  // 단원 줄 하나: 번호 · 제목 · 다루는 내용 · 최근/최고 점수 · ⭐(통과). 시험을 본 단원은 [바로 시험]
+  // 단원 줄 하나: 번호 · 제목 · 다루는 내용 · 최근/최고 점수 · ⭐(통과) · 🏆(고난이도 통과, U6). 시험을 본 단원은 [바로 시험]
   // 예: 1단원 be동사, 점수 [60, 90] → "1 be동사 / be동사 현재형 am/are/is · … / 최근 90점 · 최고 90점" + ⭐ + [바로 시험]
   unitRow: function (u) {
     var stats = Grammar.unitStats(App.data, App.data.currentStudentId, u.id);
+    var advanced = Grammar.unitStats(App.data, App.data.currentStudentId, u.id, "advanced");
     var row = document.createElement("div");
-    row.className = "unit-row" + (stats.passed ? " passed" : "") + (stats.tested ? " tested" : "");
+    row.className = "unit-row" + (stats.passed ? " passed" : "") + (stats.tested ? " tested" : "") +
+      (advanced.passed ? " advanced-passed" : "");
     row.setAttribute("data-unit", u.id);
 
     var open = document.createElement("button");
@@ -548,6 +552,12 @@ Screens.home = {
       star.classList.add("unit-star");
       open.appendChild(star);
     }
+    if (advanced.passed) {
+      var trophy = Deco.icon("trophy", 28);
+      trophy.classList.add("unit-trophy");
+      trophy.title = "고난이도 통과";
+      open.appendChild(trophy);
+    }
     open.title = Books.gradeLabel(u.grade) + " 문법 " + Grammar.unitTitle(u) + " · 개념 카드 보기";
     open.addEventListener("click", function () { App.go("grammarUnit", { unitId: u.id }); });
     row.appendChild(open);
@@ -566,6 +576,7 @@ Screens.home = {
   // 옛 자료를 바꾼 뒤 한 번 보여 주는 안내 (10 문서 "단계마다 지킬 것": 바꾸기 전 백업 권하기)
   // notice = { names(U1 단어시험 단어장으로 바꾼 옛 백백시험 단어장), moved(U2 중1로 옮긴 단어장 수),
   //            clash(U2 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장), grammar(U4 문법 칸을 더함, 저장된 자료를 바꿀 때만),
+  //            advanced(U6 문법 고난이도가 생김, version 3 자료를 바꿀 때만),
   //            rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
@@ -604,6 +615,12 @@ Screens.home = {
     if (notice.grammar) {
       heading("문법 공부가 생겼어요");
       line("단어시험 칸 옆에 [문법] 칸이 생겼어요. 단원마다 개념 카드를 보고 시험을 볼 수 있어요. 단어장·진행(⭐)·기록은 그대로예요.");
+      line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
+    }
+    if (notice.advanced) {
+      heading("문법 고난이도가 생겼어요");
+      line("문법 단원의 기본 시험을 " + Grammar.PASS_SCORE + "점 이상으로 통과(⭐)하면 더 어려운 고난이도 시험 10문제가 열려요. " +
+        Grammar.ADVANCED_PASS_SCORE + "점 이상이면 🏆를 받아요. 단어장·문법 점수·⭐·기록은 그대로예요.");
       line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");

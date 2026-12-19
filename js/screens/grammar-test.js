@@ -8,7 +8,9 @@
 //     묻지 못함(꺼짐·한도·시간 초과) 또는 도우미를 안 켬 → "채점 보류" + 모범답안·해설 → [확인] (부모님이 결과·기록 화면에서 판정)
 // 주관식·영작 답에 한글이 있으면 채점하지 않고 "한/영 키를 눌러 바꿔 쓰세요" (정답이 모두 영어라서)
 // 다 풀면 기록을 저장하고 결과 화면으로. 중간에 그만두면 기록하지 않는다 (출제 기록도 그대로)
-// params = { unitId, retry(오답 다시 풀기), from("unit" | "home" | "wrongNote", 그만둘 때 돌아갈 곳) }
+// 고난이도(U6, 08 문서 11장): params.level "advanced". 고난이도 문제·출제 기록·오답 목록을 쓰고, 진행 글은 "고난이도 3 / 10"
+//   고난이도 시험은 기본 시험 ⭐가 있어야 열린다 (고난이도 오답 다시 풀기는 틀린 문제가 있으면 된다)
+// params = { unitId, retry(오답 다시 풀기), level("advanced"면 고난이도), from("unit" | "home" | "wrongNote", 그만둘 때 돌아갈 곳) }
 
 Screens.grammarTest = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
@@ -23,7 +25,8 @@ Screens.grammarTest = (function () {
   var AI_REJECTED = "AI 선생님이 틀렸다고 했어요";
   var AI_DELAY = 3000;    // AI 인정 뒤 넘어가기까지 (의견과 모범답안을 읽을 시간)
   var ANSWER_GUIDE = { short: "빈칸에 들어갈 말만 영어로 쓰세요", writing: "영어 문장으로 쓰세요" };
-  var TITLE = { test: "문법 시험", retry: "오답 다시 풀기" };
+  var TITLE = { test: "문법 시험", retry: "오답 다시 풀기", advanced: "고난이도", advancedRetry: "고난이도 오답" };
+  var LOCKED = "고난이도는 기본 시험 ⭐를 받으면 열려요";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -77,17 +80,22 @@ Screens.grammarTest = (function () {
     var studentId = App.data.currentStudentId;
     var u = Grammar.unit(params.unitId);
     var retry = !!params.retry;
-    var screen = el("div", "screen quiz-screen grammar-test");
+    var level = Grammar.isAdvanced(params.level) ? "advanced" : "basic";
+    var advanced = level === "advanced";
+    var screen = el("div", "screen quiz-screen grammar-test" + (advanced ? " grammar-test-advanced" : ""));
 
     var items = [];
-    if (u) {
+    var locked0 = !!u && advanced && !retry && !Grammar.advancedOpen(App.data, studentId, u.id);
+    if (u && !locked0) {
       items = retry
-        ? Grammar.buildRetry(u, Grammar.wrongOf(App.data, studentId, u.id), api.rng)
-        : Grammar.buildTest(u, Grammar.peek(App.data, studentId).history[u.id], api.rng);
+        ? Grammar.buildRetry(u, Grammar.wrongOf(App.data, studentId, u.id, level), api.rng, level)
+        : Grammar.buildTest(u, Grammar.peek(App.data, studentId, level).history[u.id], api.rng, level);
     }
     if (items.length === 0) {
       screen.appendChild(el("p", "notice", !u ? "문법 단원을 찾을 수 없어요"
-        : retry ? "다시 풀 틀린 문제가 없어요" : "이 단원에는 낼 문제가 없어요"));
+        : locked0 && Grammar.hasAdvanced(u) ? LOCKED
+        : retry ? (advanced ? "다시 풀 고난이도 틀린 문제가 없어요" : "다시 풀 틀린 문제가 없어요")
+        : advanced ? "이 단원에는 고난이도 문제가 없어요" : "이 단원에는 낼 문제가 없어요"));
       var backBtn = el("button", "btn", "돌아가기");
       backBtn.id = "btn-back";
       backBtn.addEventListener("click", function () { backTo(params); });
@@ -96,7 +104,7 @@ Screens.grammarTest = (function () {
       return;
     }
 
-    var title = retry ? TITLE.retry : TITLE.test;
+    var title = advanced ? (retry ? TITLE.advancedRetry : TITLE.advanced) : (retry ? TITLE.retry : TITLE.test);
     var startedAt = new Date().toISOString();
     var results = [];       // { item, given, correct, ai, feedback }
     var index = 0;
@@ -345,6 +353,7 @@ Screens.grammarTest = (function () {
         studentId: studentId,
         unit: u,
         retry: retry,
+        level: level,
         startedAt: startedAt,
         endedAt: new Date().toISOString(),
         results: results

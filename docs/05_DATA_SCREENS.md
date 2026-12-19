@@ -61,11 +61,12 @@ Attempt = {
 ### 업그레이드로 바뀌는 데이터 (2026-12-18)
 ```js
 AppData = {
-  version: 3,                       // (U2에서 2, U4에서 3으로 올렸다) 옛 자료(1·2)는 불러올 때 아래처럼 바꾸고, 지우지 않는다
+  version: 4,                       // (U2에서 2, U4에서 3, U6에서 4로 올렸다) 옛 자료(1·2·3)는 불러올 때 아래처럼 바꾸고, 지우지 않는다
   ...,
   settings: { ..., lastGrade: "m1",   // (U2) 홈에서 마지막으로 본 학년 탭. 처음이면 "m1"
               lastGrammarGrade: "m1" }, // (U4) 홈 문법 칸에서 마지막으로 본 학년 탭. 처음이면 "m1"
   grammar: GrammarData              // (U4) 문법 출제 기록·점수·오답. 08 문서 7장. 옛 자료는 빈 칸 {}
+                                    // (U6) 학생마다 advanced: { history, scores, wrong } 고난이도 칸 (08 문서 11장)
 }
 
 WordBook = {
@@ -92,6 +93,7 @@ Attempt = {
   id, studentId, kind: "grammar",
   unitId: "m1-g02", grade: "m1",
   retry: false,                     // true면 오답 다시 풀기 (점수·⭐·출제 기록에 넣지 않는다)
+  level: "advanced",                // (U6) 고난이도 시험·고난이도 오답 다시 풀기에만 있다. 통과는 90점 이상 (08 문서 11장)
   startedAt, endedAt,
   total, correct, pending,          // 문제 수, 맞은 수, 채점 보류 수
   score,                            // 맞은 수 × 100 ÷ 문제 수, 반올림. 채점 보류는 판정 전까지 0점
@@ -107,7 +109,7 @@ Attempt = {
   }]
 }
 ```
-- 백업 가져오기는 version 1·2·3 파일을 모두 받는다. 옛 파일이면 위처럼 바꿔서 쓴다 (U4: `grammar` 빈 칸과 `lastGrammarGrade`를 채운다)
+- 백업 가져오기는 version 1·2·3·4 파일을 모두 받는다. 옛 파일이면 위처럼 바꿔서 쓴다 (U4: `grammar` 빈 칸과 `lastGrammarGrade`를 채운다. U6: 바꿀 모양은 없고 고난이도 칸은 처음 쓸 때 만든다)
 - AI 채점 도우미 설정(`wordQuizAiHelper`)과 설정 잠금(`wordQuizSettingsLock`)은 지금처럼 `AppData` 밖에 따로 두고 백업에 넣지 않는다
 
 - 오답노트는 따로 저장하지 않고 `attempts`의 `wrongItems`를 모아서 계산한다
