@@ -1,5 +1,6 @@
 // 문법 결과 화면 (U4) — docs/08_MODE_GRAMMAR.md 5장, docs/09_WRITING_AI_GRADING.md 2장, grammar/README.md 4장
 // 점수, 통과(⭐)면 칭찬 친구·별 색종이(단어시험 결과 화면과 같다), 문제마다 맞음·틀림·채점 보류, 내 답, 정답(영작은 대표 모범답안), 해설
+// AI가 채점한 영작(U5)은 "AI 인정"·"AI 오답" 표시와 AI 의견 한 줄을 함께 보여 준다
 // 채점 보류인 영작은 [맞음] [틀림]으로 부모님이 판정한다. 누르면 부모님 비밀번호(설정 잠금)를 묻는다 (09 문서 2장 5)
 //   판정하면 점수·통과(⭐)·오답 목록을 다시 계산한다 (js/grammar.js judge). 기록 화면도 같은 판정 칸을 쓴다
 // params = { attemptId, attempt(저장하지 못했을 때 보여 줄 기록), from, saveMessage,
@@ -21,6 +22,11 @@ Screens.grammarResult = (function () {
     pending: ["review-pending", "채점 보류"]
   };
   var NO_LOCK = "판정하려면 먼저 [설정]에서 설정 잠금(부모님 비밀번호)을 만들어 주세요";
+  // AI가 채점한 영작 표시 (U5). 단어시험 AI 채점 도우미의 "AI 인정"과 같은 모양
+  var AI_MARK = {
+    accepted: ["ai-badge ai-accepted", "AI 인정"],
+    rejected: ["ai-badge ai-rejected", "AI 오답"]
+  };
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -124,7 +130,7 @@ Screens.grammarResult = (function () {
     return box;
   }
 
-  // 문제 하나의 결과: 번호 · 유형 · 맞음/틀림/채점 보류(부모님 판정) · 문제 · 내 답 · 정답 · 해설 (+ 채점 보류면 판정 칸)
+  // 문제 하나의 결과: 번호 · 유형 · 맞음/틀림/채점 보류(AI 인정·AI 오답·부모님 판정) · 문제 · 내 답 · AI 의견 · 정답 · 해설 (+ 채점 보류면 판정 칸)
   // judgeCtx가 없으면 판정 칸을 두지 않는다 (저장하지 못한 기록)
   function reviewItem(attempt, index, judgeCtx) {
     var it = attempt.items[index];
@@ -137,11 +143,14 @@ Screens.grammarResult = (function () {
     head.appendChild(el("span", "review-num", (index + 1) + "."));
     head.appendChild(el("span", "review-type", Grammar.TYPE_LABEL[it.type] || ""));
     head.appendChild(el("span", "review-mark", mark[1]));
+    var ai = AI_MARK[it.ai];
+    if (ai) head.appendChild(el("span", ai[0], ai[1]));
     if (it.judged) head.appendChild(el("span", "ai-badge judged-badge", "부모님 판정"));
     li.appendChild(head);
     if (q) li.appendChild(Screens.grammarTest.questionView(q, false));
     else li.appendChild(el("p", "hint", "지금 문제은행에 없는 문제예요 (" + it.questionId + ")"));
     li.appendChild(el("p", "review-given", (it.type === "mc" ? "고른 답: " : "내 답: ") + it.given));
+    if (ai && it.feedback) li.appendChild(el("p", "review-ai", "AI 의견: " + it.feedback));
     if (q) {
       li.appendChild(el("p", "review-answer", (q.type === "writing" ? "모범답안: " : "정답: ") + Grammar.answerText(q)));
       if (q.explanation) li.appendChild(el("p", "review-explain", "해설: " + q.explanation));

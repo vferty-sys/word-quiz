@@ -1921,6 +1921,66 @@ h2 {
   color: #8a5a00;
 }
 
+/* 영작 AI 채점 (U5, js/screens/grammar-test.js): 기다리는 표시, AI 의견, AI 오답 표시 */
+.ai-wait {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ai-spinner {
+  width: 26px;
+  height: 26px;
+  border: 4px solid #f0d9a8;
+  border-top-color: var(--color-gold);
+  border-radius: 50%;
+  animation: ai-spin 0.9s linear infinite;
+}
+
+@keyframes ai-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* 움직임 줄이기 설정이면 돌지 않고 점선 동그라미로 */
+@media (prefers-reduced-motion: reduce) {
+  .ai-spinner {
+    animation: none;
+    border-style: dotted;
+    border-top-color: var(--color-gold);
+  }
+}
+
+.feedback-ai-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.feedback-ai-text {
+  max-width: 900px;
+  margin: 2px auto 0;
+  font-size: 20px;
+  color: #6b4a00;
+  word-break: keep-all;
+}
+
+.feedback-ai-wrong {
+  color: var(--color-wrong);
+}
+
+.ai-rejected {
+  color: #fff;
+  background: var(--color-wrong);
+}
+
+.review-ai {
+  color: #6b4a00;
+}
+
+/* [연결 확인] 결과가 두 줄(단어·영작)일 때 줄을 나눠 보인다 */
+.settings-message {
+  white-space: pre-line;
+}
+
 .ai-badge {
   display: inline-block;
   margin: 0 8px 0 6px;
@@ -2947,6 +3007,7 @@ h2 {
 }
 
 .review-given,
+.review-ai,
 .review-answer,
 .review-explain {
   margin: 2px 0;
@@ -3085,7 +3146,8 @@ h2 {
   font-weight: bold;
 }
 
-.record-pending-row .review-list {
+.record-pending-row .review-list,
+.record-ai-row .review-list {
   margin: 4px 0;
 }
 

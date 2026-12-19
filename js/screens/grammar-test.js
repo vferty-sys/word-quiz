@@ -2,7 +2,10 @@
 // 한 문제씩: 객관식은 보기 버튼, 주관식·영작은 입력칸 (Enter 또는 [제출], 한글 조합 중 Enter와 빈 답은 제출하지 않는다)
 //   정답: 초록 + 정답 소리 → 0.8초 뒤 저절로 다음
 //   오답: 빨강 + 내 답·정답·해설 → [확인]을 눌러야 다음 (해설을 읽도록. 0.7초 동안은 눌리지 않는다)
-//   영작이 모범답안과 다름: "채점 보류" + 모범답안·해설 → [확인] (부모님이 결과 화면이나 기록 화면에서 판정, 09 문서 2장)
+//   영작이 모범답안과 다름 (U5, 09 문서 2·4장): AI 채점 도우미가 켜져 있으면 서버에 묻는다 ("AI 선생님이 영작을 보고 있어요…")
+//     AI가 맞다고 함 → 정답 + "AI 인정" + AI 의견·모범답안 → 3초 뒤 저절로 다음 (읽을 시간)
+//     AI가 틀렸다고 함 → 오답 + AI 의견·모범답안·해설 → [확인]
+//     묻지 못함(꺼짐·한도·시간 초과) 또는 도우미를 안 켬 → "채점 보류" + 모범답안·해설 → [확인] (부모님이 결과·기록 화면에서 판정)
 // 주관식·영작 답에 한글이 있으면 채점하지 않고 "한/영 키를 눌러 바꿔 쓰세요" (정답이 모두 영어라서)
 // 다 풀면 기록을 저장하고 결과 화면으로. 중간에 그만두면 기록하지 않는다 (출제 기록도 그대로)
 // params = { unitId, retry(오답 다시 풀기), from("unit" | "home" | "wrongNote", 그만둘 때 돌아갈 곳) }
@@ -14,6 +17,11 @@ Screens.grammarTest = (function () {
   var OK_GUARD = 700;     // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다 (단어시험 어려운 모드와 같다)
   var WRONG_SCRIPT = "한/영 키를 눌러 바꿔 쓰세요";
   var PENDING = "채점 보류: 모범답안과 달라서 부모님이 확인해요";
+  var PENDING_AI = "채점 보류: AI 선생님에게 묻지 못해서 부모님이 확인해요";
+  var AI_WAIT = "AI 선생님이 영작을 보고 있어요…";
+  var AI_ACCEPTED = "AI 인정: 모범답안과 달라도 맞는 문장이에요";
+  var AI_REJECTED = "AI 선생님이 틀렸다고 했어요";
+  var AI_DELAY = 3000;    // AI 인정 뒤 넘어가기까지 (의견과 모범답안을 읽을 시간)
   var ANSWER_GUIDE = { short: "빈칸에 들어갈 말만 영어로 쓰세요", writing: "영어 문장으로 쓰세요" };
   var TITLE = { test: "문법 시험", retry: "오답 다시 풀기" };
 
@@ -90,7 +98,7 @@ Screens.grammarTest = (function () {
 
     var title = retry ? TITLE.retry : TITLE.test;
     var startedAt = new Date().toISOString();
-    var results = [];       // { item, given, correct, ai }
+    var results = [];       // { item, given, correct, ai, feedback }
     var index = 0;
     var clock = api.clock;
     var timers = [];
@@ -233,9 +241,52 @@ Screens.grammarTest = (function () {
       input.readOnly = true;
       submitBtn.disabled = true;
       var r = Grammar.grade(item, text);
-      results.push({ item: item, given: text, correct: r.correct, ai: r.ai });
+      if (r.correct === null && aiReady()) {
+        askAi(item, text);
+        return;
+      }
+      settle(item, text, r);
+    }
+
+    function aiReady() {
+      return typeof AiCheck !== "undefined" && AiCheck.configured();
+    }
+
+    // 모범답안과 다른 영작: AI 선생님에게 묻는 동안 기다리는 표시. 그만했거나 이미 넘어갔으면 답을 버린다
+    function askAi(item, text) {
+      var asked = index;
+      feedback.innerHTML = "";
+      feedback.className = "feedback feedback-wait";
+      var wait = el("div", "ai-wait");
+      wait.id = "feedback-wait";
+      wait.appendChild(el("span", "ai-spinner"));
+      wait.appendChild(el("span", "", AI_WAIT));
+      feedback.appendChild(wait);
+      input.classList.add("checking");
+      AiCheck.gradeWriting(item.question, text).then(function (res) {
+        if (!active || index !== asked) return;
+        input.classList.remove("checking");
+        feedback.innerHTML = "";
+        var r = Grammar.aiOutcome(res);
+        r.asked = true;
+        settle(item, text, r);
+      });
+    }
+
+    // 채점 결과를 기록하고 보여 준다
+    function settle(item, text, r) {
+      results.push({ item: item, given: text, correct: r.correct, ai: r.ai, feedback: r.feedback || "" });
       input.classList.add(r.correct === true ? "correct" : r.correct === false ? "wrong" : "pending");
       show(item, r, text.trim());
+    }
+
+    // AI 의견 한 줄. 예: "AI 의견: 어제 일이라 went로 써야 해요." (의견이 없으면 title만)
+    function aiNote(title, r, extraClass) {
+      var note = el("div", "feedback-ai" + (extraClass ? " " + extraClass : ""));
+      note.id = "feedback-ai";
+      note.appendChild(el("div", "feedback-ai-title", title));
+      if (r.feedback) note.appendChild(el("div", "feedback-ai-text", "AI 의견: " + r.feedback));
+      return note;
     }
 
     // 채점 결과: 정답이면 잠깐 뒤 다음, 오답·채점 보류면 내 답·정답·해설을 보여 주고 [확인]
@@ -246,6 +297,12 @@ Screens.grammarTest = (function () {
         react.show(true);
         feedback.className = "feedback feedback-correct";
         feedback.textContent = "정답!";
+        if (r.ai === "accepted") {
+          feedback.appendChild(aiNote(AI_ACCEPTED, r));
+          feedback.appendChild(el("div", "feedback-answer", "모범답안: " + Grammar.answerText(q)));
+          later(next, AI_DELAY);
+          return;
+        }
         later(next, DELAY);
         return;
       }
@@ -256,11 +313,12 @@ Screens.grammarTest = (function () {
       }
       feedback.className = "feedback " + (pending ? "feedback-pending" : "feedback-wrong");
       if (pending) {
-        var note = el("div", "feedback-pending-title", PENDING);
+        var note = el("div", "feedback-pending-title", r.asked ? PENDING_AI : PENDING);
         note.id = "feedback-pending";
         feedback.appendChild(note);
       }
       if (q.type !== "mc") feedback.appendChild(el("div", "", "내가 쓴 답: " + givenText));
+      if (r.ai === "rejected") feedback.appendChild(aiNote(AI_REJECTED, r, "feedback-ai-wrong"));
       feedback.appendChild(el("div", "feedback-answer", (q.type === "writing" ? "모범답안: " : "정답: ") + Grammar.answerText(q)));
       if (q.explanation) {
         var explain = el("div", "feedback-explain", "해설: " + q.explanation);

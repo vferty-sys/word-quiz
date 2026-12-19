@@ -5,6 +5,7 @@
 // AI 채점 도우미가 판단한 답이 있는 기록은 결과 칸에 표시(AI 인정 N · 부모님 확인 N)를 달고, 그 줄 아래에 답 목록을 펼쳐 보여 준다
 // 위에 [단어] [문법] 탭 (U4). 문법 칸: 날짜, 단원, 시험(시험·오답 다시 풀기), 결과, 점수
 //   채점 보류인 영작은 그 줄 아래에 펼치고 [맞음] [틀림]으로 부모님이 판정한다 (결과 화면과 같은 판정 칸, 09 문서 2장 5)
+//   AI가 채점한 영작(U5)은 결과 칸에 "AI 인정 N"·"AI 오답 N"을 달고, 그 줄 아래에 펼쳐 AI 의견과 함께 보여 준다 (보기만)
 // params = { tab: "word" | "grammar", unlocked(문법 판정 비밀번호를 이 화면에서 이미 넣음) }
 
 Screens.records = (function () {
@@ -94,18 +95,25 @@ Screens.records = (function () {
     [r.when, r.unitName, r.kindLabel].forEach(function (text) { tr.appendChild(el("td", "", text)); });
     var result = el("td");
     result.appendChild(el("span", r.attempt.retry ? "record-done" : r.passed ? "record-pass" : "record-fail", r.resultLabel));
+    if (r.aiAccepted) result.appendChild(el("span", "ai-badge ai-accepted", "AI 인정 " + r.aiAccepted));
+    if (r.aiRejected) result.appendChild(el("span", "ai-badge ai-rejected", "AI 오답 " + r.aiRejected));
     if (r.pending) result.appendChild(el("span", "ai-badge ai-review", "채점 보류 " + r.pending));
     if (r.judged) result.appendChild(el("span", "ai-badge judged-badge", "부모님 판정 " + r.judged));
     tr.appendChild(result);
     tr.appendChild(el("td", "", r.score));
     var rows = [tr];
-    if (r.pending) {
-      var more = el("tr", "record-ai-row record-pending-row");
+    // 펼쳐 보일 문제: 채점 보류(판정 칸)와 AI가 채점한 영작(보기만)
+    var shown = r.attempt.items.map(function (it, i) { return i; }).filter(function (i) {
+      var it = r.attempt.items[i];
+      return !!it && (it.correct === null || it.ai === "accepted" || it.ai === "rejected");
+    });
+    if (shown.length > 0) {
+      var more = el("tr", "record-ai-row" + (r.pending ? " record-pending-row" : ""));
       var cell = el("td");
       cell.colSpan = GRAMMAR_HEADERS.length;
       var list = el("ol", "review-list");
-      r.attempt.items.forEach(function (it, i) {
-        if (it && it.correct === null) list.appendChild(Screens.grammarResult.reviewItem(r.attempt, i, ctx));
+      shown.forEach(function (i) {
+        list.appendChild(Screens.grammarResult.reviewItem(r.attempt, i, ctx));
       });
       cell.appendChild(list);
       more.appendChild(cell);

@@ -237,7 +237,7 @@ var Grammar = (function () {
   }
 
   // 문제 하나를 채점한다. given: 객관식은 고른 보기 번호(섞은 뒤), 주관식·영작은 쓴 글
-  // 결과 { correct: true | false | null(채점 보류), ai: null | "pending" }
+  // 결과 { correct: true | false | null(채점 보류), ai: null | "pending" } (영작 "pending"은 화면이 AI에게 물어 aiOutcome으로 바꾼다)
   // 예: 객관식 정답 2(섞은 뒤), given 2 → { correct: true, ai: null }, given 0 → { correct: false, ai: null }
   //     주관식 answers ["doesn't like", "does not like"], given "does not like" → { correct: true, ai: null }
   //     주관식 answers ["goes"], given "gos" → { correct: false, ai: null } (철자가 틀리면 오답, AI 안 씀)
@@ -249,6 +249,18 @@ var Grammar = (function () {
     if (q.type === "short") return { correct: matches(given, q.answers), ai: null };
     if (matches(given, q.modelAnswers)) return { correct: true, ai: null };
     return { correct: null, ai: "pending" };
+  }
+
+  // 영작 AI 채점 결과(AiCheck.gradeWriting) → 채점 결과 (U5, 09 문서 2장)
+  // 결과 { correct, ai: "accepted"(AI 인정) | "rejected"(AI 오답) | "pending"(채점 보류), feedback(AI 한 줄 의견, 없으면 "") }
+  // 예: { result: "correct", feedback: "뜻과 시제가 맞아요." } → { correct: true, ai: "accepted", feedback: "뜻과 시제가 맞아요." }
+  //     { result: "wrong", feedback: "어제 일이라 went로 써야 해요." } → { correct: false, ai: "rejected", feedback: "어제 일이라…" }
+  //     { result: "unavailable" } 또는 { result: "off" } → { correct: null, ai: "pending", feedback: "" }
+  function aiOutcome(res) {
+    var feedback = res && typeof res.feedback === "string" ? res.feedback : "";
+    if (res && res.result === "correct") return { correct: true, ai: "accepted", feedback: feedback };
+    if (res && res.result === "wrong") return { correct: false, ai: "rejected", feedback: feedback };
+    return { correct: null, ai: "pending", feedback: "" };
   }
 
   // 쓴 답에 한글이 있는지 (주관식·영작 답은 모두 영어라서, 한/영 키를 안 바꾼 것으로 보고 채점하지 않는다)
@@ -338,19 +350,22 @@ var Grammar = (function () {
   }
 
   // 시험 한 번의 기록 (05 문서 2장 Attempt, kind "grammar")
-  // opts = { studentId, unit, retry, startedAt, endedAt, results: [{ item, given(쓴 글 / 고른 보기 번호), correct, ai }] }
-  // 문제별 결과 items: { questionId, type, given(객관식은 고른 보기 글), correct(true·false·null=채점 보류), ai(null·"pending") }
+  // opts = { studentId, unit, retry, startedAt, endedAt, results: [{ item, given(쓴 글 / 고른 보기 번호), correct, ai, feedback }] }
+  // 문제별 결과 items: { questionId, type, given(객관식은 고른 보기 글), correct(true·false·null=채점 보류),
+  //   ai(null 바로 채점 · "accepted" AI 인정 · "rejected" AI 오답 · "pending" 채점 보류), feedback(AI 한 줄 의견, 있을 때만) }
   // result: 시험은 "pass"·"fail", 오답 다시 풀기는 "done" (점수·⭐에 넣지 않는다)
   function toAttempt(opts) {
     var items = opts.results.map(function (r) {
       var q = r.item.question;
-      return {
+      var item = {
         questionId: q.id,
         type: q.type,
         given: q.type === "mc" ? String(r.item.options[r.given]) : String(r.given).trim(),
         correct: r.correct,
         ai: r.ai || null
       };
+      if (r.feedback) item.feedback = String(r.feedback);
+      return item;
     });
     var sum = summarize(items);
     return {
@@ -506,6 +521,7 @@ var Grammar = (function () {
     norm: norm,
     matches: matches,
     grade: grade,
+    aiOutcome: aiOutcome,
     hasHangul: hasHangul,
     answerText: answerText,
     summarize: summarize,

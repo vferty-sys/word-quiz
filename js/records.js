@@ -127,7 +127,9 @@ var Records = (function () {
           passed: !retry && a.result === "pass",
           score: retry ? a.correct + " / " + a.total : a.score + "점 (" + a.correct + " / " + a.total + ")",
           pending: a.items.filter(function (it) { return !!it && it.correct === null; }).length,
-          judged: a.items.filter(function (it) { return !!it && !!it.judged; }).length
+          judged: a.items.filter(function (it) { return !!it && !!it.judged; }).length,
+          aiAccepted: a.items.filter(function (it) { return !!it && it.ai === "accepted"; }).length,
+          aiRejected: a.items.filter(function (it) { return !!it && it.ai === "rejected"; }).length
         };
       });
   }

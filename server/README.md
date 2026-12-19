@@ -1,12 +1,15 @@
 # AI 채점 도우미 — VM 설치 안내
 
 주관식(영→한)에서 아이가 단어장 뜻과 다르게 쓴 한글 답을, 구글 클라우드 무료 VM에 올린 작은 중간 서버가 Gemini에게 "같은 뜻인지" 물어봐요.
+문법 영작이 모범답안과 다를 때도 같은 서버가 Gemini에게 "맞는 문장인지" 채점을 부탁하고, 한국어 한 줄 의견을 받아 와요 (U5, `docs/09_WRITING_AI_GRADING.md`).
+
+> **이미 설치해서 쓰고 있다면** 처음부터 다시 할 필요 없어요. 맨 아래 **9. 업데이트하기**만 하면 돼요.
 
 - **키:** Gemini 키는 VM의 환경 변수 파일(`/etc/word-quiz-ai.env`)에만 있어요. 앱, 아이 PC, 깃허브에는 없어요.
 - **서버 주소:** VM은 바깥에 HTTPS 주소 하나만 열어요(Tailscale Funnel). 구글 클라우드 방화벽은 건드리지 않아요.
 - **비밀번호:** 비밀번호가 맞는 요청만 받아요. 비밀번호는 아이 PC 앱의 [설정]에서 한 번만 입력하면 돼요.
 - **가볍게:** 파이썬 기본 기능만 써서 따로 설치할 것이 없어요. 메모리는 64MB까지만 써요.
-- **Gemini에 보내는 것:** 영어 단어, 단어장 뜻, 아이가 쓴 답만 보내요.
+- **Gemini에 보내는 것:** 단어는 영어 단어, 단어장 뜻, 아이가 쓴 답만 보내요. 영작은 우리말 문제, 주어진 말, 모범답안, 해설, 아이가 쓴 문장만 보내요. 이름 같은 정보는 보내지 않아요.
 - **횟수 제한:** 1분에 10번, 하루에 300번까지만 Gemini에 물어요. 같은 질문은 기억해 두었다가 다시 묻지 않아요.
 
 아래 명령은 VM에 SSH로 접속해서 한 줄씩 붙여 넣으면 돼요. 구글 클라우드 콘솔의 VM 목록에서 [SSH] 버튼을 누르면 접속할 수 있어요.
@@ -55,11 +58,11 @@ sudo mkdir -p /opt/word-quiz-ai
 ```
 
 ```bash
-sudo curl -fsSL -o /opt/word-quiz-ai/word_quiz_ai.py https://raw.githubusercontent.com/vferty-sys/word-quiz/9c7113ba43234d854700aa4cc578c844130921c2/server/word_quiz_ai.py
+sudo curl -fsSL -o /opt/word-quiz-ai/word_quiz_ai.py https://raw.githubusercontent.com/vferty-sys/word-quiz/834b8172e824c4eab47b7b7d232cce0d35041407/server/word_quiz_ai.py
 ```
 
 ```bash
-sudo curl -fsSL -o /etc/systemd/system/word-quiz-ai.service https://raw.githubusercontent.com/vferty-sys/word-quiz/9c7113ba43234d854700aa4cc578c844130921c2/server/word-quiz-ai.service
+sudo curl -fsSL -o /etc/systemd/system/word-quiz-ai.service https://raw.githubusercontent.com/vferty-sys/word-quiz/834b8172e824c4eab47b7b7d232cce0d35041407/server/word-quiz-ai.service
 ```
 
 주소 가운데의 긴 숫자·글자는 이 안내서와 함께 검토한 코드 버전이에요. 나중에 코드가 바뀌어도 이 주소로 받으면 같은 파일이 내려와요.
@@ -124,7 +127,17 @@ read -rs -p "비밀번호: " PW; echo
 curl -s -X POST http://127.0.0.1:8787/check -H "Authorization: Bearer $PW" -H "Content-Type: application/json" -d '{"en":"lend","meanings":["빌려주다"],"answer":"대여하다"}'; echo; unset PW
 ```
 
-`{"verdict": "yes"}`가 나오면 성공이에요.
+`{"verdict": "yes"}`가 나오면 성공이에요. 영작 채점도 물어봐요 (같은 창에서 이어서, 비밀번호를 다시 입력받아요).
+
+```bash
+read -rs -p "비밀번호: " PW; echo
+```
+
+```bash
+curl -s -X POST http://127.0.0.1:8787/grade-writing -H "Authorization: Bearer $PW" -H "Content-Type: application/json" -d '{"korean":"나는 어제 도서관에 갔다.","hint":"go, library","modelAnswers":["I went to the library yesterday."],"grammarPoint":"어제 일이라서 go의 과거형 went를 써요.","studentAnswer":"Yesterday I went to the library."}'; echo; unset PW
+```
+
+`{"correct": true, "feedback": "…"}`처럼 나오면 성공이에요. feedback 글은 그때그때 달라요.
 
 - `{"error": "upstream"}`이 나오면 아래 명령으로 기록을 보세요. 보통 모델 이름(404)이나 키·키 제한(400/403) 문제예요.
   ```bash
@@ -179,7 +192,49 @@ sudo tailscale funnel --bg 8787 off
 ## 8. 그 밖에
 
 - **비밀번호 바꾸기:** `sudo nano /etc/word-quiz-ai.env`에서 고치고 `sudo systemctl restart word-quiz-ai`를 실행해요. 앱 [설정]에도 새 비밀번호를 넣어요.
-- **잠시 끄기:** `sudo systemctl stop word-quiz-ai`. 꺼져 있는 동안 앱은 그 답을 오답으로 치고 "부모님 확인 필요"로 표시해요.
-- **기록 보기:** `journalctl -u word-quiz-ai -n 50 --no-pager`. 기록에는 판정(yes/no)과 오류만 남고, 키·비밀번호·아이 답은 남지 않아요.
+- **잠시 끄기:** `sudo systemctl stop word-quiz-ai`. 꺼져 있는 동안 앱은 단어 답을 오답으로 치고 "부모님 확인 필요"로 표시해요. 영작은 "채점 보류"로 두고 부모님이 [맞음] [틀림]으로 판정해요.
+- **기록 보기:** `journalctl -u word-quiz-ai -n 50 --no-pager`. 기록에는 판정(단어 yes/no, 영작 맞음/틀림)과 오류만 남고, 키·비밀번호·아이 답·아이 문장은 남지 않아요.
 - **틀린 비밀번호:** 10분 안에 10번 틀리면 10분 동안 막혀요.
-- **무료 구간 조건:** Gemini 무료 구간은 보낸 내용을 Google이 서비스 개선에 쓸 수 있다는 조건이 붙어 있을 수 있어요. 이 서버는 영어 단어, 단어장 뜻, 아이 답만 보내고 이름 같은 정보는 보내지 않아요.
+- **무료 구간 조건:** Gemini 무료 구간은 보낸 내용을 Google이 서비스 개선에 쓸 수 있다는 조건이 붙어 있을 수 있어요. 이 서버는 영어 단어, 단어장 뜻, 아이 답과 영작 문제·모범답안·해설·아이 문장만 보내고 이름 같은 정보는 보내지 않아요.
+
+## 9. 업데이트하기
+
+서버 코드가 바뀌면 VM에서 파일만 새것으로 바꾸고 서비스를 다시 켜요. 환경 변수 파일(키·비밀번호)과 Tailscale 주소는 그대로 둬요.
+
+### 2026-12-19 · U5 영작 AI 채점 (`/grade-writing` 추가)
+
+VM 목록에서 [SSH]를 눌러 검은 창을 열고 한 줄씩 붙여 넣어요.
+
+1. 새 서버 파일로 바꿔요.
+   ```bash
+   sudo curl -fsSL -o /opt/word-quiz-ai/word_quiz_ai.py https://raw.githubusercontent.com/vferty-sys/word-quiz/834b8172e824c4eab47b7b7d232cce0d35041407/server/word_quiz_ai.py
+   ```
+2. 크기가 **25055**인지 확인해요.
+   ```bash
+   ls -l /opt/word-quiz-ai/word_quiz_ai.py
+   ```
+3. 서버를 다시 켜요. 아무 글자도 안 나오면 정상이에요.
+   ```bash
+   sudo systemctl restart word-quiz-ai
+   ```
+4. 켜졌는지 봐요. `{"ok": true}`가 나오면 돼요.
+   ```bash
+   curl -s http://127.0.0.1:8787/health
+   ```
+5. 영작 채점을 시험해요. 먼저 비밀번호를 입력받아요.
+   ```bash
+   read -rs -p "비밀번호: " PW; echo
+   ```
+   ```bash
+   curl -s -X POST http://127.0.0.1:8787/grade-writing -H "Authorization: Bearer $PW" -H "Content-Type: application/json" -d '{"korean":"나는 어제 도서관에 갔다.","hint":"go, library","modelAnswers":["I went to the library yesterday."],"grammarPoint":"어제 일이라서 go의 과거형 went를 써요.","studentAnswer":"Yesterday I went to the library."}'; echo; unset PW
+   ```
+   `{"correct": true, "feedback": "…"}`처럼 나오면 성공이에요.
+6. 아이 PC 앱 [설정]에서 **[연결 확인]**을 눌러요. 두 줄이 초록색으로 나오면 끝이에요.
+   > 연결됐어요. AI가 "대여하다"를 lend의 뜻으로 인정했어요
+   > 영작 채점도 돼요. AI가 예시 영작을 맞다고 했어요
+
+   둘째 줄이 "영작 채점은 아직 안 돼요. VM 서버를 새 버전으로 바꿔 주세요"이면 1~3번이 안 된 거예요. 2번 크기부터 다시 봐 주세요.
+
+**잘 안 될 때**
+- 3번 뒤에 4번이 안 되면 기록을 봐요: `journalctl -u word-quiz-ai -n 30 --no-pager`
+- 예전 파일로 되돌리려면 1번 주소의 긴 숫자·글자를 `9c7113ba43234d854700aa4cc578c844130921c2`로 바꿔 받고 3번을 해요. 단어 AI 채점은 그대로 되고, 영작은 "채점 보류"로 돌아가요.
