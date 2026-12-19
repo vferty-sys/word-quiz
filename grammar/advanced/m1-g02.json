@@ -92,7 +92,7 @@
       ],
       "answer": 3,
       "explanation": "your parents는 복수라 Do로 묻고 work는 원형이에요. happy 앞엔 Is, like 앞엔 Does, doesn't 뒤엔 have예요.",
-      "trap": "be동사 문장과 일반동사 문장 섞어 쓰기, doesn't 뒤에 has 쓰기"
+      "trap": "보기1 happy(형용사) 앞인데 Does 쓰기(→Is), 보기2 일반동사 like인데 Is 쓰기(→Does), 보기3 doesn't 뒤에 has 쓰기(→have)"
     },
     {
       "id": "m1-g02-amc07",
@@ -106,7 +106,7 @@
         "Jun fixs bikes in his free time."
       ],
       "answer": 3,
-      "explanation": "x로 끝나는 fix는 es를 붙여 fixes예요. doesn't do는 '하지 않는다'라는 맞는 표현이에요.",
+      "explanation": "x로 끝나는 fix는 es를 붙여 fixes예요. dog and cat은 복수라 don't가 맞고, doesn't do도 맞는 표현이에요.",
       "trap": "doesn't do를 틀렸다고 생각하기, fix에 s만 붙이기"
     },
     {
@@ -263,7 +263,8 @@
       "modelAnswers": [
         "Do you and your sister use the same room?",
         "Do you and your little sister use the same room?",
-        "Do you and your younger sister use the same room?"
+        "Do you and your younger sister use the same room?",
+        "Do you and your sister share the same room?"
       ],
       "explanation": "you and your sister는 복수라서 Do로 묻고, Do 뒤에는 동사원형 use를 써요.",
       "trap": "be동사로 Are you ~ use? 만들기, sister를 보고 Does 쓰기"

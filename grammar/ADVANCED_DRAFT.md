@@ -170,7 +170,7 @@ grammar/advanced/m1-g02.json 파일 하나로 주세요.
 | 단원 | 파일 | 만든 AI | 검토한 AI | 검토 결과 |
 |---|---|---|---|---|
 | 1 be동사 | `grammar/advanced/m1-g01.json` (20문제) | Claude (2026-12-19) | Gemini (2026-12-19) | 문제 없음 |
-| 2 일반동사 현재형 | `grammar/advanced/m1-g02.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
+| 2 일반동사 현재형 | `grammar/advanced/m1-g02.json` (20문제) | Claude (2026-12-19) | Gemini (2026-12-19) | 5개 의견 중 3곳 고침 (amc06 trap, amc07 해설, awr03 모범답안 추가). 문제·정답은 그대로 |
 | 3 명사와 관사 | | | | |
 | 4 대명사 | | | | |
 | 5 형용사와 부사 | | | | |
