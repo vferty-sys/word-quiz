@@ -45,6 +45,7 @@ word-quiz/
 │   ├── distractor.js   // 5지선다 오답 보기 생성
 │   ├── grader.js       // 주관식 채점
 │   ├── rules.js        // 단어 수 규칙, 허용 오답 수 계산
+│   ├── csv.js          // (U3) CSV로 단어장 한 번에 넣기·내보내기
 │   ├── ai-check.js     // AI 채점 도우미 (서버에 묻기)
 │   ├── settings-lock.js// [설정] 부모님 비밀번호
 │   ├── sound.js        // 효과음, 발음(TTS)

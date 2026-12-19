@@ -157,6 +157,17 @@ var Books = (function () {
     data.books = data.books.filter(function (b) { return b.id !== bookId; });
   }
 
+  // 그 학년의 과별 단어장 { 3: book, ... } (홈 과 상자에 보이는 것). 한 칸에 여럿이면(생기면 안 됨) 가장 새것
+  // 예: 중1에 1과·3과 단어장 → { 1: 1과 단어장, 3: 3과 단어장 }, 과 없는 단어장은 넣지 않는다
+  function lessonBooks(data, grade) {
+    var byLesson = {};
+    sorted(data).forEach(function (book) {
+      if (book.grade !== grade || !isLesson(book.lesson) || byLesson[book.lesson]) return;
+      byLesson[book.lesson] = book;
+    });
+    return byLesson;
+  }
+
   // 새로 만든 단어장이 먼저 오는 새 배열
   // 예: 1과(11월 1일), 2과(11월 5일) → [2과, 1과]
   function sorted(data) {
@@ -178,6 +189,7 @@ var Books = (function () {
     title: title,
     subName: subName,
     inSlot: inSlot,
+    lessonBooks: lessonBooks,
     create: create,
     find: find,
     wordsChanged: wordsChanged,

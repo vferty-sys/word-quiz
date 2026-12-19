@@ -2243,3 +2243,186 @@ h2 {
   outline: none;
   border-color: var(--color-primary);
 }
+
+/* ===== U3: CSV로 한 번에 넣기·내보내기 (07 문서 5장) ===== */
+/* 홈: 요약 줄 아래 CSV 줄 */
+.lesson-csv {
+  margin: 12px 0 0;
+}
+
+.lesson-csv-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.lesson-csv-row .btn.btn-small {
+  margin: 0;
+}
+
+.lesson-csv-label {
+  margin-left: 12px;
+  font-size: 20px;
+  color: #5f5c55;
+}
+
+.lesson-csv-message {
+  margin: 8px 0 0;
+  font-size: 18px;
+  color: #5f5c55;
+  word-break: keep-all;
+}
+
+.lesson-csv-message:empty {
+  display: none;
+}
+
+/* S14 CSV 가져오기 */
+.csv-intro .hint {
+  word-break: keep-all;
+}
+
+.csv-example {
+  margin: 8px 0 12px;
+  border-collapse: collapse;
+  font-size: 20px;
+  background: #fff;
+}
+
+.csv-example th,
+.csv-example td {
+  padding: 6px 16px;
+  border: 1px solid var(--color-border-soft);
+  text-align: left;
+}
+
+.csv-example th {
+  background: var(--color-surface-2);
+}
+
+.csv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0 0;
+}
+
+.csv-actions .btn {
+  margin: 0;
+}
+
+.csv-summary {
+  font-size: 22px;
+  font-weight: bold;
+  word-break: keep-all;
+}
+
+.csv-bulk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 0 12px;
+}
+
+.csv-bulk .btn.btn-small {
+  margin: 0;
+}
+
+/* 과 표와 줄 안내 표는 길면 표 안에서 스크롤 */
+.csv-table-wrap {
+  max-height: 520px;
+  overflow-y: auto;
+  background: #fff;
+  border: 2px solid var(--color-border-soft);
+  border-radius: 12px;
+}
+
+.csv-lessons th:nth-child(1) { width: 120px; }
+.csv-lessons th:nth-child(2) { width: 90px; }
+.csv-lessons th:nth-child(3) { width: auto; }
+.csv-lessons th:nth-child(4) { width: 300px; }
+
+.csv-lines th:nth-child(1) { width: 64px; }
+.csv-lines th:nth-child(2) { width: 72px; }
+.csv-lines th:nth-child(3) { width: 64px; }
+.csv-lines th:nth-child(4) { width: 18%; }
+.csv-lines th:nth-child(5) { width: 24%; }
+
+.csv-row-new td:nth-child(3) {
+  color: var(--color-correct);
+  font-weight: bold;
+}
+
+.csv-count-warn {
+  display: block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  font-size: 18px;
+  background: var(--color-notice-bg);
+  border-radius: 6px;
+}
+
+.csv-action .btn.btn-small {
+  margin: 0 8px 0 0;
+}
+
+/* 고른 쪽([건너뛰기] 또는 [덮어쓰기])은 진하게 */
+.csv-choice.chosen {
+  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.csv-reset-warn {
+  margin: 6px 0 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--color-wrong);
+}
+
+.csv-lines-title {
+  margin: 24px 0 8px;
+  font-size: 22px;
+}
+
+.csv-backup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 24px 0 0;
+  padding: 12px 20px;
+  background: var(--color-notice-bg);
+  border-radius: 12px;
+}
+
+.csv-backup .btn.btn-small {
+  margin: 0;
+}
+
+.csv-backup-message {
+  font-size: 18px;
+}
+
+.csv-plan-line {
+  margin: 20px 0 0;
+  font-size: 22px;
+  word-break: keep-all;
+}
+
+.csv-result {
+  padding: 28px 36px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 20px;
+}
+
+.csv-result h2 {
+  margin: 0 0 12px;
+}
+
+.csv-result-grades {
+  margin: 12px 0 24px;
+}

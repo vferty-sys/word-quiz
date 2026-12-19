@@ -2,6 +2,7 @@
 // 제목 아래 단어시험 칸 하나 (U1, 2026-12-18: 백백시험 칸을 없앴다. 옛 백백시험 단어장은 단어시험 단어장으로 바뀌어 이 칸에 보인다)
 // 칸 안 (U2, 07 문서 4장): [+ 새 단어장], 학년 탭 6개(중1~고3, 완료 과 수), 고른 학년의 5×8 과 상자, 학년 요약 줄,
 //   그 학년의 과 없는 단어장 카드("그 밖의 단어장": 이름, 단어 수, [고치기]). 과 상자·카드를 누르면 시험 선택(S3)
+//   요약 줄 아래 CSV 줄 (U3, 07 문서 5장): [CSV로 한 번에 넣기](S14) · CSV로 내보내기 [중1](보는 학년) [전체]
 //   과 상자의 고치기는 시험 선택 화면 위쪽 [고치기]. 처음 열면 마지막으로 본 학년 탭(처음이면 중1)
 // 제목 아래 [기록] [오답노트] [백업] [설정] 버튼 줄 (11단계, 설정은 AI 채점 도우미). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
 // 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, 바꾸기 전 자료 백업 받기, [알겠어요])
@@ -171,14 +172,9 @@ Screens.home = {
     App.go("home");
   },
 
-  // 그 학년의 과별 단어장 { 3: book, ... }. 한 칸에 여럿이면(생기면 안 됨) 가장 새것
+  // 그 학년의 과별 단어장 { 3: book, ... }. 한 칸에 여럿이면(생기면 안 됨) 가장 새것 (Books.lessonBooks)
   lessonBooks: function (data, grade) {
-    var byLesson = {};
-    Books.sorted(data).forEach(function (book) {
-      if (book.grade !== grade || !Books.isLesson(book.lesson) || byLesson[book.lesson]) return;
-      byLesson[book.lesson] = book;
-    });
-    return byLesson;
+    return Books.lessonBooks(data, grade);
   },
 
   // 그 학년의 과 없는 단어장 ("그 밖의 단어장"), 새로 만든 것이 먼저
@@ -239,6 +235,7 @@ Screens.home = {
     summary.className = "lesson-summary";
     summary.textContent = Screens.home.summary(App.data, grade);
     column.appendChild(summary);
+    if (Object.prototype.hasOwnProperty.call(Screens, "csvImport")) column.appendChild(Screens.home.csvRow(grade));
 
     var others = Screens.home.otherBooks(App.data, grade);
     if (others.length > 0) {
@@ -252,6 +249,42 @@ Screens.home = {
       column.appendChild(list);
     }
     return column;
+  },
+
+  // 요약 줄 아래 CSV 줄 (U3, 07 문서 5장): [CSV로 한 번에 넣기] → S14, CSV로 내보내기 [중1](보는 학년) [전체]
+  // 내보내면 아래에 안내 한 줄 (예: "중1 12개 과(단어 300개)를 CSV 파일로 내려받았어요")
+  csvRow: function (grade) {
+    var box = document.createElement("div");
+    box.className = "lesson-csv";
+    var row = document.createElement("div");
+    row.className = "lesson-csv-row";
+    function button(id, text, onClick) {
+      var btn = document.createElement("button");
+      btn.id = id;
+      btn.className = "btn btn-small";
+      btn.textContent = text;
+      btn.addEventListener("click", onClick);
+      row.appendChild(btn);
+      return btn;
+    }
+    var message = document.createElement("p");
+    message.id = "csv-export-message";
+    message.className = "lesson-csv-message";
+    function exportCsv(g) {
+      var out = Screens.csvImport.exportCsv(g);
+      message.textContent = out.text;
+      message.className = "lesson-csv-message" + (out.ok ? "" : " message-error");
+    }
+    button("btn-csv-import", "CSV로 한 번에 넣기", function () { App.go("csvImport"); });
+    var label = document.createElement("span");
+    label.className = "lesson-csv-label";
+    label.textContent = "CSV로 내보내기";
+    row.appendChild(label);
+    button("btn-csv-export-grade", Books.gradeLabel(grade), function () { exportCsv(grade); });
+    button("btn-csv-export-all", "전체", function () { exportCsv(null); });
+    box.appendChild(row);
+    box.appendChild(message);
+    return box;
   },
 
   // 학년 탭 6개: "중1 12/40" (숫자는 완료 과 수). 고른 탭은 진하게, 누르면 그 학년
