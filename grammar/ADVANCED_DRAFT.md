@@ -171,11 +171,11 @@ grammar/advanced/m1-g02.json 파일 하나로 주세요.
 |---|---|---|---|---|
 | 1 be동사 | `grammar/advanced/m1-g01.json` (20문제) | Claude (2026-12-19) | Gemini (2026-12-19) | 문제 없음 |
 | 2 일반동사 현재형 | `grammar/advanced/m1-g02.json` (20문제) | Claude (2026-12-19) | Gemini (2026-12-19) | 5개 의견 중 3곳 고침 (amc06 trap, amc07 해설, awr03 모범답안 추가). 문제·정답은 그대로 |
-| 3 명사와 관사 | `grammar/advanced/m1-g03.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 4 대명사 | `grammar/advanced/m1-g04.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 5 형용사와 부사 | `grammar/advanced/m1-g05.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 6 현재진행형 | `grammar/advanced/m1-g06.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 7 과거시제 | `grammar/advanced/m1-g07.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 8 미래 표현 | `grammar/advanced/m1-g08.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 9 조동사 | `grammar/advanced/m1-g09.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
-| 10 의문사 의문문 | `grammar/advanced/m1-g10.json` (20문제) | Claude (2026-12-19) | (검토 전) | |
+| 3 명사와 관사 | `grammar/advanced/m1-g03.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 정답 오류 없음. 해설 2곳 고침 (amc02, amc05) |
+| 4 대명사 | `grammar/advanced/m1-g04.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 정답 오류 없음. 해설 1곳 고침 (amc01) |
+| 5 형용사와 부사 | `grammar/advanced/m1-g05.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
+| 6 현재진행형 | `grammar/advanced/m1-g06.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
+| 7 과거시제 | `grammar/advanced/m1-g07.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
+| 8 미래 표현 | `grammar/advanced/m1-g08.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | GPT 의견으로 awr02 모범답안 2개 뺌 (할머니 "댁"이라 뜻이 달라서). 정답 오류 없음 |
+| 9 조동사 | `grammar/advanced/m1-g09.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
+| 10 의문사 의문문 | `grammar/advanced/m1-g10.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |

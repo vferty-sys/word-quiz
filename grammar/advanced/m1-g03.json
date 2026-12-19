@@ -31,7 +31,7 @@
         "We need ___ uniform for the club."
       ],
       "answer": 3,
-      "explanation": "uniform은 [유] 소리로 시작해서 a예요. hour·honest는 h 소리가 안 나고, uncle은 [어] 소리라 an이에요.",
+      "explanation": "uniform은 [유] 소리라 a예요. hour·honest는 h가 소리 나지 않아 [아] 소리로, uncle은 [어] 소리로 시작해서 an이에요.",
       "trap": "u로 시작하는 uniform에 an, h로 시작하는 hour·honest에 a 쓰기"
     },
     {
@@ -76,7 +76,7 @@
         "tooth - teeth, child - childs"
       ],
       "answer": 0,
-      "explanation": "potato·tomato는 -es, piano·photo는 -s만 붙여요. leaf는 leaves, child는 children이에요.",
+      "explanation": "potato·tomato는 -es, piano·photo는 예외로 -s만 붙여요. leaf는 leaves, child는 children이에요.",
       "trap": "o로 끝나면 늘 -es라고 생각하기(photoes), -f를 -ves로 안 바꾸기, child에 -s 붙이기"
     },
     {

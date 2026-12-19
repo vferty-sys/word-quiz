@@ -252,9 +252,7 @@
       "hint": "My parents, be going to, visit, grandmother, this weekend",
       "modelAnswers": [
         "My parents are going to visit my grandmother this weekend.",
-        "My parents are going to visit my grandma this weekend.",
-        "My parents are going to visit my grandmother's house this weekend.",
-        "My parents are going to visit my grandma's house this weekend."
+        "My parents are going to visit my grandma this weekend."
       ],
       "explanation": "My parents는 복수라 are going to이고, 뒤에 동사원형 visit을 써요.",
       "trap": "is going to 쓰기, going to visiting 쓰기"
