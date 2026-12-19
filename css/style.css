@@ -3055,6 +3055,31 @@ h2 {
   outline-offset: 2px;
 }
 
+/* 오답노트 문법 칸: 판정 전 채점 보류 안내 */
+.wrong-pending-note {
+  margin: 0 0 16px;
+  padding: 12px 18px;
+  font-size: 19px;
+  color: var(--color-text);
+  background: var(--color-notice-bg);
+  border-radius: 12px;
+  word-break: keep-all;
+}
+
+/* 탭 이름 옆 개수 (예: 문법·영작 7) */
+.tab-count {
+  display: inline-block;
+  min-width: 30px;
+  margin-left: 8px;
+  padding: 0 8px;
+  font-size: 17px;
+  line-height: 30px;
+  color: #fff;
+  background: var(--color-primary);
+  border-radius: 15px;
+  vertical-align: 2px;
+}
+
 .record-done {
   color: var(--clay-dark);
   font-weight: bold;

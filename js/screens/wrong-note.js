@@ -20,10 +20,10 @@ Screens.wrongNote = (function () {
     return node;
   }
 
-  // [문법·영작] 칸: 틀린 문제가 있는 단원마다 제목 · 틀린 문제 수 · [오답 다시 풀기] · 틀린 문제와 정답·해설
-  function renderGrammar(screen) {
+  // 단원마다 오답 목록의 문제 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 남는 문제가 없는 단원은 뺀다
+  // 예: be동사 단원 오답 ["m1-g01-mc03", "m1-g01-mc03", "없는id"] → [{ unit: be동사, questions: [mc03 문제] }]
+  function grammarGroups() {
     var studentId = App.data.currentStudentId;
-    // 단원마다 오답 목록의 문제 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 남는 문제가 없는 단원은 보이지 않는다
     var groups = [];
     Grammar.allUnits().forEach(function (u) {
       var seen = {};
@@ -35,6 +35,28 @@ Screens.wrongNote = (function () {
       });
       if (questions.length > 0) groups.push({ unit: u, questions: questions });
     });
+    return groups;
+  }
+
+  // 틀린 문제 수 모두 더하기. 예: [{ questions: [3개] }, { questions: [2개] }] → 5
+  function questionCount(groups) {
+    return groups.reduce(function (n, g) { return n + g.questions.length; }, 0);
+  }
+
+  // 아직 판정하지 않은 채점 보류 문제 수 (모든 문법 기록). 예: 보류 2개 시험 + 보류 1개 시험 → 3
+  function pendingTotal() {
+    return Records.grammarList(App.data).reduce(function (n, r) { return n + (r.pending || 0); }, 0);
+  }
+
+  // [문법·영작] 칸: 틀린 문제가 있는 단원마다 제목 · 틀린 문제 수 · [오답 다시 풀기] · 틀린 문제와 정답·해설
+  // 채점 보류(영작)는 판정 전에는 오답이 아니라서, 남아 있으면 위에 한 줄로 알린다
+  function renderGrammar(screen, groups) {
+    var pending = pendingTotal();
+    if (pending > 0) {
+      var note = el("p", "wrong-pending-note", "채점 보류 " + pending + "문제는 부모님이 [틀림]으로 판정하면 여기에 모여요 ([기록] → [문법])");
+      note.id = "wrong-pending-note";
+      screen.appendChild(note);
+    }
     if (groups.length === 0) {
       screen.appendChild(el("p", "empty", "아직 틀린 문법 문제가 없어요"));
       return;
@@ -89,16 +111,20 @@ Screens.wrongNote = (function () {
     screen.appendChild(topBar);
     container.appendChild(screen);
 
+    var entries = Records.wrongNote(App.data);
     if (Screens.records.hasGrammar()) {
-      var tab = opts.tab === "grammar" ? "grammar" : "word";
-      screen.appendChild(Screens.records.tabBar("wrong-tabs", TABS, tab, function (t) { App.go("wrongNote", { tab: t }); }));
+      var groups = grammarGroups();
+      var grammarCount = questionCount(groups);
+      // 탭을 정하지 않고 열면(홈 [오답노트]) 틀린 단어가 없고 틀린 문법 문제가 있을 때 [문법·영작]부터
+      var tab = Screens.records.pickTab(opts.tab, entries.length, grammarCount);
+      var tabs = [{ id: "word", label: TABS[0].label, count: entries.length }, { id: "grammar", label: TABS[1].label, count: grammarCount }];
+      screen.appendChild(Screens.records.tabBar("wrong-tabs", tabs, tab, function (t) { App.go("wrongNote", { tab: t }); }));
       if (tab === "grammar") {
-        renderGrammar(screen);
+        renderGrammar(screen, groups);
         return;
       }
     }
 
-    var entries = Records.wrongNote(App.data);
     if (entries.length === 0) {
       screen.appendChild(el("p", "empty", "아직 틀린 단어가 없어요"));
       return;

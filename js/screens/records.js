@@ -58,8 +58,19 @@ Screens.records = (function () {
     return typeof Grammar !== "undefined" && Grammar.allUnits().length > 0;
   }
 
-  // 위쪽 탭 줄 (기록·오답노트 같이 씀). tabs = [{ id, label }], current: 지금 탭 id, onPick(id)
-  // 예: tabBar("records-tabs", [{ id: "word", label: "단어" }, { id: "grammar", label: "문법" }], "word", fn)
+  // 처음 열 탭 고르기 (기록·오답노트 같이 씀): 부른 쪽이 탭을 정했으면 그대로,
+  // 정하지 않았으면 단어 칸이 비어 있고 문법 칸에 있을 때만 문법 탭 (홈에서 문법만 했을 때 빈 단어 칸이 먼저 보이지 않게)
+  // 예: pickTab(undefined, 0, 7) → "grammar", pickTab(undefined, 3, 7) → "word",
+  //     pickTab(undefined, 0, 0) → "word", pickTab("word", 0, 7) → "word"
+  function pickTab(asked, wordCount, grammarCount) {
+    if (asked === "word" || asked === "grammar") return asked;
+    return wordCount === 0 && grammarCount > 0 ? "grammar" : "word";
+  }
+
+  // 위쪽 탭 줄 (기록·오답노트 같이 씀). tabs = [{ id, label, count(없어도 됨) }], current: 지금 탭 id, onPick(id)
+  // count가 1 이상이면 이름 옆에 작은 개수 표시 (다른 탭에 무엇이 있는지 보이게)
+  // 예: tabBar("records-tabs", [{ id: "word", label: "단어", count: 0 }, { id: "grammar", label: "문법", count: 3 }], "word", fn)
+  //     → [단어] [문법 3]
   function tabBar(id, tabs, current, onPick) {
     var bar = el("div", "tab-bar");
     bar.id = id;
@@ -67,6 +78,7 @@ Screens.records = (function () {
     tabs.forEach(function (t) {
       var on = t.id === current;
       var btn = el("button", "tab-btn" + (on ? " active" : ""), t.label);
+      if (t.count > 0) btn.appendChild(el("span", "tab-count", String(t.count)));
       btn.setAttribute("data-tab", t.id);
       btn.setAttribute("role", "tab");
       btn.setAttribute("aria-selected", on ? "true" : "false");
@@ -139,8 +151,11 @@ Screens.records = (function () {
     screen.appendChild(topBar);
 
     if (hasGrammar()) {
-      var tab = opts.tab === "grammar" ? "grammar" : "word";
-      screen.appendChild(tabBar("records-tabs", TABS, tab, function (t) { App.go("records", { tab: t }); }));
+      var wordCount = Records.list(App.data, "all").length;
+      var grammarCount = Records.grammarList(App.data).length;
+      var tab = pickTab(opts.tab, wordCount, grammarCount);
+      var tabs = [{ id: "word", label: TABS[0].label, count: wordCount }, { id: "grammar", label: TABS[1].label, count: grammarCount }];
+      screen.appendChild(tabBar("records-tabs", tabs, tab, function (t) { App.go("records", { tab: t }); }));
       if (tab === "grammar") {
         renderGrammar(screen, opts);
         container.appendChild(screen);
@@ -187,5 +202,5 @@ Screens.records = (function () {
     show();
   }
 
-  return { render: render, tabBar: tabBar, hasGrammar: hasGrammar };
+  return { render: render, tabBar: tabBar, pickTab: pickTab, hasGrammar: hasGrammar };
 })();
