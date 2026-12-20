@@ -1,0 +1,292 @@
+{
+  "unitId": "m2-g02",
+  "level": "final",
+  "grade": "중2",
+  "title": "동명사 · 종합",
+  "questions": [
+    {
+      "id": "m2-g02-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My dad quit ___ coffee because he couldn't sleep at night.",
+      "options": [
+        "to drink",
+        "drink",
+        "drinking",
+        "drunk"
+      ],
+      "answer": 2,
+      "explanation": "quit(그만두다) 뒤에는 동명사가 와서 quit drinking이에요.",
+      "trap": "과거 문장이라 drunk, 앞 단원처럼 to drink 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Getting up early on cold mornings ___ really hard.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "주어는 동명사 Getting up(하나의 일)이라서 is예요. mornings에 속지 마세요.",
+      "trap": "바로 앞 복수 명사 mornings에 맞춰 are 고르기"
+    },
+    {
+      "id": "m2-g02-fmc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She avoided answering my question.",
+        "We are planning to go hiking.",
+        "The kids couldn't stop laughing at the clown.",
+        "Would you mind to wait for a minute?"
+      ],
+      "answer": 3,
+      "explanation": "mind 뒤에는 동명사가 와서 mind waiting이에요.",
+      "trap": "Would you 뒤라서 to부정사 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Instead of ___ a taxi, we walked to the station.",
+      "options": [
+        "take",
+        "taking",
+        "to take",
+        "took"
+      ],
+      "answer": 1,
+      "explanation": "전치사(of) 뒤에는 동명사가 와요: instead of taking.",
+      "trap": "walked에 맞춰 took, to부정사 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I remember ___ the window last night. Who opened it?",
+      "options": [
+        "to close",
+        "close",
+        "closed",
+        "closing"
+      ],
+      "answer": 3,
+      "explanation": "어젯밤에 '닫았던 것'(지난 일)을 기억하니 remember closing이에요.",
+      "trap": "remember to(앞으로 할 일)와 헷갈리기"
+    },
+    {
+      "id": "m2-g02-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Don't forget ___ the lights when you leave the classroom.",
+      "options": [
+        "to turn off",
+        "turning off",
+        "turn off",
+        "turned off"
+      ],
+      "answer": 0,
+      "explanation": "앞으로 할 일을 잊지 말라는 뜻이라 forget to turn off예요.",
+      "trap": "forget 뒤에는 늘 동명사라고 생각하기"
+    },
+    {
+      "id": "m2-g02-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina and I ___ at the mall yesterday.",
+      "options": [
+        "went to shopping",
+        "went shopping",
+        "go shopping",
+        "went shop"
+      ],
+      "answer": 1,
+      "explanation": "'쇼핑하러 가다'는 go shopping이에요. yesterday라서 went shopping이에요.",
+      "trap": "go 뒤에 to 넣기, 과거형 빼먹기"
+    },
+    {
+      "id": "m2-g02-fmc08",
+      "type": "mc",
+      "instruction": "-ing의 쓰임이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Her hobby is baking bread.",
+        "Baking bread takes a long time.",
+        "Dad is baking bread for us right now.",
+        "She is good at baking bread."
+      ],
+      "answer": 2,
+      "explanation": "Dad is baking은 '굽고 있다'(현재진행형)예요. 나머지는 '굽는 것'(동명사)이에요.",
+      "trap": "Her hobby is baking도 진행형으로 보기"
+    },
+    {
+      "id": "m2-g02-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ enough sleep can make you tired.",
+      "options": [
+        "Getting not",
+        "Don't getting",
+        "Not getting",
+        "Not get"
+      ],
+      "answer": 2,
+      "explanation": "동명사의 부정은 앞에 not을 붙여 not getting이에요.",
+      "trap": "not을 -ing 뒤에 두거나 don't 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc10",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nIt is fun to ride a roller coaster.",
+      "text": "",
+      "options": [
+        "Ride a roller coaster is fun.",
+        "Riding a roller coaster are fun.",
+        "To riding a roller coaster is fun.",
+        "Riding a roller coaster is fun."
+      ],
+      "answer": 3,
+      "explanation": "to부정사 주어는 동명사 주어 Riding으로 바꿀 수 있어요. 주어가 하나의 일이라 is예요.",
+      "trap": "동명사 주어에 are, to + -ing 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: What are you going to do after the exam?\nB: I'm thinking of ___ my grandparents.",
+      "options": [
+        "visiting",
+        "visit",
+        "to visit",
+        "visited"
+      ],
+      "answer": 0,
+      "explanation": "think of의 of는 전치사라서 뒤에 동명사 visiting이 와요.",
+      "trap": "be going to를 보고 to visit 쓰기"
+    },
+    {
+      "id": "m2-g02-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My little brother ___ asking me the same question.",
+      "options": [
+        "keep",
+        "is keep",
+        "keeping",
+        "keeps"
+      ],
+      "answer": 3,
+      "explanation": "주어가 3인칭 단수라 keeps예요. keep 뒤에는 동명사 asking이 와요.",
+      "trap": "asking에 정신이 팔려 keep의 -s 빼먹기"
+    },
+    {
+      "id": "m2-g02-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "He is proud of ___ first prize in the contest. (win)",
+      "answers": [
+        "winning"
+      ],
+      "explanation": "전치사 of 뒤에는 동명사가 와요: winning.",
+      "trap": "won이나 to win 쓰기"
+    },
+    {
+      "id": "m2-g02-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "You should avoid ___ too much time on your phone. (spend)",
+      "answers": [
+        "spending"
+      ],
+      "explanation": "avoid 뒤에는 동명사가 와요. should 뒤 동사원형은 avoid예요.",
+      "trap": "should를 보고 spend, to spend 쓰기"
+    },
+    {
+      "id": "m2-g02-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Before ___ to bed, I always brush my teeth. (go)",
+      "answers": [
+        "going"
+      ],
+      "explanation": "before가 전치사로 쓰이면 뒤에 동명사 going이 와요.",
+      "trap": "go나 to go 쓰기"
+    },
+    {
+      "id": "m2-g02-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I want to stop ___ so many snacks. (eat)",
+      "answers": [
+        "eating"
+      ],
+      "explanation": "stop 뒤의 '먹는 것을 그만두다'는 동명사 eating이에요. want to의 to는 stop에 붙어요.",
+      "trap": "want to를 보고 to eat 쓰기"
+    },
+    {
+      "id": "m2-g02-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 할머니는 채소 기르는 것을 즐기신다.",
+      "hint": "enjoy, grow vegetables",
+      "modelAnswers": [
+        "My grandma enjoys growing vegetables.",
+        "My grandmother enjoys growing vegetables.",
+        "Our grandma enjoys growing vegetables.",
+        "Our grandmother enjoys growing vegetables."
+      ],
+      "explanation": "enjoy 뒤에는 동명사가 와요. 주어가 3인칭 단수라 enjoys예요.",
+      "trap": "enjoys to grow 쓰기, enjoy의 -s 빼먹기"
+    },
+    {
+      "id": "m2-g02-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "외국에서 사는 것은 신나는 경험이다.",
+      "hint": "Living, another country, exciting experience",
+      "modelAnswers": [
+        "Living in another country is an exciting experience.",
+        "Living in a foreign country is an exciting experience.",
+        "Living abroad is an exciting experience."
+      ],
+      "explanation": "동명사 주어 Living은 하나의 일이라 is예요. 경험은 셀 수 있어서 an이 와요.",
+      "trap": "동명사 주어에 are 쓰기, an 빼먹기"
+    },
+    {
+      "id": "m2-g02-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "숙제를 끝낸 후에, 우리는 축구를 했다.",
+      "hint": "After, finish, homework, play soccer",
+      "modelAnswers": [
+        "After finishing our homework, we played soccer.",
+        "After finishing the homework, we played soccer.",
+        "After we finished our homework, we played soccer.",
+        "We played soccer after finishing our homework."
+      ],
+      "explanation": "after는 전치사라서 뒤에 동명사 finishing이 와요. 지난 일이라 played예요.",
+      "trap": "After finish, After to finish 쓰기"
+    },
+    {
+      "id": "m2-g02-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 무대 위에서 노래하는 것을 두려워하지 않는다.",
+      "hint": "afraid of, sing, on stage",
+      "modelAnswers": [
+        "She is not afraid of singing on stage.",
+        "She isn't afraid of singing on stage.",
+        "She is not afraid of singing on the stage.",
+        "She isn't afraid of singing on the stage.",
+        "She's not afraid of singing on stage."
+      ],
+      "explanation": "afraid of의 of는 전치사라서 뒤에 동명사 singing이 와요.",
+      "trap": "afraid of sing, afraid to singing 쓰기"
+    }
+  ]
+}

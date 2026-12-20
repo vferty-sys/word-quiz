@@ -1,0 +1,289 @@
+{
+  "unitId": "m2-g01",
+  "level": "final",
+  "grade": "중2",
+  "title": "to부정사 · 종합",
+  "questions": [
+    {
+      "id": "m2-g01-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My little sister wants ___ a singer when she grows up.",
+      "options": [
+        "becoming",
+        "to become",
+        "become",
+        "to becomes"
+      ],
+      "answer": 1,
+      "explanation": "want 뒤에는 to부정사가 와요. 주어가 3인칭이어도 to 뒤에는 늘 동사원형 become이에요.",
+      "trap": "주어 my sister에 맞춰 to becomes 쓰기"
+    },
+    {
+      "id": "m2-g01-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It ___ really hard to find a seat on the bus yesterday.",
+      "options": [
+        "is",
+        "were",
+        "was",
+        "does"
+      ],
+      "answer": 2,
+      "explanation": "가주어 It은 단수라서 was예요. yesterday가 있으니 과거형이에요.",
+      "trap": "seat·bus를 보고 were, yesterday를 놓치고 is 고르기"
+    },
+    {
+      "id": "m2-g01-fmc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She learned to ride a horse last summer.",
+        "There is no time to waste.",
+        "Was she sad to leave her hometown?",
+        "They planned visiting the museum on Sunday."
+      ],
+      "answer": 3,
+      "explanation": "plan 뒤에는 to부정사가 와서 planned to visit예요.",
+      "trap": "plan 뒤에 동명사 쓰기"
+    },
+    {
+      "id": "m2-g01-fmc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Why did you go to the post office?\nB: ___ a package to my uncle.",
+      "options": [
+        "To send",
+        "Send",
+        "Sending",
+        "For send"
+      ],
+      "answer": 0,
+      "explanation": "Why에 '~하려고'로 대답할 때는 To send처럼 to부정사로 시작해요.",
+      "trap": "명령문 Send나 For + 동사원형으로 대답하기"
+    },
+    {
+      "id": "m2-g01-fmc05",
+      "type": "mc",
+      "instruction": "to부정사가 '~해서'(감정의 원인)의 뜻으로 쓰인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Mom turned on the TV to watch the news.",
+        "Dad was pleased to see my report card.",
+        "I have some letters to write tonight.",
+        "His wish is to live in the country."
+      ],
+      "answer": 1,
+      "explanation": "pleased(기쁜) 뒤의 to see는 '봐서'라는 감정의 원인이에요.",
+      "trap": "모든 to부정사를 '~하기 위해'로 해석하기"
+    },
+    {
+      "id": "m2-g01-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wasn't sure ___ to the party, so I wore my school uniform.",
+      "options": [
+        "how to wear",
+        "where to wear",
+        "what wearing",
+        "what to wear"
+      ],
+      "answer": 3,
+      "explanation": "'무엇을 입을지'는 what to wear예요. wear 뒤에 입을 것이 없으니 what이 필요해요.",
+      "trap": "how to와 what to 헷갈리기"
+    },
+    {
+      "id": "m2-g01-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ your sister want to join the drama club?\nB: Yes, she does.",
+      "options": [
+        "Is",
+        "Does",
+        "Do",
+        "Has"
+      ],
+      "answer": 1,
+      "explanation": "주어가 3인칭 단수(your sister)이고 일반동사 want가 있으니 Does예요.",
+      "trap": "to부정사가 있어서 be동사 Is로 묻기"
+    },
+    {
+      "id": "m2-g01-fmc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He promised not tell anyone my secret.",
+        "He promised to don't tell anyone my secret.",
+        "He promised not to tell anyone my secret.",
+        "He promises not to tell anyone my secret yesterday."
+      ],
+      "answer": 2,
+      "explanation": "to부정사의 부정은 not to + 동사원형이에요. yesterday가 있으면 promised예요.",
+      "trap": "not을 to 뒤에 쓰거나 don't 쓰기, 시간 표현 놓치기"
+    },
+    {
+      "id": "m2-g01-fmc09",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nTo answer all the questions in ten minutes was impossible.",
+      "text": "",
+      "options": [
+        "It is impossible to answer all the questions in ten minutes.",
+        "It was impossible to answering all the questions in ten minutes.",
+        "It were impossible to answer all the questions in ten minutes.",
+        "It was impossible to answer all the questions in ten minutes."
+      ],
+      "answer": 3,
+      "explanation": "가주어 It + was를 쓰고 진짜 주어 to answer는 뒤로 가요. 원래 문장이 과거라 is는 틀려요.",
+      "trap": "시제를 바꾸거나 questions에 맞춰 were 쓰기"
+    },
+    {
+      "id": "m2-g01-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Jisu visited the library ___ return some books.",
+        "She called me ___ ask about the homework.",
+        "He went out ___ a walk with his dog.",
+        "They came to Korea ___ learn taekwondo."
+      ],
+      "answer": 2,
+      "explanation": "'~하러'라도 뒤에 명사(a walk)가 오면 for예요. 나머지는 동사원형 앞이라 to예요.",
+      "trap": "'~하기 위해'는 늘 to라고 생각하기"
+    },
+    {
+      "id": "m2-g01-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We ___ to leave now, or we'll miss the train.",
+      "options": [
+        "have",
+        "must",
+        "should",
+        "can"
+      ],
+      "answer": 0,
+      "explanation": "'~해야 한다'를 to와 함께 쓰는 말은 have to예요. must·should·can 뒤에는 to 없이 동사원형이 와요.",
+      "trap": "must to, should to처럼 쓰기"
+    },
+    {
+      "id": "m2-g01-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: I'm new here. I don't know ___ to the zoo.\nB: Take the number 7.",
+      "options": [
+        "which bus take",
+        "to take which bus",
+        "which bus to take",
+        "which bus taking"
+      ],
+      "answer": 2,
+      "explanation": "'어느 버스를 탈지'는 which bus to take예요. 의문사 + 명사 + to부정사 순서예요.",
+      "trap": "의문사 뒤에 동사원형이나 -ing 쓰기, to를 맨 앞에 두기"
+    },
+    {
+      "id": "m2-g01-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "It is not polite ___ with your mouth full. (talk)",
+      "answers": [
+        "to talk"
+      ],
+      "explanation": "가주어 It 뒤의 진짜 주어는 to부정사예요: to talk.",
+      "trap": "talking이나 talk 쓰기"
+    },
+    {
+      "id": "m2-g01-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She went to bed early ___ tired the next day. (be, not)",
+      "answers": [
+        "not to be",
+        "in order not to be",
+        "so as not to be"
+      ],
+      "explanation": "'피곤하지 않기 위해'는 not to + 동사원형이에요: not to be.",
+      "trap": "to not be, not being 쓰기"
+    },
+    {
+      "id": "m2-g01-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "We were disappointed ___ the game. (lose)",
+      "answers": [
+        "to lose"
+      ],
+      "explanation": "감정(disappointed) 뒤의 to부정사는 '~해서'라는 원인이에요. to 뒤에는 동사원형 lose예요.",
+      "trap": "were에 맞춰 과거형 lost 쓰기"
+    },
+    {
+      "id": "m2-g01-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mom gave me a soft pillow ___. (sleep, 알맞은 전치사를 함께)",
+      "answers": [
+        "to sleep on"
+      ],
+      "explanation": "베개는 그 위에서 자는 것이라 a pillow to sleep on이에요. 전치사 on을 꼭 함께 써요.",
+      "trap": "전치사 on 빠뜨리기"
+    },
+    {
+      "id": "m2-g01-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 이번 방학에 매일 책을 읽기로 결심했다.",
+      "hint": "decide, read a book, every day, this vacation",
+      "modelAnswers": [
+        "I decided to read a book every day this vacation.",
+        "I decided to read books every day this vacation.",
+        "I decided to read a book every day during this vacation."
+      ],
+      "explanation": "decide 뒤에는 to부정사가 와요. 결심한 것은 지나간 일이라 decided예요.",
+      "trap": "decide 뒤에 reading 쓰기, 현재형 decide 쓰기"
+    },
+    {
+      "id": "m2-g01-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 강에서 수영하는 것은 안전하지 않다.",
+      "hint": "It, safe, swim, in this river",
+      "modelAnswers": [
+        "It is not safe to swim in this river.",
+        "It isn't safe to swim in this river.",
+        "It's not safe to swim in this river."
+      ],
+      "explanation": "가주어 It을 앞에 두고 진짜 주어 to swim은 뒤로 보내요.",
+      "trap": "It is not safe swim처럼 to 빠뜨리기"
+    },
+    {
+      "id": "m2-g01-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 선생님은 우리에게 지도를 읽는 방법을 보여 주셨다.",
+      "hint": "show, how to, read a map",
+      "modelAnswers": [
+        "The teacher showed us how to read a map.",
+        "Our teacher showed us how to read a map."
+      ],
+      "explanation": "'~하는 방법'은 how to + 동사원형이에요. 지난 일이라 showed예요.",
+      "trap": "how read, how to reading 쓰기"
+    },
+    {
+      "id": "m2-g01-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 오늘 밤 머물 곳을 찾아야 한다.",
+      "hint": "have to, find, a place, stay, tonight",
+      "modelAnswers": [
+        "We have to find a place to stay tonight.",
+        "We need to find a place to stay tonight.",
+        "We must find a place to stay tonight."
+      ],
+      "explanation": "'머물 곳'은 a place to stay로 명사 뒤에서 꾸며요. '~해야 한다'는 have to예요.",
+      "trap": "a place stay, to stay place 쓰기"
+    }
+  ]
+}

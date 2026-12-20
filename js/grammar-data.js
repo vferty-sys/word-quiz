@@ -32752,6 +32752,2890 @@ window.GRAMMAR_BANK = {
      "trap": "Who did give, Who did you give 쓰기"
     }
    ]
+  },
+  "m2-g01": {
+   "unitId": "m2-g01",
+   "level": "final",
+   "grade": "중2",
+   "title": "to부정사 · 종합",
+   "questions": [
+    {
+     "id": "m2-g01-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My little sister wants ___ a singer when she grows up.",
+     "options": [
+      "becoming",
+      "to become",
+      "become",
+      "to becomes"
+     ],
+     "answer": 1,
+     "explanation": "want 뒤에는 to부정사가 와요. 주어가 3인칭이어도 to 뒤에는 늘 동사원형 become이에요.",
+     "trap": "주어 my sister에 맞춰 to becomes 쓰기"
+    },
+    {
+     "id": "m2-g01-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "It ___ really hard to find a seat on the bus yesterday.",
+     "options": [
+      "is",
+      "were",
+      "was",
+      "does"
+     ],
+     "answer": 2,
+     "explanation": "가주어 It은 단수라서 was예요. yesterday가 있으니 과거형이에요.",
+     "trap": "seat·bus를 보고 were, yesterday를 놓치고 is 고르기"
+    },
+    {
+     "id": "m2-g01-fmc03",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "She learned to ride a horse last summer.",
+      "There is no time to waste.",
+      "Was she sad to leave her hometown?",
+      "They planned visiting the museum on Sunday."
+     ],
+     "answer": 3,
+     "explanation": "plan 뒤에는 to부정사가 와서 planned to visit예요.",
+     "trap": "plan 뒤에 동명사 쓰기"
+    },
+    {
+     "id": "m2-g01-fmc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: Why did you go to the post office?\nB: ___ a package to my uncle.",
+     "options": [
+      "To send",
+      "Send",
+      "Sending",
+      "For send"
+     ],
+     "answer": 0,
+     "explanation": "Why에 '~하려고'로 대답할 때는 To send처럼 to부정사로 시작해요.",
+     "trap": "명령문 Send나 For + 동사원형으로 대답하기"
+    },
+    {
+     "id": "m2-g01-fmc05",
+     "type": "mc",
+     "instruction": "to부정사가 '~해서'(감정의 원인)의 뜻으로 쓰인 것을 고르세요.",
+     "text": "",
+     "options": [
+      "Mom turned on the TV to watch the news.",
+      "Dad was pleased to see my report card.",
+      "I have some letters to write tonight.",
+      "His wish is to live in the country."
+     ],
+     "answer": 1,
+     "explanation": "pleased(기쁜) 뒤의 to see는 '봐서'라는 감정의 원인이에요.",
+     "trap": "모든 to부정사를 '~하기 위해'로 해석하기"
+    },
+    {
+     "id": "m2-g01-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I wasn't sure ___ to the party, so I wore my school uniform.",
+     "options": [
+      "how to wear",
+      "where to wear",
+      "what wearing",
+      "what to wear"
+     ],
+     "answer": 3,
+     "explanation": "'무엇을 입을지'는 what to wear예요. wear 뒤에 입을 것이 없으니 what이 필요해요.",
+     "trap": "how to와 what to 헷갈리기"
+    },
+    {
+     "id": "m2-g01-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: ___ your sister want to join the drama club?\nB: Yes, she does.",
+     "options": [
+      "Is",
+      "Does",
+      "Do",
+      "Has"
+     ],
+     "answer": 1,
+     "explanation": "주어가 3인칭 단수(your sister)이고 일반동사 want가 있으니 Does예요.",
+     "trap": "to부정사가 있어서 be동사 Is로 묻기"
+    },
+    {
+     "id": "m2-g01-fmc08",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "He promised not tell anyone my secret.",
+      "He promised to don't tell anyone my secret.",
+      "He promised not to tell anyone my secret.",
+      "He promises not to tell anyone my secret yesterday."
+     ],
+     "answer": 2,
+     "explanation": "to부정사의 부정은 not to + 동사원형이에요. yesterday가 있으면 promised예요.",
+     "trap": "not을 to 뒤에 쓰거나 don't 쓰기, 시간 표현 놓치기"
+    },
+    {
+     "id": "m2-g01-fmc09",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nTo answer all the questions in ten minutes was impossible.",
+     "text": "",
+     "options": [
+      "It is impossible to answer all the questions in ten minutes.",
+      "It was impossible to answering all the questions in ten minutes.",
+      "It were impossible to answer all the questions in ten minutes.",
+      "It was impossible to answer all the questions in ten minutes."
+     ],
+     "answer": 3,
+     "explanation": "가주어 It + was를 쓰고 진짜 주어 to answer는 뒤로 가요. 원래 문장이 과거라 is는 틀려요.",
+     "trap": "시제를 바꾸거나 questions에 맞춰 were 쓰기"
+    },
+    {
+     "id": "m2-g01-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+     "text": "",
+     "options": [
+      "Jisu visited the library ___ return some books.",
+      "She called me ___ ask about the homework.",
+      "He went out ___ a walk with his dog.",
+      "They came to Korea ___ learn taekwondo."
+     ],
+     "answer": 2,
+     "explanation": "'~하러'라도 뒤에 명사(a walk)가 오면 for예요. 나머지는 동사원형 앞이라 to예요.",
+     "trap": "'~하기 위해'는 늘 to라고 생각하기"
+    },
+    {
+     "id": "m2-g01-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "We ___ to leave now, or we'll miss the train.",
+     "options": [
+      "have",
+      "must",
+      "should",
+      "can"
+     ],
+     "answer": 0,
+     "explanation": "'~해야 한다'를 to와 함께 쓰는 말은 have to예요. must·should·can 뒤에는 to 없이 동사원형이 와요.",
+     "trap": "must to, should to처럼 쓰기"
+    },
+    {
+     "id": "m2-g01-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: I'm new here. I don't know ___ to the zoo.\nB: Take the number 7.",
+     "options": [
+      "which bus take",
+      "to take which bus",
+      "which bus to take",
+      "which bus taking"
+     ],
+     "answer": 2,
+     "explanation": "'어느 버스를 탈지'는 which bus to take예요. 의문사 + 명사 + to부정사 순서예요.",
+     "trap": "의문사 뒤에 동사원형이나 -ing 쓰기, to를 맨 앞에 두기"
+    },
+    {
+     "id": "m2-g01-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "It is not polite ___ with your mouth full. (talk)",
+     "answers": [
+      "to talk"
+     ],
+     "explanation": "가주어 It 뒤의 진짜 주어는 to부정사예요: to talk.",
+     "trap": "talking이나 talk 쓰기"
+    },
+    {
+     "id": "m2-g01-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "She went to bed early ___ tired the next day. (be, not)",
+     "answers": [
+      "not to be",
+      "in order not to be",
+      "so as not to be"
+     ],
+     "explanation": "'피곤하지 않기 위해'는 not to + 동사원형이에요: not to be.",
+     "trap": "to not be, not being 쓰기"
+    },
+    {
+     "id": "m2-g01-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "We were disappointed ___ the game. (lose)",
+     "answers": [
+      "to lose"
+     ],
+     "explanation": "감정(disappointed) 뒤의 to부정사는 '~해서'라는 원인이에요. to 뒤에는 동사원형 lose예요.",
+     "trap": "were에 맞춰 과거형 lost 쓰기"
+    },
+    {
+     "id": "m2-g01-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Mom gave me a soft pillow ___. (sleep, 알맞은 전치사를 함께)",
+     "answers": [
+      "to sleep on"
+     ],
+     "explanation": "베개는 그 위에서 자는 것이라 a pillow to sleep on이에요. 전치사 on을 꼭 함께 써요.",
+     "trap": "전치사 on 빠뜨리기"
+    },
+    {
+     "id": "m2-g01-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 이번 방학에 매일 책을 읽기로 결심했다.",
+     "hint": "decide, read a book, every day, this vacation",
+     "modelAnswers": [
+      "I decided to read a book every day this vacation.",
+      "I decided to read books every day this vacation.",
+      "I decided to read a book every day during this vacation."
+     ],
+     "explanation": "decide 뒤에는 to부정사가 와요. 결심한 것은 지나간 일이라 decided예요.",
+     "trap": "decide 뒤에 reading 쓰기, 현재형 decide 쓰기"
+    },
+    {
+     "id": "m2-g01-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "이 강에서 수영하는 것은 안전하지 않다.",
+     "hint": "It, safe, swim, in this river",
+     "modelAnswers": [
+      "It is not safe to swim in this river.",
+      "It isn't safe to swim in this river.",
+      "It's not safe to swim in this river."
+     ],
+     "explanation": "가주어 It을 앞에 두고 진짜 주어 to swim은 뒤로 보내요.",
+     "trap": "It is not safe swim처럼 to 빠뜨리기"
+    },
+    {
+     "id": "m2-g01-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그 선생님은 우리에게 지도를 읽는 방법을 보여 주셨다.",
+     "hint": "show, how to, read a map",
+     "modelAnswers": [
+      "The teacher showed us how to read a map.",
+      "Our teacher showed us how to read a map."
+     ],
+     "explanation": "'~하는 방법'은 how to + 동사원형이에요. 지난 일이라 showed예요.",
+     "trap": "how read, how to reading 쓰기"
+    },
+    {
+     "id": "m2-g01-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리는 오늘 밤 머물 곳을 찾아야 한다.",
+     "hint": "have to, find, a place, stay, tonight",
+     "modelAnswers": [
+      "We have to find a place to stay tonight.",
+      "We need to find a place to stay tonight.",
+      "We must find a place to stay tonight."
+     ],
+     "explanation": "'머물 곳'은 a place to stay로 명사 뒤에서 꾸며요. '~해야 한다'는 have to예요.",
+     "trap": "a place stay, to stay place 쓰기"
+    }
+   ]
+  },
+  "m2-g02": {
+   "unitId": "m2-g02",
+   "level": "final",
+   "grade": "중2",
+   "title": "동명사 · 종합",
+   "questions": [
+    {
+     "id": "m2-g02-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My dad quit ___ coffee because he couldn't sleep at night.",
+     "options": [
+      "to drink",
+      "drink",
+      "drinking",
+      "drunk"
+     ],
+     "answer": 2,
+     "explanation": "quit(그만두다) 뒤에는 동명사가 와서 quit drinking이에요.",
+     "trap": "과거 문장이라 drunk, 앞 단원처럼 to drink 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Getting up early on cold mornings ___ really hard.",
+     "options": [
+      "is",
+      "are",
+      "be",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "주어는 동명사 Getting up(하나의 일)이라서 is예요. mornings에 속지 마세요.",
+     "trap": "바로 앞 복수 명사 mornings에 맞춰 are 고르기"
+    },
+    {
+     "id": "m2-g02-fmc03",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "She avoided answering my question.",
+      "We are planning to go hiking.",
+      "The kids couldn't stop laughing at the clown.",
+      "Would you mind to wait for a minute?"
+     ],
+     "answer": 3,
+     "explanation": "mind 뒤에는 동명사가 와서 mind waiting이에요.",
+     "trap": "Would you 뒤라서 to부정사 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Instead of ___ a taxi, we walked to the station.",
+     "options": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+     ],
+     "answer": 1,
+     "explanation": "전치사(of) 뒤에는 동명사가 와요: instead of taking.",
+     "trap": "walked에 맞춰 took, to부정사 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I remember ___ the window last night. Who opened it?",
+     "options": [
+      "to close",
+      "close",
+      "closed",
+      "closing"
+     ],
+     "answer": 3,
+     "explanation": "어젯밤에 '닫았던 것'(지난 일)을 기억하니 remember closing이에요.",
+     "trap": "remember to(앞으로 할 일)와 헷갈리기"
+    },
+    {
+     "id": "m2-g02-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Don't forget ___ the lights when you leave the classroom.",
+     "options": [
+      "to turn off",
+      "turning off",
+      "turn off",
+      "turned off"
+     ],
+     "answer": 0,
+     "explanation": "앞으로 할 일을 잊지 말라는 뜻이라 forget to turn off예요.",
+     "trap": "forget 뒤에는 늘 동명사라고 생각하기"
+    },
+    {
+     "id": "m2-g02-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Mina and I ___ at the mall yesterday.",
+     "options": [
+      "went to shopping",
+      "went shopping",
+      "go shopping",
+      "went shop"
+     ],
+     "answer": 1,
+     "explanation": "'쇼핑하러 가다'는 go shopping이에요. yesterday라서 went shopping이에요.",
+     "trap": "go 뒤에 to 넣기, 과거형 빼먹기"
+    },
+    {
+     "id": "m2-g02-fmc08",
+     "type": "mc",
+     "instruction": "-ing의 쓰임이 나머지 셋과 다른 것을 고르세요.",
+     "text": "",
+     "options": [
+      "Her hobby is baking bread.",
+      "Baking bread takes a long time.",
+      "Dad is baking bread for us right now.",
+      "She is good at baking bread."
+     ],
+     "answer": 2,
+     "explanation": "Dad is baking은 '굽고 있다'(현재진행형)예요. 나머지는 '굽는 것'(동명사)이에요.",
+     "trap": "Her hobby is baking도 진행형으로 보기"
+    },
+    {
+     "id": "m2-g02-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "___ enough sleep can make you tired.",
+     "options": [
+      "Getting not",
+      "Don't getting",
+      "Not getting",
+      "Not get"
+     ],
+     "answer": 2,
+     "explanation": "동명사의 부정은 앞에 not을 붙여 not getting이에요.",
+     "trap": "not을 -ing 뒤에 두거나 don't 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc10",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nIt is fun to ride a roller coaster.",
+     "text": "",
+     "options": [
+      "Ride a roller coaster is fun.",
+      "Riding a roller coaster are fun.",
+      "To riding a roller coaster is fun.",
+      "Riding a roller coaster is fun."
+     ],
+     "answer": 3,
+     "explanation": "to부정사 주어는 동명사 주어 Riding으로 바꿀 수 있어요. 주어가 하나의 일이라 is예요.",
+     "trap": "동명사 주어에 are, to + -ing 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: What are you going to do after the exam?\nB: I'm thinking of ___ my grandparents.",
+     "options": [
+      "visiting",
+      "visit",
+      "to visit",
+      "visited"
+     ],
+     "answer": 0,
+     "explanation": "think of의 of는 전치사라서 뒤에 동명사 visiting이 와요.",
+     "trap": "be going to를 보고 to visit 쓰기"
+    },
+    {
+     "id": "m2-g02-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My little brother ___ asking me the same question.",
+     "options": [
+      "keep",
+      "is keep",
+      "keeping",
+      "keeps"
+     ],
+     "answer": 3,
+     "explanation": "주어가 3인칭 단수라 keeps예요. keep 뒤에는 동명사 asking이 와요.",
+     "trap": "asking에 정신이 팔려 keep의 -s 빼먹기"
+    },
+    {
+     "id": "m2-g02-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "He is proud of ___ first prize in the contest. (win)",
+     "answers": [
+      "winning"
+     ],
+     "explanation": "전치사 of 뒤에는 동명사가 와요: winning.",
+     "trap": "won이나 to win 쓰기"
+    },
+    {
+     "id": "m2-g02-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "You should avoid ___ too much time on your phone. (spend)",
+     "answers": [
+      "spending"
+     ],
+     "explanation": "avoid 뒤에는 동명사가 와요. should 뒤 동사원형은 avoid예요.",
+     "trap": "should를 보고 spend, to spend 쓰기"
+    },
+    {
+     "id": "m2-g02-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Before ___ to bed, I always brush my teeth. (go)",
+     "answers": [
+      "going"
+     ],
+     "explanation": "before가 전치사로 쓰이면 뒤에 동명사 going이 와요.",
+     "trap": "go나 to go 쓰기"
+    },
+    {
+     "id": "m2-g02-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "I want to stop ___ so many snacks. (eat)",
+     "answers": [
+      "eating"
+     ],
+     "explanation": "stop 뒤의 '먹는 것을 그만두다'는 동명사 eating이에요. want to의 to는 stop에 붙어요.",
+     "trap": "want to를 보고 to eat 쓰기"
+    },
+    {
+     "id": "m2-g02-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리 할머니는 채소 기르는 것을 즐기신다.",
+     "hint": "enjoy, grow vegetables",
+     "modelAnswers": [
+      "My grandma enjoys growing vegetables.",
+      "My grandmother enjoys growing vegetables.",
+      "Our grandma enjoys growing vegetables.",
+      "Our grandmother enjoys growing vegetables."
+     ],
+     "explanation": "enjoy 뒤에는 동명사가 와요. 주어가 3인칭 단수라 enjoys예요.",
+     "trap": "enjoys to grow 쓰기, enjoy의 -s 빼먹기"
+    },
+    {
+     "id": "m2-g02-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "외국에서 사는 것은 신나는 경험이다.",
+     "hint": "Living, another country, exciting experience",
+     "modelAnswers": [
+      "Living in another country is an exciting experience.",
+      "Living in a foreign country is an exciting experience.",
+      "Living abroad is an exciting experience."
+     ],
+     "explanation": "동명사 주어 Living은 하나의 일이라 is예요. 경험은 셀 수 있어서 an이 와요.",
+     "trap": "동명사 주어에 are 쓰기, an 빼먹기"
+    },
+    {
+     "id": "m2-g02-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "숙제를 끝낸 후에, 우리는 축구를 했다.",
+     "hint": "After, finish, homework, play soccer",
+     "modelAnswers": [
+      "After finishing our homework, we played soccer.",
+      "After finishing the homework, we played soccer.",
+      "After we finished our homework, we played soccer.",
+      "We played soccer after finishing our homework."
+     ],
+     "explanation": "after는 전치사라서 뒤에 동명사 finishing이 와요. 지난 일이라 played예요.",
+     "trap": "After finish, After to finish 쓰기"
+    },
+    {
+     "id": "m2-g02-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그녀는 무대 위에서 노래하는 것을 두려워하지 않는다.",
+     "hint": "afraid of, sing, on stage",
+     "modelAnswers": [
+      "She is not afraid of singing on stage.",
+      "She isn't afraid of singing on stage.",
+      "She is not afraid of singing on the stage.",
+      "She isn't afraid of singing on the stage.",
+      "She's not afraid of singing on stage."
+     ],
+     "explanation": "afraid of의 of는 전치사라서 뒤에 동명사 singing이 와요.",
+     "trap": "afraid of sing, afraid to singing 쓰기"
+    }
+   ]
+  },
+  "m2-g03": {
+   "unitId": "m2-g03",
+   "level": "final",
+   "grade": "중2",
+   "title": "비교 표현 · 종합",
+   "questions": [
+    {
+     "id": "m2-g03-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Learning a new language is ___ than I expected.",
+     "options": [
+      "difficulter",
+      "more difficult",
+      "most difficult",
+      "more difficulter"
+     ],
+     "answer": 1,
+     "explanation": "difficult는 긴 말이라 more difficult예요. 동명사 주어 Learning은 하나의 일이라 is예요.",
+     "trap": "-er 붙이기, more와 -er 함께 쓰기"
+    },
+    {
+     "id": "m2-g03-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I think science is ___ subject of all.",
+     "options": [
+      "the most interesting",
+      "the more interesting",
+      "the interestingest",
+      "much more interesting"
+     ],
+     "answer": 0,
+     "explanation": "of all(모든 것 중에서)이 있으니 최상급이에요. interesting은 긴 말이라 the most예요.",
+     "trap": "of all을 놓치고 비교급 고르기"
+    },
+    {
+     "id": "m2-g03-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My brother doesn't swim as ___ as I do.",
+     "options": [
+      "good",
+      "better",
+      "well",
+      "best"
+     ],
+     "answer": 2,
+     "explanation": "swim(동사)을 꾸미니 부사 well이에요. as ~ as 사이에는 원급이 와요.",
+     "trap": "good과 well 헷갈리기, as 사이에 비교급 넣기"
+    },
+    {
+     "id": "m2-g03-fmc04",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Taking the subway is faster than driving.",
+      "She is the youngest of the five girls.",
+      "Which do you like better, tea or coffee?",
+      "My grandfather is more old than my grandmother."
+     ],
+     "answer": 3,
+     "explanation": "old의 비교급은 older예요. 짧은 말 앞에는 more를 쓰지 않아요.",
+     "trap": "나이를 말할 때 more old 쓰기"
+    },
+    {
+     "id": "m2-g03-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I spend ___ time on games than before.",
+     "options": [
+      "little",
+      "fewer",
+      "least",
+      "less"
+     ],
+     "answer": 3,
+     "explanation": "time은 셀 수 없어서 little의 비교급 less예요. than이 있으니 비교급이에요.",
+     "trap": "than 앞에 원급 little, 셀 수 있는 말의 fewer 쓰기"
+    },
+    {
+     "id": "m2-g03-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+     "text": "",
+     "options": [
+      "An elephant is ___ heavier than a horse.",
+      "This year's festival was ___ better than last year's.",
+      "This soup is ___ hot, so be careful.",
+      "A cheetah can run ___ faster than a lion."
+     ],
+     "answer": 2,
+     "explanation": "비교급(heavier·better·faster)은 much로 강조하고, 원급 hot은 very로 꾸며요.",
+     "trap": "비교급도 very로 강조한다고 생각하기"
+    },
+    {
+     "id": "m2-g03-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Minji got the highest score ___ all the students.",
+     "options": [
+      "in",
+      "of",
+      "than",
+      "as"
+     ],
+     "answer": 1,
+     "explanation": "최상급 뒤에 복수(all the students)가 오면 of, 장소·집단이면 in이에요.",
+     "trap": "최상급 뒤에는 늘 in이라고 생각하기"
+    },
+    {
+     "id": "m2-g03-fmc08",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "This puzzle is the most easy one in the book.",
+      "Walking is as healthy as running.",
+      "My dog is more smarter than your dog.",
+      "He is the faster runner in our school."
+     ],
+     "answer": 1,
+     "explanation": "as + 원급(healthy) + as가 맞아요. 동명사 주어 Walking도 맞아요.",
+     "trap": "easy에 most, smarter에 more 붙이기"
+    },
+    {
+     "id": "m2-g03-fmc09",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe blue umbrella is not as cheap as the yellow one.",
+     "text": "",
+     "options": [
+      "The blue umbrella is cheaper than the yellow one.",
+      "The yellow umbrella is as cheap as the blue one.",
+      "The yellow umbrella is cheaper than the blue one.",
+      "The blue umbrella is the cheapest of the two."
+     ],
+     "answer": 2,
+     "explanation": "파란 우산이 노란 우산만큼 싸지 않으니 노란 우산이 더 싸요.",
+     "trap": "not as ~ as의 뜻을 거꾸로 이해하기"
+    },
+    {
+     "id": "m2-g03-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "It is ___ to ride a bike than to walk.",
+     "options": [
+      "fast",
+      "fastest",
+      "more fast",
+      "faster"
+     ],
+     "answer": 3,
+     "explanation": "than이 있으니 비교급 faster예요. 가주어 It의 진짜 주어는 to ride예요.",
+     "trap": "가주어 문장이라 비교급을 못 알아보기"
+    },
+    {
+     "id": "m2-g03-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "That was the ___ movie I saw this year.",
+     "options": [
+      "worst",
+      "worse",
+      "baddest",
+      "most bad"
+     ],
+     "answer": 0,
+     "explanation": "bad의 최상급은 worst예요. the와 범위(this year)가 있으니 최상급이에요.",
+     "trap": "worse(비교급)와 worst 헷갈리기"
+    },
+    {
+     "id": "m2-g03-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I enjoy playing soccer more than ___ it on TV.",
+     "options": [
+      "watch",
+      "to watch",
+      "watching",
+      "watched"
+     ],
+     "answer": 2,
+     "explanation": "enjoy 뒤의 playing과 비교하는 말이라 같은 동명사 watching이에요.",
+     "trap": "than 뒤에 동사원형이나 to부정사 쓰기"
+    },
+    {
+     "id": "m2-g03-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "The new road is ___ than the old one. (wide, much를 함께)",
+     "answers": [
+      "much wider"
+     ],
+     "explanation": "비교급은 much로 강조해요. -e로 끝나는 wide는 r만 붙여 wider예요.",
+     "trap": "very wider, much wideer 쓰기"
+    },
+    {
+     "id": "m2-g03-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Today was the ___ day of this week. (busy)",
+     "answers": [
+      "busiest"
+     ],
+     "explanation": "the와 of this week(이번 주 중에)가 있으니 최상급 busiest예요.",
+     "trap": "busyest, most busy 쓰기"
+    },
+    {
+     "id": "m2-g03-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "My little brother eats ___ than I do. (slowly)",
+     "answers": [
+      "more slowly"
+     ],
+     "explanation": "-ly로 끝나는 부사는 앞에 more를 붙여 more slowly예요.",
+     "trap": "slowlier, slower 쓰기"
+    },
+    {
+     "id": "m2-g03-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "This chair is not ___ that one. (comfortable, as를 이용해)",
+     "answers": [
+      "as comfortable as",
+      "so comfortable as"
+     ],
+     "explanation": "'~만큼 …하지 않다'는 not as + 원급 + as예요. as 사이에는 원급이 와요.",
+     "trap": "as more comfortable as처럼 비교급 넣기"
+    },
+    {
+     "id": "m2-g03-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "영어로 말하는 것이 영어로 쓰는 것보다 더 쉽다.",
+     "hint": "speak English, easy, write",
+     "modelAnswers": [
+      "Speaking English is easier than writing English.",
+      "Speaking English is easier than writing it.",
+      "Speaking in English is easier than writing in English.",
+      "To speak English is easier than to write English."
+     ],
+     "explanation": "동명사 주어 Speaking과 than 뒤의 writing을 같은 모양으로 맞춰요. easy는 easier예요.",
+     "trap": "than 뒤에 write 쓰기, more easy 쓰기"
+    },
+    {
+     "id": "m2-g03-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 고양이보다 개를 더 좋아한다.",
+     "hint": "like, dogs, better, cats",
+     "modelAnswers": [
+      "I like dogs better than cats.",
+      "I like dogs more than cats."
+     ],
+     "explanation": "'~보다 더 좋아하다'는 like A better than B예요. 동물 전체를 말하니 복수 dogs·cats예요.",
+     "trap": "like dogs more better, dog를 단수로 쓰기"
+    },
+    {
+     "id": "m2-g03-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그녀는 세계에서 가장 유명한 요리사가 되고 싶어 한다.",
+     "hint": "want, be, famous, cook, in the world",
+     "modelAnswers": [
+      "She wants to be the most famous cook in the world.",
+      "She wants to be the most famous chef in the world."
+     ],
+     "explanation": "want 뒤에 to부정사, famous는 긴 말이라 the most famous예요.",
+     "trap": "wants be, the famousest 쓰기"
+    },
+    {
+     "id": "m2-g03-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 전보다 더 열심히 공부할 것이다.",
+     "hint": "will, study, hard, than before",
+     "modelAnswers": [
+      "I will study harder than before.",
+      "I'll study harder than before."
+     ],
+     "explanation": "hard(열심히)의 비교급은 harder예요. will 뒤에는 동사원형 study예요.",
+     "trap": "more hard, more harder 쓰기"
+    }
+   ]
+  },
+  "m2-g04": {
+   "unitId": "m2-g04",
+   "level": "final",
+   "grade": "중2",
+   "title": "문장의 형식 · 종합",
+   "questions": [
+    {
+     "id": "m2-g04-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The air in the mountains feels ___ than in the city.",
+     "options": [
+      "more freshly",
+      "fresher",
+      "freshly",
+      "fresh"
+     ],
+     "answer": 1,
+     "explanation": "feel(감각동사) 뒤에는 형용사가 와요. than이 있으니 비교급 fresher예요.",
+     "trap": "감각동사 뒤에 부사 쓰기, than을 놓치고 원급 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Ms. Lee told ___ to come early tomorrow.",
+     "options": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+     ],
+     "answer": 2,
+     "explanation": "tell + 사람 + to부정사에서 사람은 목적어 자리라 목적격 them이에요.",
+     "trap": "to부정사 앞이라 주어 모양 they 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The cloud over there ___ a big rabbit.",
+     "options": [
+      "looks like",
+      "looks",
+      "look like",
+      "is looking"
+     ],
+     "answer": 0,
+     "explanation": "뒤에 명사(a big rabbit)가 오면 look like예요. 주어가 단수라 looks like예요.",
+     "trap": "명사 앞에 looks만 쓰기, 3인칭 -s 빼먹기"
+    },
+    {
+     "id": "m2-g04-fmc04",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nGrandpa made me a wooden toy.",
+     "text": "",
+     "options": [
+      "Grandpa made a wooden toy to me.",
+      "Grandpa made me for a wooden toy.",
+      "Grandpa made a wooden toy for me.",
+      "Grandpa made a wooden toy me."
+     ],
+     "answer": 2,
+     "explanation": "make는 3형식으로 바꿀 때 for를 써요: made a wooden toy for me.",
+     "trap": "give처럼 to 쓰기, 전치사 빼먹기"
+    },
+    {
+     "id": "m2-g04-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The coach advised us ___ cold water during the race.",
+     "options": [
+      "to not drinking",
+      "not to drink",
+      "don't drink",
+      "not drinking"
+     ],
+     "answer": 1,
+     "explanation": "advise + 사람 + to부정사예요. '~하지 말라고'는 not to drink예요.",
+     "trap": "not의 자리 헷갈리기, don't 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc06",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "She looks like her mother.",
+      "Can you hand me that towel?",
+      "Jake bought a birthday cake to his best friend.",
+      "I want you to be happy."
+     ],
+     "answer": 2,
+     "explanation": "buy는 3형식으로 바꿀 때 for를 써요: bought a birthday cake for his best friend.",
+     "trap": "buy 뒤에도 to 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc07",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The nurse asked me wait outside.",
+      "I advised him go to bed earlier.",
+      "He told me finishing the work.",
+      "The guide asked us to stay together."
+     ],
+     "answer": 3,
+     "explanation": "ask + 사람 + to부정사가 맞아요: asked us to stay.",
+     "trap": "사람 뒤에 동사원형이나 -ing 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc08",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: What did your uncle give you for your birthday?\nB: He gave ___.",
+     "options": [
+      "a new backpack me",
+      "me a new backpack",
+      "to me a new backpack",
+      "for me a new backpack"
+     ],
+     "answer": 1,
+     "explanation": "4형식은 동사 + 사람(me) + 물건(a new backpack) 순서예요. 전치사를 쓰면 물건이 먼저 와요.",
+     "trap": "사람 앞에 to를 넣은 채 사람을 먼저 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Riding a bike every day keeps me ___.",
+     "options": [
+      "healthily",
+      "health",
+      "to healthy",
+      "healthy"
+     ],
+     "answer": 3,
+     "explanation": "keep + 목적어 + 형용사(healthy)예요. 동명사 주어 Riding은 하나라서 keeps예요.",
+     "trap": "목적어 뒤에 부사 healthily 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Your voice sounds ___ on the phone.",
+     "options": [
+      "different",
+      "differently",
+      "like different",
+      "difference"
+     ],
+     "answer": 0,
+     "explanation": "sound(감각동사) 뒤에는 형용사 different가 와요.",
+     "trap": "'다르게 들린다'라서 부사 differently 쓰기"
+    },
+    {
+     "id": "m2-g04-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I found the second book ___ than the first one.",
+     "options": [
+      "interestingly",
+      "more interesting",
+      "more interestingly",
+      "interesting"
+     ],
+     "answer": 1,
+     "explanation": "find + 목적어 + 형용사예요. than이 있으니 비교급 more interesting이에요.",
+     "trap": "목적어 뒤에 부사 쓰기, than을 놓치기"
+    },
+    {
+     "id": "m2-g04-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "You look much ___ than yesterday.",
+     "options": [
+      "well",
+      "more good",
+      "best",
+      "better"
+     ],
+     "answer": 3,
+     "explanation": "look 뒤에는 형용사가 와요. much ~ than이 있으니 good의 비교급 better예요.",
+     "trap": "much ~ than을 놓치고 well 쓰기, more good 쓰기"
+    },
+    {
+     "id": "m2-g04-fsa01",
+     "type": "short",
+     "instruction": "두 문장의 뜻이 같도록 빈칸에 알맞은 한 단어를 쓰세요.",
+     "text": "Dad got me a new desk. = Dad got a new desk ___ me.",
+     "answers": [
+      "for"
+     ],
+     "explanation": "get은 3형식으로 바꿀 때 for를 써요.",
+     "trap": "give처럼 to 쓰기"
+    },
+    {
+     "id": "m2-g04-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "The lifeguard told the kids ___ near the rocks. (swim, not)",
+     "answers": [
+      "not to swim"
+     ],
+     "explanation": "tell + 사람 + to부정사, '~하지 말라고'는 not to + 동사원형이에요.",
+     "trap": "to not swim, don't swim 쓰기"
+    },
+    {
+     "id": "m2-g04-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Long car rides always make my little brother ___. (sleepy, sleepily 중 하나)",
+     "answers": [
+      "sleepy"
+     ],
+     "explanation": "make + 목적어 + 형용사예요. 졸린 것은 동생(목적어)이라 형용사 sleepy예요.",
+     "trap": "make 뒤라서 부사 sleepily 쓰기"
+    },
+    {
+     "id": "m2-g04-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The new speaker sounds ___ than the old one. (good)",
+     "answers": [
+      "better"
+     ],
+     "explanation": "sound 뒤에는 형용사, than이 있으니 good의 비교급 better예요.",
+     "trap": "gooder, more good 쓰기"
+    },
+    {
+     "id": "m2-g04-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "옆집 사람이 나에게 그녀의 고양이를 돌봐 달라고 부탁했다.",
+     "hint": "My neighbor, ask, take care of, her cat",
+     "modelAnswers": [
+      "My neighbor asked me to take care of her cat.",
+      "My neighbor asked me to look after her cat."
+     ],
+     "explanation": "ask + 사람 + to부정사예요. 지난 일이라 asked예요.",
+     "trap": "asked me water, asked to me 쓰기"
+    },
+    {
+     "id": "m2-g04-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리는 문을 열어 두어야 한다.",
+     "hint": "should, keep, the door, open",
+     "modelAnswers": [
+      "We should keep the door open."
+     ],
+     "explanation": "keep + 목적어 + 형용사(open)예요. should 뒤에는 동사원형 keep이에요.",
+     "trap": "keep open the door, keep the door opening 쓰기"
+    },
+    {
+     "id": "m2-g04-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리 형은 나에게 기타 치는 법을 가르쳐 주었다.",
+     "hint": "teach, how to, play the guitar",
+     "modelAnswers": [
+      "My brother taught me how to play the guitar.",
+      "My older brother taught me how to play the guitar."
+     ],
+     "explanation": "teach + 사람 + 가르칠 것 순서예요. 가르칠 것 자리에 how to play가 와요.",
+     "trap": "taught to me, how play 쓰기"
+    },
+    {
+     "id": "m2-g04-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그는 그의 여동생에게 재미있는 책 한 권을 사 주었다.",
+     "hint": "buy, his sister, an interesting book",
+     "modelAnswers": [
+      "He bought his sister an interesting book.",
+      "He bought an interesting book for his sister.",
+      "He bought his younger sister an interesting book.",
+      "He bought an interesting book for his younger sister."
+     ],
+     "explanation": "buy + 사람 + 물건, 또는 물건 + for + 사람이에요.",
+     "trap": "bought an interesting book to his sister 쓰기"
+    }
+   ]
+  },
+  "m2-g05": {
+   "unitId": "m2-g05",
+   "level": "final",
+   "grade": "중2",
+   "title": "접속사 · 종합",
+   "questions": [
+    {
+     "id": "m2-g05-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Please finish your homework before your dad ___ home.",
+     "options": [
+      "will come",
+      "comes",
+      "come",
+      "came"
+     ],
+     "answer": 1,
+     "explanation": "시간을 나타내는 before 뒤에는 미래의 일도 현재시제라서 comes예요.",
+     "trap": "앞으로 올 일이라 will come 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+     "text": "",
+     "options": [
+      "I met Jisu ___ I was waiting for the bus.",
+      "Nobody talked ___ the test.",
+      "My dad cleaned the house ___ we were out.",
+      "She listened to music ___ she was jogging."
+     ],
+     "answer": 1,
+     "explanation": "the test(명사) 앞에는 during, 주어 + 동사 앞에는 while이에요.",
+     "trap": "'~하는 동안'은 늘 while이라고 생각하기"
+    },
+    {
+     "id": "m2-g05-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The test was easier than I thought, ___ I finished it early.",
+     "options": [
+      "because",
+      "until",
+      "so",
+      "if"
+     ],
+     "answer": 2,
+     "explanation": "시험이 쉬웠고, 그래서 일찍 끝냈으니 결과의 so예요.",
+     "trap": "원인과 결과를 거꾸로 보고 because 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The weather report says ___ a big storm is coming.",
+     "options": [
+      "what",
+      "if",
+      "because",
+      "that"
+     ],
+     "answer": 3,
+     "explanation": "'~라는 것'을 말하는 명사절은 that이에요. that 뒤에 주어 + 동사가 와요.",
+     "trap": "says 뒤에 what 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Both my cousin and I ___ interested in music.",
+     "options": [
+      "are",
+      "am",
+      "is",
+      "be"
+     ],
+     "answer": 0,
+     "explanation": "both A and B는 두 사람이라 복수 동사 are예요.",
+     "trap": "바로 앞 I에 맞춰 am 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "You can join ___ the soccer club or the music club.",
+     "options": [
+      "both",
+      "and",
+      "so",
+      "either"
+     ],
+     "answer": 3,
+     "explanation": "or와 짝을 이루어 '둘 중 하나'를 뜻하는 말은 either예요.",
+     "trap": "both ~ or처럼 짝을 섞어 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc07",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "When the phone rang, I was taking a shower.",
+      "If you will have time, please help me.",
+      "I'll be happy if you join our club.",
+      "I didn't know that she was sick."
+     ],
+     "answer": 1,
+     "explanation": "조건의 if 뒤에는 미래의 일도 현재시제라서 If you have time이에요.",
+     "trap": "앞으로 생길 일이라 if 뒤에 will 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc08",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Before you will leave, don't forget to turn off the heater.",
+      "Before you leave, don't forget to turn off the heater.",
+      "Before you leave, don't forget turning off the heater.",
+      "Before leave, don't forget to turn off the heater."
+     ],
+     "answer": 1,
+     "explanation": "before 뒤에는 현재시제 you leave, 앞으로 할 일을 잊지 말라는 뜻이라 forget to예요.",
+     "trap": "before 뒤에 will, forget 뒤에 -ing 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc09",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nMina studied hard, so she got a good grade.",
+     "text": "",
+     "options": [
+      "Mina studied hard because she got a good grade.",
+      "Because of she studied hard, Mina got a good grade.",
+      "Mina got a good grade, so she studied hard.",
+      "Mina got a good grade because she studied hard."
+     ],
+     "answer": 3,
+     "explanation": "열심히 공부한 것이 원인, 좋은 성적이 결과예요. 원인 앞에 because를 써요.",
+     "trap": "원인과 결과를 거꾸로 쓰기, because of 뒤에 주어 + 동사 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I'm sure ___ you will like this movie.",
+     "options": [
+      "that",
+      "what",
+      "because",
+      "if"
+     ],
+     "answer": 0,
+     "explanation": "'~라는 것을 확신한다'는 be sure that이에요. that 뒤에 주어 + 동사가 와요.",
+     "trap": "what이나 if 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "After ___ the movie, we talked about it for hours.",
+     "options": [
+      "watch",
+      "watching",
+      "we will watch",
+      "to watch"
+     ],
+     "answer": 1,
+     "explanation": "after가 전치사로 쓰이면 뒤에 동명사 watching이 와요.",
+     "trap": "after 뒤에 동사원형이나 to부정사 쓰기"
+    },
+    {
+     "id": "m2-g05-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "If you ___ me your notes, I'll return them tomorrow.",
+     "options": [
+      "will lend",
+      "lent",
+      "lend",
+      "lending"
+     ],
+     "answer": 2,
+     "explanation": "조건의 if 뒤에는 현재시제 lend예요. lend + 사람 + 물건 순서도 맞아요.",
+     "trap": "앞으로 할 일이라 will lend 쓰기"
+    },
+    {
+     "id": "m2-g05-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "I'll lend you this book after I ___ it. (finish)",
+     "answers": [
+      "finish",
+      "have finished"
+     ],
+     "explanation": "시간의 after 뒤에는 미래의 일도 현재시제라서 finish예요.",
+     "trap": "will finish, finished 쓰기"
+    },
+    {
+     "id": "m2-g05-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "My dad drove slowly ___ the thick fog. (~ 때문에)",
+     "answers": [
+      "because of"
+     ],
+     "explanation": "뒤에 명사(the thick fog)가 오니 because of예요.",
+     "trap": "because만 쓰기"
+    },
+    {
+     "id": "m2-g05-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Either Minsu ___ Jiwoo will help you today. (알맞은 접속사)",
+     "answers": [
+      "or"
+     ],
+     "explanation": "either는 or와 짝을 이루어 'A나 B 둘 중 하나'예요.",
+     "trap": "both처럼 and 쓰기"
+    },
+    {
+     "id": "m2-g05-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Let's start the meeting when everyone ___ here. (be)",
+     "answers": [
+      "is"
+     ],
+     "explanation": "시간의 when 뒤라 현재시제, everyone은 단수라서 is예요.",
+     "trap": "will be 쓰기, '모두'라서 are 쓰기"
+    },
+    {
+     "id": "m2-g05-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "만약 네가 이 책을 읽으면, 너는 그것을 좋아할 것이다.",
+     "hint": "If, read, this book, like",
+     "modelAnswers": [
+      "If you read this book, you will like it.",
+      "If you read this book, you'll like it.",
+      "You will like this book if you read it.",
+      "You'll like this book if you read it."
+     ],
+     "explanation": "조건의 if 뒤에는 현재시제 read, 결과는 will like예요.",
+     "trap": "If you will read 쓰기"
+    },
+    {
+     "id": "m2-g05-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그는 시험이 어려웠다고 말했다.",
+     "hint": "say, that, the test, difficult",
+     "modelAnswers": [
+      "He said that the test was difficult.",
+      "He said the test was difficult.",
+      "He said that the test was hard.",
+      "He said the test was hard."
+     ],
+     "explanation": "'~라고 말했다'는 said that + 주어 + 동사예요. 말한 때가 지난 일이라 was예요.",
+     "trap": "said 뒤에 what 쓰기, is difficult 쓰기"
+    },
+    {
+     "id": "m2-g05-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리 삼촌과 이모 둘 다 등산하는 것을 즐긴다.",
+     "hint": "Both, uncle, aunt, enjoy, hike",
+     "modelAnswers": [
+      "Both my uncle and my aunt enjoy hiking.",
+      "Both my uncle and aunt enjoy hiking.",
+      "Both my uncle and my aunt enjoy going hiking.",
+      "Both my uncle and aunt enjoy going hiking."
+     ],
+     "explanation": "both A and B는 복수라서 enjoy예요. enjoy 뒤에는 동명사 hiking이 와요.",
+     "trap": "enjoys 쓰기, enjoy to hike 쓰기"
+    },
+    {
+     "id": "m2-g05-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 엄마가 집에 오실 때까지 집에 있을 것이다.",
+     "hint": "stay home, until, come home",
+     "modelAnswers": [
+      "I will stay home until my mom comes home.",
+      "I'll stay home until my mom comes home.",
+      "I will stay at home until my mom comes home.",
+      "I'll stay at home until my mom comes home."
+     ],
+     "explanation": "until 뒤에는 미래의 일도 현재시제라서 comes예요.",
+     "trap": "until my mom will come 쓰기"
+    }
+   ]
+  },
+  "m2-g06": {
+   "unitId": "m2-g06",
+   "level": "final",
+   "grade": "중2",
+   "title": "현재완료 · 종합",
+   "questions": [
+    {
+     "id": "m2-g06-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My grandparents ___ in the countryside since they retired.",
+     "options": [
+      "has lived",
+      "have lived",
+      "lived",
+      "are living"
+     ],
+     "answer": 1,
+     "explanation": "since(~ 이후로)가 있으니 현재완료예요. 주어가 복수라 have lived예요.",
+     "trap": "since 뒤 과거형 retired를 보고 lived 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I ___ my wallet yesterday, so I bought a new one today.",
+     "options": [
+      "lost",
+      "have lost",
+      "has lost",
+      "lose"
+     ],
+     "answer": 0,
+     "explanation": "yesterday(지난 때)가 있으면 현재완료를 쓸 수 없어요. 과거형 lost예요.",
+     "trap": "잃어버린 일이라 have lost 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: ___ a famous person?\nB: Yes, I have. I saw a singer at the airport.",
+     "options": [
+      "Did you ever met",
+      "Have you ever meet",
+      "Have you ever met",
+      "Do you ever met"
+     ],
+     "answer": 2,
+     "explanation": "경험을 묻는 말은 Have you ever + 과거분사예요. meet의 과거분사는 met이에요.",
+     "trap": "Have 뒤에 동사원형, Did 뒤에 과거형 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: How long ___ glasses?\nB: Since I was in elementary school.",
+     "options": [
+      "did you wear",
+      "are you wearing",
+      "have you wore",
+      "have you worn"
+     ],
+     "answer": 3,
+     "explanation": "How long + 현재완료로 기간을 물어요. wear의 과거분사는 worn이에요.",
+     "trap": "과거형 wore를 과거분사로 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: Where is your sister?\nB: She ___ to the bookstore. She'll be back soon.",
+     "options": [
+      "has been",
+      "has gone",
+      "have gone",
+      "has go"
+     ],
+     "answer": 1,
+     "explanation": "가서 지금 여기 없으니 has gone to예요. has been to는 '가 본 적 있다'예요.",
+     "trap": "gone to와 been to 헷갈리기"
+    },
+    {
+     "id": "m2-g06-fmc06",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The new semester has already begun.",
+      "My aunt has taught music since 2015.",
+      "She has bought a new phone last month.",
+      "Have you read the email yet?"
+     ],
+     "answer": 2,
+     "explanation": "last month(지난 때)는 현재완료와 함께 쓰지 않아요. She bought이에요.",
+     "trap": "과거 시간 표현이 있는데 현재완료 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc07",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "This is the most delicious pizza I have ever ate.",
+      "This is the more delicious pizza I have ever eaten.",
+      "This is the most delicious pizza I ever have eaten.",
+      "This is the most delicious pizza I have ever eaten."
+     ],
+     "answer": 3,
+     "explanation": "'지금까지 먹어 본 것 중 가장'은 최상급 + I have ever eaten이에요.",
+     "trap": "과거형 ate 쓰기, ever의 자리 헷갈리기"
+    },
+    {
+     "id": "m2-g06-fmc08",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I have always wanted ___ a puppy.",
+     "options": [
+      "having",
+      "to have",
+      "have",
+      "had"
+     ],
+     "answer": 1,
+     "explanation": "want 뒤에는 to부정사가 와요. 현재완료(have wanted)라도 똑같아요.",
+     "trap": "현재완료를 보고 had 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "We have just finished ___ the classroom.",
+     "options": [
+      "to clean",
+      "clean",
+      "cleaned",
+      "cleaning"
+     ],
+     "answer": 3,
+     "explanation": "finish 뒤에는 동명사가 와요. have just finished 뒤도 같아요.",
+     "trap": "현재완료를 보고 cleaned 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: Is the movie over?\nB: No, it hasn't finished ___.",
+     "options": [
+      "already",
+      "just",
+      "yet",
+      "ever"
+     ],
+     "answer": 2,
+     "explanation": "부정문에서 '아직'은 yet이에요. already·just는 긍정문에 써요.",
+     "trap": "'벌써'의 already를 부정문에 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc11",
+     "type": "mc",
+     "instruction": "다음 두 문장을 한 문장으로 바르게 나타낸 것을 고르세요.\nMy dad bought this car in 2018. He still drives it.",
+     "text": "",
+     "options": [
+      "My dad has driven this car for 2018.",
+      "My dad has driven this car since 2018.",
+      "My dad drove this car since 2018.",
+      "My dad is driving this car since 2018."
+     ],
+     "answer": 1,
+     "explanation": "2018년부터 지금까지 타니 현재완료예요. 시작한 때(2018) 앞에는 since예요.",
+     "trap": "때 앞에 for 쓰기, since와 과거형 함께 쓰기"
+    },
+    {
+     "id": "m2-g06-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "A: ___ to the new library?\nB: Yes, I have. I went there last Sunday with my sister.",
+     "options": [
+      "Have you went",
+      "Did you go",
+      "Have you been",
+      "Have you be"
+     ],
+     "answer": 2,
+     "explanation": "'가 본 적 있니?'는 Have you been to예요. 대답이 I have라서 Did you go는 맞지 않아요.",
+     "trap": "대답 I have를 보지 않고 Did you go 고르기"
+    },
+    {
+     "id": "m2-g06-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Mr. Choi ___ a day of school before. (never, miss)",
+     "answers": [
+      "has never missed"
+     ],
+     "explanation": "'~해 본 적이 없다'는 has never + 과거분사예요. 주어가 3인칭 단수라 has예요.",
+     "trap": "has never miss, have never missed 쓰기"
+    },
+    {
+     "id": "m2-g06-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The weather ___ cold since the beginning of this month. (be)",
+     "answers": [
+      "has been"
+     ],
+     "explanation": "since가 있으니 현재완료예요. 주어 The weather는 단수라 has been이에요.",
+     "trap": "was, have been 쓰기"
+    },
+    {
+     "id": "m2-g06-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "This old tree ___ here for over 100 years. (stand)",
+     "answers": [
+      "has stood"
+     ],
+     "explanation": "100년 넘게 서 있었고 지금도 있으니 현재완료예요. stand의 과거분사는 stood예요.",
+     "trap": "stood, has standed 쓰기"
+    },
+    {
+     "id": "m2-g06-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "A: Have you cleaned your room?\nB: Yes, I ___ it an hour ago. (clean)",
+     "answers": [
+      "cleaned"
+     ],
+     "explanation": "an hour ago(지난 때)가 있으니 과거형 cleaned예요. 질문이 현재완료라도 그래요.",
+     "trap": "질문을 따라 have cleaned 쓰기"
+    },
+    {
+     "id": "m2-g06-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "비가 아직 그치지 않았다.",
+     "hint": "The rain, stop, yet",
+     "modelAnswers": [
+      "The rain hasn't stopped yet.",
+      "The rain has not stopped yet.",
+      "It hasn't stopped raining yet."
+     ],
+     "explanation": "'아직 ~하지 않았다'는 hasn't + 과거분사 + yet이에요. 주어가 단수라 hasn't예요.",
+     "trap": "didn't stop ~ yet, haven't stopped 쓰기"
+    },
+    {
+     "id": "m2-g06-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "너는 지금까지 몇 개의 나라에 가 봤니?",
+     "hint": "How many countries, be to",
+     "modelAnswers": [
+      "How many countries have you been to?",
+      "How many countries have you visited?"
+     ],
+     "explanation": "How many + 복수 명사 뒤에 현재완료 의문문(have you been)을 이어요. 끝에 to가 필요해요.",
+     "trap": "How many countries did you go 쓰기, to 빼먹기"
+    },
+    {
+     "id": "m2-g06-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "누군가 내 자전거를 가져가 버렸다.",
+     "hint": "Someone, take, my bike (현재완료로)",
+     "modelAnswers": [
+      "Someone has taken my bike.",
+      "Somebody has taken my bike.",
+      "Someone has taken my bicycle."
+     ],
+     "explanation": "가져가서 지금 없다는 결과라 현재완료예요. Someone은 단수라 has taken이에요.",
+     "trap": "have taken, has took 쓰기"
+    },
+    {
+     "id": "m2-g06-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리는 어제부터 아무것도 먹지 못했다.",
+     "hint": "eat anything, since yesterday",
+     "modelAnswers": [
+      "We haven't eaten anything since yesterday.",
+      "We have not eaten anything since yesterday."
+     ],
+     "explanation": "since yesterday(어제부터 지금까지)라서 현재완료 haven't eaten이에요.",
+     "trap": "didn't eat anything since 쓰기"
+    }
+   ]
+  },
+  "m2-g07": {
+   "unitId": "m2-g07",
+   "level": "final",
+   "grade": "중2",
+   "title": "수동태 · 종합",
+   "questions": [
+    {
+     "id": "m2-g07-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "This old castle ___ by many tourists every year.",
+     "options": [
+      "visits",
+      "is visited",
+      "was visited",
+      "is visit"
+     ],
+     "answer": 1,
+     "explanation": "성이 '방문되는' 것이라 수동태예요. every year(해마다)라서 현재형 is visited예요.",
+     "trap": "성이 방문한다고 보고 visits, every year를 놓치고 was 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Dinner ___ at seven o'clock tonight.",
+     "options": [
+      "will be served",
+      "will serve",
+      "will served",
+      "is serving"
+     ],
+     "answer": 0,
+     "explanation": "저녁 식사는 '차려지는' 것이라 수동태, 미래라서 will be + 과거분사예요.",
+     "trap": "will 뒤에 be 빼먹기, 능동태 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "This picture ___ by a ten-year-old girl.",
+     "options": [
+      "painted",
+      "was paint",
+      "is painting",
+      "was painted"
+     ],
+     "answer": 3,
+     "explanation": "그림은 '그려진' 것이라 was + 과거분사 painted예요.",
+     "trap": "be동사 뒤에 동사원형, 능동태 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc04",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Korean food is enjoyed by many people.",
+      "The window was break by the strong wind.",
+      "The tickets were sold out in an hour.",
+      "Was this poem written by you?"
+     ],
+     "answer": 1,
+     "explanation": "수동태는 be + 과거분사라서 was broken이에요.",
+     "trap": "be동사 뒤에 동사원형 break 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "___ these cookies baked by your grandmother?",
+     "options": [
+      "Did",
+      "Was",
+      "Were",
+      "Do"
+     ],
+     "answer": 2,
+     "explanation": "수동태 의문문은 be동사로 시작해요. these cookies(복수)이고 과거라 Were예요.",
+     "trap": "Did로 묻기, 복수 주어에 Was 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The trash ___ out last night, so the kitchen smells bad.",
+     "options": [
+      "didn't take",
+      "wasn't taken",
+      "wasn't take",
+      "isn't taken"
+     ],
+     "answer": 1,
+     "explanation": "쓰레기는 '내다 버려지는' 것이라 수동태예요. 부정은 wasn't + 과거분사예요.",
+     "trap": "didn't로 부정하기, last night를 놓치고 isn't 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My grandfather ___ this tree fifty years ago.",
+     "options": [
+      "planted",
+      "was planted",
+      "is planted",
+      "planting"
+     ],
+     "answer": 0,
+     "explanation": "할아버지가 직접 '심은' 것이라 능동태 planted예요.",
+     "trap": "수동태 단원이라 무조건 be + 과거분사 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc08",
+     "type": "mc",
+     "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nMany people use this app.",
+     "text": "",
+     "options": [
+      "This app is using by many people.",
+      "This app was used by many people.",
+      "This app is used to many people.",
+      "This app is used by many people."
+     ],
+     "answer": 3,
+     "explanation": "현재형 use는 is used, 행동한 사람 앞에는 by예요.",
+     "trap": "시제를 과거로 바꾸기, by 대신 to 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "This soup ___ with fresh vegetables.",
+     "options": [
+      "is made",
+      "makes",
+      "is making",
+      "made"
+     ],
+     "answer": 0,
+     "explanation": "수프는 '만들어지는' 것이라 is made예요.",
+     "trap": "수프가 만든다고 보고 makes 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc10",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The windows was cleaned this morning.",
+      "The windows cleaned this morning.",
+      "The windows were cleaned this morning.",
+      "The windows were clean this morning by us."
+     ],
+     "answer": 2,
+     "explanation": "창문은 '닦인' 것이라 were cleaned예요. 주어가 복수라 were예요.",
+     "trap": "복수 주어에 was, be동사 빼먹기"
+    },
+    {
+     "id": "m2-g07-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "This machine is used ___ ice cream.",
+     "options": [
+      "making",
+      "make",
+      "to make",
+      "made"
+     ],
+     "answer": 2,
+     "explanation": "'만들기 위해' 쓰이니 목적의 to부정사 to make예요.",
+     "trap": "is used 뒤에 -ing나 과거분사 쓰기"
+    },
+    {
+     "id": "m2-g07-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Where ___ these shoes made?",
+     "options": [
+      "did",
+      "was",
+      "do",
+      "were"
+     ],
+     "answer": 3,
+     "explanation": "신발은 '만들어진' 것이라 수동태 의문문이에요. 복수이고 과거라 were예요.",
+     "trap": "did로 묻기, 복수 주어에 was 쓰기"
+    },
+    {
+     "id": "m2-g07-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "These boxes ___ to every house tomorrow. (deliver)",
+     "answers": [
+      "will be delivered"
+     ],
+     "explanation": "상자는 '배달되는' 것이고 tomorrow라서 will be delivered예요.",
+     "trap": "will deliver, will delivered 쓰기"
+    },
+    {
+     "id": "m2-g07-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "The plants ___ last week, so they look dry. (not, water)",
+     "answers": [
+      "weren't watered",
+      "were not watered"
+     ],
+     "explanation": "식물은 '물을 받는' 것이라 수동태예요. 복수이고 과거라 weren't watered예요.",
+     "trap": "didn't water, wasn't watered 쓰기"
+    },
+    {
+     "id": "m2-g07-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Kimchi ___ by many people around the world. (love, 현재)",
+     "answers": [
+      "is loved"
+     ],
+     "explanation": "김치는 '사랑받는' 것이라 is loved예요.",
+     "trap": "loves, is love 쓰기"
+    },
+    {
+     "id": "m2-g07-fsa04",
+     "type": "short",
+     "instruction": "빈칸에 알맞은 전치사를 쓰세요.",
+     "text": "Are you satisfied ___ your new phone?",
+     "answers": [
+      "with"
+     ],
+     "explanation": "'~에 만족하다'는 be satisfied with예요.",
+     "trap": "수동태라서 by 쓰기"
+    },
+    {
+     "id": "m2-g07-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "이 책은 많은 언어로 번역되었다.",
+     "hint": "translate, into, many languages",
+     "modelAnswers": [
+      "This book was translated into many languages.",
+      "This book was translated into a lot of languages."
+     ],
+     "explanation": "책은 '번역된' 것이라 was translated예요. '~로'는 into예요.",
+     "trap": "This book translated, was translate 쓰기"
+    },
+    {
+     "id": "m2-g07-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그 집은 다음 달에 팔릴 것이다.",
+     "hint": "The house, sell, next month",
+     "modelAnswers": [
+      "The house will be sold next month."
+     ],
+     "explanation": "집은 '팔리는' 것이고 미래라서 will be sold예요. sell의 과거분사는 sold예요.",
+     "trap": "will sell, will be sell 쓰기"
+    },
+    {
+     "id": "m2-g07-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그 쓰레기는 매주 월요일에 수거된다.",
+     "hint": "The trash, collect, every Monday",
+     "modelAnswers": [
+      "The trash is collected every Monday.",
+      "The trash gets collected every Monday."
+     ],
+     "explanation": "쓰레기는 '수거되는' 것이고 매주 하는 일이라 현재형 is collected예요.",
+     "trap": "The trash collects 쓰기, was collected 쓰기"
+    },
+    {
+     "id": "m2-g07-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그 박물관은 관광객들에게 잘 알려져 있다.",
+     "hint": "The museum, well known, tourists",
+     "modelAnswers": [
+      "The museum is well known to tourists.",
+      "The museum is well-known to tourists.",
+      "The museum is well known among tourists."
+     ],
+     "explanation": "'~에게 알려져 있다'는 be known to예요. by를 쓰지 않아요.",
+     "trap": "known by 쓰기"
+    }
+   ]
+  },
+  "m2-g08": {
+   "unitId": "m2-g08",
+   "level": "final",
+   "grade": "중2",
+   "title": "관계대명사 · 종합",
+   "questions": [
+    {
+     "id": "m2-g08-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The old woman who ___ flowers at the market always smiles at me.",
+     "options": [
+      "sell",
+      "sells",
+      "selling",
+      "are selling"
+     ],
+     "answer": 1,
+     "explanation": "주격 관계대명사 뒤 동사는 선행사(The old woman, 단수)에 맞춰 sells예요.",
+     "trap": "바로 앞 who나 flowers를 보고 sell 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The boxes which my dad carried ___ very heavy.",
+     "options": [
+      "was",
+      "is",
+      "were",
+      "be"
+     ],
+     "answer": 2,
+     "explanation": "문장의 주어는 The boxes(복수)라서 were예요. which my dad carried는 꾸미는 말이에요.",
+     "trap": "바로 앞 my dad에 맞춰 was 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "We met a scientist ___ job is to study whales.",
+     "options": [
+      "who",
+      "which",
+      "that",
+      "whose"
+     ],
+     "answer": 3,
+     "explanation": "'과학자의 직업'처럼 '~의'를 뜻하니 whose예요. 뒤의 to study는 보어예요.",
+     "trap": "사람 선행사라서 who 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc04",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The bike that I rode yesterday was my brother's.",
+      "Mr. Han is a teacher who all the students like.",
+      "The song which I listened to it was very old.",
+      "Do you know anyone whose birthday is today?"
+     ],
+     "answer": 2,
+     "explanation": "관계대명사 뒤 문장에는 선행사를 가리키는 it을 다시 쓰지 않아요.",
+     "trap": "목적어 자리를 it으로 한 번 더 채우기"
+    },
+    {
+     "id": "m2-g08-fmc05",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The man who has lived here for ten years knows everyone.",
+      "The man who have lived here for ten years knows everyone.",
+      "The man which has lived here for ten years knows everyone.",
+      "The man who has lived here since ten years knows everyone."
+     ],
+     "answer": 0,
+     "explanation": "선행사가 사람(The man, 단수)이라 who has lived, 기간 앞은 for예요.",
+     "trap": "who 뒤에 have 쓰기, 사람에 which 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I read a novel which ___ by a fifteen-year-old student.",
+     "options": [
+      "wrote",
+      "was written",
+      "is writing",
+      "was write"
+     ],
+     "answer": 1,
+     "explanation": "소설은 '쓰인' 것이라 수동태 was written이에요. which는 a novel을 가리켜요.",
+     "trap": "관계대명사 뒤라서 능동태 wrote 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 who가 들어갈 수 없는 것을 고르세요.",
+     "text": "",
+     "options": [
+      "The girl ___ sits behind me is from Canada.",
+      "I know a man ___ can fix any computer.",
+      "This is the camera ___ my uncle bought in Japan.",
+      "The players ___ won the game were happy."
+     ],
+     "answer": 2,
+     "explanation": "선행사가 사물(the camera)이라 which(또는 that)예요. 나머지는 사람이라 who예요.",
+     "trap": "모든 빈칸에 who가 된다고 보기"
+    },
+    {
+     "id": "m2-g08-fmc08",
+     "type": "mc",
+     "instruction": "두 문장을 한 문장으로 바르게 나타낸 것을 고르세요.\nI have a neighbor. She grows tomatoes on her roof.",
+     "text": "",
+     "options": [
+      "I have a neighbor who she grows tomatoes on her roof.",
+      "I have a neighbor who grows tomatoes on her roof.",
+      "I have a neighbor which grows tomatoes on her roof.",
+      "I have a neighbor whose grows tomatoes on her roof."
+     ],
+     "answer": 1,
+     "explanation": "She를 주격 관계대명사 who로 바꿔요. who 뒤에 she를 다시 쓰지 않아요.",
+     "trap": "who 뒤에 she 남기기, 사람에 which 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The man ___ car was stolen called the police.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "that"
+     ],
+     "answer": 2,
+     "explanation": "'그 남자의 차'라서 whose예요. 차는 '도둑맞은' 것이라 was stolen이에요.",
+     "trap": "사람 선행사라서 who 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Can you recommend a book ___ is easy to read?",
+     "options": [
+      "which",
+      "who",
+      "whose",
+      "what"
+     ],
+     "answer": 0,
+     "explanation": "선행사가 사물(a book)이고 뒤에 동사 is가 오니 주격 which예요.",
+     "trap": "what을 관계대명사로 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The coach ___ I respect told me to practice harder.",
+     "options": [
+      "which",
+      "whose",
+      "what",
+      "whom"
+     ],
+     "answer": 3,
+     "explanation": "선행사가 사람이고 I respect의 목적어라서 whom이에요.",
+     "trap": "사람 선행사에 which, what 쓰기"
+    },
+    {
+     "id": "m2-g08-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Look at the children who ___ in the snow.",
+     "options": [
+      "is playing",
+      "are playing",
+      "playing",
+      "plays"
+     ],
+     "answer": 1,
+     "explanation": "선행사 the children(복수)에 맞춰 are playing이에요.",
+     "trap": "children을 단수로 보고 is playing, plays 쓰기"
+    },
+    {
+     "id": "m2-g08-fsa01",
+     "type": "short",
+     "instruction": "빈칸에 알맞은 관계대명사를 쓰세요.",
+     "text": "Do you remember the restaurant ___ we visited last summer? (사물, 목적격)",
+     "answers": [
+      "which",
+      "that"
+     ],
+     "explanation": "선행사가 사물이고 we visited의 목적어라서 which(또는 that)예요.",
+     "trap": "사람처럼 who, 장소라서 where 쓰기"
+    },
+    {
+     "id": "m2-g08-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The boy who ___ to our class yesterday is from Busan. (come)",
+     "answers": [
+      "came"
+     ],
+     "explanation": "관계대명사 뒤의 일은 yesterday라서 과거형 came이에요.",
+     "trap": "주절의 is에 맞춰 comes 쓰기"
+    },
+    {
+     "id": "m2-g08-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Children who ___ enough sleep grow taller. (get, 현재)",
+     "answers": [
+      "get"
+     ],
+     "explanation": "선행사 Children은 복수라서 get이에요.",
+     "trap": "-s를 붙여 gets 쓰기"
+    },
+    {
+     "id": "m2-g08-fsa04",
+     "type": "short",
+     "instruction": "빈칸에 알맞은 관계대명사를 쓰세요.",
+     "text": "I met a girl ___ hobby is collecting stamps. (~의)",
+     "answers": [
+      "whose"
+     ],
+     "explanation": "'그 소녀의 취미'라서 소유격 whose예요.",
+     "trap": "who, who's 쓰기"
+    },
+    {
+     "id": "m2-g08-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그녀는 많은 사람들에게 사랑받는 작가이다.",
+     "hint": "writer, who, love, many people",
+     "modelAnswers": [
+      "She is a writer who is loved by many people.",
+      "She is a writer that is loved by many people.",
+      "She's a writer who is loved by many people."
+     ],
+     "explanation": "who 뒤에 수동태 is loved를 써요. 작가가 '사랑받는' 것이에요.",
+     "trap": "who loves, who is love 쓰기"
+    },
+    {
+     "id": "m2-g08-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 내 친구가 추천한 영화를 봤다.",
+     "hint": "watch, the movie, which, recommend",
+     "modelAnswers": [
+      "I watched the movie which my friend recommended.",
+      "I watched the movie that my friend recommended.",
+      "I watched the movie my friend recommended."
+     ],
+     "explanation": "목적격 which 뒤에 주어 + 동사(my friend recommended)가 와요. 뒤에 it을 쓰지 않아요.",
+     "trap": "which my friend recommended it 쓰기"
+    },
+    {
+     "id": "m2-g08-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "엄마가 영국에 사시는 그 소녀는 영어를 잘한다.",
+     "hint": "whose, mother, live in England, speak English well",
+     "modelAnswers": [
+      "The girl whose mother lives in England speaks English well.",
+      "The girl whose mom lives in England speaks English well."
+     ],
+     "explanation": "'소녀의 엄마'라서 whose mother예요. 문장의 주어 The girl에 맞춰 speaks예요.",
+     "trap": "who mother, speak 쓰기"
+    },
+    {
+     "id": "m2-g08-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 삼촌이 보내 주신 책을 다 읽었다.",
+     "hint": "finish, the book, which, send",
+     "modelAnswers": [
+      "I finished the book which my uncle sent me.",
+      "I finished the book that my uncle sent me.",
+      "I finished the book my uncle sent me.",
+      "I finished reading the book which my uncle sent me.",
+      "I finished reading the book that my uncle sent me."
+     ],
+     "explanation": "목적격 which 뒤에 my uncle sent me가 와요. 책을 다시 it으로 쓰지 않아요.",
+     "trap": "which my uncle sent me it 쓰기"
+    }
+   ]
+  },
+  "m2-g09": {
+   "unitId": "m2-g09",
+   "level": "final",
+   "grade": "중2",
+   "title": "분사 · 종합",
+   "questions": [
+    {
+     "id": "m2-g09-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The woman ___ the bakery near my school is very kind.",
+     "options": [
+      "runs",
+      "running",
+      "run",
+      "is running"
+     ],
+     "answer": 1,
+     "explanation": "'빵집을 운영하는' 여자라서 현재분사 running이 뒤에서 꾸며요. 문장의 동사는 is예요.",
+     "trap": "동사를 두 번 쓰기(runs ~ is)"
+    },
+    {
+     "id": "m2-g09-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "We visited a temple ___ more than 500 years ago.",
+     "options": [
+      "building",
+      "was built",
+      "builds",
+      "built"
+     ],
+     "answer": 3,
+     "explanation": "절은 '지어진' 것이라 과거분사 built가 뒤에서 꾸며요.",
+     "trap": "명사 뒤에 was built를 그대로 넣기"
+    },
+    {
+     "id": "m2-g09-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Cleaning the whole house was ___.",
+     "options": [
+      "tired",
+      "tire",
+      "tiring",
+      "to tire"
+     ],
+     "answer": 2,
+     "explanation": "청소하는 일이 사람을 피곤하게 만드니 tiring이에요. 동명사 주어라 was예요.",
+     "trap": "피곤한 느낌이라 tired 쓰기"
+    },
+    {
+     "id": "m2-g09-fmc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The children were ___ to see the magic show.",
+     "options": [
+      "excited",
+      "exciting",
+      "excite",
+      "to excite"
+     ],
+     "answer": 0,
+     "explanation": "아이들이 신이 난 것(감정을 느낌)이라 excited예요. to see는 감정의 원인이에요.",
+     "trap": "신나는 쇼라서 exciting 쓰기"
+    },
+    {
+     "id": "m2-g09-fmc05",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Who is the girl holding a red umbrella?",
+      "The news was very surprised to us.",
+      "She found some coins hidden in the sofa.",
+      "We were tired after the long hike."
+     ],
+     "answer": 1,
+     "explanation": "소식이 사람을 놀라게 하니 surprising이에요. 놀란 것은 사람이에요.",
+     "trap": "감정 분사 -ing와 p.p. 헷갈리기"
+    },
+    {
+     "id": "m2-g09-fmc06",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "The students sitting in the front row is from Japan.",
+      "The students sat in the front row are from Japan.",
+      "The sitting students in the front row are from Japan.",
+      "The students sitting in the front row are from Japan."
+     ],
+     "answer": 3,
+     "explanation": "뒤에 다른 말이 붙으면 분사는 명사 뒤에 와요. 주어 The students가 복수라 are예요.",
+     "trap": "row에 맞춰 is 쓰기, 분사를 명사 앞에 두기"
+    },
+    {
+     "id": "m2-g09-fmc07",
+     "type": "mc",
+     "instruction": "-ing가 '~하고 있는'(현재분사)의 뜻으로 쓰인 것을 고르세요.",
+     "text": "",
+     "options": [
+      "a dining room",
+      "a shopping bag",
+      "a smiling face",
+      "a living room"
+     ],
+     "answer": 2,
+     "explanation": "smiling은 '웃고 있는' 얼굴이라 현재분사예요. 나머지는 '~하는 용도'의 동명사예요.",
+     "trap": "-ing는 모두 '~하고 있는'이라고 생각하기"
+    },
+    {
+     "id": "m2-g09-fmc08",
+     "type": "mc",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe dog which is chasing the ball is mine.",
+     "text": "",
+     "options": [
+      "The dog chased the ball is mine.",
+      "The dog chasing the ball is mine.",
+      "The chasing dog the ball is mine.",
+      "The dog is chasing the ball is mine."
+     ],
+     "answer": 1,
+     "explanation": "which is chasing은 현재분사 chasing으로 줄일 수 있어요.",
+     "trap": "과거형 chased 쓰기, 분사를 명사 앞에 두기"
+    },
+    {
+     "id": "m2-g09-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Have you ever eaten ___ eggs?",
+     "options": [
+      "frying",
+      "fry",
+      "fried",
+      "fries"
+     ],
+     "answer": 2,
+     "explanation": "달걀은 '튀겨진' 것이라 과거분사 fried예요. 현재완료 경험 질문이에요.",
+     "trap": "eaten 뒤라 -ing 쓰기"
+    },
+    {
+     "id": "m2-g09-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The long wait made us ___.",
+     "options": [
+      "boring",
+      "bored",
+      "bore",
+      "boredom"
+     ],
+     "answer": 1,
+     "explanation": "기다림 때문에 우리가 지루함을 느낀 것이라 bored예요. make + 목적어 + 형용사예요.",
+     "trap": "기다림이 지루하니 boring 쓰기"
+    },
+    {
+     "id": "m2-g09-fmc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Most of the books ___ in this library are old.",
+     "options": [
+      "keeping",
+      "keep",
+      "kept",
+      "to keep"
+     ],
+     "answer": 2,
+     "explanation": "책은 도서관에 '보관된' 것이라 과거분사 kept예요.",
+     "trap": "책이 보관한다고 보고 keeping 쓰기"
+    },
+    {
+     "id": "m2-g09-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My grandma tells us ___ stories about her childhood.",
+     "options": [
+      "interested",
+      "interesting",
+      "interest",
+      "interestingly"
+     ],
+     "answer": 1,
+     "explanation": "이야기가 흥미를 일으키니 interesting이에요. tell + 사람 + 물건 순서도 맞아요.",
+     "trap": "우리가 흥미를 느끼니 interested 쓰기"
+    },
+    {
+     "id": "m2-g09-fsa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Don't touch the ___ water. (boil, 끓는)",
+     "answers": [
+      "boiling"
+     ],
+     "explanation": "물이 지금 '끓고 있는' 것이라 현재분사 boiling이에요.",
+     "trap": "'삶은'의 boiled 쓰기"
+    },
+    {
+     "id": "m2-g09-fsa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The students were ___ by the difficult question. (confuse)",
+     "answers": [
+      "confused"
+     ],
+     "explanation": "학생들이 혼란을 느낀 것이라 과거분사 confused예요.",
+     "trap": "confusing 쓰기"
+    },
+    {
+     "id": "m2-g09-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The tickets ___ online are cheaper. (sell)",
+     "answers": [
+      "sold"
+     ],
+     "explanation": "표는 '팔리는' 것이라 과거분사 sold가 뒤에서 꾸며요.",
+     "trap": "selling, selled 쓰기"
+    },
+    {
+     "id": "m2-g09-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "The man ___ his dog in the park says hello to me every morning. (walk)",
+     "answers": [
+      "walking"
+     ],
+     "explanation": "'개를 산책시키는' 남자라서 현재분사 walking이에요. 문장의 동사는 says예요.",
+     "trap": "walks, walked 쓰기"
+    },
+    {
+     "id": "m2-g09-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그 놀라운 소식은 모두를 기쁘게 했다.",
+     "hint": "surprising, news, make, everyone, happy",
+     "modelAnswers": [
+      "The surprising news made everyone happy.",
+      "The surprising news made everybody happy."
+     ],
+     "explanation": "소식이 놀라움을 주니 surprising이에요. make + 목적어 + 형용사(happy)예요.",
+     "trap": "surprised news, made everyone happily 쓰기"
+    },
+    {
+     "id": "m2-g09-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "버스를 기다리는 사람들이 많았다.",
+     "hint": "There, many people, wait for the bus",
+     "modelAnswers": [
+      "There were many people waiting for the bus.",
+      "There were a lot of people waiting for the bus.",
+      "Many people were waiting for the bus."
+     ],
+     "explanation": "'버스를 기다리는' 사람들은 현재분사 waiting이 뒤에서 꾸며요. 복수라 There were예요.",
+     "trap": "There was, people waited for 쓰기"
+    },
+    {
+     "id": "m2-g09-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그는 깨진 컵을 조심스럽게 집어 들었다.",
+     "hint": "carefully, pick up, broken cup",
+     "modelAnswers": [
+      "He carefully picked up the broken cup.",
+      "He picked up the broken cup carefully.",
+      "He carefully picked the broken cup up."
+     ],
+     "explanation": "컵은 '깨진' 것이라 과거분사 broken이 명사 앞에서 꾸며요.",
+     "trap": "breaking cup, broke cup 쓰기"
+    },
+    {
+     "id": "m2-g09-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 그 지루한 영화를 보다가 잠이 들었다.",
+     "hint": "fall asleep, while, watch, boring movie",
+     "modelAnswers": [
+      "I fell asleep while I was watching the boring movie.",
+      "I fell asleep while watching the boring movie.",
+      "I fell asleep during the boring movie.",
+      "While I was watching the boring movie, I fell asleep."
+     ],
+     "explanation": "영화가 지루함을 주니 boring이에요. '보는 동안'은 while I was watching이에요.",
+     "trap": "the bored movie, while the movie 쓰기"
+    }
+   ]
+  },
+  "m2-g10": {
+   "unitId": "m2-g10",
+   "level": "final",
+   "grade": "중2",
+   "title": "간접의문문 · 종합",
+   "questions": [
+    {
+     "id": "m2-g10-fmc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I don't know how long she ___ in Korea.",
+     "options": [
+      "has she lived",
+      "has lived",
+      "did she live",
+      "have lived"
+     ],
+     "answer": 1,
+     "explanation": "간접의문문은 의문사 + 주어 + 동사 순서예요. 기간을 말하니 현재완료 has lived예요.",
+     "trap": "의문문 순서 has she lived 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Nobody knows who ___ the light on.",
+     "options": [
+      "did leave",
+      "left",
+      "did left",
+      "does left"
+     ],
+     "answer": 1,
+     "explanation": "의문사(who)가 주어이면 순서 그대로 쓰고, 과거라서 left예요.",
+     "trap": "did를 넣어 묻기"
+    },
+    {
+     "id": "m2-g10-fmc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I'm going to ask Mr. Kim ___ we have a test tomorrow.",
+     "options": [
+      "what",
+      "that",
+      "if",
+      "who"
+     ],
+     "answer": 2,
+     "explanation": "의문사가 없는 '~인지'는 if(또는 whether)예요.",
+     "trap": "ask 뒤에 that 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc04",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Tell me how much this jacket costs.",
+      "I wonder where did she buy that hat.",
+      "Guess who my favorite singer is.",
+      "I don't know if he has finished his work."
+     ],
+     "answer": 1,
+     "explanation": "간접의문문에서는 did를 빼고 where she bought로 써요.",
+     "trap": "의문문 순서 where did she buy 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc05",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Do you know which older is, this temple or that palace?",
+      "Do you know which is more old, this temple or that palace?",
+      "Do you know which is older, this temple or that palace?",
+      "Do you know which does older, this temple or that palace?"
+     ],
+     "answer": 2,
+     "explanation": "which가 주어라서 순서 그대로 which is older예요. old의 비교급은 older예요.",
+     "trap": "의문사 뒤에 순서를 바꾸기, more old 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I'd like to know how often ___.",
+     "options": [
+      "you exercise",
+      "do you exercise",
+      "you exercises",
+      "exercise you"
+     ],
+     "answer": 0,
+     "explanation": "how often(얼마나 자주)이 함께 앞에 오고 주어 + 동사(you exercise) 순서예요.",
+     "trap": "do를 남기기, 주어와 동사 순서 바꾸기"
+    },
+    {
+     "id": "m2-g10-fmc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I can't decide which bag ___ on the trip.",
+     "options": [
+      "should I take",
+      "I take should",
+      "to taking",
+      "I should take"
+     ],
+     "answer": 3,
+     "explanation": "간접의문문이라 which bag + 주어 + should + 동사원형 순서예요. which bag to take로도 써요.",
+     "trap": "의문문 순서 should I take 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc08",
+     "type": "mc",
+     "instruction": "두 문장을 한 문장으로 바르게 나타낸 것을 고르세요.\nI want to know. + Why was Minji absent yesterday?",
+     "text": "",
+     "options": [
+      "I want to know why was Minji absent yesterday.",
+      "I want to know why Minji was absent yesterday.",
+      "I want to know why Minji is absent yesterday.",
+      "I want to know why Minji did absent yesterday."
+     ],
+     "answer": 1,
+     "explanation": "의문사 + 주어 + 동사 순서로 why Minji was예요. yesterday라서 was예요.",
+     "trap": "의문문 순서 그대로 두기, 시제 바꾸기"
+    },
+    {
+     "id": "m2-g10-fmc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Do you know when this tower ___?",
+     "options": [
+      "did build",
+      "was it built",
+      "was built",
+      "built"
+     ],
+     "answer": 2,
+     "explanation": "탑은 '지어진' 것이라 수동태 was built, 간접의문문이라 주어 + 동사 순서예요.",
+     "trap": "능동태 built, 의문문 순서 was it built 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Could you tell me ___?",
+     "options": [
+      "what is your phone number",
+      "what your phone number is",
+      "what your phone number",
+      "your phone number what is"
+     ],
+     "answer": 1,
+     "explanation": "간접의문문은 what + 주어(your phone number) + 동사(is) 순서예요.",
+     "trap": "의문문 순서 what is your phone number 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fmc11",
+     "type": "mc",
+     "instruction": "if가 '~인지'의 뜻으로 쓰인 것을 고르세요.",
+     "text": "",
+     "options": [
+      "If you are hungry, eat this sandwich.",
+      "We'll go out if it stops raining.",
+      "I asked her if she was hungry.",
+      "If I see him, I'll tell him."
+     ],
+     "answer": 2,
+     "explanation": "asked 뒤의 if는 '~인지'예요. 나머지는 '만약 ~하면'(조건)이에요.",
+     "trap": "if는 늘 '만약'이라고 생각하기"
+    },
+    {
+     "id": "m2-g10-fmc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Do you know how many students ___ in our school?",
+     "options": [
+      "are there",
+      "there is",
+      "there are",
+      "is there"
+     ],
+     "answer": 2,
+     "explanation": "how many students가 함께 앞에 오고 there are(주어 + 동사 순서)가 와요. 복수라 are예요.",
+     "trap": "의문문 순서 are there 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fsa01",
+     "type": "short",
+     "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Where did you find my keys?\n→ Tell me where you ___ my keys.",
+     "answers": [
+      "found"
+     ],
+     "explanation": "간접의문문에서는 did를 빼고 동사를 과거형 found로 써요.",
+     "trap": "find, did find 쓰기"
+    },
+    {
+     "id": "m2-g10-fsa02",
+     "type": "short",
+     "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Has he finished the report?\n→ I wonder ___ he has finished the report.",
+     "answers": [
+      "if",
+      "whether"
+     ],
+     "explanation": "의문사가 없는 의문문은 if(또는 whether)로 이어요.",
+     "trap": "that이나 what 쓰기"
+    },
+    {
+     "id": "m2-g10-fsa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Do you know who that tall man ___? (be, 현재)",
+     "answers": [
+      "is"
+     ],
+     "explanation": "간접의문문은 who + 주어(that tall man) + 동사(is) 순서예요.",
+     "trap": "who is that tall man 순서로 생각해 빈칸을 비우기"
+    },
+    {
+     "id": "m2-g10-fsa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Let me check how much sugar we ___. (need, 현재)",
+     "answers": [
+      "need"
+     ],
+     "explanation": "how much sugar가 함께 앞에 오고 주어 we + 동사 need가 와요.",
+     "trap": "do we need처럼 do 넣기"
+    },
+    {
+     "id": "m2-g10-fwr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 그가 지금 무엇을 하고 있는지 궁금하다.",
+     "hint": "wonder, what, do, now",
+     "modelAnswers": [
+      "I wonder what he is doing now.",
+      "I wonder what he's doing now."
+     ],
+     "explanation": "간접의문문은 what + 주어 + 동사 순서예요. 지금 하고 있는 일이라 is doing이에요.",
+     "trap": "what is he doing 순서 그대로 쓰기"
+    },
+    {
+     "id": "m2-g10-fwr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 그 축제가 어디에서 열리는지 궁금하다.",
+     "hint": "wonder, where, the festival, hold",
+     "modelAnswers": [
+      "I wonder where the festival is held.",
+      "I wonder where the festival will be held."
+     ],
+     "explanation": "축제는 '열리는' 것이라 수동태 is held예요. where + 주어 + 동사 순서예요.",
+     "trap": "where is the festival held 순서, holds 쓰기"
+    },
+    {
+     "id": "m2-g10-fwr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그가 그 시험에 합격했는지 나에게 알려 줘.",
+     "hint": "Let me know, if, pass the test",
+     "modelAnswers": [
+      "Let me know if he passed the test.",
+      "Let me know whether he passed the test.",
+      "Tell me if he passed the test.",
+      "Tell me whether he passed the test."
+     ],
+     "explanation": "'~인지'는 if(또는 whether) + 주어 + 동사예요. 지난 일이라 passed예요.",
+     "trap": "if did he pass 쓰기"
+    },
+    {
+     "id": "m2-g10-fwr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "너는 이 근처에 좋은 식당이 있는지 아니?",
+     "hint": "Do you know, if, there, a good restaurant, near here",
+     "modelAnswers": [
+      "Do you know if there is a good restaurant near here?",
+      "Do you know whether there is a good restaurant near here?",
+      "Do you know if there's a good restaurant near here?",
+      "Do you know if there is a good restaurant around here?"
+     ],
+     "explanation": "'~이 있는지'는 if there is 순서예요. 문장 전체가 의문문이라 물음표를 붙여요.",
+     "trap": "if is there 순서로 쓰기"
+    }
+   ]
   }
  }
 };

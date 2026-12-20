@@ -1,0 +1,290 @@
+{
+  "unitId": "m2-g08",
+  "level": "final",
+  "grade": "중2",
+  "title": "관계대명사 · 종합",
+  "questions": [
+    {
+      "id": "m2-g08-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The old woman who ___ flowers at the market always smiles at me.",
+      "options": [
+        "sell",
+        "sells",
+        "selling",
+        "are selling"
+      ],
+      "answer": 1,
+      "explanation": "주격 관계대명사 뒤 동사는 선행사(The old woman, 단수)에 맞춰 sells예요.",
+      "trap": "바로 앞 who나 flowers를 보고 sell 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The boxes which my dad carried ___ very heavy.",
+      "options": [
+        "was",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "문장의 주어는 The boxes(복수)라서 were예요. which my dad carried는 꾸미는 말이에요.",
+      "trap": "바로 앞 my dad에 맞춰 was 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We met a scientist ___ job is to study whales.",
+      "options": [
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      "answer": 3,
+      "explanation": "'과학자의 직업'처럼 '~의'를 뜻하니 whose예요. 뒤의 to study는 보어예요.",
+      "trap": "사람 선행사라서 who 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The bike that I rode yesterday was my brother's.",
+        "Mr. Han is a teacher who all the students like.",
+        "The song which I listened to it was very old.",
+        "Do you know anyone whose birthday is today?"
+      ],
+      "answer": 2,
+      "explanation": "관계대명사 뒤 문장에는 선행사를 가리키는 it을 다시 쓰지 않아요.",
+      "trap": "목적어 자리를 it으로 한 번 더 채우기"
+    },
+    {
+      "id": "m2-g08-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The man who has lived here for ten years knows everyone.",
+        "The man who have lived here for ten years knows everyone.",
+        "The man which has lived here for ten years knows everyone.",
+        "The man who has lived here since ten years knows everyone."
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사람(The man, 단수)이라 who has lived, 기간 앞은 for예요.",
+      "trap": "who 뒤에 have 쓰기, 사람에 which 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I read a novel which ___ by a fifteen-year-old student.",
+      "options": [
+        "wrote",
+        "was written",
+        "is writing",
+        "was write"
+      ],
+      "answer": 1,
+      "explanation": "소설은 '쓰인' 것이라 수동태 was written이에요. which는 a novel을 가리켜요.",
+      "trap": "관계대명사 뒤라서 능동태 wrote 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 who가 들어갈 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The girl ___ sits behind me is from Canada.",
+        "I know a man ___ can fix any computer.",
+        "This is the camera ___ my uncle bought in Japan.",
+        "The players ___ won the game were happy."
+      ],
+      "answer": 2,
+      "explanation": "선행사가 사물(the camera)이라 which(또는 that)예요. 나머지는 사람이라 who예요.",
+      "trap": "모든 빈칸에 who가 된다고 보기"
+    },
+    {
+      "id": "m2-g08-fmc08",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 나타낸 것을 고르세요.\nI have a neighbor. She grows tomatoes on her roof.",
+      "text": "",
+      "options": [
+        "I have a neighbor who she grows tomatoes on her roof.",
+        "I have a neighbor who grows tomatoes on her roof.",
+        "I have a neighbor which grows tomatoes on her roof.",
+        "I have a neighbor whose grows tomatoes on her roof."
+      ],
+      "answer": 1,
+      "explanation": "She를 주격 관계대명사 who로 바꿔요. who 뒤에 she를 다시 쓰지 않아요.",
+      "trap": "who 뒤에 she 남기기, 사람에 which 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The man ___ car was stolen called the police.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "that"
+      ],
+      "answer": 2,
+      "explanation": "'그 남자의 차'라서 whose예요. 차는 '도둑맞은' 것이라 was stolen이에요.",
+      "trap": "사람 선행사라서 who 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you recommend a book ___ is easy to read?",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사물(a book)이고 뒤에 동사 is가 오니 주격 which예요.",
+      "trap": "what을 관계대명사로 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The coach ___ I respect told me to practice harder.",
+      "options": [
+        "which",
+        "whose",
+        "what",
+        "whom"
+      ],
+      "answer": 3,
+      "explanation": "선행사가 사람이고 I respect의 목적어라서 whom이에요.",
+      "trap": "사람 선행사에 which, what 쓰기"
+    },
+    {
+      "id": "m2-g08-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look at the children who ___ in the snow.",
+      "options": [
+        "is playing",
+        "are playing",
+        "playing",
+        "plays"
+      ],
+      "answer": 1,
+      "explanation": "선행사 the children(복수)에 맞춰 are playing이에요.",
+      "trap": "children을 단수로 보고 is playing, plays 쓰기"
+    },
+    {
+      "id": "m2-g08-fsa01",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 관계대명사를 쓰세요.",
+      "text": "Do you remember the restaurant ___ we visited last summer? (사물, 목적격)",
+      "answers": [
+        "which",
+        "that"
+      ],
+      "explanation": "선행사가 사물이고 we visited의 목적어라서 which(또는 that)예요.",
+      "trap": "사람처럼 who, 장소라서 where 쓰기"
+    },
+    {
+      "id": "m2-g08-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The boy who ___ to our class yesterday is from Busan. (come)",
+      "answers": [
+        "came"
+      ],
+      "explanation": "관계대명사 뒤의 일은 yesterday라서 과거형 came이에요.",
+      "trap": "주절의 is에 맞춰 comes 쓰기"
+    },
+    {
+      "id": "m2-g08-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Children who ___ enough sleep grow taller. (get, 현재)",
+      "answers": [
+        "get"
+      ],
+      "explanation": "선행사 Children은 복수라서 get이에요.",
+      "trap": "-s를 붙여 gets 쓰기"
+    },
+    {
+      "id": "m2-g08-fsa04",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 관계대명사를 쓰세요.",
+      "text": "I met a girl ___ hobby is collecting stamps. (~의)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "'그 소녀의 취미'라서 소유격 whose예요.",
+      "trap": "who, who's 쓰기"
+    },
+    {
+      "id": "m2-g08-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 많은 사람들에게 사랑받는 작가이다.",
+      "hint": "writer, who, love, many people",
+      "modelAnswers": [
+        "She is a writer who is loved by many people.",
+        "She is a writer that is loved by many people.",
+        "She's a writer who is loved by many people."
+      ],
+      "explanation": "who 뒤에 수동태 is loved를 써요. 작가가 '사랑받는' 것이에요.",
+      "trap": "who loves, who is love 쓰기"
+    },
+    {
+      "id": "m2-g08-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 내 친구가 추천한 영화를 봤다.",
+      "hint": "watch, the movie, which, recommend",
+      "modelAnswers": [
+        "I watched the movie which my friend recommended.",
+        "I watched the movie that my friend recommended.",
+        "I watched the movie my friend recommended."
+      ],
+      "explanation": "목적격 which 뒤에 주어 + 동사(my friend recommended)가 와요. 뒤에 it을 쓰지 않아요.",
+      "trap": "which my friend recommended it 쓰기"
+    },
+    {
+      "id": "m2-g08-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "엄마가 영국에 사시는 그 소녀는 영어를 잘한다.",
+      "hint": "whose, mother, live in England, speak English well",
+      "modelAnswers": [
+        "The girl whose mother lives in England speaks English well.",
+        "The girl whose mom lives in England speaks English well."
+      ],
+      "explanation": "'소녀의 엄마'라서 whose mother예요. 문장의 주어 The girl에 맞춰 speaks예요.",
+      "trap": "who mother, speak 쓰기"
+    },
+    {
+      "id": "m2-g08-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 삼촌이 보내 주신 책을 다 읽었다.",
+      "hint": "finish, the book, which, send",
+      "modelAnswers": [
+        "I finished the book which my uncle sent me.",
+        "I finished the book that my uncle sent me.",
+        "I finished the book my uncle sent me.",
+        "I finished reading the book which my uncle sent me.",
+        "I finished reading the book that my uncle sent me."
+      ],
+      "explanation": "목적격 which 뒤에 my uncle sent me가 와요. 책을 다시 it으로 쓰지 않아요.",
+      "trap": "which my uncle sent me it 쓰기"
+    }
+  ]
+}

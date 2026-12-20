@@ -1,0 +1,289 @@
+{
+  "unitId": "m2-g10",
+  "level": "final",
+  "grade": "중2",
+  "title": "간접의문문 · 종합",
+  "questions": [
+    {
+      "id": "m2-g10-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't know how long she ___ in Korea.",
+      "options": [
+        "has she lived",
+        "has lived",
+        "did she live",
+        "have lived"
+      ],
+      "answer": 1,
+      "explanation": "간접의문문은 의문사 + 주어 + 동사 순서예요. 기간을 말하니 현재완료 has lived예요.",
+      "trap": "의문문 순서 has she lived 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Nobody knows who ___ the light on.",
+      "options": [
+        "did leave",
+        "left",
+        "did left",
+        "does left"
+      ],
+      "answer": 1,
+      "explanation": "의문사(who)가 주어이면 순서 그대로 쓰고, 과거라서 left예요.",
+      "trap": "did를 넣어 묻기"
+    },
+    {
+      "id": "m2-g10-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm going to ask Mr. Kim ___ we have a test tomorrow.",
+      "options": [
+        "what",
+        "that",
+        "if",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "의문사가 없는 '~인지'는 if(또는 whether)예요.",
+      "trap": "ask 뒤에 that 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Tell me how much this jacket costs.",
+        "I wonder where did she buy that hat.",
+        "Guess who my favorite singer is.",
+        "I don't know if he has finished his work."
+      ],
+      "answer": 1,
+      "explanation": "간접의문문에서는 did를 빼고 where she bought로 써요.",
+      "trap": "의문문 순서 where did she buy 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you know which older is, this temple or that palace?",
+        "Do you know which is more old, this temple or that palace?",
+        "Do you know which is older, this temple or that palace?",
+        "Do you know which does older, this temple or that palace?"
+      ],
+      "answer": 2,
+      "explanation": "which가 주어라서 순서 그대로 which is older예요. old의 비교급은 older예요.",
+      "trap": "의문사 뒤에 순서를 바꾸기, more old 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'd like to know how often ___.",
+      "options": [
+        "you exercise",
+        "do you exercise",
+        "you exercises",
+        "exercise you"
+      ],
+      "answer": 0,
+      "explanation": "how often(얼마나 자주)이 함께 앞에 오고 주어 + 동사(you exercise) 순서예요.",
+      "trap": "do를 남기기, 주어와 동사 순서 바꾸기"
+    },
+    {
+      "id": "m2-g10-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I can't decide which bag ___ on the trip.",
+      "options": [
+        "should I take",
+        "I take should",
+        "to taking",
+        "I should take"
+      ],
+      "answer": 3,
+      "explanation": "간접의문문이라 which bag + 주어 + should + 동사원형 순서예요. which bag to take로도 써요.",
+      "trap": "의문문 순서 should I take 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc08",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 나타낸 것을 고르세요.\nI want to know. + Why was Minji absent yesterday?",
+      "text": "",
+      "options": [
+        "I want to know why was Minji absent yesterday.",
+        "I want to know why Minji was absent yesterday.",
+        "I want to know why Minji is absent yesterday.",
+        "I want to know why Minji did absent yesterday."
+      ],
+      "answer": 1,
+      "explanation": "의문사 + 주어 + 동사 순서로 why Minji was예요. yesterday라서 was예요.",
+      "trap": "의문문 순서 그대로 두기, 시제 바꾸기"
+    },
+    {
+      "id": "m2-g10-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know when this tower ___?",
+      "options": [
+        "did build",
+        "was it built",
+        "was built",
+        "built"
+      ],
+      "answer": 2,
+      "explanation": "탑은 '지어진' 것이라 수동태 was built, 간접의문문이라 주어 + 동사 순서예요.",
+      "trap": "능동태 built, 의문문 순서 was it built 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Could you tell me ___?",
+      "options": [
+        "what is your phone number",
+        "what your phone number is",
+        "what your phone number",
+        "your phone number what is"
+      ],
+      "answer": 1,
+      "explanation": "간접의문문은 what + 주어(your phone number) + 동사(is) 순서예요.",
+      "trap": "의문문 순서 what is your phone number 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fmc11",
+      "type": "mc",
+      "instruction": "if가 '~인지'의 뜻으로 쓰인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "If you are hungry, eat this sandwich.",
+        "We'll go out if it stops raining.",
+        "I asked her if she was hungry.",
+        "If I see him, I'll tell him."
+      ],
+      "answer": 2,
+      "explanation": "asked 뒤의 if는 '~인지'예요. 나머지는 '만약 ~하면'(조건)이에요.",
+      "trap": "if는 늘 '만약'이라고 생각하기"
+    },
+    {
+      "id": "m2-g10-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know how many students ___ in our school?",
+      "options": [
+        "are there",
+        "there is",
+        "there are",
+        "is there"
+      ],
+      "answer": 2,
+      "explanation": "how many students가 함께 앞에 오고 there are(주어 + 동사 순서)가 와요. 복수라 are예요.",
+      "trap": "의문문 순서 are there 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fsa01",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Where did you find my keys?\n→ Tell me where you ___ my keys.",
+      "answers": [
+        "found"
+      ],
+      "explanation": "간접의문문에서는 did를 빼고 동사를 과거형 found로 써요.",
+      "trap": "find, did find 쓰기"
+    },
+    {
+      "id": "m2-g10-fsa02",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Has he finished the report?\n→ I wonder ___ he has finished the report.",
+      "answers": [
+        "if",
+        "whether"
+      ],
+      "explanation": "의문사가 없는 의문문은 if(또는 whether)로 이어요.",
+      "trap": "that이나 what 쓰기"
+    },
+    {
+      "id": "m2-g10-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Do you know who that tall man ___? (be, 현재)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "간접의문문은 who + 주어(that tall man) + 동사(is) 순서예요.",
+      "trap": "who is that tall man 순서로 생각해 빈칸을 비우기"
+    },
+    {
+      "id": "m2-g10-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Let me check how much sugar we ___. (need, 현재)",
+      "answers": [
+        "need"
+      ],
+      "explanation": "how much sugar가 함께 앞에 오고 주어 we + 동사 need가 와요.",
+      "trap": "do we need처럼 do 넣기"
+    },
+    {
+      "id": "m2-g10-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 지금 무엇을 하고 있는지 궁금하다.",
+      "hint": "wonder, what, do, now",
+      "modelAnswers": [
+        "I wonder what he is doing now.",
+        "I wonder what he's doing now."
+      ],
+      "explanation": "간접의문문은 what + 주어 + 동사 순서예요. 지금 하고 있는 일이라 is doing이에요.",
+      "trap": "what is he doing 순서 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 축제가 어디에서 열리는지 궁금하다.",
+      "hint": "wonder, where, the festival, hold",
+      "modelAnswers": [
+        "I wonder where the festival is held.",
+        "I wonder where the festival will be held."
+      ],
+      "explanation": "축제는 '열리는' 것이라 수동태 is held예요. where + 주어 + 동사 순서예요.",
+      "trap": "where is the festival held 순서, holds 쓰기"
+    },
+    {
+      "id": "m2-g10-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그가 그 시험에 합격했는지 나에게 알려 줘.",
+      "hint": "Let me know, if, pass the test",
+      "modelAnswers": [
+        "Let me know if he passed the test.",
+        "Let me know whether he passed the test.",
+        "Tell me if he passed the test.",
+        "Tell me whether he passed the test."
+      ],
+      "explanation": "'~인지'는 if(또는 whether) + 주어 + 동사예요. 지난 일이라 passed예요.",
+      "trap": "if did he pass 쓰기"
+    },
+    {
+      "id": "m2-g10-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 이 근처에 좋은 식당이 있는지 아니?",
+      "hint": "Do you know, if, there, a good restaurant, near here",
+      "modelAnswers": [
+        "Do you know if there is a good restaurant near here?",
+        "Do you know whether there is a good restaurant near here?",
+        "Do you know if there's a good restaurant near here?",
+        "Do you know if there is a good restaurant around here?"
+      ],
+      "explanation": "'~이 있는지'는 if there is 순서예요. 문장 전체가 의문문이라 물음표를 붙여요.",
+      "trap": "if is there 순서로 쓰기"
+    }
+  ]
+}

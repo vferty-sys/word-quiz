@@ -487,7 +487,7 @@ Screens.home = {
 
   // 종합 시험 줄 (U8, 08 문서 13장): 단원 목록 아래 [종합 시험]
   // 고난이도를 통과(🏆)한 단원이 3개 이상이면 누를 수 있고, 모자라면 몇 단원 남았는지 알려 준다
-  // 종합 시험 문제가 없는 학년(지금은 중2·중3)이나 종합 화면이 없으면 그리지 않는다 (null)
+  // 종합 시험 문제가 없는 학년(지금은 중3)이나 종합 화면이 없으면 그리지 않는다 (null)
   // 예: 중1, 🏆 단원 2개 → [종합 시험](누를 수 없음) + "🏆 단원이 3개 이상이면 열려요 (지금 2개)"
   finalBox: function (grade) {
     if (!Object.prototype.hasOwnProperty.call(Screens, "grammarFinal")) return null;
