@@ -1,0 +1,700 @@
+{
+  "id": "m2-g06",
+  "grade": "중2",
+  "order": 6,
+  "title": "현재완료",
+  "topics": [
+    "have/has + 과거분사",
+    "경험 (ever, never, before)",
+    "계속 (for, since)",
+    "완료 (just, already, yet)",
+    "have been to와 have gone to",
+    "현재완료와 함께 쓰지 않는 말 (yesterday, ago, last, when)"
+  ],
+  "concept": {
+    "summary": "현재완료(have/has + 과거분사)는 과거에 시작한 일이 지금과 이어져 있을 때 써요. 경험·계속·완료·결과의 뜻이 있어요.",
+    "points": [
+      "모양: have/has + 과거분사(p.p.) → I have finished. / She has lived here.",
+      "부정: have/has + not + p.p. (haven't, hasn't) / 의문: Have/Has + 주어 + p.p. ~?",
+      "경험(~해 본 적 있다): ever, never, before, once, twice → Have you ever been to Jeju?",
+      "계속(~해 왔다): for + 기간(for three years), since + 시작 시점(since 2020)",
+      "완료(막 ~했다): just, already(긍정문), yet(부정문·의문문)",
+      "have been to(~에 가 본 적 있다) / have gone to(~에 가 버리고 지금 여기 없다)",
+      "yesterday, ago, last ~, when처럼 지난 때를 딱 집는 말은 현재완료와 쓰지 않고 과거형과 써요"
+    ],
+    "examples": [
+      {
+        "en": "I have lived in Seoul for five years.",
+        "ko": "나는 5년 동안 서울에 살아 왔다."
+      },
+      {
+        "en": "Have you ever seen a panda?",
+        "ko": "너는 판다를 본 적이 있니?"
+      },
+      {
+        "en": "She has just finished her homework.",
+        "ko": "그녀는 막 숙제를 끝냈다."
+      },
+      {
+        "en": "He has gone to London.",
+        "ko": "그는 런던에 가 버렸다. (지금 여기 없다)"
+      },
+      {
+        "en": "I haven't eaten lunch yet.",
+        "ko": "나는 아직 점심을 먹지 않았다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m2-g06-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have ___ this movie before.",
+      "options": [
+        "see",
+        "saw",
+        "seen",
+        "seeing"
+      ],
+      "answer": 2,
+      "explanation": "현재완료는 have + 과거분사예요. see의 과거분사는 seen이에요."
+    },
+    {
+      "id": "m2-g06-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ in Busan since 2020.",
+      "options": [
+        "lives",
+        "has lived",
+        "lived",
+        "is live"
+      ],
+      "answer": 1,
+      "explanation": "since 2020(2020년부터 지금까지)는 현재완료 has lived와 써요."
+    },
+    {
+      "id": "m2-g06-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "They have known each other ___ ten years.",
+      "options": [
+        "since",
+        "ago",
+        "for",
+        "during"
+      ],
+      "answer": 2,
+      "explanation": "기간(ten years) 앞에는 for를 써요."
+    },
+    {
+      "id": "m2-g06-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have studied English ___ I was eight.",
+      "options": [
+        "for",
+        "ago",
+        "during",
+        "since"
+      ],
+      "answer": 3,
+      "explanation": "시작한 때(I was eight) 앞에는 since를 써요."
+    },
+    {
+      "id": "m2-g06-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Have you ___ been to Jeju Island?",
+      "options": [
+        "ever",
+        "yet",
+        "ago",
+        "since"
+      ],
+      "answer": 0,
+      "explanation": "경험을 물을 때는 Have you ever ~?를 써요."
+    },
+    {
+      "id": "m2-g06-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I haven't finished my homework ___.",
+      "options": [
+        "already",
+        "yet",
+        "ago",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "부정문에서 '아직'은 yet이에요."
+    },
+    {
+      "id": "m2-g06-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He has ___ arrived. He is here now.",
+      "options": [
+        "yet",
+        "ago",
+        "just",
+        "ever"
+      ],
+      "answer": 2,
+      "explanation": "'막 ~했다'는 have/has just + 과거분사예요."
+    },
+    {
+      "id": "m2-g06-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We ___ to Japan last year.",
+      "options": [
+        "have gone",
+        "have been",
+        "has gone",
+        "went"
+      ],
+      "answer": 3,
+      "explanation": "last year처럼 지난 때를 딱 집는 말은 과거형과 써요."
+    },
+    {
+      "id": "m2-g06-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My brother ___ to Canada. He isn't here now.",
+      "options": [
+        "has gone",
+        "has been",
+        "have gone",
+        "have been"
+      ],
+      "answer": 0,
+      "explanation": "가 버려서 지금 여기 없으면 has gone to예요."
+    },
+    {
+      "id": "m2-g06-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have ___ to Paris twice.",
+      "options": [
+        "gone",
+        "been",
+        "go",
+        "went"
+      ],
+      "answer": 1,
+      "explanation": "'~에 가 본 적 있다'는 have been to예요."
+    },
+    {
+      "id": "m2-g06-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ she finished her work yet?",
+      "options": [
+        "Have",
+        "Did",
+        "Has",
+        "Is"
+      ],
+      "answer": 2,
+      "explanation": "주어가 she라서 Has + 주어 + 과거분사 ~?예요."
+    },
+    {
+      "id": "m2-g06-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I ___ my keys. I can't find them.",
+      "options": [
+        "lose",
+        "am losing",
+        "was lost",
+        "have lost"
+      ],
+      "answer": 3,
+      "explanation": "잃어버려서 지금도 없다는 결과라 have lost예요."
+    },
+    {
+      "id": "m2-g06-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "They ___ the game an hour ago.",
+      "options": [
+        "finished",
+        "have finished",
+        "has finished",
+        "finish"
+      ],
+      "answer": 0,
+      "explanation": "an hour ago(한 시간 전)는 과거형과 써요."
+    },
+    {
+      "id": "m2-g06-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tom has ___ his homework already.",
+      "options": [
+        "do",
+        "done",
+        "did",
+        "doing"
+      ],
+      "answer": 1,
+      "explanation": "has + 과거분사라서 do의 과거분사 done이에요."
+    },
+    {
+      "id": "m2-g06-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have never ___ a horse.",
+      "options": [
+        "rode",
+        "rides",
+        "ridden",
+        "ride"
+      ],
+      "answer": 2,
+      "explanation": "ride의 과거분사는 ridden이에요."
+    },
+    {
+      "id": "m2-g06-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We have ___ each other since we were kids.",
+      "options": [
+        "know",
+        "knew",
+        "knowing",
+        "known"
+      ],
+      "answer": 3,
+      "explanation": "know의 과거분사는 known이에요."
+    },
+    {
+      "id": "m2-g06-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "How long ___ you lived here?",
+      "options": [
+        "have",
+        "did",
+        "are",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "'얼마나 오래 ~해 왔니?'는 How long have you + 과거분사 ~?예요."
+    },
+    {
+      "id": "m2-g06-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ a letter to her friend yesterday.",
+      "options": [
+        "has written",
+        "wrote",
+        "have written",
+        "writes"
+      ],
+      "answer": 1,
+      "explanation": "yesterday는 과거형과 써요."
+    },
+    {
+      "id": "m2-g06-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Have you eaten lunch? — No, I ___.",
+      "options": [
+        "don't",
+        "didn't",
+        "haven't",
+        "hasn't"
+      ],
+      "answer": 2,
+      "explanation": "Have you ~?에는 Yes, I have. / No, I haven't.로 답해요."
+    },
+    {
+      "id": "m2-g06-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It ___ for three days.",
+      "options": [
+        "rains",
+        "rained since",
+        "is raining since",
+        "has rained"
+      ],
+      "answer": 3,
+      "explanation": "for three days(사흘 동안 지금까지)는 현재완료 has rained와 써요."
+    },
+    {
+      "id": "m2-g06-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I've ___ read that book. I read it last week.",
+      "options": [
+        "already",
+        "yet",
+        "ever",
+        "since"
+      ],
+      "answer": 0,
+      "explanation": "긍정문에서 '이미'는 already예요."
+    },
+    {
+      "id": "m2-g06-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Has he ___ to school? — Yes, he left ten minutes ago.",
+      "options": [
+        "been",
+        "gone",
+        "go",
+        "went"
+      ],
+      "answer": 1,
+      "explanation": "학교에 가 버려서 지금 여기 없는지 물으니 gone이에요."
+    },
+    {
+      "id": "m2-g06-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I have lived here for a long time.",
+        "She has just come home.",
+        "I have seen him yesterday.",
+        "Have you ever tried kimchi?"
+      ],
+      "answer": 2,
+      "explanation": "yesterday는 현재완료와 쓰지 않아요. I saw him yesterday.가 맞아요."
+    },
+    {
+      "id": "m2-g06-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He has gone to the library.",
+        "We have known her since 2019.",
+        "I haven't cleaned my room yet.",
+        "She has lived here since three years."
+      ],
+      "answer": 3,
+      "explanation": "기간(three years) 앞에는 for를 써서 for three years예요."
+    },
+    {
+      "id": "m2-g06-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I have been to Jeju Island three times.",
+        "When have you met him?",
+        "He has finished his work two hours ago.",
+        "Did you ever been to London?"
+      ],
+      "answer": 0,
+      "explanation": "횟수(three times)로 경험을 말하는 현재완료예요. when·ago는 과거형과 써요."
+    },
+    {
+      "id": "m2-g06-mc26",
+      "type": "mc",
+      "instruction": "다음 문장의 뜻을 가장 잘 나타낸 것을 고르세요.\nJisu has gone to Japan.",
+      "text": "",
+      "options": [
+        "Jisu went to Japan, and she is back now.",
+        "Jisu has been to Japan.",
+        "Jisu has gone to Japan, so she isn't here now.",
+        "Jisu goes to Japan every year."
+      ],
+      "answer": 2,
+      "explanation": "has gone to는 '가 버려서 지금 여기 없다'는 뜻이에요."
+    },
+    {
+      "id": "m2-g06-mc27",
+      "type": "mc",
+      "instruction": "'너는 태국 음식을 먹어 본 적이 있니?'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Have you ever eaten Thai food?",
+        "Do you ever eat Thai food?",
+        "Did you ever eaten Thai food?",
+        "Have you ever ate Thai food?"
+      ],
+      "answer": 0,
+      "explanation": "경험은 Have you ever + 과거분사 ~?예요. eat의 과거분사는 eaten이에요."
+    },
+    {
+      "id": "m2-g06-mc28",
+      "type": "mc",
+      "instruction": "'나는 5년 동안 피아노를 배워 왔다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I am learning the piano for five years.",
+        "I have learned the piano for five years.",
+        "I learned the piano since five years.",
+        "I have learned the piano since five years."
+      ],
+      "answer": 1,
+      "explanation": "기간(five years) 동안 지금까지 이어진 일은 현재완료 + for예요."
+    },
+    {
+      "id": "m2-g06-mc29",
+      "type": "mc",
+      "instruction": "'그녀가 창문을 깨뜨렸다(그래서 지금 깨져 있다).'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "She has broken the window last night.",
+        "She has broke the window.",
+        "She broken the window.",
+        "She has broken the window."
+      ],
+      "answer": 3,
+      "explanation": "has + 과거분사(broken)예요. last night는 현재완료와 쓰지 않아요."
+    },
+    {
+      "id": "m2-g06-mc30",
+      "type": "mc",
+      "instruction": "현재완료의 쓰임이 '계속'인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I have been to Busan before.",
+        "He has already left.",
+        "They have lived here since 2015.",
+        "I have never seen snow."
+      ],
+      "answer": 2,
+      "explanation": "since 2015는 지금까지 이어지는 '계속'이에요. 나머지는 경험이나 완료예요."
+    },
+    {
+      "id": "m2-g06-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I have ___ him for three years. (know)",
+      "answers": [
+        "known"
+      ],
+      "explanation": "know의 과거분사는 known이에요."
+    },
+    {
+      "id": "m2-g06-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She ___ already finished her lunch. (have를 알맞은 형태로)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "주어가 she라서 has예요."
+    },
+    {
+      "id": "m2-g06-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We have lived here ___ 2018. (for, since 중 하나)",
+      "answers": [
+        "since"
+      ],
+      "explanation": "시작한 때(2018) 앞에는 since예요."
+    },
+    {
+      "id": "m2-g06-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He has studied Chinese ___ two years. (for, since 중 하나)",
+      "answers": [
+        "for"
+      ],
+      "explanation": "기간(two years) 앞에는 for예요."
+    },
+    {
+      "id": "m2-g06-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Have you ever ___ a ghost? (see)",
+      "answers": [
+        "seen"
+      ],
+      "explanation": "see의 과거분사는 seen이에요."
+    },
+    {
+      "id": "m2-g06-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I haven't called her ___. (아직)",
+      "answers": [
+        "yet"
+      ],
+      "explanation": "부정문에서 '아직'은 yet이에요."
+    },
+    {
+      "id": "m2-g06-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My dad has ___ to Seoul. He will come back tomorrow. (가 버렸다)",
+      "answers": [
+        "gone"
+      ],
+      "explanation": "가 버려서 지금 없으면 has gone to예요."
+    },
+    {
+      "id": "m2-g06-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ him two days ago. (meet)",
+      "answers": [
+        "met"
+      ],
+      "explanation": "two days ago는 과거형 met과 써요."
+    },
+    {
+      "id": "m2-g06-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She has ___ written a letter. (막)",
+      "answers": [
+        "just"
+      ],
+      "explanation": "'막 ~했다'는 has just + 과거분사예요."
+    },
+    {
+      "id": "m2-g06-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Have you finished your homework? — Yes, I ___.",
+      "answers": [
+        "have"
+      ],
+      "explanation": "Have you ~?에 긍정으로 답할 때는 Yes, I have.예요."
+    },
+    {
+      "id": "m2-g06-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 전에 그 영화를 본 적이 있다.",
+      "hint": "see, the movie, before",
+      "modelAnswers": [
+        "I have seen the movie before.",
+        "I've seen the movie before."
+      ],
+      "explanation": "경험은 have + 과거분사(seen)예요."
+    },
+    {
+      "id": "m2-g06-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 3년 동안 영어를 가르쳐 왔다.",
+      "hint": "teach, English, for",
+      "modelAnswers": [
+        "She has taught English for three years.",
+        "She's taught English for three years.",
+        "She has taught English for 3 years.",
+        "She has been teaching English for three years."
+      ],
+      "explanation": "계속은 has + 과거분사(taught) + for + 기간이에요."
+    },
+    {
+      "id": "m2-g06-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 기린을 본 적이 있니?",
+      "hint": "ever, see, a giraffe",
+      "modelAnswers": [
+        "Have you ever seen a giraffe?"
+      ],
+      "explanation": "경험을 물을 때는 Have you ever + 과거분사 ~?예요."
+    },
+    {
+      "id": "m2-g06-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 아직 점심을 먹지 않았다.",
+      "hint": "eat, lunch, yet",
+      "modelAnswers": [
+        "I haven't eaten lunch yet.",
+        "I have not eaten lunch yet.",
+        "I haven't had lunch yet.",
+        "I have not had lunch yet."
+      ],
+      "explanation": "부정문의 '아직'은 yet이고 문장 끝에 와요."
+    },
+    {
+      "id": "m2-g06-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 방금 집에 도착했다.",
+      "hint": "just, arrive, home",
+      "modelAnswers": [
+        "He has just arrived home.",
+        "He's just arrived home.",
+        "He just arrived home."
+      ],
+      "explanation": "'막 ~했다'는 has just + 과거분사예요."
+    },
+    {
+      "id": "m2-g06-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 2020년부터 이 마을에 살아 왔다.",
+      "hint": "live, in this town, since",
+      "modelAnswers": [
+        "We have lived in this town since 2020.",
+        "We've lived in this town since 2020.",
+        "We have been living in this town since 2020."
+      ],
+      "explanation": "시작한 때 앞에는 since를 써요."
+    },
+    {
+      "id": "m2-g06-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 제주도에 두 번 가 본 적이 있다.",
+      "hint": "be to, Jeju Island, twice",
+      "modelAnswers": [
+        "I have been to Jeju Island twice.",
+        "I've been to Jeju Island twice.",
+        "I have been to Jeju twice.",
+        "I've been to Jeju twice."
+      ],
+      "explanation": "'~에 가 본 적 있다'는 have been to예요."
+    },
+    {
+      "id": "m2-g06-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "엄마는 시장에 가셔서 지금 안 계신다.",
+      "hint": "go to, the market",
+      "modelAnswers": [
+        "My mom has gone to the market.",
+        "Mom has gone to the market.",
+        "My mother has gone to the market."
+      ],
+      "explanation": "가 버려서 지금 없으면 has gone to예요."
+    },
+    {
+      "id": "m2-g06-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 어제 그 책을 다 읽었다.",
+      "hint": "finish, the book, yesterday",
+      "modelAnswers": [
+        "I finished the book yesterday.",
+        "I finished reading the book yesterday.",
+        "Yesterday I finished the book.",
+        "Yesterday, I finished the book."
+      ],
+      "explanation": "yesterday는 현재완료가 아니라 과거형과 써요."
+    },
+    {
+      "id": "m2-g06-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 여기에서 얼마나 오래 일해 왔니?",
+      "hint": "how long, work, here",
+      "modelAnswers": [
+        "How long have you worked here?",
+        "How long have you been working here?"
+      ],
+      "explanation": "How long have you + 과거분사 ~?예요."
+    }
+  ]
+}

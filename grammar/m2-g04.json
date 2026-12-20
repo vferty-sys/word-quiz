@@ -1,0 +1,692 @@
+{
+  "id": "m2-g04",
+  "grade": "중2",
+  "order": 4,
+  "title": "문장의 형식",
+  "topics": [
+    "감각동사 + 형용사 (look, sound, smell, taste, feel)",
+    "4형식: 수여동사 + 간접목적어 + 직접목적어",
+    "4형식을 3형식으로 바꾸기 (to / for)",
+    "5형식: 목적어 + 명사·형용사, 목적어 + to부정사"
+  ],
+  "concept": {
+    "summary": "동사에 따라 뒤에 오는 말의 모양이 달라요. 감각동사 뒤에는 형용사, 수여동사 뒤에는 '사람 + 물건', 5형식 동사 뒤에는 '목적어 + 보어'가 와요.",
+    "points": [
+      "감각동사(look, sound, smell, taste, feel) 뒤에는 형용사: You look happy. (happily ✗)",
+      "감각동사 + like + 명사: It looks like a cat. / That sounds like a good idea.",
+      "4형식: 동사 + 사람(~에게) + 물건(~을) → He gave me a book.",
+      "3형식으로 바꾸기: 물건을 먼저 쓰고 사람 앞에 전치사 → He gave a book to me.",
+      "to를 쓰는 동사: give, send, show, tell, teach, write, lend / for를 쓰는 동사: buy, make, cook, get",
+      "5형식(목적어 + 명사·형용사): We call him Max. / The news made me sad. / Keep your room clean.",
+      "5형식(목적어 + to부정사): want, ask, tell, advise + 사람 + to + 동사원형 → Mom wants me to study."
+    ],
+    "examples": [
+      {
+        "en": "This soup tastes good.",
+        "ko": "이 수프는 맛이 좋다."
+      },
+      {
+        "en": "My uncle sent me a letter.",
+        "ko": "삼촌이 나에게 편지를 보내 주셨다."
+      },
+      {
+        "en": "She made a cake for her mom.",
+        "ko": "그녀는 엄마를 위해 케이크를 만들었다."
+      },
+      {
+        "en": "The movie made me happy.",
+        "ko": "그 영화는 나를 행복하게 했다."
+      },
+      {
+        "en": "My teacher told us to be quiet.",
+        "ko": "선생님께서 우리에게 조용히 하라고 말씀하셨다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m2-g04-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "You look ___ today.",
+      "options": [
+        "happy",
+        "happily",
+        "happiness",
+        "to happy"
+      ],
+      "answer": 0,
+      "explanation": "look(~해 보이다) 같은 감각동사 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This cake tastes ___.",
+      "options": [
+        "sweetly",
+        "sweet",
+        "sweetness",
+        "to sweet"
+      ],
+      "answer": 1,
+      "explanation": "taste(~한 맛이 나다) 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "That sounds ___ a good idea.",
+      "options": [
+        "as",
+        "to",
+        "like",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "감각동사 뒤에 명사가 오면 like를 써요. sound like + 명사(~처럼 들리다)"
+    },
+    {
+      "id": "m2-g04-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The flowers smell ___.",
+      "options": [
+        "nicely",
+        "niceness",
+        "to nice",
+        "nice"
+      ],
+      "answer": 3,
+      "explanation": "smell(~한 냄새가 나다) 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I feel ___ after a long walk.",
+      "options": [
+        "tired",
+        "tiredly",
+        "tire",
+        "to tire"
+      ],
+      "answer": 0,
+      "explanation": "feel(~하게 느끼다) 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He looks ___ a famous actor.",
+      "options": [
+        "as",
+        "like",
+        "alike",
+        "likes"
+      ],
+      "answer": 1,
+      "explanation": "look 뒤에 명사(a famous actor)가 오면 look like예요."
+    },
+    {
+      "id": "m2-g04-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My grandmother gave ___ a nice watch.",
+      "options": [
+        "my",
+        "I",
+        "me",
+        "mine"
+      ],
+      "answer": 2,
+      "explanation": "give + 사람 + 물건에서 사람 자리에는 목적격(me)이 와요."
+    },
+    {
+      "id": "m2-g04-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He showed ___ his new phone.",
+      "options": [
+        "our",
+        "we",
+        "ours",
+        "us"
+      ],
+      "answer": 3,
+      "explanation": "show + 사람 + 물건에서 사람 자리에는 목적격(us)이 와요."
+    },
+    {
+      "id": "m2-g04-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She sent a postcard ___ her friend. (친구에게)",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "send는 3형식으로 바꿀 때 사람 앞에 to를 써요."
+    },
+    {
+      "id": "m2-g04-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My dad bought a new bike ___ me. (나에게)",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "buy는 3형식으로 바꿀 때 사람 앞에 for를 써요."
+    },
+    {
+      "id": "m2-g04-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mr. Kim teaches English ___ us. (우리에게)",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": 2,
+      "explanation": "teach는 3형식으로 바꿀 때 사람 앞에 to를 써요."
+    },
+    {
+      "id": "m2-g04-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mom made some cookies ___ us. (우리에게)",
+      "options": [
+        "to",
+        "of",
+        "at",
+        "for"
+      ],
+      "answer": 3,
+      "explanation": "make는 3형식으로 바꿀 때 사람 앞에 for를 써요."
+    },
+    {
+      "id": "m2-g04-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you lend ___ your pen?",
+      "options": [
+        "me",
+        "my",
+        "I",
+        "mine"
+      ],
+      "answer": 0,
+      "explanation": "lend + 사람 + 물건(~에게 …을 빌려주다)에서 사람 자리는 목적격이에요."
+    },
+    {
+      "id": "m2-g04-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We call our dog ___.",
+      "options": [
+        "to Bobo",
+        "Bobo",
+        "as Bobo",
+        "for Bobo"
+      ],
+      "answer": 1,
+      "explanation": "call + 목적어 + 이름(~를 …라고 부르다)에는 전치사를 쓰지 않아요."
+    },
+    {
+      "id": "m2-g04-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The news made me ___.",
+      "options": [
+        "sadly",
+        "sadness",
+        "sad",
+        "to sad"
+      ],
+      "answer": 2,
+      "explanation": "make + 목적어 + 형용사(~를 …하게 만들다)예요."
+    },
+    {
+      "id": "m2-g04-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Please keep your room ___.",
+      "options": [
+        "cleanly",
+        "cleaning",
+        "to clean",
+        "clean"
+      ],
+      "answer": 3,
+      "explanation": "keep + 목적어 + 형용사(~를 …하게 유지하다)예요."
+    },
+    {
+      "id": "m2-g04-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My mom wants me ___ my room.",
+      "options": [
+        "to clean",
+        "clean",
+        "cleaning",
+        "cleaned"
+      ],
+      "answer": 0,
+      "explanation": "want + 사람 + to부정사(~가 …하기를 원하다)예요."
+    },
+    {
+      "id": "m2-g04-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The teacher told us ___ quiet.",
+      "options": [
+        "be",
+        "to be",
+        "being",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "tell + 사람 + to부정사(~에게 …하라고 말하다)예요."
+    },
+    {
+      "id": "m2-g04-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I asked him ___ me.",
+      "options": [
+        "help",
+        "helping",
+        "to help",
+        "helped"
+      ],
+      "answer": 2,
+      "explanation": "ask + 사람 + to부정사(~에게 …해 달라고 부탁하다)예요."
+    },
+    {
+      "id": "m2-g04-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Doctors advise us ___ enough sleep.",
+      "options": [
+        "get",
+        "getting",
+        "got",
+        "to get"
+      ],
+      "answer": 3,
+      "explanation": "advise + 사람 + to부정사(~에게 …하라고 충고하다)예요."
+    },
+    {
+      "id": "m2-g04-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This blanket feels ___.",
+      "options": [
+        "soft",
+        "softly",
+        "softness",
+        "to soft"
+      ],
+      "answer": 0,
+      "explanation": "feel(~한 느낌이 나다) 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you tell ___ the way to the station?",
+      "options": [
+        "to me",
+        "me",
+        "my",
+        "for me"
+      ],
+      "answer": 1,
+      "explanation": "tell + 사람 + 물건(4형식)에서는 사람 앞에 전치사를 쓰지 않아요."
+    },
+    {
+      "id": "m2-g04-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The pizza smells good.",
+        "You look tiredly.",
+        "This music sounds great.",
+        "The water feels cold."
+      ],
+      "answer": 1,
+      "explanation": "look 뒤에는 형용사가 와서 You look tired.가 맞아요."
+    },
+    {
+      "id": "m2-g04-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He gave me a present.",
+        "She bought a hat for me.",
+        "Dad made a kite to me.",
+        "I sent an email to him."
+      ],
+      "answer": 2,
+      "explanation": "make는 사람 앞에 for를 써서 made a kite for me가 맞아요."
+    },
+    {
+      "id": "m2-g04-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My mom told me clean my room.",
+        "He asked me helping him.",
+        "She wants me go home.",
+        "I want you to come to my party."
+      ],
+      "answer": 3,
+      "explanation": "want + 사람 + to부정사가 맞아요. 나머지는 to clean, to help, to go여야 해요."
+    },
+    {
+      "id": "m2-g04-mc26",
+      "type": "mc",
+      "instruction": "다음 문장을 3형식으로 바르게 바꾼 것을 고르세요.\nShe told me a funny story.",
+      "text": "",
+      "options": [
+        "She told a funny story to me.",
+        "She told a funny story for me.",
+        "She told to me a funny story.",
+        "She told me to a funny story."
+      ],
+      "answer": 0,
+      "explanation": "tell은 3형식으로 바꿀 때 '물건 + to + 사람' 순서예요."
+    },
+    {
+      "id": "m2-g04-mc27",
+      "type": "mc",
+      "instruction": "다음 문장을 3형식으로 바르게 바꾼 것을 고르세요.\nMy uncle bought me a soccer ball.",
+      "text": "",
+      "options": [
+        "My uncle bought a soccer ball to me.",
+        "My uncle bought for me a soccer ball.",
+        "My uncle bought a soccer ball for me.",
+        "My uncle bought me for a soccer ball."
+      ],
+      "answer": 2,
+      "explanation": "buy는 3형식으로 바꿀 때 '물건 + for + 사람' 순서예요."
+    },
+    {
+      "id": "m2-g04-mc28",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 전치사가 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "He gave the book ___ me.",
+        "She showed her pictures ___ us.",
+        "I cooked dinner ___ my family.",
+        "Please send this letter ___ Tom."
+      ],
+      "answer": 2,
+      "explanation": "cook은 사람 앞에 for를 써요. give, show, send는 to를 써요."
+    },
+    {
+      "id": "m2-g04-mc29",
+      "type": "mc",
+      "instruction": "'그 노래는 나를 슬프게 만들었다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The song made me sadly.",
+        "The song made me sad.",
+        "The song made sad me.",
+        "The song made to me sad."
+      ],
+      "answer": 1,
+      "explanation": "make + 목적어 + 형용사 순서예요."
+    },
+    {
+      "id": "m2-g04-mc30",
+      "type": "mc",
+      "instruction": "'선생님은 우리에게 숙제를 하라고 말씀하셨다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The teacher told us do our homework.",
+        "The teacher told us doing our homework.",
+        "The teacher told to us do our homework.",
+        "The teacher told us to do our homework."
+      ],
+      "answer": 3,
+      "explanation": "tell + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The song sounds ___. (beautiful, beautifully 중 하나)",
+      "answers": [
+        "beautiful"
+      ],
+      "explanation": "sound 뒤에는 형용사가 와요."
+    },
+    {
+      "id": "m2-g04-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He gave ___ some advice. (I를 알맞은 형태로)",
+      "answers": [
+        "me"
+      ],
+      "explanation": "give + 사람에서 사람 자리는 목적격 me예요."
+    },
+    {
+      "id": "m2-g04-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She sent a message ___ her mom. (엄마에게, 알맞은 전치사)",
+      "answers": [
+        "to"
+      ],
+      "explanation": "send는 사람 앞에 to를 써요."
+    },
+    {
+      "id": "m2-g04-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My dad cooked dinner ___ us. (우리에게, 알맞은 전치사)",
+      "answers": [
+        "for"
+      ],
+      "explanation": "cook은 사람 앞에 for를 써요."
+    },
+    {
+      "id": "m2-g04-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My parents want me ___ a doctor. (be)",
+      "answers": [
+        "to be"
+      ],
+      "explanation": "want + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The teacher asked us ___ our names. (write)",
+      "answers": [
+        "to write"
+      ],
+      "explanation": "ask + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The story made him ___. (angry, angrily 중 하나)",
+      "answers": [
+        "angry"
+      ],
+      "explanation": "make + 목적어 + 형용사예요."
+    },
+    {
+      "id": "m2-g04-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This bread tastes ___ cheese. (치즈 같은 맛이 난다)",
+      "answers": [
+        "like"
+      ],
+      "explanation": "감각동사 뒤에 명사가 오면 like를 써요."
+    },
+    {
+      "id": "m2-g04-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Could you show ___ your ticket? (we를 알맞은 형태로)",
+      "answers": [
+        "us"
+      ],
+      "explanation": "show + 사람에서 사람 자리는 목적격 us예요."
+    },
+    {
+      "id": "m2-g04-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mom told me ___ my hands. (wash)",
+      "answers": [
+        "to wash"
+      ],
+      "explanation": "tell + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너 오늘 피곤해 보인다.",
+      "hint": "look, tired, today",
+      "modelAnswers": [
+        "You look tired today.",
+        "Today you look tired.",
+        "Today, you look tired."
+      ],
+      "explanation": "look 뒤에 형용사 tired를 써요."
+    },
+    {
+      "id": "m2-g04-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 꽃은 좋은 냄새가 난다.",
+      "hint": "this flower, smell, good",
+      "modelAnswers": [
+        "This flower smells good."
+      ],
+      "explanation": "smell 뒤에는 형용사 good을 써요."
+    },
+    {
+      "id": "m2-g04-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "할머니께서 나에게 목도리를 사 주셨다.",
+      "hint": "my grandmother, buy, me, a scarf",
+      "modelAnswers": [
+        "My grandmother bought me a scarf.",
+        "My grandmother bought a scarf for me.",
+        "My grandma bought me a scarf.",
+        "My grandma bought a scarf for me."
+      ],
+      "explanation": "buy + 사람 + 물건, 또는 buy + 물건 + for + 사람이에요."
+    },
+    {
+      "id": "m2-g04-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 나에게 그의 사진들을 보여 주었다.",
+      "hint": "show, me, his pictures",
+      "modelAnswers": [
+        "He showed me his pictures.",
+        "He showed his pictures to me.",
+        "He showed me his photos.",
+        "He showed his photos to me."
+      ],
+      "explanation": "show + 사람 + 물건, 또는 show + 물건 + to + 사람이에요."
+    },
+    {
+      "id": "m2-g04-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 그 고양이를 나비라고 부른다.",
+      "hint": "call, the cat, Nabi",
+      "modelAnswers": [
+        "We call the cat Nabi."
+      ],
+      "explanation": "call + 목적어 + 이름이에요."
+    },
+    {
+      "id": "m2-g04-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 소식은 우리를 행복하게 만들었다.",
+      "hint": "the news, make, us, happy",
+      "modelAnswers": [
+        "The news made us happy."
+      ],
+      "explanation": "make + 목적어 + 형용사예요."
+    },
+    {
+      "id": "m2-g04-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "엄마는 내가 일찍 자기를 원하신다.",
+      "hint": "my mom, want, me, go to bed early",
+      "modelAnswers": [
+        "My mom wants me to go to bed early.",
+        "Mom wants me to go to bed early.",
+        "My mother wants me to go to bed early."
+      ],
+      "explanation": "want + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 나에게 창문을 닫아 달라고 부탁했다.",
+      "hint": "ask, me, close the window",
+      "modelAnswers": [
+        "She asked me to close the window."
+      ],
+      "explanation": "ask + 사람 + to부정사예요."
+    },
+    {
+      "id": "m2-g04-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그거 좋은 생각 같다.",
+      "hint": "sound like, a good idea",
+      "modelAnswers": [
+        "That sounds like a good idea.",
+        "It sounds like a good idea."
+      ],
+      "explanation": "sound 뒤에 명사가 오면 sound like예요."
+    },
+    {
+      "id": "m2-g04-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "선생님은 우리에게 수학을 가르쳐 주신다.",
+      "hint": "the teacher, teach, us, math",
+      "modelAnswers": [
+        "The teacher teaches us math.",
+        "Our teacher teaches us math.",
+        "The teacher teaches math to us.",
+        "Our teacher teaches math to us."
+      ],
+      "explanation": "teach + 사람 + 물건, 또는 teach + 물건 + to + 사람이에요."
+    }
+  ]
+}

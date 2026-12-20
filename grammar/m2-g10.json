@@ -1,0 +1,695 @@
+{
+  "id": "m2-g10",
+  "grade": "중2",
+  "order": 10,
+  "title": "간접의문문",
+  "topics": [
+    "의문사 + 주어 + 동사",
+    "의문사가 주어인 간접의문문",
+    "의문사가 없을 때 if / whether + 주어 + 동사",
+    "do, does, did가 빠지는 간접의문문"
+  ],
+  "concept": {
+    "summary": "간접의문문은 의문문이 다른 문장 속에 들어간 거예요. 순서가 '의문사 + 주어 + 동사'로 바뀌어요.",
+    "points": [
+      "직접의문문: Where is he? → 간접의문문: I don't know where he is. (where is he ✗)",
+      "do/does/did는 빼고 동사에 시제·수를 넣어요 → What does she like? → I know what she likes.",
+      "의문사가 주어이면 순서 그대로 → Who broke the window? → Tell me who broke the window.",
+      "의문사가 없는 의문문은 if나 whether를 써요 → Is he busy? → I wonder if he is busy.",
+      "간접의문문이 들어간 문장이 의문문이면 끝에 물음표 → Do you know where she lives?",
+      "how old, what time, how many처럼 의문사에 붙은 말은 함께 앞에 와요 → I don't know how old he is."
+    ],
+    "examples": [
+      {
+        "en": "I don't know where he lives.",
+        "ko": "나는 그가 어디 사는지 모른다."
+      },
+      {
+        "en": "Can you tell me what time it is?",
+        "ko": "지금 몇 시인지 말해 줄 수 있니?"
+      },
+      {
+        "en": "Do you know who made this cake?",
+        "ko": "너는 누가 이 케이크를 만들었는지 아니?"
+      },
+      {
+        "en": "I wonder if she likes flowers.",
+        "ko": "나는 그녀가 꽃을 좋아하는지 궁금하다."
+      },
+      {
+        "en": "Tell me why you were late.",
+        "ko": "네가 왜 늦었는지 나에게 말해 줘."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m2-g10-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't know where ___.",
+      "options": [
+        "does he live",
+        "he lives",
+        "lives he",
+        "is he live"
+      ],
+      "answer": 1,
+      "explanation": "간접의문문은 의문사 + 주어 + 동사 순서예요. does는 빼고 lives로 써요."
+    },
+    {
+      "id": "m2-g10-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you tell me what time ___?",
+      "options": [
+        "is it",
+        "does it",
+        "it is",
+        "it does"
+      ],
+      "answer": 2,
+      "explanation": "간접의문문은 what time + 주어 + 동사 순서라 it is예요."
+    },
+    {
+      "id": "m2-g10-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know who ___ this picture?",
+      "options": [
+        "draw",
+        "did he draw",
+        "drew did",
+        "drew"
+      ],
+      "answer": 3,
+      "explanation": "의문사(who)가 주어라서 who + 동사 순서 그대로예요."
+    },
+    {
+      "id": "m2-g10-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wonder ___ she will come to the party.",
+      "options": [
+        "if",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "'~인지 아닌지'는 if예요."
+    },
+    {
+      "id": "m2-g10-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Please tell me why ___ late.",
+      "options": [
+        "were you",
+        "you were",
+        "did you",
+        "you did"
+      ],
+      "answer": 1,
+      "explanation": "간접의문문은 why + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I want to know what ___ for her birthday.",
+      "options": [
+        "did she get",
+        "does she get",
+        "she got",
+        "got she"
+      ],
+      "answer": 2,
+      "explanation": "did는 빼고 동사를 과거형 got으로 써요."
+    },
+    {
+      "id": "m2-g10-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know how old ___?",
+      "options": [
+        "is he",
+        "does he",
+        "he does",
+        "he is"
+      ],
+      "answer": 3,
+      "explanation": "how old가 함께 앞에 오고 그 뒤는 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g10-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm not sure ___ he is at home now.",
+      "options": [
+        "whether",
+        "who",
+        "what",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "'~인지 아닌지'는 whether예요."
+    },
+    {
+      "id": "m2-g10-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tell me ___ you are going.",
+      "options": [
+        "what",
+        "where",
+        "which",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "'어디로 가는지'는 where + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g10-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't know what ___.",
+      "options": [
+        "does he want",
+        "wants he",
+        "he wants",
+        "is he want"
+      ],
+      "answer": 2,
+      "explanation": "does는 빼고 주어가 he라서 wants예요."
+    },
+    {
+      "id": "m2-g10-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you tell me how ___ to the station?",
+      "options": [
+        "can I get",
+        "I get can",
+        "do I get",
+        "I can get"
+      ],
+      "answer": 3,
+      "explanation": "간접의문문은 how + 주어 + 동사 순서라 I can get이에요."
+    },
+    {
+      "id": "m2-g10-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know ___ made this cake?",
+      "options": [
+        "who",
+        "if",
+        "that",
+        "whether"
+      ],
+      "answer": 0,
+      "explanation": "'누가 만들었는지'라서 who예요. who가 주어 역할을 해요."
+    },
+    {
+      "id": "m2-g10-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wonder ___ Jiho likes pizza.",
+      "options": [
+        "which",
+        "if",
+        "what",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "'좋아하는지 아닌지'라서 if예요."
+    },
+    {
+      "id": "m2-g10-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know when ___?",
+      "options": [
+        "does the movie start",
+        "starts the movie",
+        "the movie starts",
+        "the movie does start"
+      ],
+      "answer": 2,
+      "explanation": "when + 주어 + 동사 순서이고 does는 빼고 starts로 써요."
+    },
+    {
+      "id": "m2-g10-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Let me know how many people ___ to the party.",
+      "options": [
+        "did they come",
+        "came did",
+        "did people come",
+        "came"
+      ],
+      "answer": 3,
+      "explanation": "how many people이 주어라서 그 뒤에 바로 동사 came이 와요."
+    },
+    {
+      "id": "m2-g10-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't remember where ___ my phone.",
+      "options": [
+        "I put",
+        "did I put",
+        "put I",
+        "I putting"
+      ],
+      "answer": 0,
+      "explanation": "where + 주어 + 동사 순서라 I put이에요."
+    },
+    {
+      "id": "m2-g10-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Ask him ___ he can help us.",
+      "options": [
+        "that",
+        "if",
+        "what",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "'도와줄 수 있는지 아닌지'라서 if예요."
+    },
+    {
+      "id": "m2-g10-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know what her name ___?",
+      "options": [
+        "are",
+        "does",
+        "is",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "what + 주어(her name) + 동사(is) 순서예요."
+    },
+    {
+      "id": "m2-g10-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I can't understand why ___ so angry.",
+      "options": [
+        "is she",
+        "does she",
+        "she does",
+        "she is"
+      ],
+      "answer": 3,
+      "explanation": "why + 주어 + 동사 순서라 she is예요."
+    },
+    {
+      "id": "m2-g10-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Please tell me which bus ___ to the zoo.",
+      "options": [
+        "goes",
+        "do go",
+        "go does",
+        "is going it"
+      ],
+      "answer": 0,
+      "explanation": "which bus가 주어라서 바로 동사 goes가 와요."
+    },
+    {
+      "id": "m2-g10-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He asked me ___ I had a pen.",
+      "options": [
+        "that",
+        "if",
+        "what",
+        "which"
+      ],
+      "answer": 1,
+      "explanation": "'펜이 있는지 없는지'라서 if예요."
+    },
+    {
+      "id": "m2-g10-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm curious about who ___ the class president.",
+      "options": [
+        "will be",
+        "will",
+        "be will",
+        "is will"
+      ],
+      "answer": 0,
+      "explanation": "who가 주어라서 who + will be 순서예요."
+    },
+    {
+      "id": "m2-g10-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I know where she lives.",
+        "Tell me what you want.",
+        "Do you know where is the bank?",
+        "I wonder if he is busy."
+      ],
+      "answer": 2,
+      "explanation": "간접의문문은 주어 + 동사 순서라 where the bank is예요."
+    },
+    {
+      "id": "m2-g10-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you know who wrote this book?",
+        "I don't know how old she is.",
+        "Can you tell me where the station is?",
+        "I wonder what does he like."
+      ],
+      "answer": 3,
+      "explanation": "does는 빼고 what he likes로 써야 해요."
+    },
+    {
+      "id": "m2-g10-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I don't know why she left early.",
+        "Tell me what did you buy.",
+        "I wonder if does he like me.",
+        "Do you know where does Tom live?"
+      ],
+      "answer": 0,
+      "explanation": "why + 주어 + 동사 순서예요. 나머지는 what you bought, if he likes me, where Tom lives여야 해요."
+    },
+    {
+      "id": "m2-g10-mc26",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nDo you know? + Where does he work?",
+      "text": "",
+      "options": [
+        "Do you know where does he work?",
+        "Do you know where he works?",
+        "Do you know where he work?",
+        "Do you know where works he?"
+      ],
+      "answer": 1,
+      "explanation": "where + 주어 + 동사(works) 순서예요."
+    },
+    {
+      "id": "m2-g10-mc27",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI wonder. + Is she a student?",
+      "text": "",
+      "options": [
+        "I wonder is she a student.",
+        "I wonder what she is a student.",
+        "I wonder if she is a student.",
+        "I wonder if is she a student."
+      ],
+      "answer": 2,
+      "explanation": "의문사가 없으니 if + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g10-mc28",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nTell me. + Who broke the vase?",
+      "text": "",
+      "options": [
+        "Tell me who did break the vase.",
+        "Tell me who the vase broke.",
+        "Tell me did who break the vase.",
+        "Tell me who broke the vase."
+      ],
+      "answer": 3,
+      "explanation": "who가 주어라서 who + 동사(broke) 순서 그대로예요."
+    },
+    {
+      "id": "m2-g10-mc29",
+      "type": "mc",
+      "instruction": "'가게가 몇 시에 문을 여는지 말해 줄 수 있니?'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Can you tell me what time the store opens?",
+        "Can you tell me what time does the store open?",
+        "Can you tell me what time opens the store?",
+        "Can you tell me the store what time opens?"
+      ],
+      "answer": 0,
+      "explanation": "what time + 주어 + 동사(opens) 순서예요."
+    },
+    {
+      "id": "m2-g10-mc30",
+      "type": "mc",
+      "instruction": "'나는 그가 언제 돌아왔는지 모른다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I don't know when did he come back.",
+        "I don't know when he came back.",
+        "I don't know he came back when.",
+        "I don't know when came he back."
+      ],
+      "answer": 1,
+      "explanation": "when + 주어 + 동사 순서이고 did는 빼고 came으로 써요."
+    },
+    {
+      "id": "m2-g10-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I don't know where ___. (she, live를 알맞게)",
+      "answers": [
+        "she lives"
+      ],
+      "explanation": "where + 주어 + 동사 순서이고 she라서 lives예요."
+    },
+    {
+      "id": "m2-g10-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Can you tell me what ___? (this, be를 알맞게)",
+      "answers": [
+        "this is"
+      ],
+      "explanation": "what + 주어 + 동사 순서라 this is예요."
+    },
+    {
+      "id": "m2-g10-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I wonder ___ he will come. (~인지 아닌지)",
+      "answers": [
+        "if",
+        "whether"
+      ],
+      "explanation": "'~인지 아닌지'는 if나 whether예요."
+    },
+    {
+      "id": "m2-g10-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Do you know who ___ the window? (break, 과거)",
+      "answers": [
+        "broke"
+      ],
+      "explanation": "who가 주어라서 who + 동사(broke)예요."
+    },
+    {
+      "id": "m2-g10-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Tell me why ___ angry. (you, be를 알맞게, 현재)",
+      "answers": [
+        "you are",
+        "you're"
+      ],
+      "explanation": "why + 주어 + 동사 순서라 you are예요."
+    },
+    {
+      "id": "m2-g10-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I want to know when ___ home yesterday. (he, get을 알맞게)",
+      "answers": [
+        "he got"
+      ],
+      "explanation": "did를 빼고 동사를 과거형 got으로 써요."
+    },
+    {
+      "id": "m2-g10-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Do you know how old ___? (your teacher, be를 알맞게)",
+      "answers": [
+        "your teacher is"
+      ],
+      "explanation": "how old + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I'm not sure ___ she is at school. (~인지 아닌지)",
+      "answers": [
+        "whether",
+        "if"
+      ],
+      "explanation": "'~인지 아닌지'는 whether나 if예요."
+    },
+    {
+      "id": "m2-g10-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Please tell me what ___ for lunch. (you, want를 알맞게)",
+      "answers": [
+        "you want"
+      ],
+      "explanation": "what + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Can you tell me how many books ___? (you, have를 알맞게)",
+      "answers": [
+        "you have"
+      ],
+      "explanation": "how many books + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 어디 사는지 모른다.",
+      "hint": "know, where, live",
+      "modelAnswers": [
+        "I don't know where he lives.",
+        "I do not know where he lives."
+      ],
+      "explanation": "where + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 그녀의 생일이 언제인지 아니?",
+      "hint": "know, when, her birthday",
+      "modelAnswers": [
+        "Do you know when her birthday is?"
+      ],
+      "explanation": "when + 주어(her birthday) + 동사(is) 순서예요."
+    },
+    {
+      "id": "m2-g10-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "누가 이 그림을 그렸는지 나에게 말해 줘.",
+      "hint": "tell, who, paint, this picture",
+      "modelAnswers": [
+        "Tell me who painted this picture.",
+        "Please tell me who painted this picture."
+      ],
+      "explanation": "who가 주어라서 who + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그녀가 나를 좋아하는지 궁금하다.",
+      "hint": "wonder, if, like",
+      "modelAnswers": [
+        "I wonder if she likes me.",
+        "I wonder whether she likes me."
+      ],
+      "explanation": "의문사가 없으니 if + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g10-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 왜 그가 화가 났는지 아니?",
+      "hint": "know, why, angry",
+      "modelAnswers": [
+        "Do you know why he is angry?",
+        "Do you know why he's angry?",
+        "Do you know why he was angry?",
+        "Do you know why he got angry?"
+      ],
+      "explanation": "why + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "지금 몇 시인지 말해 줄 수 있니?",
+      "hint": "can, tell, what time",
+      "modelAnswers": [
+        "Can you tell me what time it is?",
+        "Can you tell me what time it is now?",
+        "Could you tell me what time it is?",
+        "Could you tell me what time it is now?"
+      ],
+      "explanation": "what time + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 무엇을 원하는지 모르겠다.",
+      "hint": "know, what, want",
+      "modelAnswers": [
+        "I don't know what he wants.",
+        "I do not know what he wants."
+      ],
+      "explanation": "does를 빼고 what he wants로 써요."
+    },
+    {
+      "id": "m2-g10-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 그 버스가 어디로 가는지 아니?",
+      "hint": "know, where, the bus, go",
+      "modelAnswers": [
+        "Do you know where the bus goes?",
+        "Do you know where the bus is going?"
+      ],
+      "explanation": "where + 주어 + 동사 순서예요."
+    },
+    {
+      "id": "m2-g10-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 이야기가 사실인지 아닌지 확실하지 않다.",
+      "hint": "sure, whether, the story, true",
+      "modelAnswers": [
+        "I'm not sure whether the story is true.",
+        "I am not sure whether the story is true.",
+        "I'm not sure if the story is true.",
+        "I am not sure if the story is true."
+      ],
+      "explanation": "의문사가 없으니 whether(if) + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g10-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀가 어제 무엇을 샀는지 나에게 말해 줘.",
+      "hint": "tell, what, buy, yesterday",
+      "modelAnswers": [
+        "Tell me what she bought yesterday.",
+        "Please tell me what she bought yesterday."
+      ],
+      "explanation": "did를 빼고 what she bought로 써요."
+    }
+  ]
+}

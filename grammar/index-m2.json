@@ -23,6 +23,162 @@
         "short": 10,
         "writing": 10
       }
+    },
+    {
+      "id": "m2-g02",
+      "order": 2,
+      "title": "동명사",
+      "topics": [
+        "동명사의 쓰임 (주어·목적어·보어)",
+        "동명사를 목적어로 쓰는 동사와 to부정사를 쓰는 동사",
+        "전치사 뒤의 동명사와 go -ing",
+        "stop·remember 뒤의 동명사와 to부정사"
+      ],
+      "file": "m2-g02.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g03",
+      "order": 3,
+      "title": "비교 표현",
+      "topics": [
+        "비교급·최상급 만드는 법 (-er/-est, more/most, 불규칙)",
+        "비교급 + than, 비교급 강조 much",
+        "the + 최상급, one of the + 최상급 + 복수 명사",
+        "as + 원급 + as, not as + 원급 + as"
+      ],
+      "file": "m2-g03.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g04",
+      "order": 4,
+      "title": "문장의 형식",
+      "topics": [
+        "감각동사 + 형용사 (look, sound, smell, taste, feel)",
+        "4형식: 수여동사 + 간접목적어 + 직접목적어",
+        "4형식을 3형식으로 바꾸기 (to / for)",
+        "5형식: 목적어 + 명사·형용사, 목적어 + to부정사"
+      ],
+      "file": "m2-g04.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g05",
+      "order": 5,
+      "title": "접속사",
+      "topics": [
+        "시간 접속사 when, while, before, after, until",
+        "이유 because와 because of, 결과 so",
+        "조건 if와 시간·조건 부사절의 현재시제",
+        "명사절 that, both A and B, either A or B"
+      ],
+      "file": "m2-g05.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g06",
+      "order": 6,
+      "title": "현재완료",
+      "topics": [
+        "have/has + 과거분사",
+        "경험 (ever, never, before)",
+        "계속 (for, since)",
+        "완료 (just, already, yet)",
+        "have been to와 have gone to",
+        "현재완료와 함께 쓰지 않는 말 (yesterday, ago, last, when)"
+      ],
+      "file": "m2-g06.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g07",
+      "order": 7,
+      "title": "수동태",
+      "topics": [
+        "be동사 + 과거분사 (+ by 행위자)",
+        "능동태를 수동태로 바꾸기",
+        "과거·미래 수동태 (was/were p.p., will be p.p.)",
+        "수동태의 부정문과 의문문",
+        "by 말고 다른 전치사를 쓰는 수동태"
+      ],
+      "file": "m2-g07.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g08",
+      "order": 8,
+      "title": "관계대명사",
+      "topics": [
+        "주격 관계대명사 who, which, that",
+        "목적격 관계대명사 who(m), which, that과 생략",
+        "소유격 관계대명사 whose",
+        "선행사와 동사의 수 일치"
+      ],
+      "file": "m2-g08.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g09",
+      "order": 9,
+      "title": "분사",
+      "topics": [
+        "현재분사(-ing)와 과거분사(p.p.)",
+        "명사 앞에서 꾸미기와 명사 뒤에서 꾸미기",
+        "감정을 나타내는 분사 (exciting / excited)",
+        "현재분사와 동명사 구별"
+      ],
+      "file": "m2-g09.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m2-g10",
+      "order": 10,
+      "title": "간접의문문",
+      "topics": [
+        "의문사 + 주어 + 동사",
+        "의문사가 주어인 간접의문문",
+        "의문사가 없을 때 if / whether + 주어 + 동사",
+        "do, does, did가 빠지는 간접의문문"
+      ],
+      "file": "m2-g10.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
     }
   ]
 }

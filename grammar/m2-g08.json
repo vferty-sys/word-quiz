@@ -1,0 +1,702 @@
+{
+  "id": "m2-g08",
+  "grade": "중2",
+  "order": 8,
+  "title": "관계대명사",
+  "topics": [
+    "주격 관계대명사 who, which, that",
+    "목적격 관계대명사 who(m), which, that과 생략",
+    "소유격 관계대명사 whose",
+    "선행사와 동사의 수 일치"
+  ],
+  "concept": {
+    "summary": "관계대명사는 앞의 명사(선행사)를 뒤에서 꾸며 주는 문장을 이어 줘요. 선행사가 사람인지 사물인지, 뒤 문장에서 어떤 자리인지에 따라 골라요.",
+    "points": [
+      "사람 선행사: who (주격), who(m) (목적격) / 사물·동물 선행사: which / that은 사람·사물 모두 가능",
+      "주격: 관계대명사 + 동사 → I have a friend who lives in Jeju.",
+      "주격 관계대명사 뒤의 동사는 선행사에 수를 맞춰요 → the boy who plays / the boys who play",
+      "목적격: 관계대명사 + 주어 + 동사 → This is the bag which I bought. 목적격은 생략할 수 있어요",
+      "소유격 whose + 명사(~의) → I know a girl whose father is a pilot.",
+      "관계대명사 뒤 문장에는 선행사를 가리키는 말을 다시 쓰지 않아요 → the book which I read (it ✗)"
+    ],
+    "examples": [
+      {
+        "en": "I have a friend who lives in Jeju.",
+        "ko": "나에게는 제주에 사는 친구가 있다."
+      },
+      {
+        "en": "This is the cake which my mom made.",
+        "ko": "이것은 엄마가 만드신 케이크다."
+      },
+      {
+        "en": "The man that I met yesterday was kind.",
+        "ko": "내가 어제 만난 그 남자는 친절했다."
+      },
+      {
+        "en": "I know a girl whose brother is a singer.",
+        "ko": "나는 오빠가 가수인 여자아이를 안다."
+      },
+      {
+        "en": "The dog that is running is mine.",
+        "ko": "달리고 있는 그 개는 내 개다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m2-g08-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have a friend ___ lives in Canada.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 1,
+      "explanation": "선행사가 사람(a friend)이고 뒤에 동사가 오니 주격 who예요."
+    },
+    {
+      "id": "m2-g08-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the book ___ I bought yesterday.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answer": 2,
+      "explanation": "선행사가 사물(the book)이니 which예요."
+    },
+    {
+      "id": "m2-g08-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I know a girl ___ father is a pilot.",
+      "options": [
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      "answer": 3,
+      "explanation": "'그녀의 아버지'처럼 '~의'를 나타내니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The dog ___ is sleeping on the sofa is Max.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 동물(The dog)이니 which예요."
+    },
+    {
+      "id": "m2-g08-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The boy who ___ next to me is my cousin.",
+      "options": [
+        "sit",
+        "sits",
+        "sitting",
+        "are sitting"
+      ],
+      "answer": 1,
+      "explanation": "선행사 The boy가 단수라서 sits예요."
+    },
+    {
+      "id": "m2-g08-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I like people who ___ kind to others.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "선행사 people이 복수라서 are예요."
+    },
+    {
+      "id": "m2-g08-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The cookies which Mom made ___ delicious.",
+      "options": [
+        "is",
+        "was",
+        "has",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "문장 전체의 주어는 The cookies(복수)라서 were예요."
+    },
+    {
+      "id": "m2-g08-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look at the house ___ roof is red.",
+      "options": [
+        "whose",
+        "which",
+        "who",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": "'그 집의 지붕'이니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She is the teacher ___ I respect most.",
+      "options": [
+        "which",
+        "whom",
+        "whose",
+        "what"
+      ],
+      "answer": 1,
+      "explanation": "선행사가 사람이고 respect의 목적어 자리라 whom이에요."
+    },
+    {
+      "id": "m2-g08-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He bought a phone ___ has a big screen.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer": 2,
+      "explanation": "선행사가 사물(a phone)이고 뒤에 동사가 오니 which예요."
+    },
+    {
+      "id": "m2-g08-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know the man ___ is talking to Jisu?",
+      "options": [
+        "which",
+        "whose",
+        "whom",
+        "that"
+      ],
+      "answer": 3,
+      "explanation": "that은 사람 선행사에도 쓸 수 있어요. 뒤에 동사가 오니 주격이에요."
+    },
+    {
+      "id": "m2-g08-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the movie ___ I told you about.",
+      "options": [
+        "that",
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사물(the movie)이니 that이에요."
+    },
+    {
+      "id": "m2-g08-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The students who ___ in the library are quiet.",
+      "options": [
+        "studies",
+        "study",
+        "is studying",
+        "studied by"
+      ],
+      "answer": 1,
+      "explanation": "선행사 The students가 복수라서 study예요."
+    },
+    {
+      "id": "m2-g08-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I met a woman ___ son is a soccer player.",
+      "options": [
+        "who",
+        "that",
+        "whose",
+        "which"
+      ],
+      "answer": 2,
+      "explanation": "'그녀의 아들'이니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The pen ___ is on the desk is mine.",
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "선행사가 사물(The pen)이고 뒤에 동사가 오니 which예요."
+    },
+    {
+      "id": "m2-g08-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina is the girl ___ won the race.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사람이고 뒤에 동사(won)가 오니 주격 who예요."
+    },
+    {
+      "id": "m2-g08-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The bag that I lost ___ found yesterday.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "has"
+      ],
+      "answer": 1,
+      "explanation": "문장의 주어는 The bag(단수)이고 yesterday라서 was예요."
+    },
+    {
+      "id": "m2-g08-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have a cat ___ eyes are blue.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "that"
+      ],
+      "answer": 2,
+      "explanation": "'고양이의 눈'이니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the song which ___.",
+      "options": [
+        "I like it",
+        "like I",
+        "it I like",
+        "I like"
+      ],
+      "answer": 3,
+      "explanation": "관계대명사 뒤에는 선행사를 가리키는 it을 다시 쓰지 않아요."
+    },
+    {
+      "id": "m2-g08-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The man ___ you saw is my uncle.",
+      "options": [
+        "whom",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사람이고 saw의 목적어 자리라 whom이에요."
+    },
+    {
+      "id": "m2-g08-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I want a friend ___ likes music.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "선행사가 사람이고 뒤에 동사가 오니 주격 who예요."
+    },
+    {
+      "id": "m2-g08-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The flowers ___ grow in my garden are roses.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer": 2,
+      "explanation": "선행사가 사물(The flowers)이고 뒤에 동사가 오니 which예요."
+    },
+    {
+      "id": "m2-g08-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I have a friend who speaks Chinese.",
+        "This is the pen which I lost.",
+        "The girl who sing well is Jisu.",
+        "I know a boy whose sister is a nurse."
+      ],
+      "answer": 2,
+      "explanation": "선행사 The girl이 단수라서 sings예요."
+    },
+    {
+      "id": "m2-g08-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The bike which I bought is red.",
+        "He is the man who helped me.",
+        "Look at the dog which is running.",
+        "This is the book which I read it."
+      ],
+      "answer": 3,
+      "explanation": "관계대명사 뒤에 it을 다시 쓰지 않아요. which I read가 맞아요."
+    },
+    {
+      "id": "m2-g08-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I know a man whose car is very old.",
+        "I have a dog who name is Bori.",
+        "The house which windows are big is mine.",
+        "She is the singer which I like."
+      ],
+      "answer": 0,
+      "explanation": "'그 남자의 차'라서 whose car가 맞아요."
+    },
+    {
+      "id": "m2-g08-mc26",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The man who I met him yesterday is Mr. Lee.",
+        "The pizza who we ordered was cold.",
+        "The students who plays the drums are here.",
+        "The girl whose hair is long is my sister."
+      ],
+      "answer": 3,
+      "explanation": "'그 여자아이의 머리카락'이라 whose hair예요. 나머지는 him 빼기, which, play여야 해요."
+    },
+    {
+      "id": "m2-g08-mc27",
+      "type": "mc",
+      "instruction": "두 문장을 관계대명사로 바르게 이은 것을 고르세요.\nI have a friend. + He lives in Busan.",
+      "text": "",
+      "options": [
+        "I have a friend who he lives in Busan.",
+        "I have a friend who lives in Busan.",
+        "I have a friend which lives in Busan.",
+        "I have a friend whose lives in Busan."
+      ],
+      "answer": 1,
+      "explanation": "사람 선행사이고 he를 대신하는 주격이라 who lives예요."
+    },
+    {
+      "id": "m2-g08-mc28",
+      "type": "mc",
+      "instruction": "두 문장을 관계대명사로 바르게 이은 것을 고르세요.\nThis is the cake. + My mom made it.",
+      "text": "",
+      "options": [
+        "This is the cake who my mom made.",
+        "This is the cake which my mom made it.",
+        "This is the cake which my mom made.",
+        "This is the cake whose my mom made."
+      ],
+      "answer": 2,
+      "explanation": "사물 선행사이고 목적어 it을 대신하니 which이고, it은 다시 쓰지 않아요."
+    },
+    {
+      "id": "m2-g08-mc29",
+      "type": "mc",
+      "instruction": "두 문장을 관계대명사로 바르게 이은 것을 고르세요.\nI know a boy. + His father is a doctor.",
+      "text": "",
+      "options": [
+        "I know a boy who father is a doctor.",
+        "I know a boy which father is a doctor.",
+        "I know a boy his father is a doctor.",
+        "I know a boy whose father is a doctor."
+      ],
+      "answer": 3,
+      "explanation": "his(그의)를 대신하니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-mc30",
+      "type": "mc",
+      "instruction": "관계대명사를 생략할 수 있는 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The man who I met yesterday was kind.",
+        "The bag which is on the chair is mine.",
+        "The girl who is singing is Mina.",
+        "The cat which is sleeping is cute."
+      ],
+      "answer": 0,
+      "explanation": "who가 met의 목적어 자리인 목적격이라 생략할 수 있어요. 나머지는 주격이에요."
+    },
+    {
+      "id": "m2-g08-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I have an uncle ___ lives in New York. (사람, 주격)",
+      "answers": [
+        "who",
+        "that"
+      ],
+      "explanation": "사람 선행사의 주격은 who나 that이에요."
+    },
+    {
+      "id": "m2-g08-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is the bike ___ my dad gave me. (사물, 목적격)",
+      "answers": [
+        "which",
+        "that"
+      ],
+      "explanation": "사물 선행사의 목적격은 which나 that이에요."
+    },
+    {
+      "id": "m2-g08-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I know a girl ___ mother is a singer. (~의)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "'그녀의 엄마'이니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The girl who ___ next to Tom is my sister. (stand, 현재진행형으로)",
+      "answers": [
+        "is standing"
+      ],
+      "explanation": "선행사 The girl이 단수라서 is standing이에요."
+    },
+    {
+      "id": "m2-g08-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The books which ___ on the desk are mine. (be를 알맞은 형태로, 현재)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "선행사 The books가 복수라서 are예요."
+    },
+    {
+      "id": "m2-g08-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Look at the bird ___ wings are yellow. (~의)",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "'그 새의 날개'이니 소유격 whose예요."
+    },
+    {
+      "id": "m2-g08-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The man ___ I saw at the park was a famous actor. (사람, 목적격)",
+      "answers": [
+        "whom",
+        "who",
+        "that"
+      ],
+      "explanation": "사람 선행사의 목적격은 who(m)나 that이에요."
+    },
+    {
+      "id": "m2-g08-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I like the boy who ___ the guitar well. (play, 현재)",
+      "answers": [
+        "plays"
+      ],
+      "explanation": "선행사 the boy가 단수라서 plays예요."
+    },
+    {
+      "id": "m2-g08-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The dog ___ is barking is my neighbor's. (동물, 주격)",
+      "answers": [
+        "which",
+        "that"
+      ],
+      "explanation": "동물 선행사의 주격은 which나 that이에요."
+    },
+    {
+      "id": "m2-g08-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He is the person ___ helped me yesterday. (사람, 주격)",
+      "answers": [
+        "who",
+        "that"
+      ],
+      "explanation": "사람 선행사의 주격은 who나 that이에요."
+    },
+    {
+      "id": "m2-g08-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나에게는 영어를 잘하는 친구가 있다.",
+      "hint": "a friend, who, speak English well",
+      "modelAnswers": [
+        "I have a friend who speaks English well.",
+        "I have a friend that speaks English well."
+      ],
+      "explanation": "사람 선행사 + who + 동사(단수라 speaks)예요."
+    },
+    {
+      "id": "m2-g08-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것은 내가 어제 산 신발이다.",
+      "hint": "the shoes, which, buy, yesterday",
+      "modelAnswers": [
+        "These are the shoes which I bought yesterday.",
+        "These are the shoes that I bought yesterday.",
+        "These are the shoes I bought yesterday."
+      ],
+      "explanation": "사물 선행사 + which + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g08-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 아버지가 경찰관인 남자아이를 안다.",
+      "hint": "a boy, whose, a police officer",
+      "modelAnswers": [
+        "I know a boy whose father is a police officer.",
+        "I know a boy whose dad is a police officer."
+      ],
+      "explanation": "'그의 아버지'는 whose father예요."
+    },
+    {
+      "id": "m2-g08-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "소파 위에서 자고 있는 그 고양이는 귀엽다.",
+      "hint": "the cat, which, sleep, on the sofa, cute",
+      "modelAnswers": [
+        "The cat which is sleeping on the sofa is cute.",
+        "The cat that is sleeping on the sofa is cute.",
+        "The cat sleeping on the sofa is cute."
+      ],
+      "explanation": "The cat + which is sleeping ~ + is cute예요."
+    },
+    {
+      "id": "m2-g08-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 공원에서 만난 그 여자는 선생님이었다.",
+      "hint": "the woman, who(m), meet, at the park, a teacher",
+      "modelAnswers": [
+        "The woman who I met at the park was a teacher.",
+        "The woman whom I met at the park was a teacher.",
+        "The woman that I met at the park was a teacher.",
+        "The woman I met at the park was a teacher."
+      ],
+      "explanation": "사람 선행사 + 목적격 who(m) + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g08-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 경주에서 이긴 그 남자아이이다.",
+      "hint": "the boy, who, win the race",
+      "modelAnswers": [
+        "He is the boy who won the race.",
+        "He is the boy that won the race."
+      ],
+      "explanation": "사람 선행사 + 주격 who + 동사예요."
+    },
+    {
+      "id": "m2-g08-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 엄마가 만들어 주신 쿠키를 좋아한다.",
+      "hint": "the cookies, which, my mom, make",
+      "modelAnswers": [
+        "I like the cookies which my mom made.",
+        "I like the cookies that my mom made.",
+        "I like the cookies my mom made.",
+        "I like the cookies which my mom made for me."
+      ],
+      "explanation": "사물 선행사 + which + 주어 + 동사예요."
+    },
+    {
+      "id": "m2-g08-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "지붕이 파란 그 집은 우리 할머니 댁이다.",
+      "hint": "the house, whose, roof, blue, my grandmother's",
+      "modelAnswers": [
+        "The house whose roof is blue is my grandmother's.",
+        "The house whose roof is blue is my grandma's."
+      ],
+      "explanation": "'그 집의 지붕'은 whose roof예요."
+    },
+    {
+      "id": "m2-g08-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "노래를 잘하는 그 학생들은 합창단에 있다.",
+      "hint": "the students, who, sing well, in the choir",
+      "modelAnswers": [
+        "The students who sing well are in the choir.",
+        "The students that sing well are in the choir."
+      ],
+      "explanation": "선행사가 복수라서 sing, are예요."
+    },
+    {
+      "id": "m2-g08-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것은 내가 가장 좋아하는 노래다.",
+      "hint": "the song, which, like, most",
+      "modelAnswers": [
+        "This is the song which I like most.",
+        "This is the song that I like most.",
+        "This is the song I like most.",
+        "This is the song which I like the most.",
+        "This is the song that I like the most."
+      ],
+      "explanation": "사물 선행사 + which + 주어 + 동사예요."
+    }
+  ]
+}
