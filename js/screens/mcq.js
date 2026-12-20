@@ -34,7 +34,8 @@ Screens.mcq = (function () {
     var bookId = book.id;
     var wasPassed = Progress.of(book, studentId)[mode].mcqPassed;
     var title = TITLE;
-    var session = QuizSession.createMcq(book.words, api.rng);
+    // 고1~고3 단어장은 고등 내장 단어에서 오답 보기를 고른다 (04 문서 7장, U11)
+    var session = QuizSession.createMcq(book.words, api.rng, BuiltinWords.forGrade(book.grade));
     var clock = api.clock;
     var timers = [];
     var active = true;   // 이 화면을 떠나면 false (남은 예약이 움직이지 않게)

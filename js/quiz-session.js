@@ -27,9 +27,10 @@ var QuizSession = (function () {
   }
 
   // 5지선다 시도를 만든다. 단어 순서는 섞고, 문제마다 A형(영→한)·B형(한→영)을 반반으로 정한다
+  // builtins: 내장 단어 오답에 쓸 목록 (BuiltinWords.forGrade(학년)). 없으면 중학 내장 단어
   // 예: 테스트 단어장 10개 → total 10, 하트 2개, 문제마다 { word, direction, prompt, options(5개) }
   //     A형 prompt "run", B형 prompt "달리다, 운영하다"
-  function createMcq(words, rng) {
+  function createMcq(words, rng, builtins) {
     var session = base("mcq", words);
     session.questions = Random.shuffle(words, rng).map(function (word) {
       var direction = Random.coin(rng) ? "en-ko" : "ko-en";
@@ -37,7 +38,7 @@ var QuizSession = (function () {
         word: word,
         direction: direction,
         prompt: direction === "en-ko" ? word.en : word.meanings.join(", "),
-        options: Distractor.buildOptions(word, words, direction, rng)
+        options: Distractor.buildOptions(word, words, direction, rng, builtins)
       };
     });
     return session;

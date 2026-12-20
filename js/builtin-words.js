@@ -1067,11 +1067,24 @@ var BuiltinWords = (function () {
   var byEn = {};
   list.forEach(function (w) { byEn[w.en.toLowerCase()] = w; });
 
-  // 영어로 내장 단어 찾기 (대소문자 무시). 없으면 null
+  // 영어로 내장 단어 찾기 (대소문자 무시). 중학 목록을 먼저 보고, 없으면 고등 목록(U11)을 본다. 없으면 null
+  // 품사 추정(04 문서 6장)에 쓴다
   // 예: find("BIG") → { en: "big", meanings: ["큰"], pos: "adjective" }, find("look at") → null
+  //     find("abandon") → 고등 목록의 { en: "abandon", meanings: ["버리다", "포기하다"], pos: "verb" }
   function find(en) {
-    return byEn[String(en).toLowerCase()] || null;
+    var key = String(en).toLowerCase();
+    if (byEn[key]) return byEn[key];
+    return typeof BuiltinWordsHigh !== "undefined" ? BuiltinWordsHigh.find(key) : null;
   }
 
-  return { parseLine: parseLine, list: list, find: find };
+  // 단어장 학년에 맞는 내장 단어 목록 (04 문서 7장, U11 2026-12-20 부모님 결정)
+  // 고1~고3(h1·h2·h3) 단어장은 고등 내장 단어에서만, 그 밖(중1~중3, 학년 없음)은 중학 내장 단어에서만 고른다
+  // 예: forGrade("h2") → 고등 목록, forGrade("m1") → 중학 목록, forGrade(null) → 중학 목록
+  //     고등 목록 파일이 없으면 → 중학 목록
+  function forGrade(grade) {
+    var high = grade === "h1" || grade === "h2" || grade === "h3";
+    return high && typeof BuiltinWordsHigh !== "undefined" ? BuiltinWordsHigh.list : list;
+  }
+
+  return { parseLine: parseLine, list: list, find: find, forGrade: forGrade };
 })();
