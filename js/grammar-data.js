@@ -24614,7 +24614,8 @@ window.GRAMMAR_BANK = {
      "hint": "finish, read, this book",
      "modelAnswers": [
       "I finished reading this book.",
-      "I have finished reading this book."
+      "I have finished reading this book.",
+      "I've finished reading this book."
      ],
      "explanation": "finish 뒤에는 동명사가 와서 finished reading이에요.",
      "trap": "finished to read 쓰기"
@@ -25094,10 +25095,10 @@ window.GRAMMAR_BANK = {
       "She told the story ___ us.",
       "He showed the picture ___ me.",
       "Dad cooked pasta ___ us.",
-      "I wrote a card ___ my teacher."
+      "I gave the card ___ my teacher."
      ],
      "answer": 2,
-     "explanation": "cook은 for, 나머지 tell·show·write는 to를 써요.",
+     "explanation": "cook은 for, 나머지 tell·show·give는 to를 써요.",
      "trap": "모든 동사에 to 쓰기"
     },
     {
@@ -26924,7 +26925,8 @@ window.GRAMMAR_BANK = {
      "hint": "wonder, if, come, tomorrow",
      "modelAnswers": [
       "I wonder if he will come tomorrow.",
-      "I wonder whether he will come tomorrow."
+      "I wonder whether he will come tomorrow.",
+      "I wonder if he'll come tomorrow."
      ],
      "explanation": "'~인지'는 if예요. 이때 if 뒤에는 미래 일을 will로 써요.",
      "trap": "if he comes(조건의 if처럼) 쓰기"

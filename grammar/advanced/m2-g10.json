@@ -262,7 +262,8 @@
       "hint": "wonder, if, come, tomorrow",
       "modelAnswers": [
         "I wonder if he will come tomorrow.",
-        "I wonder whether he will come tomorrow."
+        "I wonder whether he will come tomorrow.",
+        "I wonder if he'll come tomorrow."
       ],
       "explanation": "'~인지'는 if예요. 이때 if 뒤에는 미래 일을 will로 써요.",
       "trap": "if he comes(조건의 if처럼) 쓰기"

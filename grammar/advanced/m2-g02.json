@@ -236,7 +236,8 @@
       "hint": "finish, read, this book",
       "modelAnswers": [
         "I finished reading this book.",
-        "I have finished reading this book."
+        "I have finished reading this book.",
+        "I've finished reading this book."
       ],
       "explanation": "finish 뒤에는 동명사가 와서 finished reading이에요.",
       "trap": "finished to read 쓰기"
