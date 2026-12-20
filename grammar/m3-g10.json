@@ -727,8 +727,7 @@
       "korean": "그 식물은 일주일에 한 번 물을 줘야 한다. (수동태로)",
       "hint": "the plant, should, water, once a week",
       "modelAnswers": [
-        "The plant should be watered once a week.",
-        "The plant must be watered once a week."
+        "The plant should be watered once a week."
       ],
       "explanation": "조동사 수동태는 should be + 과거분사예요."
     },

@@ -16102,7 +16102,7 @@ window.GRAMMAR_BANK = {
       "알 수 없다"
      ],
      "answer": 1,
-     "explanation": "had started(과거완료)가 arrived(과거)보다 먼저 일어난 일이에요."
+     "explanation": "had started(과거완료)가 got(과거)보다 먼저 일어난 일이에요."
     },
     {
      "id": "m3-g01-mc27",
@@ -23191,8 +23191,7 @@ window.GRAMMAR_BANK = {
      "korean": "그 식물은 일주일에 한 번 물을 줘야 한다. (수동태로)",
      "hint": "the plant, should, water, once a week",
      "modelAnswers": [
-      "The plant should be watered once a week.",
-      "The plant must be watered once a week."
+      "The plant should be watered once a week."
      ],
      "explanation": "조동사 수동태는 should be + 과거분사예요."
     },
