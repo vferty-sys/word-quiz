@@ -1,0 +1,285 @@
+{
+  "unitId": "m1-g02",
+  "level": "final",
+  "grade": "중1",
+  "title": "일반동사 현재형 · 종합",
+  "questions": [
+    {
+      "id": "m1-g02-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The people in this village ___ apples and pears.",
+      "options": [
+        "grow",
+        "grows",
+        "growes",
+        "are grow"
+      ],
+      "answer": 0,
+      "explanation": "people은 -s가 없어도 복수라서 grow예요. 바로 앞 village는 주어가 아니에요.",
+      "trap": "village(단수)나 people을 단수로 보고 grows 고르기"
+    },
+    {
+      "id": "m1-g02-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The bus to the museum ___ every ten minutes.",
+      "options": [
+        "come",
+        "comes",
+        "is come",
+        "coming"
+      ],
+      "answer": 1,
+      "explanation": "주어는 The bus(단수)라서 comes예요. minutes·museum에 속지 마세요.",
+      "trap": "바로 앞 minutes(복수)에 맞춰 come 고르기, be동사와 같이 쓰기"
+    },
+    {
+      "id": "m1-g02-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Does your brother like cats?\nB: No, he ___. He likes dogs.",
+      "options": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not"
+      ],
+      "answer": 2,
+      "explanation": "Does로 물으면 does로 대답해요. he는 3인칭 단수라서 doesn't예요.",
+      "trap": "일반동사 질문에 isn't로 대답하기"
+    },
+    {
+      "id": "m1-g02-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Mina don't eat breakfast on weekdays.",
+        "Mina doesn't eats breakfast on weekdays.",
+        "Mina isn't eat breakfast on weekdays.",
+        "Mina doesn't eat breakfast on weekdays."
+      ],
+      "answer": 3,
+      "explanation": "doesn't 뒤에는 동사원형 eat이 와요.",
+      "trap": "doesn't 뒤에 eats 쓰기, be동사로 부정하기"
+    },
+    {
+      "id": "m1-g02-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "He watchs TV after dinner.",
+        "She washes the dishes every night.",
+        "My dad fixes my bike.",
+        "The baby cries at night."
+      ],
+      "answer": 0,
+      "explanation": "-ch로 끝나는 watch는 -es를 붙여 watches예요.",
+      "trap": "watch에 -s만 붙이기"
+    },
+    {
+      "id": "m1-g02-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ your parents and your brother live in Seoul?",
+      "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "answer": 1,
+      "explanation": "your parents and your brother는 복수라서 Do예요.",
+      "trap": "바로 앞 brother(단수)에 맞춰 Does 고르기"
+    },
+    {
+      "id": "m1-g02-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ you and Tom play tennis?",
+        "___ your friends like K-pop?",
+        "___ your sister go to bed early?",
+        "___ the students wear uniforms?"
+      ],
+      "answer": 2,
+      "explanation": "your sister는 3인칭 단수라서 Does, 나머지는 복수라서 Do예요.",
+      "trap": "you and Tom의 you만 보고 Do가 아닌 것으로 착각하기"
+    },
+    {
+      "id": "m1-g02-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Does Mina have a brother?\nB: ___",
+      "options": [
+        "Yes, she has. She has an older brother.",
+        "Yes, she does. She have an older brother.",
+        "Yes, she is. She has an older brother.",
+        "Yes, she does. She has an older brother."
+      ],
+      "answer": 3,
+      "explanation": "Does로 물으면 does로 대답하고, she 뒤에는 has를 써요.",
+      "trap": "has로 대답하기, she 뒤에 have 쓰기"
+    },
+    {
+      "id": "m1-g02-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My cat ___ fish, but it doesn't like milk.",
+      "options": [
+        "likes",
+        "like",
+        "is like",
+        "liking"
+      ],
+      "answer": 0,
+      "explanation": "My cat은 3인칭 단수라서 likes예요. be동사와 일반동사를 같이 쓰지 않아요.",
+      "trap": "be동사와 일반동사를 함께 쓰기"
+    },
+    {
+      "id": "m1-g02-fmc10",
+      "type": "mc",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nMy sister studies at night.",
+      "text": "",
+      "options": [
+        "My sister doesn't studies at night.",
+        "My sister doesn't study at night.",
+        "My sister don't study at night.",
+        "My sister isn't study at night."
+      ],
+      "answer": 1,
+      "explanation": "doesn't 뒤에는 동사원형 study가 와요.",
+      "trap": "doesn't 뒤에 studies를 그대로 쓰기"
+    },
+    {
+      "id": "m1-g02-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 be동사가 들어가야 하는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Tom and Jerry ___ classmates.",
+        "My friends ___ soccer every day.",
+        "Do your brother and sister ___ the same school?",
+        "Does your dad ___ to work by bus?"
+      ],
+      "answer": 2,
+      "explanation": "Tom and Jerry 문장은 명사 classmates 앞이라 be동사 are가 들어가고, 나머지는 일반동사(go, play 등)가 들어가요.",
+      "trap": "모든 문장에 일반동사가 들어간다고 생각하기"
+    },
+    {
+      "id": "m1-g02-fmc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My aunt teach music, and my uncle is a doctor.",
+        "My aunt teaches music, and my uncle are a doctor.",
+        "My aunt is teaches music, and my uncle is a doctor.",
+        "My aunt teaches music, and my uncle is a doctor."
+      ],
+      "answer": 3,
+      "explanation": "My aunt는 단수라서 teaches, my uncle도 단수라서 is예요.",
+      "trap": "teach에 -es 안 붙이기, be동사와 일반동사 같이 쓰기"
+    },
+    {
+      "id": "m1-g02-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My little brother ___ his teeth after every meal. (brush)",
+      "answers": [
+        "brushes"
+      ],
+      "explanation": "-sh로 끝나는 brush는 -es를 붙여 brushes예요.",
+      "trap": "brushs로 -s만 붙이기"
+    },
+    {
+      "id": "m1-g02-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The girl next to the windows ___ a lot of books. (have)",
+      "answers": [
+        "has"
+      ],
+      "explanation": "주어는 The girl(단수)이라서 has예요.",
+      "trap": "바로 앞 windows(복수)에 맞춰 have 쓰기"
+    },
+    {
+      "id": "m1-g02-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: ___ your friends walk to school?\nB: No, they take the bus. (do / does)",
+      "answers": [
+        "Do"
+      ],
+      "explanation": "your friends는 복수라서 Do예요.",
+      "trap": "friends를 보고도 Does 쓰기"
+    },
+    {
+      "id": "m1-g02-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Jisu ___ coffee. She drinks only milk. (not, drink)",
+      "answers": [
+        "doesn't drink",
+        "does not drink"
+      ],
+      "explanation": "Jisu는 3인칭 단수라서 doesn't, 뒤에는 동사원형 drink예요.",
+      "trap": "doesn't drinks로 -s를 두 번 쓰기"
+    },
+    {
+      "id": "m1-g02-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 아빠는 주말마다 세차를 하신다.",
+      "hint": "my dad, wash, his car, on weekends",
+      "modelAnswers": [
+        "My dad washes his car on weekends.",
+        "My dad washes his car every weekend.",
+        "My father washes his car on weekends.",
+        "My dad washes the car on weekends."
+      ],
+      "explanation": "My dad는 3인칭 단수, -sh로 끝나서 washes예요.",
+      "trap": "washs로 쓰기"
+    },
+    {
+      "id": "m1-g02-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 가게는 일요일에 문을 열지 않는다.",
+      "hint": "the store, open, on Sundays",
+      "modelAnswers": [
+        "The store doesn't open on Sundays.",
+        "The store does not open on Sundays."
+      ],
+      "explanation": "The store는 단수라서 doesn't open이에요.",
+      "trap": "isn't open이나 don't open 쓰기"
+    },
+    {
+      "id": "m1-g02-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너의 언니는 피아노를 치니?",
+      "hint": "your sister, play the piano",
+      "modelAnswers": [
+        "Does your sister play the piano?"
+      ],
+      "explanation": "your sister는 3인칭 단수라서 Does + 동사원형 play예요.",
+      "trap": "Is your sister play ~? 또는 Does ~ plays 쓰기"
+    },
+    {
+      "id": "m1-g02-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 친구들과 나는 매일 축구를 한다.",
+      "hint": "my friends and I, play soccer, every day",
+      "modelAnswers": [
+        "My friends and I play soccer every day."
+      ],
+      "explanation": "My friends and I는 복수라서 play예요.",
+      "trap": "바로 앞 I에 맞추거나 단수로 생각해 plays 쓰기"
+    }
+  ]
+}

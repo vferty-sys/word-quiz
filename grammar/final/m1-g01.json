@@ -1,0 +1,286 @@
+{
+  "unitId": "m1-g01",
+  "level": "final",
+  "grade": "중1",
+  "title": "be동사 · 종합",
+  "questions": [
+    {
+      "id": "m1-g01-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The pictures on the wall of my room ___ from my trip to Jeju.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "주어는 The pictures(사진들, 복수)라서 are예요. 바로 앞 wall·room에 속지 마세요.",
+      "trap": "빈칸 바로 앞 단수 명사 room에 맞춰 is 고르기"
+    },
+    {
+      "id": "m1-g01-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Everybody in the two classes ___ ready for the trip.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "everybody는 '모든 사람'이지만 단수로 써서 is예요.",
+      "trap": "two classes(복수)나 '모두'라는 뜻에 맞춰 are 고르기"
+    },
+    {
+      "id": "m1-g01-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Math and science ___ my favorite subjects.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "and로 이은 두 과목은 복수라서 are예요.",
+      "trap": "바로 앞 science(단수)에 맞춰 is 고르기"
+    },
+    {
+      "id": "m1-g01-fmc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Are these sneakers new?\nB: Yes, ___.",
+      "options": [
+        "they're",
+        "these are",
+        "it is",
+        "they are"
+      ],
+      "answer": 3,
+      "explanation": "these로 물으면 they로 답해요. Yes 대답 끝에는 they're처럼 줄이지 않아요.",
+      "trap": "Yes 대답 끝에 줄임말 they're 쓰기, 한 켤레라서 it is 쓰기"
+    },
+    {
+      "id": "m1-g01-fmc05",
+      "type": "mc",
+      "instruction": "빈칸에 Is가 들어갈 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ your glasses on the desk?",
+        "___ the music too loud?",
+        "___ your brother in his room?",
+        "___ this bag heavy?"
+      ],
+      "answer": 0,
+      "explanation": "glasses(안경)는 늘 복수로 써서 Are예요. 나머지는 Is가 들어가요.",
+      "trap": "안경이 하나라서 Is로 생각하기"
+    },
+    {
+      "id": "m1-g01-fmc06",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My jeans are too long.",
+        "There is three pencils in my bag.",
+        "Are there two windows in your room?",
+        "The boy and his dog are in the park."
+      ],
+      "answer": 1,
+      "explanation": "three pencils는 복수라서 There are예요.",
+      "trap": "There 뒤는 늘 is라고 생각하기, jeans를 단수로 착각하기"
+    },
+    {
+      "id": "m1-g01-fmc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "There aren't any bread on the plate.",
+        "There isn't any cookies on the plate.",
+        "There isn't any bread on the plate.",
+        "There not is any bread on the plate."
+      ],
+      "answer": 2,
+      "explanation": "bread는 셀 수 없어서 is, 부정은 is 뒤에 not이에요.",
+      "trap": "any를 보고 복수로 생각해 aren't, not을 be동사 앞에 쓰기"
+    },
+    {
+      "id": "m1-g01-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: ___ you and your brother tired?\nB: No, we aren't.",
+      "options": [
+        "Is",
+        "Am",
+        "Do",
+        "Are"
+      ],
+      "answer": 3,
+      "explanation": "you and your brother는 두 사람(복수)이라서 Are예요.",
+      "trap": "바로 뒤 brother에 맞춰 Is, be동사 자리에 Do 쓰기"
+    },
+    {
+      "id": "m1-g01-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Is there a post office near here?\nB: No, ___.",
+      "options": [
+        "there isn't",
+        "it isn't",
+        "there aren't",
+        "isn't there"
+      ],
+      "answer": 0,
+      "explanation": "There is로 물으면 there로 대답해요. a post office는 하나라서 isn't예요.",
+      "trap": "it으로 대답하기"
+    },
+    {
+      "id": "m1-g01-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The boys in the picture ___ my cousins.",
+        "One of the boys ___ my cousin.",
+        "Two of my cousins ___ in this class.",
+        "My cousins ___ from Busan."
+      ],
+      "answer": 1,
+      "explanation": "One of + 복수 명사는 '그중 하나'라서 is예요. 나머지는 모두 are예요.",
+      "trap": "boys를 보고 are 쓰기"
+    },
+    {
+      "id": "m1-g01-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Where are my socks?\nB: ___ under your bed.",
+      "options": [
+        "It is",
+        "There are",
+        "They are",
+        "This is"
+      ],
+      "answer": 2,
+      "explanation": "socks(양말)는 복수라서 They are로 받아요.",
+      "trap": "양말 한 켤레라서 It is, There are로 장소 대답하기"
+    },
+    {
+      "id": "m1-g01-fmc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The water in these bottles are cold.",
+        "The bottles of water is cold.",
+        "The water in these bottles am cold.",
+        "The water in these bottles is cold."
+      ],
+      "answer": 3,
+      "explanation": "주어는 The water(셀 수 없는 물)라서 is예요.",
+      "trap": "바로 앞 bottles(복수)에 맞춰 are 고르기"
+    },
+    {
+      "id": "m1-g01-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The children in this town ___ very friendly. (be동사)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "children은 child의 복수라서 are예요. 바로 앞 town은 주어가 아니에요.",
+      "trap": "town(단수)이나 -s가 없는 children을 단수로 보고 is 쓰기"
+    },
+    {
+      "id": "m1-g01-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ there many students in the library now? (be동사)",
+      "answers": [
+        "Are"
+      ],
+      "explanation": "many students(복수)가 있는지 묻는 문장이라서 Are예요.",
+      "trap": "library(단수)에 맞춰 Is 쓰기"
+    },
+    {
+      "id": "m1-g01-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Is your sister a middle school student?\nB: No, she ___. She is a high school student. (be동사의 부정형)",
+      "answers": [
+        "isn't",
+        "is not"
+      ],
+      "explanation": "Is로 물으면 is로 대답해요. 부정은 isn't(is not)예요.",
+      "trap": "doesn't 쓰기"
+    },
+    {
+      "id": "m1-g01-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My glasses ___ on the sofa. They are in my bag. (be동사의 부정형)",
+      "answers": [
+        "aren't",
+        "are not"
+      ],
+      "explanation": "glasses(안경)는 복수라서 aren't예요. 뒤 문장도 They are예요.",
+      "trap": "안경 하나라서 isn't 쓰기"
+    },
+    {
+      "id": "m1-g01-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 방에는 창문이 두 개 있다.",
+      "hint": "There, two windows, in my room",
+      "modelAnswers": [
+        "There are two windows in my room."
+      ],
+      "explanation": "two windows는 복수라서 There are예요.",
+      "trap": "There is 쓰기"
+    },
+    {
+      "id": "m1-g01-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 상자 안의 사과들은 신선하지 않다.",
+      "hint": "The apples in the box, fresh",
+      "modelAnswers": [
+        "The apples in the box are not fresh.",
+        "The apples in the box aren't fresh."
+      ],
+      "explanation": "주어는 The apples(복수)라서 are not이에요.",
+      "trap": "바로 앞 box에 맞춰 is not 쓰기"
+    },
+    {
+      "id": "m1-g01-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너와 네 친구들은 지금 교실에 있니?",
+      "hint": "you and your friends, in the classroom, now",
+      "modelAnswers": [
+        "Are you and your friends in the classroom now?",
+        "Are you and your friends in the classroom?"
+      ],
+      "explanation": "you and your friends는 복수라서 Are로 시작해요.",
+      "trap": "Do로 시작하거나 Is 쓰기"
+    },
+    {
+      "id": "m1-g01-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "탁자 위에 우유가 하나도 없다.",
+      "hint": "There, any milk, on the table",
+      "modelAnswers": [
+        "There isn't any milk on the table.",
+        "There is not any milk on the table.",
+        "There is no milk on the table."
+      ],
+      "explanation": "milk는 셀 수 없어서 There is, 부정은 isn't any예요.",
+      "trap": "any를 보고 There aren't 쓰기"
+    }
+  ]
+}

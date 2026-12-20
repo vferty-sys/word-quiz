@@ -1,0 +1,286 @@
+{
+  "unitId": "m1-g03",
+  "level": "final",
+  "grade": "중1",
+  "title": "명사와 관사 · 종합",
+  "questions": [
+    {
+      "id": "m1-g03-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Three ___ of cheese are on the table.",
+      "options": [
+        "pieces",
+        "piece",
+        "slice",
+        "piece of"
+      ],
+      "answer": 0,
+      "explanation": "세는 단위가 셋이라 pieces예요. cheese는 셀 수 없어서 -s를 붙이지 않아요.",
+      "trap": "단위 piece에 -s를 안 붙이기"
+    },
+    {
+      "id": "m1-g03-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My mom buys two ___ every morning.",
+      "options": [
+        "loaf of breads",
+        "loaves of bread",
+        "loaves of breads",
+        "bread"
+      ],
+      "answer": 1,
+      "explanation": "bread는 셀 수 없어서 loaf(덩어리)로 세요. 둘이면 loaves of bread예요.",
+      "trap": "bread에 -s 붙이기, loaf의 복수형 틀리기"
+    },
+    {
+      "id": "m1-g03-fmc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The furnitures in this room are old.",
+        "The furniture in this room are old.",
+        "The furniture in this room is old.",
+        "A furniture in this room is old."
+      ],
+      "answer": 2,
+      "explanation": "furniture(가구)는 셀 수 없어서 -s도 a도 붙이지 않고 is를 써요.",
+      "trap": "가구가 여러 개라서 복수로 생각하기"
+    },
+    {
+      "id": "m1-g03-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The mice in the kitchen are small.",
+        "My feet are cold.",
+        "Two women live next door.",
+        "Many sheeps eat grass on the hill."
+      ],
+      "answer": 3,
+      "explanation": "sheep(양)은 단수와 복수가 같아서 sheeps가 아니라 sheep이에요.",
+      "trap": "sheep에 -s 붙이기"
+    },
+    {
+      "id": "m1-g03-fmc05",
+      "type": "mc",
+      "instruction": "빈칸에 an이 들어갈 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "It is ___ useful map.",
+        "She is ___ English teacher.",
+        "It takes ___ hour by bus.",
+        "He has ___ old watch."
+      ],
+      "answer": 0,
+      "explanation": "useful은 [유] 소리로 시작해서 a예요. English·hour·old 앞은 모음 소리라 an이에요.",
+      "trap": "u로 시작하니 an, h로 시작하니 a라고 글자만 보기"
+    },
+    {
+      "id": "m1-g03-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have a dog and a cat. ___ dog is white, and the cat is black.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "Some"
+      ],
+      "answer": 1,
+      "explanation": "앞에서 말한 그 개와 그 고양이를 다시 말할 때는 the를 써요.",
+      "trap": "처음 말할 때처럼 a 쓰기"
+    },
+    {
+      "id": "m1-g03-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The news about the two schools ___ surprising.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "news(소식)는 -s로 끝나도 셀 수 없는 명사라서 is예요.",
+      "trap": "-s와 two schools를 보고 are 고르기"
+    },
+    {
+      "id": "m1-g03-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 the가 들어갈 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Look at ___ moon tonight!",
+        "I play ___ piano after school.",
+        "We have lunch at ___ noon.",
+        "Can you pass me ___ salt, please?"
+      ],
+      "answer": 3,
+      "explanation": "noon(정오) 앞에는 관사를 쓰지 않아요. 나머지는 모두 the가 들어가요.",
+      "trap": "시간 앞에도 the를 쓴다고 생각하기"
+    },
+    {
+      "id": "m1-g03-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My brother eats two ___ for breakfast.",
+      "options": [
+        "potatoes",
+        "potatos",
+        "potato",
+        "potatoe"
+      ],
+      "answer": 0,
+      "explanation": "자음 + o로 끝나는 potato는 -es를 붙여 potatoes예요.",
+      "trap": "-s만 붙여 potatos 쓰기"
+    },
+    {
+      "id": "m1-g03-fmc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Two glass of milk are on the table.",
+        "Two glasses of milk are on the table.",
+        "Two glasses of milks are on the table.",
+        "Two glasses of milk is on the table."
+      ],
+      "answer": 1,
+      "explanation": "주어는 Two glasses(두 잔)라서 are예요. milk에는 -s를 붙이지 않아요.",
+      "trap": "milk에 -s 붙이기, milk(셀 수 없음)에 맞춰 is 쓰기"
+    },
+    {
+      "id": "m1-g03-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have an apple and a pear in my bag. ___ apple is for you.",
+      "options": [
+        "An",
+        "A",
+        "The",
+        "Some"
+      ],
+      "answer": 2,
+      "explanation": "앞에서 말한 그 사과를 다시 말하니 The예요.",
+      "trap": "apple 앞이라 An 고르기"
+    },
+    {
+      "id": "m1-g03-fmc12",
+      "type": "mc",
+      "instruction": "단수형과 복수형이 둘 다 바르게 짝지어진 것을 고르세요.",
+      "text": "",
+      "options": [
+        "roof - rooves, box - boxes",
+        "knife - knifes, bus - buses",
+        "city - citys, day - days",
+        "leaf - leaves, wolf - wolves"
+      ],
+      "answer": 3,
+      "explanation": "leaf→leaves, wolf→wolves처럼 -f는 -ves로 바꿔요. roof는 roofs, city는 cities예요.",
+      "trap": "-f는 모두 -ves, -y는 모두 -s라고 생각하기"
+    },
+    {
+      "id": "m1-g03-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "There are many ___ in the box. (toy)",
+      "answers": [
+        "toys"
+      ],
+      "explanation": "모음 + y로 끝나는 toy는 -s만 붙여요.",
+      "trap": "y를 i로 바꿔 toies 쓰기"
+    },
+    {
+      "id": "m1-g03-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I need two ___ of paper for my homework. (piece)",
+      "answers": [
+        "pieces"
+      ],
+      "explanation": "paper(종이)는 셀 수 없어서 piece로 세요. 둘이면 pieces예요.",
+      "trap": "papers처럼 paper에 -s 붙이기"
+    },
+    {
+      "id": "m1-g03-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is ___ umbrella. It is my mom's. (알맞은 관사)",
+      "answers": [
+        "an"
+      ],
+      "explanation": "umbrella는 모음 소리로 시작해서 an이에요.",
+      "trap": "u를 [유] 소리로 생각해 a 쓰기"
+    },
+    {
+      "id": "m1-g03-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The ___ in my class are very tall. (child)",
+      "answers": [
+        "children"
+      ],
+      "explanation": "child의 복수형은 children이에요.",
+      "trap": "childs 쓰기"
+    },
+    {
+      "id": "m1-g03-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 아이들은 매일 우유 두 잔을 마신다.",
+      "hint": "the children, two glasses of milk, every day",
+      "modelAnswers": [
+        "The children drink two glasses of milk every day."
+      ],
+      "explanation": "주어 The children은 복수라 drink, 우유는 glasses로 세요.",
+      "trap": "drinks 쓰기, milks 쓰기"
+    },
+    {
+      "id": "m1-g03-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 한 시간 동안 영어를 공부한다.",
+      "hint": "study English, for an hour",
+      "modelAnswers": [
+        "I study English for an hour.",
+        "I study English for one hour."
+      ],
+      "explanation": "hour는 h 소리가 나지 않아 an hour예요.",
+      "trap": "a hour 쓰기"
+    },
+    {
+      "id": "m1-g03-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 정보는 나에게 아주 중요하다.",
+      "hint": "the information, very important, to me",
+      "modelAnswers": [
+        "The information is very important to me.",
+        "That information is very important to me."
+      ],
+      "explanation": "information은 셀 수 없어서 is예요.",
+      "trap": "informations 쓰기"
+    },
+    {
+      "id": "m1-g03-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 할머니는 양 다섯 마리를 기르신다.",
+      "hint": "my grandmother, have, five sheep",
+      "modelAnswers": [
+        "My grandmother has five sheep.",
+        "My grandma has five sheep.",
+        "My grandmother keeps five sheep.",
+        "My grandma keeps five sheep.",
+        "My grandmother raises five sheep."
+      ],
+      "explanation": "sheep은 복수도 sheep이고, My grandmother는 단수라서 has예요.",
+      "trap": "sheeps 쓰기, have 쓰기"
+    }
+  ]
+}

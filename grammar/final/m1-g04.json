@@ -1,0 +1,289 @@
+{
+  "unitId": "m1-g04",
+  "level": "final",
+  "grade": "중1",
+  "title": "대명사 · 종합",
+  "questions": [
+    {
+      "id": "m1-g04-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My sister and I clean ___ room every Saturday.",
+      "options": [
+        "our",
+        "my",
+        "her",
+        "their"
+      ],
+      "answer": 0,
+      "explanation": "My sister and I(우리)의 방이라서 our예요.",
+      "trap": "바로 앞 I에 맞춰 my 고르기"
+    },
+    {
+      "id": "m1-g04-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tom has a new bike. He rides ___ to school every day.",
+      "options": [
+        "him",
+        "it",
+        "its",
+        "them"
+      ],
+      "answer": 1,
+      "explanation": "a new bike를 받는 목적격은 it이에요.",
+      "trap": "He에 맞춰 him, 소유격 its 고르기"
+    },
+    {
+      "id": "m1-g04-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 yours를 쓸 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "These are my books. Those are ___.",
+        "Is this umbrella ___?",
+        "This is my pencil. That one is ___.",
+        "Where is ___ bag?"
+      ],
+      "answer": 2,
+      "explanation": "명사 bag 앞에는 소유격 your를 써요. yours(너의 것)는 뒤에 명사 없이 써요.",
+      "trap": "명사 앞에도 yours를 쓴다고 생각하기"
+    },
+    {
+      "id": "m1-g04-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "This cookies are delicious.",
+        "These cookie are delicious.",
+        "These cookies is delicious.",
+        "These cookies are delicious."
+      ],
+      "answer": 3,
+      "explanation": "these는 복수 명사(cookies)와 함께, 동사도 are를 써요.",
+      "trap": "this와 복수 명사 쓰기"
+    },
+    {
+      "id": "m1-g04-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The dog wags its tail.",
+        "Mina and Jisu love their dog.",
+        "The cat is in it's bed.",
+        "My parents and I visit our grandma."
+      ],
+      "answer": 0,
+      "explanation": "고양이의(소유격)는 its예요. it's는 it is를 줄인 말이에요.",
+      "trap": "소유격 its와 it's 헷갈리기"
+    },
+    {
+      "id": "m1-g04-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Whose notebook is this?\nB: It's ___. My name is on it.",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "answer": 1,
+      "explanation": "명사 없이 '내 것'은 mine이에요.",
+      "trap": "소유격 my로 끝내기"
+    },
+    {
+      "id": "m1-g04-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 It의 쓰임이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ is my new watch.",
+        "___ is very windy outside.",
+        "___ is Sunday today.",
+        "___ is five o'clock now."
+      ],
+      "answer": 2,
+      "explanation": "my new watch를 가리키는 '그것'은 비인칭 주어가 아니에요. 나머지는 날씨·시간·요일의 비인칭 주어 It이에요.",
+      "trap": "모두 같은 It이라고 생각하기"
+    },
+    {
+      "id": "m1-g04-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My grandparents live in Busan. I visit ___ every summer.",
+      "options": [
+        "they",
+        "their",
+        "theirs",
+        "them"
+      ],
+      "answer": 3,
+      "explanation": "visit의 목적어 자리라서 목적격 them이에요.",
+      "trap": "주격 they 고르기"
+    },
+    {
+      "id": "m1-g04-fmc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Her and I are in the same club.",
+        "She and I are in the same club.",
+        "Mina and I like our teacher.",
+        "He likes her very much."
+      ],
+      "answer": 0,
+      "explanation": "주어 자리에는 주격 She를 써요. Her는 주어가 될 수 없어요.",
+      "trap": "Her and I를 맞다고 생각하기"
+    },
+    {
+      "id": "m1-g04-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Are these your gloves?\nB: No, they aren't. ___ are in my bag.",
+      "options": [
+        "My",
+        "Mine",
+        "Me",
+        "I"
+      ],
+      "answer": 1,
+      "explanation": "'내 것(장갑)'은 Mine이에요. 뒤에 명사가 없어요.",
+      "trap": "소유격 My 고르기"
+    },
+    {
+      "id": "m1-g04-fmc11",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Jisu and Minho bring theirs lunch.",
+        "Jisu and Minho bring they lunch.",
+        "Jisu and Minho bring their lunch.",
+        "Jisu and Minho brings their lunch."
+      ],
+      "answer": 2,
+      "explanation": "명사 lunch 앞에는 소유격 their, 복수 주어라서 bring이에요.",
+      "trap": "theirs를 명사 앞에 쓰기"
+    },
+    {
+      "id": "m1-g04-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look at ___ birds on the roof. They are very small.",
+      "options": [
+        "that",
+        "this",
+        "it",
+        "those"
+      ],
+      "answer": 3,
+      "explanation": "복수 명사 birds 앞이라서 those예요.",
+      "trap": "단수형 that 고르기"
+    },
+    {
+      "id": "m1-g04-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "A: Is this bag yours?\nB: No. It is my sister's. It's ___. (그녀의 것)",
+      "answers": [
+        "hers"
+      ],
+      "explanation": "'그녀의 것'은 hers예요.",
+      "trap": "her로 끝내기, her's처럼 쓰기"
+    },
+    {
+      "id": "m1-g04-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "My brother and I have a dog. ___ name is Coco. (그것의)",
+      "answers": [
+        "Its"
+      ],
+      "explanation": "개의 이름이라서 '그것의'는 Its예요. it's가 아니에요.",
+      "trap": "It's로 쓰기"
+    },
+    {
+      "id": "m1-g04-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I like Mina and Jisu. I play with ___ after school. (그들을)",
+      "answers": [
+        "them"
+      ],
+      "explanation": "with 뒤는 목적격이라서 them이에요.",
+      "trap": "they나 their 쓰기"
+    },
+    {
+      "id": "m1-g04-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mr. Kim teaches ___ English. We like his class. (우리에게)",
+      "answers": [
+        "us"
+      ],
+      "explanation": "teaches 뒤 목적어 자리라서 us예요.",
+      "trap": "we나 our 쓰기"
+    },
+    {
+      "id": "m1-g04-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 컴퓨터는 우리 것이 아니다.",
+      "hint": "this computer, ours",
+      "modelAnswers": [
+        "This computer is not ours.",
+        "This computer isn't ours.",
+        "This computer is not our computer."
+      ],
+      "explanation": "'우리 것'은 ours예요.",
+      "trap": "our로 끝내기"
+    },
+    {
+      "id": "m1-g04-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "저 소년들은 그들의 선생님을 아주 좋아한다.",
+      "hint": "those boys, like, their teacher, very much",
+      "modelAnswers": [
+        "Those boys like their teacher very much.",
+        "Those boys really like their teacher."
+      ],
+      "explanation": "Those boys는 복수라서 like, '그들의'는 their예요.",
+      "trap": "likes 쓰기, they·them 쓰기"
+    },
+    {
+      "id": "m1-g04-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "오늘은 비가 오고 춥다.",
+      "hint": "It, rainy, cold, today",
+      "modelAnswers": [
+        "It is rainy and cold today.",
+        "It's rainy and cold today.",
+        "Today it is rainy and cold.",
+        "It is cold and rainy today.",
+        "It's cold and rainy today."
+      ],
+      "explanation": "날씨를 말할 때는 비인칭 주어 It을 써요.",
+      "trap": "주어 없이 Is rainy 쓰기, Today is rainy 쓰기"
+    },
+    {
+      "id": "m1-g04-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀의 남동생은 나를 잘 안다.",
+      "hint": "her brother, know, me, well",
+      "modelAnswers": [
+        "Her brother knows me well.",
+        "Her little brother knows me well.",
+        "Her younger brother knows me well."
+      ],
+      "explanation": "Her brother는 3인칭 단수라 knows, '나를'은 목적격 me예요.",
+      "trap": "know 쓰기, I 쓰기"
+    }
+  ]
+}

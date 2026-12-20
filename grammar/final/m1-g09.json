@@ -1,0 +1,291 @@
+{
+  "unitId": "m1-g09",
+  "level": "final",
+  "grade": "중1",
+  "title": "조동사 · 종합",
+  "questions": [
+    {
+      "id": "m1-g09-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My little sister ___ ride a bike last year, but now she can.",
+      "options": [
+        "couldn't",
+        "can't",
+        "doesn't can",
+        "isn't able"
+      ],
+      "answer": 0,
+      "explanation": "last year(작년)라서 과거, can의 과거 부정은 couldn't예요.",
+      "trap": "현재형 can't 고르기"
+    },
+    {
+      "id": "m1-g09-fmc02",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "We must wear a helmet.",
+        "He can swims very fast.",
+        "You should drink more water.",
+        "She may be at home now."
+      ],
+      "answer": 1,
+      "explanation": "조동사 can 뒤에는 동사원형 swim이 와요.",
+      "trap": "3인칭 단수라서 swims로 쓰기"
+    },
+    {
+      "id": "m1-g09-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It's Saturday tomorrow. You ___ get up early.",
+      "options": [
+        "must not",
+        "have to",
+        "don't have to",
+        "can't"
+      ],
+      "answer": 2,
+      "explanation": "토요일이라 일찍 일어날 '필요가 없다'는 don't have to예요.",
+      "trap": "must not(~하면 안 된다)과 헷갈리기"
+    },
+    {
+      "id": "m1-g09-fmc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is a library. You ___ talk loudly here.",
+      "options": [
+        "don't have to",
+        "must",
+        "have to",
+        "must not"
+      ],
+      "answer": 3,
+      "explanation": "도서관에서는 큰 소리로 말하면 '안 된다'라서 must not이에요.",
+      "trap": "don't have to(~할 필요 없다)와 헷갈리기"
+    },
+    {
+      "id": "m1-g09-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My brother has to clean his room.",
+        "My brother have to clean his room.",
+        "My brother has to cleans his room.",
+        "My brother must to clean his room."
+      ],
+      "answer": 0,
+      "explanation": "My brother는 3인칭 단수라 has to, 뒤에는 동사원형이에요.",
+      "trap": "have to 쓰기, must 뒤에 to 쓰기"
+    },
+    {
+      "id": "m1-g09-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Can your parents speak Chinese?\nB: No, ___.",
+      "options": [
+        "they don't",
+        "they can't",
+        "he can't",
+        "they aren't"
+      ],
+      "answer": 1,
+      "explanation": "your parents는 they로 받고, Can으로 물으면 can't로 대답해요.",
+      "trap": "don't로 대답하기"
+    },
+    {
+      "id": "m1-g09-fmc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Will you can come tomorrow?",
+        "Do you can come tomorrow?",
+        "Will you be able to come tomorrow?",
+        "Will you able to come tomorrow?"
+      ],
+      "answer": 2,
+      "explanation": "will과 can은 같이 쓸 수 없어서 will be able to를 써요.",
+      "trap": "will can 쓰기, be 빼기"
+    },
+    {
+      "id": "m1-g09-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 must를 넣으면 뜻이 어색한 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "We ___ keep our classroom clean.",
+        "Students ___ run in the hallway.",
+        "I ___ finish my homework today.",
+        "You ___ wear a seat belt in the car."
+      ],
+      "answer": 3,
+      "explanation": "복도에서는 뛰면 안 되니 must not이에요. 나머지는 must(해야 한다)가 어울려요.",
+      "trap": "문장 뜻을 보지 않고 모두 must 넣기"
+    },
+    {
+      "id": "m1-g09-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: May I use your phone?\nB: ___ Here you are.",
+      "options": [
+        "Of course.",
+        "No, you may not.",
+        "Yes, I may.",
+        "No, I can't."
+      ],
+      "answer": 0,
+      "explanation": "'여기 있어'라고 건네니 허락하는 대답이에요. 허락은 Yes, you may.나 Of course.예요.",
+      "trap": "Yes, I may로 주어를 I로 대답하기"
+    },
+    {
+      "id": "m1-g09-fmc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Does she has to go now?",
+        "Does she have to go now?",
+        "Has she to go now?",
+        "Do she have to go now?"
+      ],
+      "answer": 1,
+      "explanation": "have to 의문문은 Does + 주어 + have to + 동사원형이에요.",
+      "trap": "Does 뒤에 has 쓰기"
+    },
+    {
+      "id": "m1-g09-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He has a fever. He ___ go to see a doctor.",
+      "options": [
+        "doesn't have to",
+        "may not",
+        "should",
+        "can't"
+      ],
+      "answer": 2,
+      "explanation": "열이 나니 병원에 가는 것이 '좋겠다'는 충고라서 should예요.",
+      "trap": "may not, can't 고르기"
+    },
+    {
+      "id": "m1-g09-fmc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I must waited for an hour yesterday.",
+        "I have to waited for an hour yesterday.",
+        "I musted wait for an hour yesterday.",
+        "I had to wait for an hour yesterday."
+      ],
+      "answer": 3,
+      "explanation": "must는 과거형이 없어서 과거의 의무는 had to예요.",
+      "trap": "must에 -ed를 붙이거나 뒤 동사를 과거형으로 쓰기"
+    },
+    {
+      "id": "m1-g09-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mina ___ speak English and Chinese. (can과 같은 뜻, be able to를 주어에 맞게)",
+      "answers": [
+        "is able to"
+      ],
+      "explanation": "Mina는 3인칭 단수라 is able to예요.",
+      "trap": "are able to, able to 쓰기"
+    },
+    {
+      "id": "m1-g09-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "We ___ go to school yesterday. It was a holiday. (have to의 과거 부정)",
+      "answers": [
+        "didn't have to",
+        "did not have to"
+      ],
+      "explanation": "과거의 '~할 필요가 없었다'는 didn't have to예요.",
+      "trap": "don't have to, didn't had to 쓰기"
+    },
+    {
+      "id": "m1-g09-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "You ___ stay up late on school nights. You will be tired. (충고, should의 부정)",
+      "answers": [
+        "shouldn't",
+        "should not"
+      ],
+      "explanation": "'~하지 않는 게 좋겠다'는 충고는 should not(shouldn't)이에요.",
+      "trap": "don't should, must not 쓰기"
+    },
+    {
+      "id": "m1-g09-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Take a jacket. It ___ be cold tonight. (~일지도 모른다)",
+      "answers": [
+        "may",
+        "might"
+      ],
+      "explanation": "'~일지도 모른다'는 추측의 may예요.",
+      "trap": "must나 will 쓰기"
+    },
+    {
+      "id": "m1-g09-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 지금 집에 갈 필요가 없다.",
+      "hint": "have to, go home, now",
+      "modelAnswers": [
+        "You don't have to go home now.",
+        "You do not have to go home now."
+      ],
+      "explanation": "'~할 필요가 없다'는 don't have to예요.",
+      "trap": "must not 쓰기"
+    },
+    {
+      "id": "m1-g09-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 기타를 칠 수 있니?",
+      "hint": "can, play the guitar",
+      "modelAnswers": [
+        "Can she play the guitar?"
+      ],
+      "explanation": "can 의문문은 Can + 주어 + 동사원형이에요.",
+      "trap": "Does she can, Can she plays 쓰기"
+    },
+    {
+      "id": "m1-g09-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 수업 중에 휴대 전화를 사용하면 안 된다.",
+      "hint": "must not, use, our phones, in class",
+      "modelAnswers": [
+        "We must not use our phones in class.",
+        "We mustn't use our phones in class.",
+        "We must not use our cell phones in class.",
+        "We must not use our phones during class.",
+        "We mustn't use our phones during class."
+      ],
+      "explanation": "'~하면 안 된다'는 must not + 동사원형이에요.",
+      "trap": "don't have to 쓰기"
+    },
+    {
+      "id": "m1-g09-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 남동생은 매일 개를 산책시켜야 한다.",
+      "hint": "have to, walk the dog, every day",
+      "modelAnswers": [
+        "My brother has to walk the dog every day.",
+        "My little brother has to walk the dog every day.",
+        "My younger brother has to walk the dog every day.",
+        "My brother has to walk our dog every day."
+      ],
+      "explanation": "My brother는 3인칭 단수라 has to + 동사원형이에요.",
+      "trap": "have to, has to walks 쓰기"
+    }
+  ]
+}
