@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "grade": "중2",
+  "testPlan": {
+    "mc": 6,
+    "short": 2,
+    "writing": 2
+  },
+  "units": [
+    {
+      "id": "m2-g01",
+      "order": 1,
+      "title": "to부정사",
+      "topics": [
+        "to부정사의 명사적 용법 (주어·목적어·보어, 가주어 it)",
+        "to부정사의 형용사적 용법",
+        "to부정사의 부사적 용법 (목적·감정의 원인)",
+        "의문사 + to부정사 (how to, what to, where to)"
+      ],
+      "file": "m2-g01.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    }
+  ]
+}

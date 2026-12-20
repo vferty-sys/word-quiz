@@ -181,6 +181,34 @@ window.GRAMMAR_BANK = {
      }
     }
    ]
+  },
+  {
+   "version": 1,
+   "grade": "중2",
+   "testPlan": {
+    "mc": 6,
+    "short": 2,
+    "writing": 2
+   },
+   "units": [
+    {
+     "id": "m2-g01",
+     "order": 1,
+     "title": "to부정사",
+     "topics": [
+      "to부정사의 명사적 용법 (주어·목적어·보어, 가주어 it)",
+      "to부정사의 형용사적 용법",
+      "to부정사의 부사적 용법 (목적·감정의 원인)",
+      "의문사 + to부정사 (how to, what to, where to)"
+     ],
+     "file": "m2-g01.json",
+     "counts": {
+      "mc": 30,
+      "short": 10,
+      "writing": 10
+     }
+    }
+   ]
   }
  ],
  "units": {
@@ -7000,6 +7028,692 @@ window.GRAMMAR_BANK = {
       "How do you go to school?"
      ],
      "explanation": "방법은 How + do + 주어 + 동사원형이에요."
+    }
+   ]
+  },
+  "m2-g01": {
+   "id": "m2-g01",
+   "grade": "중2",
+   "order": 1,
+   "title": "to부정사",
+   "topics": [
+    "to부정사의 명사적 용법 (주어·목적어·보어, 가주어 it)",
+    "to부정사의 형용사적 용법",
+    "to부정사의 부사적 용법 (목적·감정의 원인)",
+    "의문사 + to부정사 (how to, what to, where to)"
+   ],
+   "concept": {
+    "summary": "to부정사(to + 동사원형)는 문장에서 명사·형용사·부사처럼 쓰여요.",
+    "points": [
+     "모양: to + 동사원형 (to go, to be). 부정은 to 앞에 not을 써요 (not to go)",
+     "명사적 용법(~하는 것): 주어·목적어·보어 자리에 와요. To swim is fun. / I want to swim. / My hobby is to swim.",
+     "주어 자리의 to부정사가 길면 가주어 It을 앞에 두고 to부정사는 뒤로 보내요: It is fun to swim.",
+     "want, hope, plan, decide, need, promise, learn 뒤에는 to부정사가 와요",
+     "형용사적 용법(~할, ~하는): 명사 뒤에서 명사를 꾸며요. a book to read, something to eat",
+     "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤: something cold to drink",
+     "부사적 용법: 목적(~하기 위해) I went there to see her. / 감정의 원인(~해서) I'm glad to see you.",
+     "의문사 + to부정사: how to(~하는 방법), what to(무엇을 ~할지), where to(어디로 ~할지)"
+    ],
+    "examples": [
+     {
+      "en": "I want to visit London.",
+      "ko": "나는 런던을 방문하고 싶다."
+     },
+     {
+      "en": "It is fun to learn English.",
+      "ko": "영어를 배우는 것은 재미있다."
+     },
+     {
+      "en": "I have a lot of homework to do.",
+      "ko": "나는 해야 할 숙제가 많다."
+     },
+     {
+      "en": "She went to the library to study.",
+      "ko": "그녀는 공부하기 위해 도서관에 갔다."
+     },
+     {
+      "en": "Do you know how to make kimchi?",
+      "ko": "너는 김치 만드는 법을 아니?"
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "m2-g01-mc01",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I want ___ a doctor in the future.",
+     "options": [
+      "be",
+      "to be",
+      "being",
+      "to being"
+     ],
+     "answer": 1,
+     "explanation": "want 뒤에는 to부정사(to + 동사원형)가 와요."
+    },
+    {
+     "id": "m2-g01-mc02",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "She hopes ___ to Canada next year.",
+     "options": [
+      "travel",
+      "traveling",
+      "to travel",
+      "to traveling"
+     ],
+     "answer": 2,
+     "explanation": "hope 뒤에는 to부정사가 와요. to 뒤에는 동사원형이에요."
+    },
+    {
+     "id": "m2-g01-mc03",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "We decided ___ a new car.",
+     "options": [
+      "to buy",
+      "buy",
+      "buying",
+      "bought"
+     ],
+     "answer": 0,
+     "explanation": "decide 뒤에는 to부정사가 와요."
+    },
+    {
+     "id": "m2-g01-mc04",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "___ is fun to play board games with friends.",
+     "options": [
+      "This",
+      "That",
+      "There",
+      "It"
+     ],
+     "answer": 3,
+     "explanation": "진짜 주어 to play ~가 길어서 뒤로 보내고, 앞에 가주어 It을 써요."
+    },
+    {
+     "id": "m2-g01-mc05",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My plan is ___ English every day.",
+     "options": [
+      "study",
+      "studies",
+      "to study",
+      "studied"
+     ],
+     "answer": 2,
+     "explanation": "be동사 뒤 보어 자리에 '~하는 것'이 오면 to부정사를 써요."
+    },
+    {
+     "id": "m2-g01-mc06",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I need some water ___.",
+     "options": [
+      "to drink",
+      "drink",
+      "drinking",
+      "drank"
+     ],
+     "answer": 0,
+     "explanation": "'마실 물'처럼 명사를 뒤에서 꾸밀 때 to부정사를 써요(형용사적 용법)."
+    },
+    {
+     "id": "m2-g01-mc07",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "He has a lot of homework ___ today.",
+     "options": [
+      "do",
+      "to do",
+      "doing",
+      "does"
+     ],
+     "answer": 1,
+     "explanation": "'해야 할 숙제'처럼 명사 homework를 뒤에서 꾸미는 to부정사예요."
+    },
+    {
+     "id": "m2-g01-mc08",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "She went to the library ___ some books.",
+     "options": [
+      "borrow",
+      "borrowed",
+      "borrows",
+      "to borrow"
+     ],
+     "answer": 3,
+     "explanation": "'책을 빌리기 위해' 갔으니 목적을 나타내는 to부정사예요."
+    },
+    {
+     "id": "m2-g01-mc09",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I was glad ___ my old friend.",
+     "options": [
+      "meet",
+      "to meet",
+      "met",
+      "meets"
+     ],
+     "answer": 1,
+     "explanation": "glad 뒤의 to부정사는 '~해서 기쁜'처럼 감정의 원인을 나타내요."
+    },
+    {
+     "id": "m2-g01-mc10",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Do you know how ___ kimchi?",
+     "options": [
+      "to make",
+      "make",
+      "making",
+      "made"
+     ],
+     "answer": 0,
+     "explanation": "how to + 동사원형은 '~하는 방법'이에요."
+    },
+    {
+     "id": "m2-g01-mc11",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I need a pen to write ___.",
+     "options": [
+      "on",
+      "in",
+      "with",
+      "at"
+     ],
+     "answer": 2,
+     "explanation": "'펜을 가지고 쓰다'는 write with a pen이라서 a pen to write with예요."
+    },
+    {
+     "id": "m2-g01-mc12",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "There are many places ___ in Seoul.",
+     "options": [
+      "visit",
+      "visits",
+      "to visiting",
+      "to visit"
+     ],
+     "answer": 3,
+     "explanation": "'방문할 장소'처럼 명사 places를 뒤에서 꾸미는 to부정사예요."
+    },
+    {
+     "id": "m2-g01-mc13",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "He studied hard ___ the exam.",
+     "options": [
+      "pass",
+      "to pass",
+      "passed",
+      "passes"
+     ],
+     "answer": 1,
+     "explanation": "'시험에 통과하기 위해' 공부했으니 목적의 to부정사예요."
+    },
+    {
+     "id": "m2-g01-mc14",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I'm sorry ___ that.",
+     "options": [
+      "to hear",
+      "hear",
+      "heard",
+      "hears"
+     ],
+     "answer": 0,
+     "explanation": "sorry 뒤의 to부정사는 '~해서 유감인'처럼 감정의 원인이에요."
+    },
+    {
+     "id": "m2-g01-mc15",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Tell me what ___ next.",
+     "options": [
+      "do",
+      "did",
+      "to do",
+      "doing"
+     ],
+     "answer": 2,
+     "explanation": "what to + 동사원형은 '무엇을 ~할지'예요."
+    },
+    {
+     "id": "m2-g01-mc16",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I don't know where ___ the key.",
+     "options": [
+      "put",
+      "to put",
+      "putting",
+      "puts"
+     ],
+     "answer": 1,
+     "explanation": "where to + 동사원형은 '어디에 ~할지'예요."
+    },
+    {
+     "id": "m2-g01-mc17",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "She promised ___ late again.",
+     "options": [
+      "not be",
+      "to be not",
+      "not being",
+      "not to be"
+     ],
+     "answer": 3,
+     "explanation": "to부정사의 부정은 to 앞에 not을 써서 not to be예요."
+    },
+    {
+     "id": "m2-g01-mc18",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "It is important ___ breakfast every day.",
+     "options": [
+      "eat",
+      "eats",
+      "ate",
+      "to eat"
+     ],
+     "answer": 3,
+     "explanation": "가주어 It ~ to부정사 구문이에요. 진짜 주어는 to eat breakfast예요."
+    },
+    {
+     "id": "m2-g01-mc19",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Would you like something ___?",
+     "options": [
+      "cold to drink",
+      "to drink cold",
+      "drink cold",
+      "cold drinking"
+     ],
+     "answer": 0,
+     "explanation": "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤에 와요."
+    },
+    {
+     "id": "m2-g01-mc20",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "Minho saved money ___ a new bike.",
+     "options": [
+      "buy",
+      "buys",
+      "to buy",
+      "to buying"
+     ],
+     "answer": 2,
+     "explanation": "'새 자전거를 사기 위해' 돈을 모았으니 목적의 to부정사예요."
+    },
+    {
+     "id": "m2-g01-mc21",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "The man was surprised ___ the letter.",
+     "options": [
+      "to read",
+      "read",
+      "reads",
+      "to reading"
+     ],
+     "answer": 0,
+     "explanation": "surprised 뒤의 to부정사는 '~해서 놀란'처럼 감정의 원인이에요."
+    },
+    {
+     "id": "m2-g01-mc22",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "My brother learned ___ when he was six.",
+     "options": [
+      "swim",
+      "to swim",
+      "swam",
+      "swims"
+     ],
+     "answer": 1,
+     "explanation": "learn 뒤에는 to부정사가 와요. learn to swim은 '수영하는 것을 배우다'예요."
+    },
+    {
+     "id": "m2-g01-mc23",
+     "type": "mc",
+     "instruction": "다음 문장의 to read와 쓰임이 같은 것을 고르세요.\nI have many books to read.",
+     "text": "",
+     "options": [
+      "I want to read comic books.",
+      "She has no time to sleep.",
+      "He went to the park to run.",
+      "It is easy to cook ramyeon."
+     ],
+     "answer": 1,
+     "explanation": "to read는 books를 꾸미는 형용사적 용법이에요. time을 꾸미는 to sleep도 같아요."
+    },
+    {
+     "id": "m2-g01-mc24",
+     "type": "mc",
+     "instruction": "다음 문장의 to buy와 쓰임이 같은 것을 고르세요.\nI went to the market to buy some fruit.",
+     "text": "",
+     "options": [
+      "I hope to buy a new phone.",
+      "We need a bag to carry the books.",
+      "She got up early to catch the first bus.",
+      "My wish is to buy a big house."
+     ],
+     "answer": 2,
+     "explanation": "to buy는 '~하기 위해'라는 목적이에요. to catch도 '첫 버스를 타기 위해'라는 목적이에요."
+    },
+    {
+     "id": "m2-g01-mc25",
+     "type": "mc",
+     "instruction": "다음 문장의 to be와 쓰임이 같은 것을 고르세요.\nHer dream is to be a singer.",
+     "text": "",
+     "options": [
+      "I need a friend to talk with.",
+      "To learn Chinese is not easy.",
+      "He was happy to win the game.",
+      "I came here to see you."
+     ],
+     "answer": 1,
+     "explanation": "to be는 보어(~하는 것)로 쓴 명사적 용법이에요. 주어로 쓴 To learn도 명사적 용법이에요."
+    },
+    {
+     "id": "m2-g01-mc26",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "I want to visit Paris.",
+      "She decided to learn the piano.",
+      "He hopes seeing you soon.",
+      "We plan to have a party."
+     ],
+     "answer": 2,
+     "explanation": "hope 뒤에는 to부정사가 와서 hopes to see가 맞아요."
+    },
+    {
+     "id": "m2-g01-mc27",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "It is easy to make pancakes.",
+      "I need something to eat.",
+      "She came here to meeting me.",
+      "Do you know how to swim?"
+     ],
+     "answer": 2,
+     "explanation": "to 뒤에는 동사원형이 와서 to meet가 맞아요."
+    },
+    {
+     "id": "m2-g01-mc28",
+     "type": "mc",
+     "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "I have nothing do today.",
+      "It is fun play soccer.",
+      "She went out buy some bread.",
+      "He wants to be a cook."
+     ],
+     "answer": 3,
+     "explanation": "want 뒤 to be가 맞아요. 나머지는 nothing to do, to play, to buy처럼 to가 빠졌어요."
+    },
+    {
+     "id": "m2-g01-mc29",
+     "type": "mc",
+     "instruction": "'나는 너를 다시 만나서 기쁘다.'를 바르게 영작한 것을 고르세요.",
+     "text": "",
+     "options": [
+      "I'm happy meet you again.",
+      "I'm happy to meet you again.",
+      "I'm happy to meeting you again.",
+      "I'm happy for meet you again."
+     ],
+     "answer": 1,
+     "explanation": "감정의 원인 '~해서'는 happy to + 동사원형이에요."
+    },
+    {
+     "id": "m2-g01-mc30",
+     "type": "mc",
+     "instruction": "두 문장이 같은 뜻이 되도록 빈칸에 알맞은 말을 고르세요.\nI don't know what I should say.",
+     "text": "I don't know ___ say.",
+     "options": [
+      "how to",
+      "what to",
+      "to what",
+      "what for"
+     ],
+     "answer": 1,
+     "explanation": "'무엇을 말해야 할지'는 what to say예요."
+    },
+    {
+     "id": "m2-g01-sa01",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "I hope ___ you again soon. (see)",
+     "answers": [
+      "to see"
+     ],
+     "explanation": "hope 뒤에는 to부정사가 와요."
+    },
+    {
+     "id": "m2-g01-sa02",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "We decided ___ the bus to school. (take)",
+     "answers": [
+      "to take"
+     ],
+     "explanation": "decide 뒤에는 to부정사가 와요."
+    },
+    {
+     "id": "m2-g01-sa03",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "She went to the store ___ some milk. (buy)",
+     "answers": [
+      "to buy"
+     ],
+     "explanation": "'우유를 사기 위해'라는 목적을 to부정사로 나타내요."
+    },
+    {
+     "id": "m2-g01-sa04",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "There is nothing ___ in the fridge. (eat)",
+     "answers": [
+      "to eat"
+     ],
+     "explanation": "'먹을 것'처럼 nothing을 뒤에서 꾸미는 to부정사예요."
+    },
+    {
+     "id": "m2-g01-sa05",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "It is hard ___ a new language. (learn)",
+     "answers": [
+      "to learn"
+     ],
+     "explanation": "가주어 It ~ to부정사 구문이에요."
+    },
+    {
+     "id": "m2-g01-sa06",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "I was surprised ___ the news. (hear)",
+     "answers": [
+      "to hear"
+     ],
+     "explanation": "surprised 뒤의 to부정사는 감정의 원인이에요."
+    },
+    {
+     "id": "m2-g01-sa07",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "My dream is ___ a pilot. (be)",
+     "answers": [
+      "to be"
+     ],
+     "explanation": "보어 자리의 '~하는 것'은 to부정사예요."
+    },
+    {
+     "id": "m2-g01-sa08",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Do you know how ___ this machine? (use)",
+     "answers": [
+      "to use"
+     ],
+     "explanation": "how to + 동사원형은 '~하는 방법'이에요."
+    },
+    {
+     "id": "m2-g01-sa09",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "I don't know what ___ for my mom's birthday. (buy)",
+     "answers": [
+      "to buy"
+     ],
+     "explanation": "what to + 동사원형은 '무엇을 ~할지'예요."
+    },
+    {
+     "id": "m2-g01-sa10",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "Would you like something ___? (hot, drink를 이용해)",
+     "answers": [
+      "hot to drink"
+     ],
+     "explanation": "-thing 뒤에는 형용사가 먼저, 그다음 to부정사가 와요."
+    },
+    {
+     "id": "m2-g01-wr01",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 미래에 과학자가 되고 싶다.",
+     "hint": "want, be, a scientist, in the future",
+     "modelAnswers": [
+      "I want to be a scientist in the future.",
+      "In the future, I want to be a scientist.",
+      "In the future I want to be a scientist."
+     ],
+     "explanation": "want 뒤에 to be를 써요."
+    },
+    {
+     "id": "m2-g01-wr02",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "영어를 배우는 것은 재미있다.",
+     "hint": "It, fun, learn English",
+     "modelAnswers": [
+      "It is fun to learn English.",
+      "It's fun to learn English."
+     ],
+     "explanation": "가주어 It을 앞에 두고 진짜 주어 to learn English를 뒤에 써요."
+    },
+    {
+     "id": "m2-g01-wr03",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그는 시험에 통과하기 위해 열심히 공부했다.",
+     "hint": "study hard, pass the test",
+     "modelAnswers": [
+      "He studied hard to pass the test.",
+      "He studied hard in order to pass the test."
+     ],
+     "explanation": "목적(~하기 위해)은 to부정사로 나타내요. 과거라서 studied예요."
+    },
+    {
+     "id": "m2-g01-wr04",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 읽을 책이 한 권 필요하다.",
+     "hint": "need, a book, read",
+     "modelAnswers": [
+      "I need a book to read."
+     ],
+     "explanation": "'읽을 책'은 a book 뒤에 to read를 써요."
+    },
+    {
+     "id": "m2-g01-wr05",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그녀는 그 소식을 듣고 슬펐다.",
+     "hint": "sad, hear the news",
+     "modelAnswers": [
+      "She was sad to hear the news."
+     ],
+     "explanation": "감정의 원인(~해서)은 sad 뒤에 to부정사를 써요."
+    },
+    {
+     "id": "m2-g01-wr06",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "너는 자전거 타는 법을 아니?",
+     "hint": "know, how, ride a bike",
+     "modelAnswers": [
+      "Do you know how to ride a bike?"
+     ],
+     "explanation": "'~하는 방법'은 how to + 동사원형이에요."
+    },
+    {
+     "id": "m2-g01-wr07",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "우리는 이번 여름에 제주도를 방문할 계획이다.",
+     "hint": "plan, visit Jeju Island, this summer",
+     "modelAnswers": [
+      "We plan to visit Jeju Island this summer.",
+      "We are planning to visit Jeju Island this summer.",
+      "We're planning to visit Jeju Island this summer."
+     ],
+     "explanation": "plan 뒤에는 to부정사가 와요."
+    },
+    {
+     "id": "m2-g01-wr08",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 차가운 마실 것을 원한다.",
+     "hint": "want, something cold, drink",
+     "modelAnswers": [
+      "I want something cold to drink."
+     ],
+     "explanation": "something 뒤에 형용사 cold, 그다음 to drink 순서예요."
+    },
+    {
+     "id": "m2-g01-wr09",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그는 다시는 늦지 않겠다고 약속했다.",
+     "hint": "promise, not, be late again",
+     "modelAnswers": [
+      "He promised not to be late again."
+     ],
+     "explanation": "to부정사의 부정은 not to + 동사원형이에요."
+    },
+    {
+     "id": "m2-g01-wr10",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 무엇을 입어야 할지 모르겠다.",
+     "hint": "know, what, wear",
+     "modelAnswers": [
+      "I don't know what to wear.",
+      "I do not know what to wear."
+     ],
+     "explanation": "'무엇을 ~할지'는 what to + 동사원형이에요."
     }
    ]
   }
