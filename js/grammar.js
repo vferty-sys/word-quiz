@@ -6,11 +6,18 @@
 // 영작(U4): 모범답안과 같으면 정답, 다르면 "채점 보류" → 부모님이 [맞음] [틀림]으로 판정 (AI 채점은 U5)
 // 고난이도(U6, 08 문서 11장): 단원마다 따로 둔 어려운 문제. 기본 시험 ⭐가 있으면 열리고, 90점 이상이면 통과(🏆)
 //   출제 기록·점수·오답 목록은 AppData.grammar[학생].advanced에 기본과 같은 모양으로 따로 둔다. 기록에는 level: "advanced"
-//   level 인자: "advanced"면 고난이도, 그 밖(없음·"basic")은 기본
+//   level 인자: "advanced"면 고난이도, "final"이면 종합, 그 밖(없음·"basic")은 기본
+// 종합 시험(U8, 08 문서 13장): 고난이도를 통과(🏆)한 단원을 3단원 이상 골라, 20문제(객관식 12·주관식 4·영작 4)를 단원마다 고르게 나눠 낸다
+//   90점 이상이면 통과, 그 시험에 들어간 단원마다 👑. 출제 기록·점수·오답 목록은 AppData.grammar[학생].final에 단원별로 둔다
+//   기록에는 level: "final", 고른 단원 unitIds, 문제마다 그 문제의 단원 unitId. 종합 오답 다시 풀기는 단원 하나씩 (고난이도와 같다)
 
 var Grammar = (function () {
   var PASS_SCORE = 80; // 통과 점수 (10문제 중 8개). 사용자가 정한 값은 아니고 기본값 (08 문서 5장)
   var ADVANCED_PASS_SCORE = 90; // 고난이도 통과 점수 (10문제 중 9개, 2026-12-19 사용자 결정, 08 문서 11장)
+  var FINAL_PASS_SCORE = 90; // 종합 시험 통과 점수 (20문제 중 18개, 2026-12-20 부모님 결정, 08 문서 13장)
+  var FINAL_PLAN = { mc: 12, short: 4, writing: 4 }; // 종합 시험 한 번 (08 문서 13장)
+  var FINAL_TOTAL = FINAL_PLAN.mc + FINAL_PLAN.short + FINAL_PLAN.writing; // 20
+  var FINAL_MIN_UNITS = 3; // 종합 시험에 골라야 하는 단원 수 (08 문서 13장)
   var RETRY_MAX = 10;  // 오답 다시 풀기 한 번에 내는 문제 수 (08 문서 8장)
   var TYPES = ["mc", "short", "writing"];
   var TYPE_LABEL = { mc: "객관식", short: "주관식", writing: "영작" };
@@ -71,7 +78,8 @@ var Grammar = (function () {
 
   // 문제은행의 모든 단원 (학년 순서 → 단원 순서). 같은 문제은행이면 한 번만 만든다
   // unit = { id, grade(학년 id), order, title, topics, testPlan, concept: { summary, points, examples }, questions,
-  //          advanced(고난이도 문제 목록, 없으면 빈 목록 — 문제은행의 advanced[단원 id].questions, U6) }
+  //          advanced(고난이도 문제 목록, 없으면 빈 목록 — 문제은행의 advanced[단원 id].questions, U6),
+  //          final(종합 시험 문제 목록, 없으면 빈 목록 — 문제은행의 final[단원 id].questions, U8) }
   function allUnits() {
     var b = bank();
     if (cache.bank === b) return cache.units;
@@ -87,6 +95,7 @@ var Grammar = (function () {
           if (!isObject(file) || !Array.isArray(file.questions)) return;
           var concept = isObject(file.concept) ? file.concept : {};
           var adv = isObject(b.advanced) && isObject(b.advanced[entry.id]) ? b.advanced[entry.id] : null;
+          var fin = isObject(b.final) && isObject(b.final[entry.id]) ? b.final[entry.id] : null;
           out.push({
             id: entry.id,
             grade: grade,
@@ -100,7 +109,8 @@ var Grammar = (function () {
               examples: (Array.isArray(concept.examples) ? concept.examples : []).filter(function (e) { return isObject(e) && isText(e.en); })
             },
             questions: file.questions.filter(usable),
-            advanced: adv && Array.isArray(adv.questions) ? adv.questions.filter(usable) : []
+            advanced: adv && Array.isArray(adv.questions) ? adv.questions.filter(usable) : [],
+            final: fin && Array.isArray(fin.questions) ? fin.questions.filter(usable) : []
           });
         });
       });
@@ -140,11 +150,12 @@ var Grammar = (function () {
     return u ? Books.gradeLabel(u.grade) + " 문법 " + unitTitle(u) : "문법 " + unitId;
   }
 
-  // 단원의 문제 하나 (id로, 기본·고난이도 문제 모두에서 찾는다. id가 겹치지 않는다). 없으면 null
+  // 단원의 문제 하나 (id로, 기본·고난이도·종합 문제 모두에서 찾는다. id가 겹치지 않는다). 없으면 null
   // 예: questionOf(be동사, "m1-g01-mc03") → 기본 문제, questionOf(be동사, "m1-g01-amc01") → 고난이도 문제
+  //     questionOf(be동사, "m1-g01-fmc01") → 종합 문제
   function questionOf(u, id) {
     if (!u) return null;
-    var lists = [u.questions, u.advanced || []];
+    var lists = [u.questions, u.advanced || [], u.final || []];
     for (var k = 0; k < lists.length; k++) {
       for (var i = 0; i < lists[k].length; i++) if (lists[k][i].id === id) return lists[k][i];
     }
@@ -158,19 +169,29 @@ var Grammar = (function () {
     return level === "advanced";
   }
 
-  // 기록 하나의 수준. 예: { level: "advanced" } → "advanced", {} → "basic"
+  // "final"만 종합 (U8). 예: isFinal("final") → true, isFinal("advanced") → false
+  function isFinal(level) {
+    return level === "final";
+  }
+
+  // 수준 이름을 셋 중 하나로. 예: "advanced" → "advanced", "final" → "final", undefined·"basic"·"이상한 값" → "basic"
+  function levelName(level) {
+    return isAdvanced(level) ? "advanced" : isFinal(level) ? "final" : "basic";
+  }
+
+  // 기록 하나의 수준. 예: { level: "advanced" } → "advanced", { level: "final" } → "final", {} → "basic"
   function levelOf(attempt) {
-    return isObject(attempt) && isAdvanced(attempt.level) ? "advanced" : "basic";
+    return isObject(attempt) ? levelName(attempt.level) : "basic";
   }
 
-  // 수준에 맞는 통과 점수. 예: passScoreOf("advanced") → 90, passScoreOf() → 80
+  // 수준에 맞는 통과 점수. 예: passScoreOf("advanced") → 90, passScoreOf("final") → 90, passScoreOf() → 80
   function passScoreOf(level) {
-    return isAdvanced(level) ? ADVANCED_PASS_SCORE : PASS_SCORE;
+    return isAdvanced(level) ? ADVANCED_PASS_SCORE : isFinal(level) ? FINAL_PASS_SCORE : PASS_SCORE;
   }
 
-  // 수준에 맞는 문제 목록 (고난이도는 u.advanced)
+  // 수준에 맞는 문제 목록 (고난이도는 u.advanced, 종합은 u.final)
   function questionsOf(u, level) {
-    return isAdvanced(level) ? (u.advanced || []) : u.questions;
+    return isAdvanced(level) ? (u.advanced || []) : isFinal(level) ? (u.final || []) : u.questions;
   }
 
   // 고난이도 문제가 있는 단원인지. 예: 중1 1단원 → true (grammar/advanced/m1-g01.json)
@@ -178,9 +199,44 @@ var Grammar = (function () {
     return !!u && Array.isArray(u.advanced) && u.advanced.length > 0;
   }
 
-  // 수준에 맞는 기록 이름: "중1 문법 1. be동사" / "중1 문법 1. be동사 · 고난이도"
+  // 종합 시험 문제가 있는 단원인지 (U8). 예: 중1 1단원 → true (grammar/final/m1-g01.json)
+  function hasFinal(u) {
+    return !!u && Array.isArray(u.final) && u.final.length > 0;
+  }
+
+  // 수준에 맞는 기록 이름: "중1 문법 1. be동사" / "중1 문법 1. be동사 · 고난이도" / "중1 문법 1. be동사 · 종합"
   function levelLabel(unitId, level) {
-    return unitLabel(unitId) + (isAdvanced(level) ? " · 고난이도" : "");
+    return unitLabel(unitId) + (isAdvanced(level) ? " · 고난이도" : isFinal(level) ? " · 종합" : "");
+  }
+
+  // 기록이 다룬 단원 id 목록: 종합 시험은 고른 단원(unitIds), 그 밖은 단원 하나
+  // 예: { unitIds: ["m1-g01", "m1-g03"] } → ["m1-g01", "m1-g03"], { unitId: "m1-g02" } → ["m1-g02"]
+  function unitsOf(attempt) {
+    if (isObject(attempt) && Array.isArray(attempt.unitIds)) return attempt.unitIds.filter(isText);
+    return isObject(attempt) && isText(attempt.unitId) ? [attempt.unitId] : [];
+  }
+
+  // 기록의 문제 하나가 속한 단원: 종합 시험은 문제마다 unitId, 그 밖은 기록의 단원
+  // 예: (종합 기록, { unitId: "m1-g03", … }) → "m1-g03", ({ unitId: "m1-g02" }, { … }) → "m1-g02"
+  function itemUnitOf(attempt, it) {
+    return isObject(it) && isText(it.unitId) ? it.unitId : attempt.unitId;
+  }
+
+  // 종합 시험 이름: "중1 문법 종합 시험 (1·3·4단원)". 단원은 단원 순서로
+  function finalTestLabel(attempt) {
+    var list = unitsOf(attempt).map(unit).filter(function (u) { return !!u; });
+    list.sort(function (a, b) { return a.order - b.order; });
+    var grade = list.length > 0 ? list[0].grade : attempt.grade;
+    var head = (Books.isGrade(grade) ? Books.gradeLabel(grade) + " " : "") + "문법 종합 시험";
+    return list.length > 0 ? head + " (" + list.map(function (u) { return u.order; }).join("·") + "단원)" : head;
+  }
+
+  // 기록 하나의 이름 (결과·기록 화면). 여러 단원을 고른 종합 시험이면 finalTestLabel, 그 밖은 levelLabel
+  // 예: 고난이도 시험 → "중1 문법 1. be동사 · 고난이도", 종합 시험(1·3·4단원) → "중1 문법 종합 시험 (1·3·4단원)"
+  //     종합 오답 다시 풀기(2단원) → "중1 문법 2. 일반동사 현재형 · 종합"
+  function attemptLabel(attempt) {
+    if (isObject(attempt) && Array.isArray(attempt.unitIds)) return finalTestLabel(attempt);
+    return levelLabel(attempt.unitId, levelOf(attempt));
   }
 
   // 그 수준의 문제 하나 (id로). 기본 오답 목록에 고난이도 id가 있어도(생기면 안 됨) 기본 문제로 치지 않는다
@@ -257,9 +313,62 @@ var Grammar = (function () {
     return grouped(chosen, rng);
   }
 
+  // 종합 시험 문제 나누기 (08 문서 13장): 단원마다 유형별로 몇 문제를 낼지
+  // 단원 순서를 섞은 뒤 20문제를 단원 수로 고르게 나누고(남는 문제는 섞은 순서 앞 단원부터 1개씩 더),
+  // 객관식 → 주관식 → 영작 순서로 단원을 돌아가며 자리가 남은 단원에 한 문제씩 놓는다
+  // 결과 [{ unit, counts: { mc, short, writing } }] (섞은 순서)
+  // 예: 4단원 → 단원마다 5문제 [객관식 3, 주관식 1, 영작 1]
+  //     3단원 → 7·7·6문제. 객관식은 4개씩, 주관식·영작은 [2·1] [1·2] [1·1]처럼 나뉜다
+  //     10단원 → 단원마다 2문제 (두 단원은 객관식 2, 나머지는 객관식 1 + 주관식이나 영작 1)
+  function finalShares(unitList, rng) {
+    var order = Random.shuffle(unitList, rng);
+    var total = FINAL_TOTAL;
+    var shares = order.map(function (u, i) {
+      var quota = Math.floor(total / order.length) + (i < total % order.length ? 1 : 0);
+      return { unit: u, quota: quota, used: 0, counts: { mc: 0, short: 0, writing: 0 } };
+    });
+    if (shares.length === 0) return [];
+    var p = 0;
+    TYPES.forEach(function (t) {
+      for (var k = 0; k < FINAL_PLAN[t]; k++) {
+        var tries = 0;
+        while (shares[p].used >= shares[p].quota && tries < shares.length) {
+          p = (p + 1) % shares.length;
+          tries++;
+        }
+        shares[p].counts[t]++;
+        shares[p].used++;
+        p = (p + 1) % shares.length;
+      }
+    });
+    return shares.map(function (sh) { return { unit: sh.unit, counts: sh.counts }; });
+  }
+
+  // 종합 시험 한 번 (08 문서 13장): 고른 단원마다 finalShares 개수만큼 그 단원의 종합 문제에서 고른다 (안 나온 문제 먼저, 5-2)
+  // history: 종합 출제 기록 (final.history: { 단원 id: { 문제 id: { lastShown, shownCount } } })
+  // 객관식 → 주관식 → 영작으로 묶어 섞고, 문제마다 item.unitId에 그 문제의 단원 id를 둔다
+  // 예: 4단원 → 20문제 [객관식 12, 주관식 4, 영작 4], 단원마다 5문제
+  function buildFinalTest(unitList, history, rng) {
+    var chosen = [];
+    var unitOfQuestion = {};
+    finalShares(unitList, rng).forEach(function (share) {
+      var u = share.unit;
+      TYPES.forEach(function (t) {
+        var pool = (u.final || []).filter(function (q) { return q.type === t; });
+        pick(pool, share.counts[t], isObject(history) ? history[u.id] : null, rng).forEach(function (q) {
+          unitOfQuestion[q.id] = u.id;
+          chosen.push(q);
+        });
+      });
+    });
+    var items = grouped(chosen, rng);
+    items.forEach(function (item) { item.unitId = unitOfQuestion[item.question.id]; });
+    return items;
+  }
+
   // 오답 다시 풀기 (08 문서 8장): 그 단원 오답 목록에서만, 무작위로 최대 10문제. 문제은행에 없는 id는 건너뛴다
   // 예: 오답 [mc05, sa02, mc09] → 3문제 [객관식 2, 주관식 1]
-  //     level "advanced"(U6): 고난이도 오답 목록에서 고난이도 문제만
+  //     level "advanced"(U6): 고난이도 오답 목록에서 고난이도 문제만, level "final"(U8): 그 단원의 종합 오답 목록에서 종합 문제만
   function buildRetry(u, wrongIds, rng, level) {
     var seen = {};
     var list = [];
@@ -270,7 +379,9 @@ var Grammar = (function () {
         list.push(q);
       }
     });
-    return grouped(Random.shuffle(list, rng).slice(0, RETRY_MAX), rng);
+    var items = grouped(Random.shuffle(list, rng).slice(0, RETRY_MAX), rng);
+    if (isFinal(level)) items.forEach(function (item) { item.unitId = u.id; });
+    return items;
   }
 
   // ===== 채점 (08 문서 5장, 설명서 6장) =====
@@ -332,10 +443,11 @@ var Grammar = (function () {
   }
 
   // 점수 (08 문서 5장): 맞은 개수 × (100 ÷ 문제 수), 반올림. 10문제면 맞은 개수 × 10
-  // 채점 보류는 판정 전까지 맞은 개수에 넣지 않는다 (0점). 통과: 80점 이상 (level "advanced"는 90점 이상, U6)
+  // 채점 보류는 판정 전까지 맞은 개수에 넣지 않는다 (0점). 통과: 80점 이상 (level "advanced"는 90점 이상 U6, "final"도 90점 이상 U8)
   // 예: [맞음 ×8, 보류, 틀림] → { total: 10, correct: 8, wrong: 1, pending: 1, score: 80, passed: true }
   //     [맞음 ×7, 보류 ×2, 틀림] → score 70, passed false (보류를 맞음으로 판정하면 다시 계산해 80, 통과)
   //     [맞음 ×8, 틀림 ×2], "advanced" → score 80, passed false (고난이도는 9개 이상)
+  //     [맞음 ×18, 틀림 ×2], "final" → score 90, passed true / [맞음 ×17, 틀림 ×3], "final" → score 85, passed false
   function summarize(results, level) {
     var count = { total: results.length, correct: 0, wrong: 0, pending: 0 };
     results.forEach(function (r) {
@@ -348,29 +460,34 @@ var Grammar = (function () {
     return count;
   }
 
-  // ===== 저장 (08 문서 7장: AppData.grammar[학생] = { history, scores, wrong, advanced: { history, scores, wrong } }) =====
+  // ===== 저장 (08 문서 7장: AppData.grammar[학생] = { history, scores, wrong,
+  //   advanced: { history, scores, wrong }(U6), final: { history, scores, wrong }(U8) }) =====
+  // 종합(final): history·wrong은 문제의 단원별, scores는 그 시험에 들어간 단원마다 같은 점수를 하나씩 넣는다 (👑 계산)
 
   // 학생의 문법 자료. 없거나 모양이 틀린 칸은 빈 칸으로 만든다 (자료를 바꿀 때 쓴다)
-  // 돌려주는 것은 기본 칸 (고난이도 칸은 bucket(s, "advanced"))
+  // 돌려주는 것은 기본 칸 (고난이도 칸은 bucket(s, "advanced"), 종합 칸은 bucket(s, "final"))
   function state(data, studentId) {
     if (!isObject(data.grammar)) data.grammar = {};
     if (!isObject(data.grammar[studentId])) data.grammar[studentId] = {};
     var s = data.grammar[studentId];
     ["history", "scores", "wrong"].forEach(function (k) { if (!isObject(s[k])) s[k] = {}; });
-    if (!isObject(s.advanced)) s.advanced = {};
-    ["history", "scores", "wrong"].forEach(function (k) { if (!isObject(s.advanced[k])) s.advanced[k] = {}; });
+    ["advanced", "final"].forEach(function (level) {
+      if (!isObject(s[level])) s[level] = {};
+      ["history", "scores", "wrong"].forEach(function (k) { if (!isObject(s[level][k])) s[level][k] = {}; });
+    });
     return s;
   }
 
-  // state로 만든 학생 자료에서 그 수준의 칸. 예: bucket(s, "advanced") → s.advanced, bucket(s) → s
+  // state로 만든 학생 자료에서 그 수준의 칸. 예: bucket(s, "advanced") → s.advanced, bucket(s, "final") → s.final, bucket(s) → s
   function bucket(s, level) {
-    return isAdvanced(level) ? s.advanced : s;
+    return isAdvanced(level) ? s.advanced : isFinal(level) ? s.final : s;
   }
 
-  // 읽기만 할 때: 학생의 문법 자료 (자료를 바꾸지 않는다). level "advanced"면 고난이도 칸
+  // 읽기만 할 때: 학생의 문법 자료 (자료를 바꾸지 않는다). level "advanced"면 고난이도 칸, "final"이면 종합 칸
   function peek(data, studentId, level) {
     var s = data && isObject(data.grammar) && isObject(data.grammar[studentId]) ? data.grammar[studentId] : {};
-    if (isAdvanced(level)) s = isObject(s.advanced) ? s.advanced : {};
+    var name = levelName(level);
+    if (name !== "basic") s = isObject(s[name]) ? s[name] : {};
     return {
       history: isObject(s.history) ? s.history : {},
       scores: isObject(s.scores) ? s.scores : {},
@@ -399,6 +516,7 @@ var Grammar = (function () {
   // 단원 줄에 보일 것 (08 문서 6장): 최근 점수, 최고 점수, 통과(⭐), 시험을 본 적 있는지
   // 예: 점수 [60, 90, 70] → { last: 70, best: 90, passed: true, tested: true }, 점수 없음 → { last: null, best: null, passed: false, tested: false }
   //     level "advanced"(U6): 고난이도 점수로, 90점 이상이면 passed(🏆). 예: [80, 85] → passed false
+  //     level "final"(U8): 이 단원이 들어간 종합 시험 점수로, 90점 이상이면 passed(👑)
   function unitStats(data, studentId, unitId, level) {
     var list = peek(data, studentId, level).scores[unitId];
     var scores = (Array.isArray(list) ? list : []).filter(function (s) { return isObject(s) && typeof s.score === "number"; });
@@ -413,25 +531,65 @@ var Grammar = (function () {
     return hasAdvanced(unit(unitId)) && unitStats(data, studentId, unitId).passed;
   }
 
-  // 학년 요약: 통과한 단원 수, 전체 단원 수, 고난이도를 통과(🏆)한 단원 수
-  // 예: 중1 10단원 중 3단원 통과, 그 가운데 1단원 고난이도 통과 → { passed: 3, total: 10, advanced: 1 }
+  // 학년 요약: 통과한 단원 수, 전체 단원 수, 고난이도를 통과(🏆)한 단원 수, 종합 시험을 통과(👑)한 단원 수
+  // 예: 중1 10단원 중 3단원 통과, 그 가운데 1단원 고난이도 통과 → { passed: 3, total: 10, advanced: 1, final: 0 }
   function gradeStats(data, studentId, grade) {
     var list = units(grade);
     return {
       passed: list.filter(function (u) { return unitStats(data, studentId, u.id).passed; }).length,
       total: list.length,
-      advanced: list.filter(function (u) { return unitStats(data, studentId, u.id, "advanced").passed; }).length
+      advanced: list.filter(function (u) { return unitStats(data, studentId, u.id, "advanced").passed; }).length,
+      final: list.filter(function (u) { return unitStats(data, studentId, u.id, "final").passed; }).length
     };
   }
 
+  // ===== 종합 시험 단원 고르기 (U8, 08 문서 13장) =====
+
+  // 종합 시험에 고를 수 있는 단원인지: 종합 문제가 있고 고난이도를 통과(🏆)했으면
+  // 예: 고난이도 점수 [90] → true, [80] → false, 고난이도 기록 없음 → false
+  function finalSelectable(data, studentId, unitId) {
+    return hasFinal(unit(unitId)) && unitStats(data, studentId, unitId, "advanced").passed;
+  }
+
+  // 그 학년에서 종합 시험에 고를 수 있는 단원 목록 (단원 순서)
+  function finalUnits(data, studentId, grade) {
+    return units(grade).filter(function (u) { return finalSelectable(data, studentId, u.id); });
+  }
+
+  // 종합 시험이 열린 학년인지: 고를 수 있는 단원(🏆)이 3개 이상
+  // 그래서 [전체](🏆 단원 모두)도 늘 3단원 이상이다
+  function finalOpen(data, studentId, grade) {
+    return finalUnits(data, studentId, grade).length >= FINAL_MIN_UNITS;
+  }
+
+  // 종합 시험을 볼 수 있게 고른 것인지: 모두 고를 수 있는 단원(🏆)이고, 겹치지 않고, 한 학년이고, 3단원 이상
+  // 예: 🏆 단원 [1, 2, 3] 고름 → true, [1, 2] → false, [1, 2, 5(🏆 없음)] → false, [1, 1, 2] → false
+  function finalReady(data, studentId, unitIds) {
+    if (!Array.isArray(unitIds) || unitIds.length < FINAL_MIN_UNITS) return false;
+    var seen = {};
+    var grade = null;
+    return unitIds.every(function (id) {
+      var u = isText(id) && !seen[id] ? unit(id) : null;
+      if (!u || !finalSelectable(data, studentId, id)) return false;
+      if (grade === null) grade = u.grade;
+      seen[id] = true;
+      return u.grade === grade;
+    });
+  }
+
   // 시험 한 번의 기록 (05 문서 2장 Attempt, kind "grammar")
-  // opts = { studentId, unit, retry, level("advanced"면 고난이도, U6), startedAt, endedAt,
+  // opts = { studentId, unit, retry, level("advanced"면 고난이도 U6, "final"이면 종합 U8), startedAt, endedAt,
+  //          units(종합 시험: 고른 단원 목록, 이때 unit은 없어도 된다),
   //          results: [{ item, given(쓴 글 / 고른 보기 번호), correct, ai, feedback }] }
   // 고난이도 기록에만 level: "advanced"를 넣는다 (기본 기록 모양은 U4·U5 그대로)
+  // 종합 기록(U8)은 level: "final", 문제마다 unitId(그 문제의 단원). 종합 시험은 unitId: null, unitIds(고른 단원, 단원 순서), grade
+  //   종합 오답 다시 풀기는 단원 하나라서 unitId만 (고난이도와 같다)
   // 문제별 결과 items: { questionId, type, given(객관식은 고른 보기 글), correct(true·false·null=채점 보류),
   //   ai(null 바로 채점 · "accepted" AI 인정 · "rejected" AI 오답 · "pending" 채점 보류), feedback(AI 한 줄 의견, 있을 때만) }
   // result: 시험은 "pass"·"fail", 오답 다시 풀기는 "done" (점수·⭐에 넣지 않는다)
   function toAttempt(opts) {
+    var level = levelName(opts.level);
+    var finalTest = level === "final" && !opts.retry && Array.isArray(opts.units);
     var items = opts.results.map(function (r) {
       var q = r.item.question;
       var item = {
@@ -442,15 +600,17 @@ var Grammar = (function () {
         ai: r.ai || null
       };
       if (r.feedback) item.feedback = String(r.feedback);
+      if (level === "final") item.unitId = r.item.unitId || (opts.unit ? opts.unit.id : null);
       return item;
     });
-    var sum = summarize(items, opts.level);
+    var sum = summarize(items, level);
+    var chosen = finalTest ? opts.units.slice().sort(function (a, b) { return a.order - b.order; }) : null;
     var attempt = {
       id: AppStorage.newId(),
       studentId: opts.studentId,
       kind: "grammar",
-      unitId: opts.unit.id,
-      grade: opts.unit.grade,
+      unitId: finalTest ? null : opts.unit.id,
+      grade: finalTest ? (chosen.length > 0 ? chosen[0].grade : null) : opts.unit.grade,
       retry: !!opts.retry,
       startedAt: opts.startedAt,
       endedAt: opts.endedAt,
@@ -461,7 +621,8 @@ var Grammar = (function () {
       result: opts.retry ? "done" : (sum.passed ? "pass" : "fail"),
       items: items
     };
-    if (isAdvanced(opts.level)) attempt.level = "advanced";
+    if (level !== "basic") attempt.level = level;
+    if (finalTest) attempt.unitIds = chosen.map(function (u) { return u.id; });
     return attempt;
   }
 
@@ -483,21 +644,28 @@ var Grammar = (function () {
   // - 채점 보류는 오답 목록에 넣지도 지우지도 않는다 (판정할 때 정한다)
   // 예: 시험에서 mc05 틀림 → wrong["m1-g02"]에 "m1-g02-mc05", 오답 다시 풀기에서 mc05 맞힘 → 목록에서 지움
   //     고난이도 기록(level "advanced")은 고난이도 칸(advanced.history·scores·wrong)에 넣는다
+  //     종합 기록(level "final", U8)은 종합 칸에: 출제 기록·오답은 문제의 단원별로, 점수는 고른 단원마다 같은 점수를 하나씩
+  //     예: 1·3·4단원 종합 시험 90점 → final.scores의 m1-g01·m1-g03·m1-g04에 각각 90 (세 단원 모두 👑)
   function record(data, attempt, nowMs) {
     var s = bucket(state(data, attempt.studentId), levelOf(attempt));
-    var unitId = attempt.unitId;
     data.attempts.push(attempt);
     if (!attempt.retry) {
-      if (!isObject(s.history[unitId])) s.history[unitId] = {};
-      var h = s.history[unitId];
       attempt.items.forEach(function (it) {
+        var unitId = itemUnitOf(attempt, it);
+        if (!isText(unitId)) return;
+        if (!isObject(s.history[unitId])) s.history[unitId] = {};
+        var h = s.history[unitId];
         var old = isObject(h[it.questionId]) ? h[it.questionId] : {};
         h[it.questionId] = { lastShown: nowMs, shownCount: (typeof old.shownCount === "number" ? old.shownCount : 0) + 1 };
       });
-      if (!Array.isArray(s.scores[unitId])) s.scores[unitId] = [];
-      s.scores[unitId].push({ at: attempt.endedAt, score: attempt.score, attemptId: attempt.id });
+      unitsOf(attempt).forEach(function (unitId) {
+        if (!Array.isArray(s.scores[unitId])) s.scores[unitId] = [];
+        s.scores[unitId].push({ at: attempt.endedAt, score: attempt.score, attemptId: attempt.id });
+      });
     }
     attempt.items.forEach(function (it) {
+      var unitId = itemUnitOf(attempt, it);
+      if (!isText(unitId)) return;
       if (it.correct === false) addWrong(s, unitId, it.questionId);
       else if (it.correct === true && attempt.retry) removeWrong(s, unitId, it.questionId);
     });
@@ -524,6 +692,7 @@ var Grammar = (function () {
   // - 맞음: 오답 다시 풀기였으면 오답 목록에서 지운다 / 틀림: 오답 목록에 더한다
   // 예: 맞음 7·보류 1·틀림 2(70점) → 보류를 맞음으로 → 맞음 8, 80점, "pass", 점수 목록의 그 시험도 80
   //     고난이도 기록은 90점 기준으로 다시 계산하고 고난이도 칸의 점수·오답 목록을 고친다
+  //     종합 기록(U8)도 90점 기준. 고른 단원마다 넣은 점수를 모두 고치고, 오답은 그 문제의 단원 목록에 넣는다
   function judge(data, attemptId, index, verdict, nowIso) {
     var attempt = findAttempt(data, attemptId);
     var it = attempt && Array.isArray(attempt.items) ? attempt.items[index] : null;
@@ -538,33 +707,40 @@ var Grammar = (function () {
     attempt.score = sum.score;
     if (!attempt.retry) attempt.result = sum.passed ? "pass" : "fail";
     var s = bucket(state(data, attempt.studentId), level);
-    var list = s.scores[attempt.unitId];
-    if (!attempt.retry && Array.isArray(list)) {
-      list.forEach(function (entry) {
-        if (isObject(entry) && entry.attemptId === attempt.id) entry.score = sum.score;
+    if (!attempt.retry) {
+      unitsOf(attempt).forEach(function (unitId) {
+        var list = s.scores[unitId];
+        if (!Array.isArray(list)) return;
+        list.forEach(function (entry) {
+          if (isObject(entry) && entry.attemptId === attempt.id) entry.score = sum.score;
+        });
       });
     }
-    if (it.correct) {
-      if (attempt.retry) removeWrong(s, attempt.unitId, it.questionId);
-    } else {
-      addWrong(s, attempt.unitId, it.questionId);
+    var itemUnit = itemUnitOf(attempt, it);
+    if (isText(itemUnit)) {
+      if (it.correct) {
+        if (attempt.retry) removeWrong(s, itemUnit, it.questionId);
+      } else {
+        addWrong(s, itemUnit, it.questionId);
+      }
     }
     return true;
   }
 
   // 출제 기록 초기화 (설명서 5-5, 설정 화면): unitId가 있으면 그 단원만, 없으면(null) 모든 단원
-  // 기본·고난이도 출제 기록을 함께 지운다 (U6). 점수·오답 목록·시험 기록은 그대로 둔다
+  // 기본·고난이도(U6)·종합(U8) 출제 기록을 함께 지운다. 점수·오답 목록·시험 기록은 그대로 둔다
   function resetHistory(data, studentId, unitId) {
     var s = state(data, studentId);
-    [s, s.advanced].forEach(function (b) {
+    [s, s.advanced, s.final].forEach(function (b) {
       if (unitId) delete b.history[unitId];
       else b.history = {};
     });
   }
 
-  // 출제 기록이 있는 문제 수 (기본 + 고난이도). 예: 한 번 본 단원(10문제) → 10, 고난이도도 한 번 → 20
+  // 출제 기록이 있는 문제 수 (기본 + 고난이도 + 종합). 예: 한 번 본 단원(10문제) → 10, 고난이도도 한 번 → 20
+  //     종합 시험에서 그 단원 문제 5개가 나왔으면 → 25
   function shownCount(data, studentId, unitId) {
-    return ["basic", "advanced"].reduce(function (total, level) {
+    return ["basic", "advanced", "final"].reduce(function (total, level) {
       var h = peek(data, studentId, level).history;
       var ids = unitId ? [unitId] : Object.keys(h);
       return total + ids.reduce(function (sum, id) { return sum + (isObject(h[id]) ? Object.keys(h[id]).length : 0); }, 0);
@@ -589,6 +765,10 @@ var Grammar = (function () {
   var api = {
     PASS_SCORE: PASS_SCORE,
     ADVANCED_PASS_SCORE: ADVANCED_PASS_SCORE,
+    FINAL_PASS_SCORE: FINAL_PASS_SCORE,
+    FINAL_PLAN: FINAL_PLAN,
+    FINAL_TOTAL: FINAL_TOTAL,
+    FINAL_MIN_UNITS: FINAL_MIN_UNITS,
     RETRY_MAX: RETRY_MAX,
     TYPES: TYPES,
     TYPE_LABEL: TYPE_LABEL,
@@ -603,15 +783,27 @@ var Grammar = (function () {
     questionOf: questionOf,
     questionIn: questionIn,
     isAdvanced: isAdvanced,
+    isFinal: isFinal,
+    levelName: levelName,
     levelOf: levelOf,
     passScoreOf: passScoreOf,
     hasAdvanced: hasAdvanced,
     levelLabel: levelLabel,
+    hasFinal: hasFinal,
+    unitsOf: unitsOf,
+    itemUnitOf: itemUnitOf,
+    attemptLabel: attemptLabel,
     advancedOpen: advancedOpen,
+    finalSelectable: finalSelectable,
+    finalUnits: finalUnits,
+    finalOpen: finalOpen,
+    finalReady: finalReady,
     pick: pick,
     shuffleOptions: shuffleOptions,
     buildTest: buildTest,
     buildRetry: buildRetry,
+    finalShares: finalShares,
+    buildFinalTest: buildFinalTest,
     norm: norm,
     matches: matches,
     grade: grade,

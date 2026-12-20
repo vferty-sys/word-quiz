@@ -22,6 +22,11 @@ var Deco = (function () {
       '<path d="M7 3.5h10v5a5 5 0 0 1-10 0z" fill="#E0A82E"/>' +
       '<path d="M10.6 13.4h2.8l.5 3.6h-3.8z" fill="#E0A82E"/>' +
       '<rect x="7.5" y="17" width="9" height="3.5" rx="1" fill="#C98F1E"/></g>',
+    // 종합 시험 통과(U8) 왕관: 뾰족한 세 봉우리 · 띠 · 보석 (코드로 그린 도형)
+    crown: '<g stroke="#8A5A0B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">' +
+      '<path d="M3.5 8l4.3 4 4.2-7 4.2 7 4.3-4-1.6 9.5H5.1z" fill="#E0A82E"/>' +
+      '<rect x="5" y="17.5" width="14" height="3" rx="1" fill="#C98F1E"/>' +
+      '<circle cx="12" cy="13.2" r="1.3" fill="#E0564A"/></g>',
     heart: '<path d="' + HEART + '" fill="#E0564A"/>',
     heartEmpty: '<path d="' + HEART + '" fill="none" stroke="#C9C2B3" stroke-width="1.8"/>'
   };

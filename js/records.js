@@ -107,6 +107,8 @@ var Records = (function () {
   //     오답 다시 풀기 5문제 중 3개 → { kindLabel: "오답 다시 풀기", resultLabel: "끝", passed: false, score: "3 / 5" }
   //     고난이도(level "advanced", U6) 시험 10문제 중 9개 → { kindLabel: "고난이도 시험", resultLabel: "통과 🏆", advanced: true, ... }
   //     고난이도 오답 다시 풀기 → { kindLabel: "고난이도 오답 다시 풀기", resultLabel: "끝" }
+  //     종합 시험(level "final", U8) 1·3·4단원 20문제 중 18개 → { unitName: "중1 문법 종합 시험 (1·3·4단원)", kindLabel: "종합 시험",
+  //       resultLabel: "통과 👑", final: true, score: "90점 (18 / 20)" }
   function grammarList(data) {
     // 끝난 시각이 같으면 나중에 저장한 것이 위로
     return data.attempts
@@ -121,13 +123,17 @@ var Records = (function () {
         var retry = !!a.retry;
         var hasGrammar = typeof Grammar !== "undefined";
         var advanced = a.level === "advanced";
+        var fin = a.level === "final";
+        var finalTest = fin && Array.isArray(a.unitIds);
         return {
           attempt: a,
           when: dateLabel(a.endedAt),
-          unitName: hasGrammar ? Grammar.unitLabel(a.unitId) : "문법 " + a.unitId,
-          kindLabel: (advanced ? "고난이도 " : "") + (retry ? "오답 다시 풀기" : "시험"),
-          resultLabel: retry ? "끝" : a.result === "pass" ? (advanced ? "통과 🏆" : "통과") : "실패",
+          unitName: hasGrammar ? (finalTest ? Grammar.attemptLabel(a) : Grammar.unitLabel(a.unitId))
+            : "문법 " + (finalTest ? "종합 시험" : a.unitId),
+          kindLabel: (advanced ? "고난이도 " : fin ? "종합 " : "") + (retry ? "오답 다시 풀기" : "시험"),
+          resultLabel: retry ? "끝" : a.result === "pass" ? (advanced ? "통과 🏆" : fin ? "통과 👑" : "통과") : "실패",
           advanced: advanced,
+          final: fin,
           passed: !retry && a.result === "pass",
           score: retry ? a.correct + " / " + a.total : a.score + "점 (" + a.correct + " / " + a.total + ")",
           pending: a.items.filter(function (it) { return !!it && it.correct === null; }).length,

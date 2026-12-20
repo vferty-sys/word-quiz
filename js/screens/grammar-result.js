@@ -5,6 +5,9 @@
 //   판정하면 점수·통과(⭐)·오답 목록을 다시 계산한다 (js/grammar.js judge). 기록 화면도 같은 판정 칸을 쓴다
 // 고난이도(U6, 08 문서 11장): 90점 이상이면 "고난이도 통과!" + 🏆, 버튼은 [고난이도 다시 보기]·[고난이도 오답 다시 풀기]
 //   기본 시험을 통과했고 고난이도가 있는 단원이면 [고난이도 도전]
+// 종합 시험(U8, 08 문서 13장): 90점 이상이면 "종합 시험 통과!" + 👑와 👑를 받은 단원, 버튼은 [같은 단원으로 다시 보기]·[단원 다시 고르기]
+//   틀린 문제는 단원별 종합 오답 목록에 모여서 [오답노트에서 종합 오답 풀기]. 문제마다 그 문제의 단원으로 문제를 찾는다
+//   종합 오답 다시 풀기(단원 하나) 결과는 고난이도 오답 다시 풀기와 같은 모양
 // params = { attemptId, attempt(저장하지 못했을 때 보여 줄 기록), from, saveMessage,
 //            unlocked(이 화면에서 비밀번호를 이미 넣음), quiet(판정한 뒤 다시 그릴 때: 칭찬·소리를 다시 하지 않는다) }
 
@@ -25,6 +28,14 @@ Screens.grammarResult = (function () {
     "고난이도 클리어! 이 단원은 완전히 네 거야",
     "어려운 문제를 이렇게 잘 풀다니, 대단해 👏",
     "{stage} 🏆 획득! 꼼꼼하게 읽은 덕분이야"
+  ];
+  // 종합 시험 통과 칭찬 (U8)
+  var FINAL_LINES = [
+    "{stage} 통과! 👑 여러 단원을 한 번에 해냈어",
+    "단원이 섞여도 안 헷갈렸네? 진짜 실력이다",
+    "👑 획득! 이 단원들은 이제 완전히 네 거야",
+    "함정까지 다 피했어. 정말 대단해 👏",
+    "{stage} 클리어! 차근차근 쌓은 덕분이야 📈"
   ];
   var MARK = {
     correct: ["review-correct", "맞음"],
@@ -144,7 +155,7 @@ Screens.grammarResult = (function () {
   // judgeCtx가 없으면 판정 칸을 두지 않는다 (저장하지 못한 기록)
   function reviewItem(attempt, index, judgeCtx) {
     var it = attempt.items[index];
-    var u = Grammar.unit(attempt.unitId);
+    var u = Grammar.unit(Grammar.itemUnitOf(attempt, it)); // 종합 시험은 문제마다 단원이 다르다 (U8)
     var q = Grammar.questionOf(u, it.questionId);
     var mark = it.correct === true ? MARK.correct : it.correct === false ? MARK.wrong : MARK.pending;
     var li = el("li", "review-item " + mark[0]);
@@ -195,10 +206,13 @@ Screens.grammarResult = (function () {
       return;
     }
 
-    var u = Grammar.unit(attempt.unitId);
+    var u = Grammar.unit(attempt.unitId); // 여러 단원 종합 시험이면 null
     var studentId = attempt.studentId;
     var level = Grammar.levelOf(attempt);
     var advanced = level === "advanced";
+    var isFinal = level === "final";
+    var finalIds = Grammar.unitsOf(attempt);
+    var finalTest = isFinal && !attempt.retry && Array.isArray(attempt.unitIds);
     var passed = !attempt.retry && attempt.result === "pass";
     var celebrateNow = passed && !params.quiet;
 
@@ -217,12 +231,12 @@ Screens.grammarResult = (function () {
     };
 
     var box = el("div", "result-box grammar-result " + (attempt.retry ? "result-done" : passed ? "result-pass" : "result-fail") +
-      (advanced ? " grammar-result-advanced" : ""));
+      (advanced ? " grammar-result-advanced" : "") + (isFinal ? " grammar-result-final" : ""));
     if (celebrateNow && typeof Cheer !== "undefined") {
       cheer = Cheer.one({
         data: App.data,
-        stage: u ? u.title : "문법",
-        lines: advanced ? ADVANCED_LINES : LINES,
+        stage: finalTest ? "종합 시험" : u ? u.title : "문법",
+        lines: advanced ? ADVANCED_LINES : isFinal ? FINAL_LINES : LINES,
         rng: api.rng,
         clock: api.clock,
         say: function (text, who, onDone) { Sound.cheer(text, who, onDone); },
@@ -232,22 +246,29 @@ Screens.grammarResult = (function () {
     }
     if (celebrateNow) Sound.effect("pass");
 
-    var title = el("h1", "", attempt.retry ? (advanced ? "고난이도 오답 다시 풀기 끝!" : "오답 다시 풀기 끝!")
-      : passed ? (advanced ? "고난이도 통과!" : "통과!") : "아쉬워요! 다시 도전해 봐요");
+    var title = el("h1", "", attempt.retry ? (advanced ? "고난이도 오답 다시 풀기 끝!" : isFinal ? "종합 오답 다시 풀기 끝!" : "오답 다시 풀기 끝!")
+      : passed ? (advanced ? "고난이도 통과!" : isFinal ? "종합 시험 통과!" : "통과!") : "아쉬워요! 다시 도전해 봐요");
     title.id = "result-title";
     box.appendChild(title);
-    var unitLine = el("p", "result-unit", Grammar.levelLabel(attempt.unitId, level));
+    var unitLine = el("p", "result-unit", Grammar.attemptLabel(attempt));
     unitLine.id = "result-unit";
     box.appendChild(unitLine);
     box.appendChild(scoreLine(attempt));
 
     if (passed) {
       var badge = el("p", "result-complete result-badge");
-      badge.id = advanced ? "result-trophy" : "result-star";
-      badge.appendChild(Deco.icon(advanced ? "trophy" : "star", 28));
-      badge.appendChild(document.createTextNode(advanced ? "고난이도 통과" : "단원 통과"));
+      badge.id = advanced ? "result-trophy" : isFinal ? "result-crown" : "result-star";
+      badge.appendChild(Deco.icon(advanced ? "trophy" : isFinal ? "crown" : "star", 28));
+      badge.appendChild(document.createTextNode(advanced ? "고난이도 통과" : isFinal ? "종합 시험 통과" : "단원 통과"));
       if (celebrateNow) badge.classList.add("complete-pulse");
       box.appendChild(badge);
+    }
+    // 종합 시험 통과: 👑를 받은 단원 (단원 순서). 예: "👑 받은 단원: 1. be동사 · 3. 명사와 관사 · 4. 대명사"
+    if (passed && finalTest) {
+      var crowned = el("p", "result-crown-units", "👑 받은 단원: " + finalIds.map(Grammar.unit).filter(function (x) { return !!x; })
+        .map(Grammar.unitTitle).join(" · "));
+      crowned.id = "result-crown-units";
+      box.appendChild(crowned);
     }
 
     var pending = Grammar.pendingCount(attempt);
@@ -259,7 +280,7 @@ Screens.grammarResult = (function () {
     }
     if (attempt.retry) {
       var left = Grammar.wrongCount(App.data, studentId, attempt.unitId, level);
-      var retryNote = el("p", "result-retry-note", "맞힌 문제는 오답노트에서 지웠어요 · 남은 " + (advanced ? "고난이도 " : "") +
+      var retryNote = el("p", "result-retry-note", "맞힌 문제는 오답노트에서 지웠어요 · 남은 " + (advanced ? "고난이도 " : isFinal ? "종합 " : "") +
         "틀린 문제 " + left + "개");
       retryNote.id = "result-retry-note";
       box.appendChild(retryNote);
@@ -271,11 +292,34 @@ Screens.grammarResult = (function () {
     }
 
     // 버튼: [고난이도 도전](기본 통과, U6) [다시 시험 보기] [오답 다시 풀기 (N문제)] [단원으로] [홈으로] (오답노트에서 왔으면 [오답노트로])
-    // 고난이도 결과면 [고난이도 다시 보기] [고난이도 오답 다시 풀기 (N문제)]
+    // 고난이도 결과면 [고난이도 다시 보기] [고난이도 오답 다시 풀기 (N문제)], 종합 오답 다시 풀기 결과면 [종합 오답 다시 풀기 (N문제)]
+    // 종합 시험 결과(U8)면 [같은 단원으로 다시 보기] [단원 다시 고르기] [오답노트에서 종합 오답 풀기](틀린 문제가 있으면) [홈으로]
     // 문제마다 보기가 길어서 버튼은 점수 바로 아래에 둔다
     var actions = el("div", "actions");
     var wrong = u ? Grammar.wrongCount(App.data, studentId, u.id, level) : 0;
-    if (u && passed && !advanced && Grammar.hasAdvanced(u) && saved) {
+    if (finalTest) {
+      var grade = attempt.grade;
+      if (Grammar.finalReady(App.data, studentId, finalIds)) {
+        var sameBtn = el("button", "btn" + (passed ? "" : " btn-primary"), "같은 단원으로 다시 보기");
+        sameBtn.id = "btn-final-again";
+        sameBtn.addEventListener("click", function () {
+          leave("grammarTest", { level: "final", unitIds: finalIds, grade: grade, from: "final" });
+        });
+        actions.appendChild(sameBtn);
+      }
+      var pickBtn = el("button", "btn", "단원 다시 고르기");
+      pickBtn.id = "btn-final-pick";
+      pickBtn.addEventListener("click", function () { leave("grammarFinal", { grade: grade, unitIds: finalIds }); });
+      actions.appendChild(pickBtn);
+      var finalWrong = finalIds.reduce(function (n, id) { return n + Grammar.wrongCount(App.data, studentId, id, "final"); }, 0);
+      if (finalWrong > 0) {
+        var noteGo = el("button", "btn", "오답노트에서 종합 오답 풀기");
+        noteGo.id = "btn-final-wrong";
+        noteGo.addEventListener("click", function () { leave("wrongNote", { tab: "grammar" }); });
+        actions.appendChild(noteGo);
+      }
+    }
+    if (u && passed && level === "basic" && Grammar.hasAdvanced(u) && saved) {
       var goBtn = el("button", "btn btn-primary btn-advanced-go");
       goBtn.id = "btn-advanced-go";
       goBtn.appendChild(Deco.icon("trophy", 26));
@@ -293,11 +337,12 @@ Screens.grammarResult = (function () {
     }
     if (u && wrong > 0) {
       var retryBtn = el("button", "btn" + (attempt.retry ? " btn-primary" : ""),
-        (advanced ? "고난이도 오답 다시 풀기 (" : "오답 다시 풀기 (") + Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
+        (advanced ? "고난이도 오답 다시 풀기 (" : isFinal ? "종합 오답 다시 풀기 (" : "오답 다시 풀기 (") +
+        Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
       retryBtn.id = "btn-grammar-retry";
       retryBtn.addEventListener("click", function () {
         var next = { unitId: u.id, retry: true, from: params.from === "wrongNote" ? "wrongNote" : "unit" };
-        if (advanced) next.level = "advanced";
+        if (level !== "basic") next.level = level;
         leave("grammarTest", next);
       });
       actions.appendChild(retryBtn);

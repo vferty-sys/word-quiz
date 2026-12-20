@@ -8,7 +8,9 @@ var AppStorage = (function () {
   // 3: 문법 칸(grammar)과 문법 학년 탭(settings.lastGrammarGrade)을 더했다 (U4, 2026-12-19). 옛 자료(1·2)는 빈 칸을 채운다
   // 4: 문법 고난이도 칸(grammar[학생].advanced)과 고난이도 기록(level: "advanced")을 더했다 (U6, 2026-12-19).
   //    옛 자료(1·2·3)는 그대로 읽고, 고난이도 칸은 js/grammar.js가 처음 쓸 때 만든다
-  var VERSION = 4;
+  // 5: 문법 종합 시험 칸(grammar[학생].final)과 종합 기록(level: "final", unitIds)을 더했다 (U8, 2026-12-20).
+  //    옛 자료(1~4)는 그대로 읽고, 종합 칸은 js/grammar.js가 처음 쓸 때 만든다
+  var VERSION = 5;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -39,7 +41,9 @@ var AppStorage = (function () {
       // lastGrade: 홈 단어 칸에서 마지막으로 본 학년 탭 (U2), lastGrammarGrade: 홈 문법 칸에서 마지막으로 본 학년 탭 (U4)
       settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1" },
       lastBackupAt: null,
-      grammar: {} // 문법: { [학생 id]: { history, scores, wrong, advanced: { history, scores, wrong } } } (U4·U6, 08 문서 7·11장. 계산은 js/grammar.js)
+      // 문법: { [학생 id]: { history, scores, wrong, advanced: { history, scores, wrong }, final: { history, scores, wrong } } }
+      // (U4·U6·U8, 08 문서 7·11·13장. 계산은 js/grammar.js)
+      grammar: {}
     };
   }
 
@@ -48,18 +52,22 @@ var AppStorage = (function () {
   // moved: 중1로 옮긴 단어장 수, clash: 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장 이름 (U2, version 1 → 2)
   // grammar: 문법 칸을 새로 더했다 (U4, version 1·2 → 3)
   // advanced: 문법 고난이도가 생겼다 (U6, version 3 → 4. version 1·2 자료는 grammar 안내가 대신한다)
+  // final: 문법 종합 시험이 생겼다 (U8, version 3·4 → 5. version 1·2 자료는 grammar 안내가 대신한다)
   function newReport() {
-    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false };
+    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false };
   }
 
-  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, advanced, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
-  // 문법 칸 안내(grammar)와 고난이도 안내(advanced)는 저장된 자료를 바꿀 때만 (예전 앱으로 못 여는 것을 알리고 바꾸기 전 백업을 권한다).
-  // 옛 백업 파일을 가져올 때는 그 파일이 곧 바꾸기 전 자료라서 이 두 안내를 하지 않는다
+  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, advanced, final, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
+  // 문법 칸 안내(grammar)·고난이도 안내(advanced)·종합 시험 안내(final)는 저장된 자료를 바꿀 때만
+  // (예전 앱으로 못 여는 것을 알리고 바꾸기 전 백업을 권한다).
+  // 옛 백업 파일을 가져올 때는 그 파일이 곧 바꾸기 전 자료라서 이 안내들을 하지 않는다
   function upgradeOf(report, rawBefore) {
-    var grammar = report.grammar && typeof rawBefore === "string";
-    var advanced = report.advanced && !report.grammar && typeof rawBefore === "string";
-    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced) return null;
-    return { names: report.converted, moved: report.moved, clash: report.clash, grammar: grammar, advanced: advanced, rawBefore: rawBefore };
+    var stored = typeof rawBefore === "string";
+    var grammar = report.grammar && stored;
+    var advanced = report.advanced && !report.grammar && stored;
+    var fin = report.final && !report.grammar && stored;
+    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced && !fin) return null;
+    return { names: report.converted, moved: report.moved, clash: report.clash, grammar: grammar, advanced: advanced, final: fin, rawBefore: rawBefore };
   }
 
   // 옛 자료에서 빠진 필드는 기본값으로 채우고, 옛 모양은 지금 모양(VERSION)으로 바꾼다. 있는 값은 되도록 건드리지 않는다
@@ -87,6 +95,8 @@ var AppStorage = (function () {
     if (!(oldVersion >= 3)) r.grammar = true;
     // 고난이도 (U6): 바꿀 모양은 없다. 고난이도 칸은 js/grammar.js가 처음 쓸 때 만든다 (안내만 한 번)
     if (!(oldVersion >= 4)) r.advanced = true;
+    // 종합 시험 (U8): 바꿀 모양은 없다. 종합 칸은 js/grammar.js가 처음 쓸 때 만든다 (안내만 한 번)
+    if (!(oldVersion >= 5)) r.final = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
     });
@@ -240,9 +250,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1·2·3·4 파일을 모두 받는다 (05 문서 2장)
-  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, rawBefore: null }, 아니면 null
-  // 예: "{" → corrupt, { version: 5 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~5 파일을 모두 받는다 (05 문서 2장)
+  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, final: false, rawBefore: null }, 아니면 null
+  // 예: "{" → corrupt, { version: 6 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);

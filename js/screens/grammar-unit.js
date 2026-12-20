@@ -5,6 +5,8 @@
 // 왼쪽은 개념 카드, 오른쪽은 안내 친구와 점수·[시험 시작] (개념 카드를 내려 읽어도 오른쪽이 따라와서 버튼이 늘 보인다)
 // 고난이도 줄(U6, 08 문서 11장): 왼쪽 개념 카드 바로 위 (오른쪽 칸 아래에 두면 첫 화면 밖으로 밀려서. 오른쪽 칸은 그대로)
 //   기본 시험 ⭐가 없으면 🔒 안내, 있으면 고난이도 점수·🏆·[고난이도 시험 시작]·고난이도 틀린 문제가 있으면 [고난이도 오답 다시 풀기 (N문제)]
+//   종합 시험(U8, 08 문서 13장): 🏆를 받은 단원에 종합 문제가 있으면 고난이도 줄 아래에 👑 줄 (종합 시험은 홈 [종합 시험]에서 여러 단원을 골라 본다)
+//     종합 통과면 👑 통과, 아니면 안내. 이 단원의 종합 틀린 문제가 있으면 [종합 오답 다시 풀기 (N문제)]
 // params = { unitId }
 
 Screens.grammarUnit = (function () {
@@ -15,6 +17,7 @@ Screens.grammarUnit = (function () {
     passed: "이미 ⭐ 받았어! 다시 보면 안 나온 문제부터 나와",
     advanced: "⭐ 받았으니 고난이도가 열렸어! 함정 문제야, {need}개 이상 맞히면 🏆",
     trophy: "⭐에 🏆까지! 이 단원은 정말 잘 알고 있구나",
+    crown: "⭐ 🏆 👑 다 모았어! 이 단원은 완벽해",
     wrong: " 틀린 문제는 [오답 다시 풀기]로 따로 연습할 수 있어"
   };
 
@@ -182,13 +185,61 @@ Screens.grammarUnit = (function () {
     return box;
   }
 
+  // 종합 시험 줄 (U8): 🏆를 받았거나 이 단원의 종합 틀린 문제가 있을 때만 (종합 문제가 없는 단원은 그리지 않는다)
+  // 👑 통과면 "종합 시험 통과", 아니면 "🏆 단원을 3단원 이상 모아 홈 [종합 시험]에서 볼 수 있어요"
+  function finalBox(u, leave) {
+    var studentId = App.data.currentStudentId;
+    if (!Grammar.hasFinal(u)) return null;
+    var trophy = Grammar.unitStats(App.data, studentId, u.id, "advanced").passed;
+    var wrong = Grammar.wrongCount(App.data, studentId, u.id, "final");
+    if (!trophy && wrong === 0) return null;
+    var box = el("section", "grammar-advanced grammar-final-box");
+    box.id = "grammar-final-box";
+    var info = el("div", "advanced-info");
+    box.appendChild(info);
+    var head = el("h2", "advanced-title");
+    head.appendChild(Deco.icon("crown", 30));
+    head.appendChild(document.createTextNode("종합 시험"));
+    info.appendChild(head);
+    var stats = Grammar.unitStats(App.data, studentId, u.id, "final");
+    var stat = el("p", "unit-stat");
+    stat.id = "final-stat";
+    if (stats.tested) {
+      stat.appendChild(document.createTextNode("최근 " + stats.last + "점 · 최고 " + stats.best + "점"));
+      if (stats.passed) {
+        var badge = el("span", "unit-passed advanced-passed");
+        badge.appendChild(Deco.icon("crown", 24));
+        badge.appendChild(document.createTextNode("통과"));
+        stat.appendChild(badge);
+      }
+    } else {
+      stat.textContent = "아직 이 단원이 들어간 종합 시험을 보지 않았어요";
+    }
+    info.appendChild(stat);
+    info.appendChild(el("p", "hint", "🏆 단원을 " + Grammar.FINAL_MIN_UNITS + "단원 이상 골라 홈 [종합 시험]에서 봐요 · " +
+      Grammar.FINAL_PASS_SCORE + "점 이상이면 고른 단원 모두 👑"));
+    if (wrong > 0) {
+      var actions = el("div", "actions");
+      var retryBtn = el("button", "btn", "종합 오답 다시 풀기 (" + Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
+      retryBtn.id = "btn-final-retry";
+      retryBtn.addEventListener("click", function () {
+        leave("grammarTest", { unitId: u.id, retry: true, level: "final", from: "unit" });
+      });
+      actions.appendChild(retryBtn);
+      box.appendChild(actions);
+    }
+    return box;
+  }
+
   // 오른쪽 안내 친구: 말풍선 + 얼굴 + 이름 (단원마다 다른 친구)
   // ⭐를 받은 단원에 고난이도가 있으면 고난이도를 권하고, 🏆까지 받았으면 칭찬한다 (U6)
   function guideBox(u) {
     var studentId = App.data.currentStudentId;
     var stats = Grammar.unitStats(App.data, studentId, u.id);
     var trophy = Grammar.unitStats(App.data, studentId, u.id, "advanced").passed;
-    var text = stats.passed && trophy ? GUIDE.trophy
+    var crowned = Grammar.unitStats(App.data, studentId, u.id, "final").passed;
+    var text = stats.passed && trophy && crowned ? GUIDE.crown
+      : stats.passed && trophy ? GUIDE.trophy
       : stats.passed && Grammar.hasAdvanced(u) ? fill(GUIDE.advanced, { need: passNeed(planTotal(u.testPlan), Grammar.ADVANCED_PASS_SCORE) })
       : stats.passed ? GUIDE.passed
       : stats.tested ? fill(GUIDE.again, { best: stats.best })
@@ -238,6 +289,8 @@ Screens.grammarUnit = (function () {
     var layout = el("div", "select-layout");
     var main = el("div", "select-main");
     if (Grammar.hasAdvanced(u)) main.appendChild(advancedBox(u, leave));
+    var fin = finalBox(u, leave);
+    if (fin) main.appendChild(fin);
     main.appendChild(conceptCard(u));
     layout.appendChild(main);
     var side = el("div", "grammar-side");

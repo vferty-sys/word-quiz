@@ -5,6 +5,7 @@
 // 위에 [단어] [문법·영작] 탭 (U4, 08 문서 8장). 문법·영작 칸: 단원별로 틀린 문제(오답 목록)와 [오답 다시 풀기]
 //   오답 다시 풀기는 그 단원 오답 목록에서만 최대 10문제. 맞히면 목록에서 지운다 (js/grammar.js)
 //   고난이도 틀린 문제(U6, 08 문서 11장)는 같은 단원 칸 안에 "고난이도 틀린 문제"로 따로 모으고 [고난이도 오답 다시 풀기]도 따로
+//   종합 시험 틀린 문제(U8, 08 문서 13장)도 그 문제의 단원 칸 안에 "종합 틀린 문제"로 따로 모으고 [종합 오답 다시 풀기]도 따로
 // params = { tab: "word" | "grammar", checked(단어 칸: 체크해 둘 영어 목록) }
 
 Screens.wrongNote = (function () {
@@ -34,22 +35,49 @@ Screens.wrongNote = (function () {
   }
 
   // 단원마다 오답 목록의 문제. 남는 문제가 없는 단원은 뺀다
-  // 예: be동사 단원 오답 ["m1-g01-mc03", "m1-g01-mc03", "없는id"] → [{ unit: be동사, questions: [mc03 문제], advanced: [] }]
-  //     고난이도 오답 ["m1-g01-amc02"]만 있으면 → [{ unit: be동사, questions: [], advanced: [amc02 문제] }]
+  // 예: be동사 단원 오답 ["m1-g01-mc03", "m1-g01-mc03", "없는id"] → [{ unit: be동사, questions: [mc03 문제], advanced: [], final: [] }]
+  //     고난이도 오답 ["m1-g01-amc02"]만 있으면 → [{ unit: be동사, questions: [], advanced: [amc02 문제], final: [] }]
+  //     종합 오답 ["m1-g01-fmc04"]만 있으면 → [{ unit: be동사, questions: [], advanced: [], final: [fmc04 문제] }]
   function grammarGroups() {
     var studentId = App.data.currentStudentId;
     var groups = [];
     Grammar.allUnits().forEach(function (u) {
       var questions = wrongQuestions(u, studentId, "basic");
       var advanced = wrongQuestions(u, studentId, "advanced");
-      if (questions.length > 0 || advanced.length > 0) groups.push({ unit: u, questions: questions, advanced: advanced });
+      var fin = wrongQuestions(u, studentId, "final");
+      if (questions.length > 0 || advanced.length > 0 || fin.length > 0) {
+        groups.push({ unit: u, questions: questions, advanced: advanced, final: fin });
+      }
     });
     return groups;
   }
 
-  // 틀린 문제 수 모두 더하기 (기본 + 고난이도). 예: [{ questions: [3개], advanced: [1개] }, { questions: [2개], advanced: [] }] → 6
+  // 틀린 문제 수 모두 더하기 (기본 + 고난이도 + 종합)
+  // 예: [{ questions: [3개], advanced: [1개], final: [2개] }, { questions: [2개], advanced: [], final: [] }] → 8
   function questionCount(groups) {
-    return groups.reduce(function (n, g) { return n + g.questions.length + g.advanced.length; }, 0);
+    return groups.reduce(function (n, g) { return n + g.questions.length + g.advanced.length + g.final.length; }, 0);
+  }
+
+  // 단원 칸 안의 따로 모은 틀린 문제 (고난이도·종합): 아이콘 · "고난이도 틀린 문제 N개" · [고난이도 오답 다시 풀기 (N문제)] · 문제 목록
+  function levelSection(u, questions, level) {
+    var adv = level === "advanced";
+    var name = adv ? "고난이도" : "종합";
+    var box = el("div", adv ? "wrong-advanced" : "wrong-advanced wrong-final");
+    box.setAttribute("data-level", level);
+    var head = el("div", "wrong-unit-head wrong-advanced-head");
+    var title = el("h3", "wrong-advanced-title");
+    title.appendChild(Deco.icon(adv ? "trophy" : "crown", 24));
+    title.appendChild(document.createTextNode(name + " 틀린 문제 " + questions.length + "개"));
+    head.appendChild(title);
+    var btn = el("button", "btn btn-primary " + (adv ? "btn-unit-adv-retry" : "btn-unit-final-retry"),
+      name + " 오답 다시 풀기 (" + Math.min(questions.length, Grammar.RETRY_MAX) + "문제)");
+    btn.addEventListener("click", function () {
+      App.go("grammarTest", { unitId: u.id, retry: true, level: level, from: "wrongNote" });
+    });
+    head.appendChild(btn);
+    box.appendChild(head);
+    box.appendChild(questionList(questions, adv ? "wrong-advanced-questions" : "wrong-final-questions"));
+    return box;
   }
 
   // 틀린 문제 목록: 문제마다 유형 · 문제 · 정답(영작은 모범답안) · 해설
@@ -88,8 +116,10 @@ Screens.wrongNote = (function () {
       return;
     }
     var anyAdvanced = groups.some(function (g) { return g.advanced.length > 0; });
+    var anyFinal = groups.some(function (g) { return g.final.length > 0; });
+    var apart = (anyAdvanced ? ["고난이도"] : []).concat(anyFinal ? ["종합 시험"] : []);
     screen.appendChild(el("p", "hint", "문법 시험에서 틀린 문제가 단원별로 모여요. [오답 다시 풀기]에서 맞히면 여기서 지워져요." +
-      (anyAdvanced ? " 고난이도 틀린 문제는 단원 칸 안에 따로 모여요." : "")));
+      (apart.length > 0 ? " " + apart.join("·") + " 틀린 문제는 단원 칸 안에 따로 모여요." : "")));
     var area = el("div", "wrong-units");
     area.id = "wrong-units";
     groups.forEach(function (g) {
@@ -109,25 +139,9 @@ Screens.wrongNote = (function () {
       }
       section.appendChild(head);
       if (g.questions.length > 0) section.appendChild(questionList(g.questions, "wrong-questions"));
-      // 고난이도 틀린 문제 (U6): 같은 단원 칸 안에 따로
-      if (g.advanced.length > 0) {
-        var adv = el("div", "wrong-advanced");
-        adv.setAttribute("data-level", "advanced");
-        var advHead = el("div", "wrong-unit-head wrong-advanced-head");
-        var advTitle = el("h3", "wrong-advanced-title");
-        advTitle.appendChild(Deco.icon("trophy", 24));
-        advTitle.appendChild(document.createTextNode("고난이도 틀린 문제 " + g.advanced.length + "개"));
-        advHead.appendChild(advTitle);
-        var advBtn = el("button", "btn btn-primary btn-unit-adv-retry",
-          "고난이도 오답 다시 풀기 (" + Math.min(g.advanced.length, Grammar.RETRY_MAX) + "문제)");
-        advBtn.addEventListener("click", function () {
-          App.go("grammarTest", { unitId: u.id, retry: true, level: "advanced", from: "wrongNote" });
-        });
-        advHead.appendChild(advBtn);
-        adv.appendChild(advHead);
-        adv.appendChild(questionList(g.advanced, "wrong-advanced-questions"));
-        section.appendChild(adv);
-      }
+      // 고난이도 틀린 문제 (U6)·종합 틀린 문제 (U8): 같은 단원 칸 안에 따로
+      if (g.advanced.length > 0) section.appendChild(levelSection(u, g.advanced, "advanced"));
+      if (g.final.length > 0) section.appendChild(levelSection(u, g.final, "final"));
       area.appendChild(section);
     });
     screen.appendChild(area);

@@ -15,11 +15,13 @@ window.GRAMMAR_BANK = {...} 로 감싼 JS 파일을 만들고, 앱은 <script>�
     window.GRAMMAR_BANK = {
       "indexes": [ grammar/index.json 내용, (나중에) grammar/index-m2.json 내용, ... ],
       "units": { "m1-g01": grammar/m1-g01.json 내용, ... },
-      "advanced": { "m1-g01": grammar/advanced/m1-g01.json 내용, ... }   (U6 고난이도, docs/08_MODE_GRAMMAR.md 11장)
+      "advanced": { "m1-g01": grammar/advanced/m1-g01.json 내용, ... },  (U6 고난이도, docs/08_MODE_GRAMMAR.md 11장)
+      "final": { "m1-g01": grammar/final/m1-g01.json 내용, ... }         (U8 종합 시험, docs/08_MODE_GRAMMAR.md 13장)
     };
 
 고난이도 파일(grammar/advanced/*.json)은 index 없이 폴더 안 파일을 모두 읽는다. 파일의 unitId가 기본 문제은행에 있는
 단원이어야 하고, 문제 id는 기본 문제와도 겹치면 안 된다. 문제마다 있는 trap(검토용 함정 한 줄)도 그대로 옮긴다 (화면에는 안 보인다).
+종합 시험 파일(grammar/final/*.json, level "final")도 고난이도 파일과 같은 규칙으로 확인해서 묶는다.
 """
 
 import json
@@ -29,6 +31,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GRAMMAR_DIR = os.path.join(ROOT, "grammar")
 ADVANCED_DIR = os.path.join(GRAMMAR_DIR, "advanced")
+FINAL_DIR = os.path.join(GRAMMAR_DIR, "final")
+# 따로 둔 문제 폴더: (폴더 이름, 파일의 level, 묶은 자료의 칸 이름)
+EXTRA_LEVELS = (("advanced", "advanced", "advanced"), ("final", "final", "final"))
 OUT_PATH = os.path.join(ROOT, "js", "grammar-data.js")
 TYPES = ("mc", "short", "writing")
 
@@ -133,9 +138,9 @@ def check_unit(unit, entry, file_name, problems, warnings, seen_ids):
                         % (where, json.dumps(want, ensure_ascii=False), json.dumps(counts, ensure_ascii=False)))
 
 
-def check_advanced(adv, file_name, units, problems, seen_ids):
-    """고난이도 파일 하나의 모양을 본다 (U6). 내용(맞는 답인지)은 보지 않는다."""
-    where = "grammar/advanced/" + file_name
+def check_advanced(adv, file_name, units, problems, seen_ids, folder="advanced", level="advanced"):
+    """고난이도(U6)·종합 시험(U8) 파일 하나의 모양을 본다. 내용(맞는 답인지)은 보지 않는다."""
+    where = "grammar/%s/%s" % (folder, file_name)
     if not isinstance(adv, dict):
         problems.append("%s: 파일이 객체가 아니에요" % where)
         return None
@@ -143,8 +148,8 @@ def check_advanced(adv, file_name, units, problems, seen_ids):
     if not is_text(unit_id) or unit_id not in units:
         problems.append("%s: unitId(%s)가 기본 문제은행에 있는 단원이 아니에요" % (where, unit_id))
         return None
-    if adv.get("level") != "advanced":
-        problems.append("%s: level은 \"advanced\"여야 해요" % where)
+    if adv.get("level") != level:
+        problems.append("%s: level은 \"%s\"여야 해요" % (where, level))
     if file_name != unit_id + ".json":
         problems.append("%s: 파일 이름은 단원 id와 같아야 해요 (%s.json)" % (where, unit_id))
     questions = adv.get("questions")
@@ -161,10 +166,11 @@ def check_advanced(adv, file_name, units, problems, seen_ids):
     return unit_id
 
 
-def advanced_files():
-    if not os.path.isdir(ADVANCED_DIR):
+def level_files(folder):
+    path = os.path.join(GRAMMAR_DIR, folder)
+    if not os.path.isdir(path):
         return []
-    return sorted(n for n in os.listdir(ADVANCED_DIR) if n.endswith(".json"))
+    return sorted(n for n in os.listdir(path) if n.endswith(".json"))
 
 
 def index_files():
@@ -178,7 +184,7 @@ def index_files():
 def build():
     """묶은 JS 글, 문제 목록, 알림 목록을 돌려준다."""
     problems, warnings = [], []
-    bank = {"indexes": [], "units": {}, "advanced": {}}
+    bank = {"indexes": [], "units": {}, "advanced": {}, "final": {}}
     seen_ids = {}
     names = index_files()
     if not names:
@@ -211,13 +217,14 @@ def build():
                 continue
             check_unit(unit, entry, file_name, problems, warnings, seen_ids)
             bank["units"][entry["id"]] = unit
-    for name in advanced_files():
-        adv = read_json(os.path.join(ADVANCED_DIR, name), problems)
-        if adv is None:
-            continue
-        unit_id = check_advanced(adv, name, bank["units"], problems, seen_ids)
-        if unit_id is not None:
-            bank["advanced"][unit_id] = adv
+    for folder, level, key in EXTRA_LEVELS:
+        for name in level_files(folder):
+            extra = read_json(os.path.join(GRAMMAR_DIR, folder, name), problems)
+            if extra is None:
+                continue
+            unit_id = check_advanced(extra, name, bank["units"], problems, seen_ids, folder, level)
+            if unit_id is not None:
+                bank[key][unit_id] = extra
     body = json.dumps(bank, ensure_ascii=False, indent=1)
     text = HEADER + "window.GRAMMAR_BANK = " + body + ";\n"
     return text, problems, warnings
@@ -248,7 +255,8 @@ def main(argv):
         return 0
     with open(OUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    print("js/grammar-data.js를 다시 만들었어요 (%d바이트, 고난이도 %d단원)." % (len(text.encode("utf-8")), text.count('"level": "advanced"')))
+    print("js/grammar-data.js를 다시 만들었어요 (%d바이트, 고난이도 %d단원, 종합 %d단원)."
+          % (len(text.encode("utf-8")), text.count('"level": "advanced"'), text.count('"level": "final"')))
     return 0
 
 

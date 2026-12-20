@@ -3350,3 +3350,216 @@ h2 {
   font-weight: bold;
   color: #8a5a00;
 }
+
+/* 문법 종합 시험 (U8, 08 문서 13장): 홈 [종합 시험] 줄, 단원 고르기 화면, 👑, 단원 화면 종합 줄, 결과, 오답노트 종합 묶음, 기록
+   고난이도(금색)와 나눠 보이게 보라색 */
+.grammar-final-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 4px 0 0;
+  padding: 14px 18px;
+  background: #f4efff;
+  border: 1.5px solid #b9a3e8;
+  border-radius: 18px;
+}
+
+.grammar-final-row.locked {
+  background: var(--color-surface-2);
+  border: 1.5px dashed #c9c2b3;
+}
+
+.btn.btn-final {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 23px;
+}
+
+.final-note {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 19px;
+  color: #4b3a7a;
+  word-break: keep-all;
+}
+
+.grammar-final-row.locked .final-note {
+  color: #5f5c55;
+}
+
+.unit-crown {
+  flex: 0 0 auto;
+}
+
+.unit-row.final-passed .unit-open {
+  border-color: #9b7fd9;
+  box-shadow: 0 0 0 2px #ddd0fa, var(--shadow-sm);
+}
+
+/* 단원 고르기 화면 */
+.grammar-final-screen .final-title {
+  min-width: 0;
+  word-break: keep-all;
+}
+
+.grammar-final-screen .final-title .icon {
+  margin-right: 8px;
+  vertical-align: -3px;
+}
+
+.final-guide {
+  max-width: 1000px;
+  margin: 8px 0 14px;
+  font-size: 21px;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.final-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin: 0 0 14px;
+}
+
+.final-bar .btn {
+  margin: 0;
+}
+
+.final-count {
+  font-size: 21px;
+  color: #5f5c55;
+}
+
+.final-count.ready {
+  font-weight: bold;
+  color: #4b3a7a;
+}
+
+.final-units {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
+  gap: 10px 14px;
+  margin: 0 0 18px;
+}
+
+.final-unit {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px;
+  padding: 10px 16px;
+  background: #fff;
+  border: 1.5px solid var(--color-border);
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.final-unit:hover {
+  border-color: #9b7fd9;
+}
+
+.final-unit:has(.final-check:checked) {
+  background: #f4efff;
+  border-color: #9b7fd9;
+}
+
+.final-unit.disabled {
+  cursor: default;
+  background: var(--color-surface-2);
+  box-shadow: none;
+}
+
+.final-unit.disabled .unit-num {
+  background: #b9b3a6;
+}
+
+.final-check {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  accent-color: #6a4fb3;
+  cursor: pointer;
+}
+
+.final-check:disabled {
+  cursor: default;
+}
+
+.final-unit-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.final-unit-lock {
+  font-size: 17px;
+  color: var(--color-muted);
+}
+
+.final-unit-badges {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn.btn-final-start {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 26px;
+}
+
+/* 단원 화면 종합 줄 */
+.grammar-advanced.grammar-final-box {
+  margin-top: 14px;
+  background: #f4efff;
+  border-color: #b9a3e8;
+}
+
+.grammar-final-box .advanced-title {
+  color: #4b3a7a;
+}
+
+.grammar-final-box .unit-passed.advanced-passed {
+  color: #4b3a7a;
+  background: #e6dcfb;
+}
+
+/* 시험·결과·오답노트·기록 */
+.grammar-test-final .progress-text {
+  color: #4b3a7a;
+}
+
+.grammar-result-final.result-pass h1 {
+  color: #4b3a7a;
+}
+
+.result-crown-units {
+  margin: 6px 0 0;
+  font-size: 21px;
+  font-weight: bold;
+  color: #4b3a7a;
+  word-break: keep-all;
+}
+
+.wrong-advanced.wrong-final {
+  background: #f4efff;
+  border-color: #b9a3e8;
+}
+
+.wrong-final .wrong-advanced-head h3 {
+  color: #4b3a7a;
+}
+
+.record-final td:nth-child(3) {
+  color: #4b3a7a;
+}
