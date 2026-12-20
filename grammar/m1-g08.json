@@ -309,13 +309,13 @@
     {
       "id": "m1-g08-mc20",
       "type": "mc",
-      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nHe will be late.",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nJiho will play the drums.",
       "text": "",
       "options": [
-        "He won't be late.",
-        "He will not is late.",
-        "He willn't be late.",
-        "He doesn't will be late."
+        "Jiho won't play the drums.",
+        "Jiho will not plays the drums.",
+        "Jiho willn't play the drums.",
+        "Jiho doesn't will play the drums."
       ],
       "answer": 0,
       "explanation": "will 부정은 won't + 동사원형이에요."
@@ -366,12 +366,12 @@
       "id": "m1-g08-mc24",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: What will you do this weekend?\nB: I ___ my room.",
+      "text": "A: What will you do after school?\nB: I ___ basketball with my friends.",
       "options": [
-        "will clean",
-        "cleaned",
-        "am clean",
-        "clean will"
+        "will play",
+        "played",
+        "am play",
+        "play will"
       ],
       "answer": 0,
       "explanation": "will로 물었으니 will + 동사원형으로 대답해요."
@@ -422,15 +422,15 @@
       "id": "m1-g08-mc28",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: Are you going to stay home?\nB: No, ___.",
+      "text": "A: ___ you going to wear a jacket?\nB: Yes, I am. It's cold outside.",
       "options": [
-        "I not",
-        "I amn't",
-        "I don't",
-        "I'm not"
+        "Do",
+        "Will",
+        "Are",
+        "Is"
       ],
-      "answer": 3,
-      "explanation": "Are you ~?로 물으면 No, I'm not.으로 대답해요."
+      "answer": 2,
+      "explanation": "be going to 의문문은 be동사로 시작해요. you에는 Are예요."
     },
     {
       "id": "m1-g08-mc29",
@@ -555,11 +555,11 @@
       "id": "m1-g08-sa10",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "It ___ tomorrow. (snow, will을 써서)",
+      "text": "We ___ there by train. (go, will을 써서)",
       "answers": [
-        "will snow"
+        "will go"
       ],
-      "explanation": "will + 동사원형 snow예요."
+      "explanation": "will + 동사원형 go예요."
     },
     {
       "id": "m1-g08-wr01",
@@ -589,13 +589,13 @@
       "id": "m1-g08-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 늦지 않을 것이다.",
-      "hint": "will, late",
+      "korean": "나는 그것을 잊지 않을 것이다.",
+      "hint": "will, forget, it",
       "modelAnswers": [
-        "I won't be late.",
-        "I will not be late."
+        "I won't forget it.",
+        "I will not forget it."
       ],
-      "explanation": "won't 뒤에 be를 꼭 써요 (I won't late. ×)."
+      "explanation": "will not(won't) 뒤에는 동사원형 forget을 써요."
     },
     {
       "id": "m1-g08-wr04",
@@ -636,14 +636,13 @@
       "id": "m1-g08-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 버스를 타지 않을 예정이다.",
-      "hint": "be going to, take the bus",
+      "korean": "나는 이번 여름에 머리를 자르지 않을 예정이다.",
+      "hint": "be going to, cut my hair, this summer",
       "modelAnswers": [
-        "She is not going to take the bus.",
-        "She isn't going to take the bus.",
-        "She's not going to take the bus."
+        "I am not going to cut my hair this summer.",
+        "I'm not going to cut my hair this summer."
       ],
-      "explanation": "be going to 부정은 is not going to예요."
+      "explanation": "be going to 부정은 be동사 뒤에 not이에요. I에는 am not이에요."
     },
     {
       "id": "m1-g08-wr08",

@@ -592,10 +592,11 @@
       "id": "m1-g09-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "제가 창문을 열어도 될까요?",
-      "hint": "May, open the window",
+      "korean": "제가 질문을 하나 해도 될까요?",
+      "hint": "May, ask, a question",
       "modelAnswers": [
-        "May I open the window?"
+        "May I ask a question?",
+        "May I ask you a question?"
       ],
       "explanation": "허락은 May I + 동사원형 ~?이에요."
     },

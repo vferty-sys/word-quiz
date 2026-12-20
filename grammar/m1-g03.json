@@ -563,23 +563,23 @@
       "id": "m1-g03-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 매일 사과 한 개를 먹는다.",
-      "hint": "eat, apple, every day",
+      "korean": "우리 삼촌은 엔지니어이다.",
+      "hint": "My uncle, engineer",
       "modelAnswers": [
-        "I eat an apple every day."
+        "My uncle is an engineer."
       ],
-      "explanation": "apple 앞에는 a가 아니라 an을 써요."
+      "explanation": "engineer는 모음 발음으로 시작해서 a가 아니라 an을 써요."
     },
     {
       "id": "m1-g03-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 피아노를 친다.",
-      "hint": "play",
+      "korean": "우리 언니는 첼로를 연주한다.",
+      "hint": "My sister, play, cello",
       "modelAnswers": [
-        "She plays the piano."
+        "My sister plays the cello."
       ],
-      "explanation": "악기 앞에는 the를 쓰고, She에 맞게 plays를 써요."
+      "explanation": "악기 앞에는 the를 쓰고, My sister에 맞게 plays를 써요."
     },
     {
       "id": "m1-g03-wr03",

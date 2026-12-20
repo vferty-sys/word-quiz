@@ -314,12 +314,12 @@
       "text": "",
       "options": [
         "We had a party last week.",
-        "I meet him yesterday.",
+        "They visit their grandma yesterday.",
         "She came home late last night.",
-        "I met him yesterday."
+        "I found a coin on the street."
       ],
       "answer": 1,
-      "explanation": "yesterday가 있으니 과거형 met을 써야 해요."
+      "explanation": "yesterday가 있으니 과거형 visited를 써야 해요."
     },
     {
       "id": "m1-g07-mc21",
@@ -636,11 +636,11 @@
       "id": "m1-g07-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 시험은 어렵지 않았다.",
-      "hint": "The test, difficult",
+      "korean": "그 방은 깨끗하지 않았다.",
+      "hint": "The room, clean",
       "modelAnswers": [
-        "The test was not difficult.",
-        "The test wasn't difficult."
+        "The room was not clean.",
+        "The room wasn't clean."
       ],
       "explanation": "be동사 과거 부정 was not(wasn't)을 써요."
     },

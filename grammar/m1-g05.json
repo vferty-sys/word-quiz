@@ -213,7 +213,7 @@
       "id": "m1-g05-mc13",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "There are ___ people in the park.",
+      "text": "We have ___ tests this week.",
       "options": [
         "many",
         "a",
@@ -221,7 +221,7 @@
         "much"
       ],
       "answer": 0,
-      "explanation": "people은 셀 수 있는 복수 명사라서 many를 써요."
+      "explanation": "tests는 셀 수 있는 복수 명사라서 many를 써요."
     },
     {
       "id": "m1-g05-mc14",
@@ -436,16 +436,16 @@
     {
       "id": "m1-g05-mc29",
       "type": "mc",
-      "instruction": "'그 영화는 정말 재미있다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'그 노래는 정말 아름답다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "The movie is really interestingly.",
-        "The movie is interesting really much.",
-        "The movie is really interesting.",
-        "The movie is real interesting."
+        "The song is really beautifully.",
+        "The song is beautiful really much.",
+        "The song is really beautiful.",
+        "The song is real beautiful."
       ],
       "answer": 2,
-      "explanation": "형용사 interesting을 꾸미는 말은 부사 really예요."
+      "explanation": "형용사 beautiful을 꾸미는 말은 부사 really예요."
     },
     {
       "id": "m1-g05-mc30",
@@ -465,11 +465,11 @@
       "id": "m1-g05-sa01",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "She drives ___. (careful)",
+      "text": "Please write your name ___. (clear)",
       "answers": [
-        "carefully"
+        "clearly"
       ],
-      "explanation": "동사를 꾸미므로 부사 carefully예요."
+      "explanation": "동사 write를 꾸미므로 부사 clearly예요."
     },
     {
       "id": "m1-g05-sa02",
@@ -535,7 +535,7 @@
       "id": "m1-g05-sa08",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "I have ___ books. (many / much 중 하나)",
+      "text": "She reads ___ books every month. (many / much 중 하나)",
       "answers": [
         "many"
       ],
@@ -565,12 +565,12 @@
       "id": "m1-g05-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 아주 빨리 달린다.",
-      "hint": "run, very fast",
+      "korean": "그 개는 밤에 크게 짖는다.",
+      "hint": "The dog, bark, loudly, at night",
       "modelAnswers": [
-        "He runs very fast."
+        "The dog barks loudly at night."
       ],
-      "explanation": "fast는 부사로도 쓰고, He에 맞게 runs예요."
+      "explanation": "동사 barks를 꾸미는 부사 loudly를 써요."
     },
     {
       "id": "m1-g05-wr02",
@@ -657,25 +657,24 @@
       "id": "m1-g05-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그것은 쉬운 문제이다.",
-      "hint": "It, an easy question",
+      "korean": "그것은 무거운 가방이다.",
+      "hint": "It, a heavy bag",
       "modelAnswers": [
-        "It is an easy question.",
-        "It's an easy question."
+        "It is a heavy bag.",
+        "It's a heavy bag."
       ],
-      "explanation": "명사를 꾸미는 형용사 easy를 써요."
+      "explanation": "명사 bag을 꾸미는 형용사 heavy를 써요."
     },
     {
       "id": "m1-g05-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 그 문제를 쉽게 푼다.",
-      "hint": "solve, the problem, easily",
+      "korean": "그 달팽이는 천천히 움직인다.",
+      "hint": "The snail, move, slowly",
       "modelAnswers": [
-        "He solves the problem easily.",
-        "He easily solves the problem."
+        "The snail moves slowly."
       ],
-      "explanation": "동사를 꾸미는 부사 easily를 써요."
+      "explanation": "동사를 꾸미는 부사 slowly를 써요."
     }
   ]
 }

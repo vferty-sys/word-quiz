@@ -409,12 +409,12 @@
       "text": "",
       "options": [
         "___ they live near here?",
-        "___ your dad cook well?",
-        "___ we need an umbrella?",
-        "___ you have a pencil?"
+        "___ your uncle drive a truck?",
+        "___ we have a test today?",
+        "___ you want some water?"
       ],
       "answer": 1,
-      "explanation": "your dad는 3인칭 단수라서 Does, 나머지는 Do예요."
+      "explanation": "your uncle은 3인칭 단수라서 Does, 나머지는 Do예요."
     },
     {
       "id": "m1-g02-mc28",
@@ -601,13 +601,13 @@
       "id": "m1-g02-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 고양이를 키우지 않는다.",
-      "hint": "have, a cat",
+      "korean": "그는 주말에 일하지 않는다.",
+      "hint": "work, on weekends",
       "modelAnswers": [
-        "He doesn't have a cat.",
-        "He does not have a cat."
+        "He doesn't work on weekends.",
+        "He does not work on weekends."
       ],
-      "explanation": "doesn't 뒤에는 has가 아니라 have를 써요."
+      "explanation": "doesn't 뒤에는 동사원형 work를 써요."
     },
     {
       "id": "m1-g02-wr05",
@@ -635,12 +635,12 @@
       "id": "m1-g02-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "민수는 버스를 타고 학교에 간다.",
-      "hint": "Minsu, go to school, by bus",
+      "korean": "민수는 매일 아침 첫 버스를 탄다.",
+      "hint": "Minsu, catch, the first bus, every morning",
       "modelAnswers": [
-        "Minsu goes to school by bus."
+        "Minsu catches the first bus every morning."
       ],
-      "explanation": "Minsu는 3인칭 단수라서 goes를 써요."
+      "explanation": "Minsu는 3인칭 단수이고 ch로 끝나서 es를 붙여 catches예요."
     },
     {
       "id": "m1-g02-wr08",

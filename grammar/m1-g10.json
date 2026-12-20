@@ -185,7 +185,7 @@
       "id": "m1-g10-mc11",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: ___ bag is this?\nB: It's Mina's.",
+      "text": "A: ___ dog is that?\nB: It's our neighbor's.",
       "options": [
         "Who's",
         "Who",
@@ -193,7 +193,7 @@
         "Where"
       ],
       "answer": 2,
-      "explanation": "'누구의 가방'은 Whose bag이에요. Who's는 Who is의 줄임말이에요."
+      "explanation": "'누구의 개'는 Whose dog예요. Who's는 Who is의 줄임말이에요."
     },
     {
       "id": "m1-g10-mc12",
@@ -257,10 +257,10 @@
       "instruction": "다음 중 어순이 바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "What do you ate for lunch?",
-        "What did you eat for lunch?",
-        "What you did eat for lunch?",
-        "What did you ate for lunch?"
+        "Where do you went yesterday?",
+        "Where did you go yesterday?",
+        "Where you did go yesterday?",
+        "Where did you went yesterday?"
       ],
       "answer": 1,
       "explanation": "의문사 + did + 주어 + 동사원형 순서예요."
@@ -271,13 +271,13 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "Where you are going?",
-        "Where are you going?",
-        "What are you doing?",
-        "Who is singing?"
+        "Why your sister is sad?",
+        "Where is the post office?",
+        "Who is your best friend?",
+        "What is your hobby?"
       ],
       "answer": 0,
-      "explanation": "be동사 의문문은 의문사 + be동사 + 주어 순서라서 Where are you going?이 맞아요."
+      "explanation": "be동사 의문문은 의문사 + be동사 + 주어 순서라서 Why is your sister sad?가 맞아요."
     },
     {
       "id": "m1-g10-mc18",
@@ -450,16 +450,16 @@
     {
       "id": "m1-g10-mc30",
       "type": "mc",
-      "instruction": "다음 대답에 알맞은 질문을 고르세요.\nB: I'm reading a book.",
+      "instruction": "다음 대답에 알맞은 질문을 고르세요.\nB: I'm going to the library.",
       "text": "",
       "options": [
-        "Who are you?",
+        "Who is she?",
         "Where are you going?",
-        "What are you doing?",
-        "How are you?"
+        "What do you want?",
+        "How old are you?"
       ],
-      "answer": 2,
-      "explanation": "하고 있는 일을 말하니 What are you doing?이 알맞아요."
+      "answer": 1,
+      "explanation": "가고 있는 곳을 말하니 Where are you going?이 알맞아요."
     },
     {
       "id": "m1-g10-sa01",
@@ -599,12 +599,12 @@
       "id": "m1-g10-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 점심으로 무엇을 먹었니?",
-      "hint": "What, eat, for lunch",
+      "korean": "너는 그 책을 어디에서 샀니?",
+      "hint": "Where, buy, the book",
       "modelAnswers": [
-        "What did you eat for lunch?"
+        "Where did you buy the book?"
       ],
-      "explanation": "과거라서 did를 쓰고 eat은 원형이에요."
+      "explanation": "과거라서 did를 쓰고 buy는 원형이에요."
     },
     {
       "id": "m1-g10-wr05",
@@ -621,12 +621,12 @@
       "id": "m1-g10-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 연필을 몇 자루 가지고 있니?",
-      "hint": "How many, pencils",
+      "korean": "너는 하루에 몇 시간 자니?",
+      "hint": "How many, hours, sleep, a day",
       "modelAnswers": [
-        "How many pencils do you have?"
+        "How many hours do you sleep a day?"
       ],
-      "explanation": "How many + 복수 명사 + do you have 순서예요."
+      "explanation": "How many + 복수 명사(hours) + do you ~ 순서예요."
     },
     {
       "id": "m1-g10-wr07",
@@ -654,12 +654,12 @@
       "id": "m1-g10-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "누가 그 창문을 깼니?",
-      "hint": "Who, break, the window",
+      "korean": "누가 그 노래를 불렀니?",
+      "hint": "Who, sing, the song",
       "modelAnswers": [
-        "Who broke the window?"
+        "Who sang the song?"
       ],
-      "explanation": "Who가 주어라서 did 없이 과거형 broke를 바로 써요."
+      "explanation": "Who가 주어라서 did 없이 과거형 sang을 바로 써요."
     },
     {
       "id": "m1-g10-wr10",
