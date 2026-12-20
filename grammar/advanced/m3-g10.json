@@ -1,0 +1,287 @@
+{
+  "unitId": "m3-g10",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "수동태 심화 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g10-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The new library ___ next year.",
+      "options": [
+        "will be built",
+        "will build",
+        "will be build",
+        "is going to built"
+      ],
+      "answer": 0,
+      "explanation": "도서관은 '지어지는' 것이라 will + be + 과거분사예요. build의 과거분사는 built예요.",
+      "trap": "능동 will build, be 뒤 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A letter was sent ___ me by my pen pal.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "send는 물건이 주어인 수동태에서 사람 앞에 to를 써요.",
+      "trap": "for 쓰기"
+    },
+    {
+      "id": "m3-g10-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This soup was cooked ___ us by our dad.",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "cook은 물건이 주어인 수동태에서 사람 앞에 for를 써요.",
+      "trap": "send처럼 to 쓰기"
+    },
+    {
+      "id": "m3-g10-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I was given a free ticket by the staff.",
+        "The kids were made wash their hands by the nurse.",
+        "The concert will be held next week.",
+        "He was elected class president."
+      ],
+      "answer": 1,
+      "explanation": "사역동사 make의 수동태는 to부정사예요: were made to wash.",
+      "trap": "수동태에도 동사원형 그대로 쓰기"
+    },
+    {
+      "id": "m3-g10-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The boy was seen ___ the street alone.",
+      "options": [
+        "to cross",
+        "cross",
+        "crossed",
+        "crosses"
+      ],
+      "answer": 0,
+      "explanation": "지각동사 수동태에서 동사원형은 to부정사로 바뀌어요.",
+      "trap": "능동태처럼 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Our dog ___ Coco by everyone.",
+      "options": [
+        "is called",
+        "calls",
+        "is calling",
+        "called by"
+      ],
+      "answer": 0,
+      "explanation": "개가 'Coco라고 불리는' 것이라 is called, 목적격보어 Coco는 그대로 뒤에 와요.",
+      "trap": "능동태 calls 쓰기"
+    },
+    {
+      "id": "m3-g10-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The bridge can be seen from my window.",
+        "The bridge can seen from my window.",
+        "The bridge can be see from my window.",
+        "The bridge can is seen from my window."
+      ],
+      "answer": 0,
+      "explanation": "조동사 + be + 과거분사예요.",
+      "trap": "be 빼기, 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "A book was given ___ me.",
+        "Some cookies were sent ___ us.",
+        "A sandwich was made ___ me.",
+        "The story was told ___ the children."
+      ],
+      "answer": 2,
+      "explanation": "make는 for, 나머지 give·send·tell은 to예요.",
+      "trap": "모든 빈칸에 to 쓰기"
+    },
+    {
+      "id": "m3-g10-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The players were made ___ ten laps around the field.",
+      "options": [
+        "to run",
+        "run",
+        "running",
+        "ran"
+      ],
+      "answer": 0,
+      "explanation": "make의 수동태는 be made + to부정사예요.",
+      "trap": "능동태처럼 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The room should cleaned every day.",
+        "The answer will be checked by the teacher.",
+        "The roof was damaged by the storm.",
+        "She was asked to sing a song."
+      ],
+      "answer": 0,
+      "explanation": "조동사 뒤에는 be + 과거분사예요: should be cleaned.",
+      "trap": "조동사 뒤 be 빼기"
+    },
+    {
+      "id": "m3-g10-amc11",
+      "type": "mc",
+      "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nMy father bought me a new phone.",
+      "text": "",
+      "options": [
+        "A new phone was bought for me by my father.",
+        "A new phone was bought to me by my father.",
+        "A new phone bought for me by my father.",
+        "A new phone was bought by me for my father."
+      ],
+      "answer": 0,
+      "explanation": "buy는 물건이 주어인 수동태에서 사람 앞에 for를 써요.",
+      "trap": "to 쓰기, was 빼기"
+    },
+    {
+      "id": "m3-g10-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The students were told ___ quiet.",
+      "options": [
+        "to be",
+        "be",
+        "being",
+        "been"
+      ],
+      "answer": 0,
+      "explanation": "tell + 목적어 + to부정사의 수동태는 be told to예요.",
+      "trap": "be만 쓰기"
+    },
+    {
+      "id": "m3-g10-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The meeting will ___ next Monday. (hold)",
+      "answers": [
+        "be held"
+      ],
+      "explanation": "조동사 will 뒤 수동태는 be + 과거분사, hold의 과거분사는 held예요.",
+      "trap": "be holded 쓰기"
+    },
+    {
+      "id": "m3-g10-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The baby was heard ___ in the next room. (cry)",
+      "answers": [
+        "to cry",
+        "crying"
+      ],
+      "explanation": "지각동사 수동태에서 동사원형은 to부정사로 바뀌어요 (-ing도 돼요).",
+      "trap": "sing 쓰기"
+    },
+    {
+      "id": "m3-g10-asa03",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "A good seat was found ___ my grandma by a kind boy.",
+      "answers": [
+        "for"
+      ],
+      "explanation": "find는 물건이 주어인 수동태에서 사람 앞에 for예요.",
+      "trap": "to 쓰기"
+    },
+    {
+      "id": "m3-g10-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I was asked ___ a speech at the meeting. (give)",
+      "answers": [
+        "to give"
+      ],
+      "explanation": "ask + 목적어 + to부정사의 수동태는 be asked to예요.",
+      "trap": "give, giving 쓰기"
+    },
+    {
+      "id": "m3-g10-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 결과는 다음 주에 발표될 것이다.",
+      "hint": "the results, will, announce, next week",
+      "modelAnswers": [
+        "The results will be announced next week.",
+        "The result will be announced next week."
+      ],
+      "explanation": "조동사 will + be + 과거분사예요.",
+      "trap": "will announced 쓰기"
+    },
+    {
+      "id": "m3-g10-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 고양이는 아이들에 의해 나비라고 이름 지어졌다.",
+      "hint": "the cat, name, Nabi, by the children",
+      "modelAnswers": [
+        "The cat was named Nabi by the children.",
+        "The cat was named Nabi by the kids."
+      ],
+      "explanation": "5형식 수동태는 목적격보어(Nabi)를 그대로 뒤에 둬요: was named Nabi.",
+      "trap": "was 빼기, named to Nabi 쓰기"
+    },
+    {
+      "id": "m3-g10-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 선생님께 일찍 오라는 부탁을 받았다.",
+      "hint": "ask, come early, by the teacher",
+      "modelAnswers": [
+        "We were asked to come early by the teacher.",
+        "We were asked by the teacher to come early."
+      ],
+      "explanation": "ask + 목적어 + to부정사의 수동태는 be asked to예요.",
+      "trap": "were asked come 쓰기"
+    },
+    {
+      "id": "m3-g10-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 상자는 조심해서 다뤄져야 한다.",
+      "hint": "this box, must, handle, carefully",
+      "modelAnswers": [
+        "This box must be handled carefully.",
+        "This box must be handled with care.",
+        "This box should be handled carefully.",
+        "This box has to be handled carefully."
+      ],
+      "explanation": "조동사 + be + 과거분사예요.",
+      "trap": "must handled, must be handle 쓰기"
+    }
+  ]
+}

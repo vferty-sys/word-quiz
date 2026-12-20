@@ -1,0 +1,293 @@
+{
+  "unitId": "m3-g05",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "분사구문 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g05-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ for the bus, I saw my old teacher.",
+      "options": [
+        "Waiting",
+        "Waited",
+        "To waiting",
+        "Wait"
+      ],
+      "answer": 0,
+      "explanation": "내가 버스를 '기다리던' 것이라 능동 -ing예요: Waiting.",
+      "trap": "지난 일이라서 Waited 쓰기"
+    },
+    {
+      "id": "m3-g05-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ in 1900, this bridge is still strong.",
+      "options": [
+        "Built",
+        "Building",
+        "Build",
+        "To build"
+      ],
+      "answer": 0,
+      "explanation": "다리는 '지어진' 것이라 (Being) Built예요.",
+      "trap": "-ing로 시작하기"
+    },
+    {
+      "id": "m3-g05-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the way, we asked a police officer for help.",
+      "options": [
+        "Not knowing",
+        "Knowing not",
+        "Don't knowing",
+        "Not know"
+      ],
+      "answer": 0,
+      "explanation": "분사구문의 부정은 not을 맨 앞에 둬요: Not knowing.",
+      "trap": "not을 뒤에 두기, Don't 쓰기"
+    },
+    {
+      "id": "m3-g05-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Riding my bike, I passed my old school.",
+        "Opened the door, I saw a big dog.",
+        "Smiling brightly, the girl waved at us.",
+        "Listening to music, she did her homework."
+      ],
+      "answer": 1,
+      "explanation": "내가 문을 '연' 것이라 Opening이에요. 과거분사는 '~된' 뜻이에요.",
+      "trap": "과거 일이라 과거형으로 시작하기"
+    },
+    {
+      "id": "m3-g05-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Seen from far away, the rock looks like a face.",
+        "Seeing from far away, the rock looks like a face.",
+        "See from far away, the rock looks like a face.",
+        "Being seeing from far away, the rock looks like a face."
+      ],
+      "answer": 0,
+      "explanation": "바위는 '보이는' 것이라 Seen(= Being seen)이에요.",
+      "trap": "보다(see)라서 Seeing 쓰기"
+    },
+    {
+      "id": "m3-g05-amc06",
+      "type": "mc",
+      "instruction": "두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 것을 고르세요.\nBecause I had a bad headache, I left school early.",
+      "text": "___, I left school early.",
+      "options": [
+        "Having a bad headache",
+        "Had a bad headache",
+        "Have a bad headache",
+        "To having a bad headache"
+      ],
+      "answer": 0,
+      "explanation": "접속사와 같은 주어(I)를 빼고 동사 had를 -ing로 바꿔요: Having.",
+      "trap": "had를 그대로 쓰기"
+    },
+    {
+      "id": "m3-g05-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ alone, the baby began to cry.",
+      "options": [
+        "Left",
+        "Leaving",
+        "Leave",
+        "Being leaving"
+      ],
+      "answer": 0,
+      "explanation": "아기가 '혼자 남겨진' 것이라 (Being) Left예요.",
+      "trap": "아기가 주어라서 Leaving 쓰기"
+    },
+    {
+      "id": "m3-g05-amc08",
+      "type": "mc",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿀 때, 모양(-ing / 과거분사)이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ to music, he cleaned his room. (listen)",
+        "___ the window, I felt the cold wind. (open)",
+        "___ by many people, the song became a hit. (love)",
+        "___ dinner, he watched TV. (eat)"
+      ],
+      "answer": 2,
+      "explanation": "노래는 '사랑받은' 것이라 Loved, 나머지는 주어가 하는 일이라 -ing예요.",
+      "trap": "모두 -ing로 쓰기"
+    },
+    {
+      "id": "m3-g05-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ this medicine, you will feel better soon.",
+      "options": [
+        "Taking",
+        "Taken",
+        "Take",
+        "To taking"
+      ],
+      "answer": 0,
+      "explanation": "'이 약을 먹으면'(조건)의 분사구문이에요. 네가 먹는 것이라 Taking이에요.",
+      "trap": "Take로 시작하기 (그러면 and가 필요해요)"
+    },
+    {
+      "id": "m3-g05-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Humming a song, he washed the car.",
+        "Born in Canada, he speaks English well.",
+        "Being hungry, so I ate some bread.",
+        "Living near the school, I am never late."
+      ],
+      "answer": 2,
+      "explanation": "분사구문이 접속사 역할을 하니 so를 또 쓰면 안 돼요.",
+      "trap": "분사구문 뒤에 so·and 더 쓰기"
+    },
+    {
+      "id": "m3-g05-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ with the result, she jumped for joy.",
+      "options": [
+        "Pleased",
+        "Pleasing",
+        "Please",
+        "To please"
+      ],
+      "answer": 0,
+      "explanation": "그녀가 결과에 '기뻐한' 것이라 과거분사 Pleased예요.",
+      "trap": "그녀가 주어라서 Pleasing 쓰기"
+    },
+    {
+      "id": "m3-g05-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Climbing the mountain, we took many pictures.",
+        "Climbing the mountain, our legs got tired.",
+        "Climbed the mountain, we took many pictures.",
+        "Climbing the mountain, we taking many pictures."
+      ],
+      "answer": 0,
+      "explanation": "분사구문의 주어는 뒤 문장의 주어와 같아야 해요. 산을 오른 것은 we예요 (다리가 오른 게 아니에요).",
+      "trap": "뒤 문장 주어를 다른 사람으로 쓰기"
+    },
+    {
+      "id": "m3-g05-asa01",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 분사구문을 써서 빈칸을 채우세요.\nWhen I saw the snake, I screamed.",
+      "text": "___ the snake, I screamed.",
+      "answers": [
+        "Seeing",
+        "When seeing"
+      ],
+      "explanation": "접속사와 같은 주어(I)를 빼고 동사를 -ing로: Seeing이에요.",
+      "trap": "Saw, Seen 쓰기"
+    },
+    {
+      "id": "m3-g05-asa02",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 분사구문을 써서 빈칸을 채우세요.\nAs he didn't have an umbrella, he got wet in the rain.",
+      "text": "___ an umbrella, he got wet in the rain.",
+      "answers": [
+        "Not having"
+      ],
+      "explanation": "부정 분사구문은 Not + -ing예요: Not having.",
+      "trap": "Having not, Don't having 쓰기"
+    },
+    {
+      "id": "m3-g05-asa03",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 분사구문을 써서 빈칸을 채우세요.\nBecause it was made by hand, the doll was very special.",
+      "text": "___ by hand, the doll was very special.",
+      "answers": [
+        "Made",
+        "Being made"
+      ],
+      "explanation": "인형은 '만들어진' 것이라 (Being) Made예요.",
+      "trap": "Making 쓰기"
+    },
+    {
+      "id": "m3-g05-asa04",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 분사구문을 써서 빈칸을 채우세요.\nWhile I was walking in the park, I saw a rainbow.",
+      "text": "___ in the park, I saw a rainbow.",
+      "answers": [
+        "Walking",
+        "While walking"
+      ],
+      "explanation": "접속사와 같은 주어(I)를 빼고 was walking은 Walking이 돼요.",
+      "trap": "Being walking, Walked 쓰기"
+    },
+    {
+      "id": "m3-g05-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "음악을 들으면서, 그녀는 설거지를 했다.",
+      "hint": "listen to music, wash the dishes",
+      "modelAnswers": [
+        "Listening to music, she washed the dishes.",
+        "Listening to music, she did the dishes.",
+        "She washed the dishes, listening to music.",
+        "She washed the dishes while listening to music."
+      ],
+      "explanation": "동시동작은 -ing로 시작하는 분사구문으로 써요.",
+      "trap": "Listened 쓰기"
+    },
+    {
+      "id": "m3-g05-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "배가 불러서, 그는 디저트를 먹을 수 없었다.",
+      "hint": "being full, can't eat dessert",
+      "modelAnswers": [
+        "Being full, he couldn't eat dessert.",
+        "Being full, he could not eat dessert.",
+        "Being full, he couldn't eat any dessert.",
+        "Feeling full, he couldn't eat dessert."
+      ],
+      "explanation": "이유의 분사구문은 be동사를 Being으로 바꿔 써요. 지난 일이라 couldn't예요.",
+      "trap": "Being full 뒤에 so 쓰기, Been 쓰기"
+    },
+    {
+      "id": "m3-g05-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "무엇을 해야 할지 몰라서 나는 엄마에게 전화했다.",
+      "hint": "not know, what to do, call my mom",
+      "modelAnswers": [
+        "Not knowing what to do, I called my mom.",
+        "Not knowing what to do, I called my mother."
+      ],
+      "explanation": "부정 분사구문은 Not + -ing로 시작해요.",
+      "trap": "Knowing not, Don't knowing 쓰기"
+    },
+    {
+      "id": "m3-g05-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "왼쪽으로 돌면, 너는 그 가게를 찾을 것이다.",
+      "hint": "turn left, find the store",
+      "modelAnswers": [
+        "Turning left, you will find the store.",
+        "Turning left, you'll find the store.",
+        "If you turn left, you will find the store.",
+        "If you turn left, you'll find the store."
+      ],
+      "explanation": "조건의 분사구문은 -ing로 시작해요: Turning left.",
+      "trap": "Turn left, you will ~처럼 and 없이 쓰기"
+    }
+  ]
+}

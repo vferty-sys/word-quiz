@@ -1,0 +1,289 @@
+{
+  "unitId": "m3-g08",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "지각동사·사역동사 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g08-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm going to have my picture ___ for my passport.",
+      "options": [
+        "taken",
+        "take",
+        "taking",
+        "to take"
+      ],
+      "answer": 0,
+      "explanation": "사진은 '찍히는' 것이라 have + 목적어 + 과거분사예요.",
+      "trap": "사역동사 뒤라서 늘 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g08-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My parents let me ___ to the concert with my friends.",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "went"
+      ],
+      "answer": 0,
+      "explanation": "let + 목적어 + 동사원형이에요.",
+      "trap": "let 뒤에 to부정사 쓰기"
+    },
+    {
+      "id": "m3-g08-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I heard the birds sing outside my window.",
+        "He got his friend carry his bag.",
+        "She helped her grandma cook dinner.",
+        "We saw a man running after the bus."
+      ],
+      "answer": 1,
+      "explanation": "get은 목적어 뒤에 to부정사가 와요: got his friend to carry.",
+      "trap": "get을 make처럼 동사원형과 쓰기"
+    },
+    {
+      "id": "m3-g08-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "In the crowd, I felt my shoulder ___ by someone.",
+      "options": [
+        "touched",
+        "touch",
+        "touching",
+        "to touch"
+      ],
+      "answer": 0,
+      "explanation": "어깨가 누군가에게 '건드려지는' 것이라 지각동사 + 목적어 + 과거분사예요.",
+      "trap": "지각동사 뒤라서 늘 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g08-amc05",
+      "type": "mc",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿀 때, 모양이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Mom let me ___ the game. (play)",
+        "He made us ___ in line. (wait)",
+        "I want you ___ me. (help)",
+        "She had her son ___ the trash out. (take)"
+      ],
+      "answer": 2,
+      "explanation": "want는 목적어 뒤에 to부정사(to help), 나머지는 사역동사라 동사원형이에요.",
+      "trap": "want도 동사원형과 쓰기"
+    },
+    {
+      "id": "m3-g08-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My older sister helped me ___ ready for the trip.",
+      "options": [
+        "get",
+        "getting",
+        "got",
+        "for getting"
+      ],
+      "answer": 0,
+      "explanation": "help + 목적어 + 동사원형이에요. to get도 돼요.",
+      "trap": "help 뒤에 -ing 쓰기"
+    },
+    {
+      "id": "m3-g08-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I felt something move under the blanket.",
+        "I felt something to move under the blanket.",
+        "I felt something moved under the blanket.",
+        "I felt something moves under the blanket."
+      ],
+      "answer": 0,
+      "explanation": "지각동사 feel + 목적어 + 동사원형(-ing도 돼요)이에요.",
+      "trap": "to부정사 쓰기"
+    },
+    {
+      "id": "m3-g08-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My coach told me ___ my shoes before the game.",
+      "options": [
+        "to tie",
+        "tie",
+        "tying",
+        "tied"
+      ],
+      "answer": 0,
+      "explanation": "tell은 사역동사가 아니라서 목적어 뒤에 to부정사가 와요.",
+      "trap": "tell도 동사원형과 쓰기"
+    },
+    {
+      "id": "m3-g08-amc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I had the man repair my car.",
+        "We had the room painted last week.",
+        "The teacher made us to write an essay.",
+        "My dad asked me to turn off the TV."
+      ],
+      "answer": 2,
+      "explanation": "make + 목적어 + 동사원형이에요: made us write.",
+      "trap": "make 뒤에 to부정사 쓰기"
+    },
+    {
+      "id": "m3-g08-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Have you ever heard this song ___ in Korean?",
+      "options": [
+        "sung",
+        "sing",
+        "singing",
+        "to sing"
+      ],
+      "answer": 0,
+      "explanation": "노래는 '불리는' 것이라 과거분사 sung이에요.",
+      "trap": "sing, singing 쓰기"
+    },
+    {
+      "id": "m3-g08-amc11",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI watched the man. He was painting the wall.",
+      "text": "",
+      "options": [
+        "I watched the man painting the wall.",
+        "I watched the man to paint the wall.",
+        "I watched the man painted the wall.",
+        "I watched the man was painting the wall."
+      ],
+      "answer": 0,
+      "explanation": "지각동사 + 목적어 + -ing(하고 있는 일)예요.",
+      "trap": "to부정사·과거형 쓰기"
+    },
+    {
+      "id": "m3-g08-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My friend asked me to lend him my notebook.",
+        "My friend asked me lend him my notebook.",
+        "My friend made me to lend him my notebook.",
+        "My friend let me to lend him my notebook."
+      ],
+      "answer": 0,
+      "explanation": "ask는 to부정사, make·let은 동사원형과 써요.",
+      "trap": "모두 같은 모양으로 쓰기"
+    },
+    {
+      "id": "m3-g08-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The sad movie made me ___ a lot. (cry)",
+      "answers": [
+        "cry"
+      ],
+      "explanation": "make + 목적어 + 동사원형이에요.",
+      "trap": "to cry, cried 쓰기"
+    },
+    {
+      "id": "m3-g08-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I saw the cat ___ over the fence. (jump)",
+      "answers": [
+        "jump",
+        "jumping"
+      ],
+      "explanation": "지각동사 see + 목적어 + 동사원형(-ing)이에요.",
+      "trap": "to jump, jumped 쓰기"
+    },
+    {
+      "id": "m3-g08-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I had my eyes ___ at the hospital. (check)",
+      "answers": [
+        "checked"
+      ],
+      "explanation": "눈은 '검사받는' 것이라 have + 목적어 + 과거분사예요.",
+      "trap": "check 쓰기"
+    },
+    {
+      "id": "m3-g08-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Mom asked me ___ the dog for a walk. (take)",
+      "answers": [
+        "to take"
+      ],
+      "explanation": "ask + 목적어 + to부정사예요.",
+      "trap": "close, closing 쓰기"
+    },
+    {
+      "id": "m3-g08-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 형에게 내 자전거를 고치게 했다.",
+      "hint": "get, my brother, fix my bike",
+      "modelAnswers": [
+        "I got my brother to fix my bike.",
+        "I got my older brother to fix my bike.",
+        "I got my brother to fix my bicycle."
+      ],
+      "explanation": "get + 목적어 + to부정사예요. make·have와 달리 to가 필요해요.",
+      "trap": "got my brother fix 쓰기"
+    },
+    {
+      "id": "m3-g08-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 피아노를 치는 것을 들었다.",
+      "hint": "hear, play the piano",
+      "modelAnswers": [
+        "I heard him play the piano.",
+        "I heard him playing the piano."
+      ],
+      "explanation": "지각동사 hear + 목적어 + 동사원형(-ing)이에요.",
+      "trap": "to play 쓰기, he 쓰기"
+    },
+    {
+      "id": "m3-g08-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 어제 내 컴퓨터를 (가게에 맡겨) 수리 받았다.",
+      "hint": "have, my computer, repair, yesterday",
+      "modelAnswers": [
+        "I had my computer repaired yesterday.",
+        "I got my computer repaired yesterday.",
+        "I had my computer fixed yesterday.",
+        "I got my computer fixed yesterday."
+      ],
+      "explanation": "남이 고쳐 준 것이라 have + 목적어 + 과거분사예요.",
+      "trap": "I repaired my computer, had my computer repair 쓰기"
+    },
+    {
+      "id": "m3-g08-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "엄마는 내가 숙제를 먼저 끝내게 하셨다.",
+      "hint": "make, finish my homework, first",
+      "modelAnswers": [
+        "My mom made me finish my homework first.",
+        "My mother made me finish my homework first.",
+        "Mom made me finish my homework first."
+      ],
+      "explanation": "make + 목적어 + 동사원형이에요.",
+      "trap": "made me to finish 쓰기"
+    }
+  ]
+}

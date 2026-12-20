@@ -1,0 +1,291 @@
+{
+  "unitId": "m3-g06",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "가정법 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g06-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If I ___ a lot of money, I would buy a house for my parents.",
+      "options": [
+        "had",
+        "have",
+        "will have",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "지금 사실과 반대로 상상할 때는 If + 과거형, 뒤는 would + 동사원형이에요.",
+      "trap": "지금 일이라서 have 쓰기"
+    },
+    {
+      "id": "m3-g06-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If she knew his phone number, she ___ him.",
+      "options": [
+        "would call",
+        "will call",
+        "calls",
+        "would called"
+      ],
+      "answer": 0,
+      "explanation": "If + 과거형(가정법)이면 뒤는 would + 동사원형이에요.",
+      "trap": "will 쓰기, would 뒤에 과거형 쓰기"
+    },
+    {
+      "id": "m3-g06-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "If I had a younger brother, I would play with him every day.",
+        "I wish I can speak French well.",
+        "He talks to me as if he knew my family.",
+        "If the bus comes late, I will take a taxi."
+      ],
+      "answer": 1,
+      "explanation": "I wish 뒤에는 과거형을 써요: I wish I could speak French well.",
+      "trap": "I wish 뒤에 현재형 can 쓰기"
+    },
+    {
+      "id": "m3-g06-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If my dad ___ home early today, we will eat out.",
+      "options": [
+        "comes",
+        "came",
+        "will come",
+        "would come"
+      ],
+      "answer": 0,
+      "explanation": "뒤에 will이 있고 오늘 실제로 일어날 수 있는 일이라 조건문이에요: If + 현재형.",
+      "trap": "가정법으로 보고 rained 쓰기, if 뒤에 will 쓰기"
+    },
+    {
+      "id": "m3-g06-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My brother only plays games. I wish he ___ more books.",
+      "options": [
+        "read",
+        "reads",
+        "will read",
+        "reading"
+      ],
+      "answer": 0,
+      "explanation": "I wish 뒤에는 과거형이에요. read의 과거형은 철자가 같은 read예요.",
+      "trap": "지금 일이라서 reads 쓰기"
+    },
+    {
+      "id": "m3-g06-amc06",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She looks at me as if she knew my secret.",
+        "She looks at me as if she know my secret.",
+        "She looks at me as if she would knew my secret.",
+        "She looks at me as if she knowing my secret."
+      ],
+      "answer": 0,
+      "explanation": "as if(마치 ~인 것처럼) 뒤 가정법은 과거형 knew예요.",
+      "trap": "would knew, know 쓰기"
+    },
+    {
+      "id": "m3-g06-amc07",
+      "type": "mc",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿀 때, 모양이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "If I ___ time, I would help you. (have)",
+        "I wish I ___ a big dog. (have)",
+        "If he ___ time tomorrow, he will help us. (have)",
+        "If we ___ a car, we could go camping. (have)"
+      ],
+      "answer": 2,
+      "explanation": "tomorrow + will인 조건문이라 has, 나머지는 가정법이라 had예요.",
+      "trap": "모두 가정법 had로 쓰기"
+    },
+    {
+      "id": "m3-g06-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If we ___ closer to the school, we could walk there every day.",
+      "options": [
+        "lived",
+        "live",
+        "will live",
+        "living"
+      ],
+      "answer": 0,
+      "explanation": "뒤에 could + 동사원형이 있으니 가정법 과거: If + 과거형 lived예요.",
+      "trap": "could를 놓치고 live 쓰기"
+    },
+    {
+      "id": "m3-g06-amc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "If I had a time machine, I would go back to the past.",
+        "If I have a time machine, I would go back to the past.",
+        "If I had a time machine, I will go back to the past.",
+        "If I had a time machine, I would went back to the past."
+      ],
+      "answer": 0,
+      "explanation": "가정법 과거는 If + 과거형, 뒤는 would + 동사원형이에요.",
+      "trap": "앞뒤 시제 섞기, would 뒤 과거형"
+    },
+    {
+      "id": "m3-g06-amc10",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nI wish I knew the answer.",
+      "text": "",
+      "options": [
+        "I'm sorry that I don't know the answer.",
+        "I'm sorry that I knew the answer.",
+        "I'm glad that I know the answer.",
+        "I'm sorry that I didn't know the answer."
+      ],
+      "answer": 0,
+      "explanation": "I wish + 과거형은 '지금 ~라면 좋을 텐데'예요. 지금 모르는 것이 아쉬운 거예요.",
+      "trap": "과거형이라 지난 일로 생각하기"
+    },
+    {
+      "id": "m3-g06-amc11",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nIf I had a ladder, I could fix the roof.",
+      "text": "",
+      "options": [
+        "As I don't have a ladder, I can't fix the roof.",
+        "As I had a ladder, I could fix the roof.",
+        "As I don't have a ladder, I could fix the roof.",
+        "As I didn't have a ladder, I couldn't fix the roof."
+      ],
+      "answer": 0,
+      "explanation": "가정법 과거는 지금 사실의 반대예요. 지금 사다리가 없어서 지붕을 못 고쳐요.",
+      "trap": "과거형이라 지난 일로 바꾸기"
+    },
+    {
+      "id": "m3-g06-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "If I lived in Jeju, I could swim every day.",
+        "I wish my dad didn't work so late.",
+        "If I found a wallet, I will take it to the police.",
+        "She talks as if she knew the singer."
+      ],
+      "answer": 2,
+      "explanation": "If + 과거형(가정법)이면 뒤에는 would + 동사원형이에요: I would take it.",
+      "trap": "가정법 뒤에 will 쓰기"
+    },
+    {
+      "id": "m3-g06-asa01",
+      "type": "short",
+      "instruction": "가정법이 되도록 괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "If my dog ___ talk, what would he say? (can)",
+      "answers": [
+        "could"
+      ],
+      "explanation": "뒤에 would가 있으니 가정법 과거예요. can의 과거형 could를 써요.",
+      "trap": "can 쓰기"
+    },
+    {
+      "id": "m3-g06-asa02",
+      "type": "short",
+      "instruction": "가정법이 되도록 괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I wish my school ___ later in the morning. (start)",
+      "answers": [
+        "started"
+      ],
+      "explanation": "I wish 뒤에는 과거형이에요: started.",
+      "trap": "school에 맞춰 starts 쓰기"
+    },
+    {
+      "id": "m3-g06-asa03",
+      "type": "short",
+      "instruction": "가정법이 되도록 괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "If she practiced more, she ___ the contest. (will, win)",
+      "answers": [
+        "would win"
+      ],
+      "explanation": "If + 과거형이면 뒤는 would + 동사원형이에요.",
+      "trap": "will pass, would passed 쓰기"
+    },
+    {
+      "id": "m3-g06-asa04",
+      "type": "short",
+      "instruction": "가정법이 되도록 괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "She doesn't live here, but she acts as if she ___ here. (live)",
+      "answers": [
+        "lived"
+      ],
+      "explanation": "사실은 안 사는데 '마치 사는 것처럼'이라 as if + 과거형 lived예요.",
+      "trap": "lives 쓰기"
+    },
+    {
+      "id": "m3-g06-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 너의 주소를 안다면, 너에게 편지를 보낼 텐데.",
+      "hint": "know your address, send you a letter",
+      "modelAnswers": [
+        "If I knew your address, I would send you a letter.",
+        "If I knew your address, I'd send you a letter.",
+        "If I knew your address, I could send you a letter.",
+        "I would send you a letter if I knew your address.",
+        "If I knew your address, I would send a letter to you."
+      ],
+      "explanation": "지금 사실의 반대는 If + 과거형, would + 동사원형이에요.",
+      "trap": "have, will 쓰기"
+    },
+    {
+      "id": "m3-g06-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리 집에 정원이 있으면 좋을 텐데.",
+      "hint": "I wish, have, a garden",
+      "modelAnswers": [
+        "I wish we had a garden.",
+        "I wish my house had a garden.",
+        "I wish our house had a garden.",
+        "I wish we had a garden at home."
+      ],
+      "explanation": "지금 없는 것을 바랄 때는 I wish + 과거형이에요.",
+      "trap": "I wish we have 쓰기"
+    },
+    {
+      "id": "m3-g06-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 마치 그 답을 아는 것처럼 말한다.",
+      "hint": "talk, as if, know the answer",
+      "modelAnswers": [
+        "He talks as if he knew the answer.",
+        "He speaks as if he knew the answer."
+      ],
+      "explanation": "as if + 과거형은 '마치 ~인 것처럼'(사실은 아님)이에요.",
+      "trap": "knows 쓰기, talks 대신 talk 쓰기"
+    },
+    {
+      "id": "m3-g06-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이번 주말에 시간이 있으면, 나는 할머니를 찾아뵐 것이다.",
+      "hint": "if, have time, this weekend, visit my grandma",
+      "modelAnswers": [
+        "If I have time this weekend, I will visit my grandma.",
+        "If I have time this weekend, I'll visit my grandma.",
+        "I will visit my grandma if I have time this weekend.",
+        "If I have time this weekend, I will visit my grandmother."
+      ],
+      "explanation": "실제로 일어날 수 있는 일은 조건문: If + 현재형, will이에요.",
+      "trap": "가정법처럼 had, would 쓰기, If I will have 쓰기"
+    }
+  ]
+}

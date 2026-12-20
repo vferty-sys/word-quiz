@@ -1,0 +1,287 @@
+{
+  "unitId": "m3-g02",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "관계대명사 what · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g02-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ worries me most is the math test.",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "It"
+      ],
+      "answer": 0,
+      "explanation": "앞에 꾸밀 명사가 없고 '~하는 것'이라 What이에요.",
+      "trap": "'~하는 것'에 That 쓰기"
+    },
+    {
+      "id": "m3-g02-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Is this the jacket ___ you were talking about?",
+      "options": [
+        "that",
+        "what",
+        "about what",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "앞에 the jacket(선행사)이 있으면 what을 못 써요. about이 끝에 있으니 that(which)이에요.",
+      "trap": "'~한 것'으로 읽고 what 쓰기"
+    },
+    {
+      "id": "m3-g02-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ she told me was a secret.",
+        "I can't believe ___ I saw.",
+        "This is the house ___ my aunt lives in.",
+        "Please give back ___ you took from my desk."
+      ],
+      "answer": 2,
+      "explanation": "the house라는 선행사가 있어서 which(that), 나머지는 선행사가 없어 what이에요.",
+      "trap": "모든 빈칸에 what 쓰기"
+    },
+    {
+      "id": "m3-g02-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What he cooked tasted great.",
+        "I'll give you that you want.",
+        "Tell me what happened.",
+        "This is what I was looking for."
+      ],
+      "answer": 1,
+      "explanation": "선행사 없이 '~하는 것'은 what이에요: what you want.",
+      "trap": "what 자리에 that 쓰기"
+    },
+    {
+      "id": "m3-g02-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What surprised me was his kind smile.",
+        "What surprised me were his kind smile.",
+        "That surprised me was his kind smile.",
+        "Which surprised me was his kind smile."
+      ],
+      "answer": 0,
+      "explanation": "What이 이끄는 말이 주어면 하나로 보아 was예요. That·Which는 선행사 없이 못 써요.",
+      "trap": "What 대신 That·Which 쓰기"
+    },
+    {
+      "id": "m3-g02-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I didn't understand ___ the teacher explained in class.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "understand의 목적어 자리이고 선행사가 없어서 what이에요. 뒤 문장에 목적어가 빠져 있어요.",
+      "trap": "뒤 문장이 완전하다고 보고 that 쓰기"
+    },
+    {
+      "id": "m3-g02-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The problem is ___ we don't have enough time.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "뒤 문장(we don't have enough time)에 빠진 것이 없으면 접속사 that이에요. 빠진 것이 있을 때 what이에요.",
+      "trap": "be동사 뒤 '~라는 것'이라 what 쓰기"
+    },
+    {
+      "id": "m3-g02-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Health is ___ matters most to me.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "it"
+      ],
+      "answer": 0,
+      "explanation": "be동사 뒤 보어 자리에 '~하는 것'이라 what이에요. 앞에 선행사가 없어요.",
+      "trap": "보어 자리에 that 쓰기"
+    },
+    {
+      "id": "m3-g02-amc09",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe thing that I want to eat is pizza.",
+      "text": "",
+      "options": [
+        "What I want to eat is pizza.",
+        "That I want to eat is pizza.",
+        "What I want to eat it is pizza.",
+        "The thing what I want to eat is pizza."
+      ],
+      "answer": 0,
+      "explanation": "the thing that = what이에요. the thing what처럼 둘을 같이 쓰지 않아요.",
+      "trap": "the thing what 쓰기"
+    },
+    {
+      "id": "m3-g02-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I'll show you what I have made.",
+        "I'll show you what I have made it.",
+        "I'll show you that I have made.",
+        "I'll show you the thing what I have made."
+      ],
+      "answer": 0,
+      "explanation": "what 뒤에는 목적어가 빠진 문장이 와요. made it처럼 목적어를 또 쓰지 않아요.",
+      "trap": "what 뒤에 목적어 it 다시 쓰기"
+    },
+    {
+      "id": "m3-g02-amc11",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What I like about him is his honesty.",
+        "I'll do what I can for you.",
+        "The book what I borrowed was interesting.",
+        "What we saw last night was amazing."
+      ],
+      "answer": 2,
+      "explanation": "선행사(The book)가 있으면 that이나 which를 써요.",
+      "trap": "선행사 뒤에 what 쓰기"
+    },
+    {
+      "id": "m3-g02-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is all ___ I have.",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "all이 선행사라서 that을 써요. all what이라고 쓰지 않아요.",
+      "trap": "all 뒤에 what 쓰기"
+    },
+    {
+      "id": "m3-g02-asa01",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "___ she cooked for us was really delicious.",
+      "answers": [
+        "What"
+      ],
+      "explanation": "선행사가 없고 '~한 것'이라 What이에요. cooked 뒤 목적어가 빠져 있어요.",
+      "trap": "That 쓰기"
+    },
+    {
+      "id": "m3-g02-asa02",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "The thing ___ made me angry was his lie.",
+      "answers": [
+        "that",
+        "which"
+      ],
+      "explanation": "선행사 The thing이 있으니 that(which)이에요. what은 선행사와 같이 못 써요.",
+      "trap": "'~한 것'이라 what 쓰기"
+    },
+    {
+      "id": "m3-g02-asa03",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 빈칸에 알맞은 한 단어를 쓰세요.\nDid you hear the thing that she said?",
+      "text": "Did you hear ___ she said?",
+      "answers": [
+        "what"
+      ],
+      "explanation": "the thing that = what이에요.",
+      "trap": "that 쓰기"
+    },
+    {
+      "id": "m3-g02-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
+      "text": "This book is exactly ___. (what, was, I, looking, for)",
+      "answers": [
+        "what I was looking for"
+      ],
+      "explanation": "what + 주어 + 동사 순서로 what I was looking for예요. for는 끝에 와요.",
+      "trap": "what was I 같은 의문문 어순 쓰기"
+    },
+    {
+      "id": "m3-g02-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 가장 좋아하는 것은 여행이다.",
+      "hint": "what, like most, traveling",
+      "modelAnswers": [
+        "What I like most is traveling.",
+        "What I like the most is traveling.",
+        "What I like best is traveling.",
+        "What I like most is travelling.",
+        "What I like most is to travel."
+      ],
+      "explanation": "'~하는 것'은 what이고, What ~ 주어는 is로 받아요.",
+      "trap": "That I like 쓰기"
+    },
+    {
+      "id": "m3-g02-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 말한 것을 믿을 수 없었다.",
+      "hint": "can't believe, what, say",
+      "modelAnswers": [
+        "I couldn't believe what he said.",
+        "I could not believe what he said."
+      ],
+      "explanation": "선행사 없는 '~한 것'이라 what, 지난 일이라 couldn't예요.",
+      "trap": "that he said 쓰기"
+    },
+    {
+      "id": "m3-g02-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀가 나에게 준 것은 작은 상자였다.",
+      "hint": "what, give, a small box",
+      "modelAnswers": [
+        "What she gave me was a small box.",
+        "What she gave to me was a small box."
+      ],
+      "explanation": "'그녀가 준 것'은 What she gave me, 주어 덩어리는 was로 받아요.",
+      "trap": "what 뒤에 목적어 it 더 쓰기"
+    },
+    {
+      "id": "m3-g02-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것이 내가 사고 싶었던 것이다.",
+      "hint": "this, what, want to buy",
+      "modelAnswers": [
+        "This is what I wanted to buy."
+      ],
+      "explanation": "보어 자리 '~한 것'은 what이에요.",
+      "trap": "This is that I wanted 쓰기"
+    }
+  ]
+}

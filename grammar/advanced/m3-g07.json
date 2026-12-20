@@ -1,0 +1,286 @@
+{
+  "unitId": "m3-g07",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "to부정사 심화 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g07-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was polite ___ him to hold the door for us.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "사람의 성격(polite)을 말할 때는 of + 목적격이에요.",
+      "trap": "늘 for 쓰기"
+    },
+    {
+      "id": "m3-g07-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It is difficult ___ me to wake up early.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "성격이 아닌 말(difficult) 뒤에는 for + 목적격이에요.",
+      "trap": "of 쓰기"
+    },
+    {
+      "id": "m3-g07-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "It was careless ___ him to leave the door open.",
+        "It's nice ___ you to say so.",
+        "It's important ___ us to drink enough water.",
+        "It was rude ___ her to leave without a word."
+      ],
+      "answer": 2,
+      "explanation": "important는 성격이 아니라 for, 나머지 careless·nice·rude는 성격이라 of예요.",
+      "trap": "모든 빈칸에 for 쓰기"
+    },
+    {
+      "id": "m3-g07-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I can't lift it. The box is ___ for me to carry.",
+      "options": [
+        "too heavy",
+        "heavy enough",
+        "too heavily",
+        "enough heavy"
+      ],
+      "answer": 0,
+      "explanation": "들 수 없으니 '너무 ~해서 …할 수 없다': too + 형용사 + to부정사예요.",
+      "trap": "enough를 형용사 앞에 두기, 뜻이 반대인 enough 쓰기"
+    },
+    {
+      "id": "m3-g07-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She is old enough to drive a car.",
+        "She is enough old to drive a car.",
+        "She is old enough driving a car.",
+        "She is enough old driving a car."
+      ],
+      "answer": 0,
+      "explanation": "enough는 형용사 뒤에 와요: old enough to.",
+      "trap": "enough를 형용사 앞에 두기"
+    },
+    {
+      "id": "m3-g07-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We don't have ___ the whole house today.",
+      "options": [
+        "enough time to clean",
+        "time enough cleaning",
+        "enough time cleaning",
+        "too time to clean"
+      ],
+      "answer": 0,
+      "explanation": "명사는 enough 뒤에 와요: enough time to clean.",
+      "trap": "too + 명사, to 대신 -ing 쓰기"
+    },
+    {
+      "id": "m3-g07-amc07",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe shoes are too small for me to wear.",
+      "text": "",
+      "options": [
+        "The shoes are so small that I can't wear them.",
+        "The shoes are so small that I can wear them.",
+        "The shoes are too small that I can't wear them.",
+        "The shoes are small enough for me to wear."
+      ],
+      "answer": 0,
+      "explanation": "too ~ to = so ~ that + 주어 + can't예요. that 뒤에는 too가 아니라 so와 짝이에요.",
+      "trap": "too ~ that 쓰기, 뜻을 반대로 바꾸기"
+    },
+    {
+      "id": "m3-g07-amc08",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe ice is so thick that we can walk on it.",
+      "text": "",
+      "options": [
+        "The ice is thick enough for us to walk on.",
+        "The ice is too thick for us to walk on.",
+        "The ice is enough thick for us to walk on.",
+        "The ice is thick enough for us walking on."
+      ],
+      "answer": 0,
+      "explanation": "so ~ that + can = 형용사 + enough + to부정사예요.",
+      "trap": "too ~ to로 바꾸기 (뜻이 반대예요)"
+    },
+    {
+      "id": "m3-g07-amc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "It is dangerous for children to swim here.",
+        "It was clever for her to find the answer so quickly.",
+        "This map is too old for us to use.",
+        "He was brave enough to tell the truth."
+      ],
+      "answer": 1,
+      "explanation": "clever는 사람의 성격이라 of her예요: It was clever of her.",
+      "trap": "성격 말에 for 쓰기"
+    },
+    {
+      "id": "m3-g07-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The question was ___ that nobody could answer it.",
+      "options": [
+        "so difficult",
+        "too difficult",
+        "such difficult",
+        "enough difficult"
+      ],
+      "answer": 0,
+      "explanation": "that과 짝은 so + 형용사예요. too는 to부정사와 짝이에요.",
+      "trap": "too ~ that 쓰기"
+    },
+    {
+      "id": "m3-g07-amc11",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "It's easy for him to solve this puzzle.",
+        "It's easy for he to solve this puzzle.",
+        "It's easy of him to solve this puzzle.",
+        "It's easy for him solve this puzzle."
+      ],
+      "answer": 0,
+      "explanation": "의미상 주어는 for + 목적격(him), 그다음 to + 동사원형이에요.",
+      "trap": "for he, of him 쓰기"
+    },
+    {
+      "id": "m3-g07-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Luckily, I got up ___ to catch the first bus.",
+      "options": [
+        "early enough",
+        "enough early",
+        "early enough for",
+        "so early"
+      ],
+      "answer": 0,
+      "explanation": "부사도 enough 앞에 와요: early enough to.",
+      "trap": "enough를 앞에 두기"
+    },
+    {
+      "id": "m3-g07-asa01",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "It was very generous ___ you to share your lunch.",
+      "answers": [
+        "of"
+      ],
+      "explanation": "generous(너그러운)는 사람의 성격이라 of예요.",
+      "trap": "for 쓰기"
+    },
+    {
+      "id": "m3-g07-asa02",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "It's hard ___ me to say no to my friends.",
+      "answers": [
+        "for"
+      ],
+      "explanation": "hard는 성격이 아니라 for + 목적격이에요.",
+      "trap": "of 쓰기"
+    },
+    {
+      "id": "m3-g07-asa03",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 빈칸에 알맞은 한 단어를 쓰세요.\nThe bridge is so narrow that cars can't cross it.",
+      "text": "The bridge is ___ narrow for cars to cross.",
+      "answers": [
+        "too"
+      ],
+      "explanation": "so ~ that + can't = too ~ to예요.",
+      "trap": "so 쓰기"
+    },
+    {
+      "id": "m3-g07-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
+      "text": "Is he ___ this roller coaster? (to, old, ride, enough)",
+      "answers": [
+        "old enough to ride"
+      ],
+      "explanation": "형용사 + enough + to부정사 순서예요.",
+      "trap": "enough old 쓰기"
+    },
+    {
+      "id": "m3-g07-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "네가 나를 기다려 준 것은 친절했다.",
+      "hint": "It, kind, of you, wait for",
+      "modelAnswers": [
+        "It was kind of you to wait for me.",
+        "It was very kind of you to wait for me.",
+        "It was nice of you to wait for me."
+      ],
+      "explanation": "성격(kind)을 말할 때는 It ~ of + 목적격 + to부정사예요.",
+      "trap": "for you 쓰기"
+    },
+    {
+      "id": "m3-g07-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 수학 문제는 내가 풀기에 너무 어렵다.",
+      "hint": "this math problem, too, for me, solve",
+      "modelAnswers": [
+        "This math problem is too difficult for me to solve.",
+        "This math problem is too hard for me to solve."
+      ],
+      "explanation": "too + 형용사 + for + 목적격 + to부정사예요.",
+      "trap": "so ~ to 쓰기"
+    },
+    {
+      "id": "m3-g07-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 방은 우리 모두가 앉을 만큼 충분히 크다.",
+      "hint": "big enough, for all of us, sit in",
+      "modelAnswers": [
+        "The room is big enough for all of us to sit in.",
+        "This room is big enough for all of us to sit in.",
+        "The room is large enough for all of us to sit in."
+      ],
+      "explanation": "형용사 + enough + for 목적격 + to부정사예요.",
+      "trap": "enough big 쓰기"
+    },
+    {
+      "id": "m3-g07-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리가 영어를 매일 연습하는 것은 중요하다.",
+      "hint": "It, important, for us, practice English",
+      "modelAnswers": [
+        "It is important for us to practice English every day.",
+        "It's important for us to practice English every day."
+      ],
+      "explanation": "important는 성격이 아니라 for + 목적격이에요.",
+      "trap": "of us 쓰기"
+    }
+  ]
+}

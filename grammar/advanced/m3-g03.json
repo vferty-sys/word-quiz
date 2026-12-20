@@ -1,0 +1,292 @@
+{
+  "unitId": "m3-g03",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "관계부사 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g03-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Busan is the city ___ my father grew up.",
+      "options": [
+        "where",
+        "which",
+        "what",
+        "when"
+      ],
+      "answer": 0,
+      "explanation": "장소(the city) 뒤에 빠진 것 없는 문장(my father grew up)이 오면 where예요.",
+      "trap": "장소 뒤에 which 쓰기"
+    },
+    {
+      "id": "m3-g03-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Busan is the city ___ my father often visits.",
+      "options": [
+        "that",
+        "where",
+        "what",
+        "when"
+      ],
+      "answer": 0,
+      "explanation": "visit은 목적어가 필요해서 관계대명사 that(which)이에요. 장소라고 늘 where가 아니에요.",
+      "trap": "장소라서 where 쓰기"
+    },
+    {
+      "id": "m3-g03-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'll never forget the summer ___ we traveled to Jeju together.",
+      "options": [
+        "when",
+        "where",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "시간(the summer) 뒤에 완전한 문장이 오면 when이에요.",
+      "trap": "Jeju(장소)를 보고 where 쓰기"
+    },
+    {
+      "id": "m3-g03-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I know the reason why the store closed.",
+        "I don't like the way how he talks.",
+        "This is how she keeps her room clean.",
+        "Summer is the season when we go swimming."
+      ],
+      "answer": 1,
+      "explanation": "the way와 how는 같이 못 써요: the way he talks 또는 how he talks예요.",
+      "trap": "the way how 같이 쓰기"
+    },
+    {
+      "id": "m3-g03-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tell me ___ you made this cake. It's delicious.",
+      "options": [
+        "how",
+        "the way how",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "만든 방법을 묻는 것이라 how예요. the way how로 쓰지 않아요.",
+      "trap": "the way how 쓰기, what 쓰기"
+    },
+    {
+      "id": "m3-g03-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the house ___ my grandparents live.",
+      "options": [
+        "in which",
+        "which",
+        "in that",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "where = in which예요. 전치사 바로 뒤에는 that을 못 써요.",
+      "trap": "which만 쓰기, in that 쓰기"
+    },
+    {
+      "id": "m3-g03-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you remember the year ___ you started school?",
+        "Winter is the season ___ it snows a lot.",
+        "This is the park ___ we often play soccer.",
+        "Do you know the time ___ the train leaves?"
+      ],
+      "answer": 2,
+      "explanation": "장소 the park 뒤라서 where, 나머지는 시간 뒤라서 when이에요.",
+      "trap": "모든 빈칸에 when 쓰기"
+    },
+    {
+      "id": "m3-g03-amc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I know a café where we can study quietly.",
+        "I know a café which we can study quietly.",
+        "I know a café where can we study quietly.",
+        "I know a café what we can study quietly."
+      ],
+      "answer": 0,
+      "explanation": "뒤 문장(we can study quietly)이 완전하니 where예요.",
+      "trap": "장소 뒤에 which 쓰기"
+    },
+    {
+      "id": "m3-g03-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I had a bad cold yesterday. That's ___ I was absent from school.",
+      "options": [
+        "why",
+        "where",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "앞 문장이 이유이고 '그래서 ~했다'는 That's why예요.",
+      "trap": "That's what, That's which 쓰기"
+    },
+    {
+      "id": "m3-g03-amc10",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Seoul is the city where I want to live.",
+        "Seoul is the city which I want to visit.",
+        "Seoul is the city in which I want to live.",
+        "Seoul is the city which I want to live."
+      ],
+      "answer": 3,
+      "explanation": "live는 목적어를 안 받아서 where(in which)를 쓰거나 which ~ live in으로 써요.",
+      "trap": "live 뒤에 in 없이 which 쓰기"
+    },
+    {
+      "id": "m3-g03-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The reason ___ he left early is still a secret.",
+      "options": [
+        "why",
+        "where",
+        "how",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "the reason 뒤에는 why를 써요.",
+      "trap": "the reason 뒤에 how 쓰기"
+    },
+    {
+      "id": "m3-g03-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The day when I arrived in Paris was rainy.",
+        "The day where I arrived in Paris was rainy.",
+        "The day which I arrived in Paris was rainy.",
+        "The day how I arrived in Paris was rainy."
+      ],
+      "answer": 0,
+      "explanation": "시간 the day 뒤에 완전한 문장이 오면 when이에요.",
+      "trap": "Paris(장소)를 보고 where 쓰기"
+    },
+    {
+      "id": "m3-g03-asa01",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "I want to live in a house ___ there is a big garden.",
+      "answers": [
+        "where"
+      ],
+      "explanation": "장소(a house) 뒤에 완전한 문장이 오니 where예요.",
+      "trap": "which 쓰기"
+    },
+    {
+      "id": "m3-g03-asa02",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "Nobody knows the reason ___ the bus was late today.",
+      "answers": [
+        "why",
+        "that"
+      ],
+      "explanation": "the reason 뒤에는 why(that)를 써요.",
+      "trap": "which 쓰기"
+    },
+    {
+      "id": "m3-g03-asa03",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 빈칸에 알맞은 한 단어를 쓰세요.\nThis is the room in which I study.",
+      "text": "This is the room ___ I study.",
+      "answers": [
+        "where"
+      ],
+      "explanation": "in which = where예요.",
+      "trap": "which 쓰기"
+    },
+    {
+      "id": "m3-g03-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
+      "text": "Can you show me ___? (you, the way, this robot, built)",
+      "answers": [
+        "the way you built this robot"
+      ],
+      "explanation": "the way 뒤에 바로 주어 + 동사가 와요. how를 함께 쓰지 않아요.",
+      "trap": "the way how 쓰기"
+    },
+    {
+      "id": "m3-g03-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이곳은 우리 엄마가 일하시는 은행이다.",
+      "hint": "this, the bank, where, work",
+      "modelAnswers": [
+        "This is the bank where my mom works.",
+        "This is the bank where my mother works.",
+        "This is the bank in which my mom works.",
+        "This is the bank that my mom works at.",
+        "This is the bank my mom works at."
+      ],
+      "explanation": "장소 + 완전한 문장은 where예요. 엄마는 3인칭 단수라 works예요.",
+      "trap": "which my mom works 쓰기, work 쓰기"
+    },
+    {
+      "id": "m3-g03-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그가 왜 화가 났는지 그 이유를 말해 줘.",
+      "hint": "tell me, the reason, why, angry",
+      "modelAnswers": [
+        "Tell me the reason why he was angry.",
+        "Tell me the reason why he got angry.",
+        "Tell me why he was angry.",
+        "Tell me the reason he was angry."
+      ],
+      "explanation": "the reason why + 주어 + 동사예요. 의문문 어순(why was he)으로 쓰지 않아요.",
+      "trap": "why was he angry 어순 쓰기"
+    },
+    {
+      "id": "m3-g03-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 우리 가족이 함께 캠핑을 갔던 그 주말을 잊을 수 없다.",
+      "hint": "can't forget, the weekend, when, go camping, together",
+      "modelAnswers": [
+        "I can't forget the weekend when my family went camping together.",
+        "I can't forget the weekend my family went camping together.",
+        "I cannot forget the weekend when my family went camping together."
+      ],
+      "explanation": "시간 the weekend 뒤에 when + 주어 + 동사예요.",
+      "trap": "the weekend which 쓰기"
+    },
+    {
+      "id": "m3-g03-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것이 그녀가 영어를 잘하게 된 방법이다.",
+      "hint": "this, how, become good at English",
+      "modelAnswers": [
+        "This is how she became good at English.",
+        "This is the way she became good at English.",
+        "This is the way in which she became good at English."
+      ],
+      "explanation": "방법은 how 또는 the way, 둘을 같이 쓰지 않아요.",
+      "trap": "the way how 쓰기"
+    }
+  ]
+}

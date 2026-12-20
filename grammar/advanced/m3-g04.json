@@ -1,0 +1,288 @@
+{
+  "unitId": "m3-g04",
+  "level": "advanced",
+  "grade": "중3",
+  "title": "관계사 심화 · 고난이도",
+  "questions": [
+    {
+      "id": "m3-g04-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My aunt, ___ lives in Daegu, visits us every summer.",
+      "options": [
+        "who",
+        "that",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "콤마로 덧붙이는 말(계속적 용법)에는 that을 못 써요. 사람이라 who예요.",
+      "trap": "콤마 뒤에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tom forgot his mom's birthday, ___ made her a little sad.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "앞 문장 전체(생일을 잊은 일)를 받을 때는 , which예요.",
+      "trap": "앞 문장을 받는데 that·what 쓰기"
+    },
+    {
+      "id": "m3-g04-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "This is the girl with whom I went to the concert.",
+        "Is this the box in that you keep your toys?",
+        "The ladder on which he stood was very old.",
+        "I met Mina, who is my best friend's sister."
+      ],
+      "answer": 1,
+      "explanation": "전치사 바로 뒤에는 that을 못 써요: in which예요.",
+      "trap": "전치사 뒤에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The book I borrowed from you was really fun.",
+        "The girl lives next door is my classmate.",
+        "I have a friend, can speak three languages.",
+        "The pen I bought it yesterday is broken."
+      ],
+      "answer": 0,
+      "explanation": "목적격 관계대명사는 뺄 수 있지만 주격은 못 빼요. 뺀 자리에 it을 또 쓰지 않아요.",
+      "trap": "주격 관계대명사 빼기"
+    },
+    {
+      "id": "m3-g04-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The girl to ___ I gave the flowers smiled at me.",
+      "options": [
+        "whom",
+        "who",
+        "that",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "전치사 바로 뒤에는 사람이면 whom, 물건이면 which예요.",
+      "trap": "전치사 뒤에 who·that 쓰기"
+    },
+    {
+      "id": "m3-g04-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "My dad bought me a watch, ___ was very expensive.",
+        "She lost her bag, ___ had her passport in it.",
+        "I have a cousin, ___ is a famous cook.",
+        "We visited the museum, ___ was closed."
+      ],
+      "answer": 2,
+      "explanation": "사람 a cousin 뒤라서 who, 나머지는 물건·장소라서 which예요.",
+      "trap": "모든 빈칸에 which 쓰기"
+    },
+    {
+      "id": "m3-g04-amc07",
+      "type": "mc",
+      "instruction": "두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 것을 고르세요.\nI have two sisters, who are nurses.",
+      "text": "I have two sisters, and ___ are nurses.",
+      "options": [
+        "they",
+        "who",
+        "which",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": ", who는 and they와 뜻이 같아요. and 뒤에는 대명사 they를 써요.",
+      "trap": "and 뒤에도 who 쓰기"
+    },
+    {
+      "id": "m3-g04-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the bench ___ we sat together.",
+      "options": [
+        "on which",
+        "which",
+        "on that",
+        "on who"
+      ],
+      "answer": 0,
+      "explanation": "sit on the bench라서 on which예요. 전치사 뒤에 that은 못 와요.",
+      "trap": "on 없이 which만 쓰기"
+    },
+    {
+      "id": "m3-g04-amc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Jeju, which is a big island, is famous for oranges.",
+        "My mother, that is a teacher, is very kind.",
+        "We stayed in Sokcho, where we ate fresh fish.",
+        "Tom, whom I met at camp, sends me letters."
+      ],
+      "answer": 1,
+      "explanation": "콤마 뒤 계속적 용법에는 that을 못 써요: , who is a teacher예요.",
+      "trap": "계속적 용법에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Let's meet on Saturday, ___ we don't have school.",
+      "options": [
+        "when",
+        "which",
+        "that",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "시간(on Saturday)에 덧붙이는 말이고 뒤 문장이 완전하니 , when이에요.",
+      "trap": "시간 뒤에 which 쓰기"
+    },
+    {
+      "id": "m3-g04-amc11",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The house in which I grew up is near the sea.",
+        "The house in I grew up is near the sea.",
+        "The house in where I grew up is near the sea.",
+        "The house which I grew up is near the sea."
+      ],
+      "answer": 0,
+      "explanation": "grow up in the house라서 in which예요. which만 쓰면 in을 문장 끝에 둬야 해요.",
+      "trap": "in을 빼고 which만 쓰기"
+    },
+    {
+      "id": "m3-g04-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina is the student ___ I told you about.",
+      "options": [
+        "that",
+        "what",
+        "about whom",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "about이 끝에 있으니 that(who)이에요. about whom을 쓰면 끝의 about을 빼야 해요.",
+      "trap": "전치사를 두 번 쓰기"
+    },
+    {
+      "id": "m3-g04-asa01",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "I have a dog, ___ name is Max.",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "dog의 이름이라 소유격 whose예요.",
+      "trap": "who·which 쓰기"
+    },
+    {
+      "id": "m3-g04-asa02",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "This is the pool in ___ I learned to swim.",
+      "answers": [
+        "which"
+      ],
+      "explanation": "전치사 in 바로 뒤라서 which예요. that은 못 와요.",
+      "trap": "in that 쓰기"
+    },
+    {
+      "id": "m3-g04-asa03",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "It rained all day, ___ ruined our picnic.",
+      "answers": [
+        "which"
+      ],
+      "explanation": "앞 문장 전체(하루 종일 비가 온 일)를 받으니 , which예요.",
+      "trap": "that 쓰기"
+    },
+    {
+      "id": "m3-g04-asa04",
+      "type": "short",
+      "instruction": "두 문장의 뜻이 같도록 빈칸에 알맞은 한 단어를 쓰세요.\nI met a girl, and she was from Brazil.",
+      "text": "I met a girl, ___ was from Brazil.",
+      "answers": [
+        "who"
+      ],
+      "explanation": "and she = , who예요. 계속적 용법이라 that은 못 써요.",
+      "trap": "that 쓰기"
+    },
+    {
+      "id": "m3-g04-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 형이 하나 있는데, 그는 의사이다.",
+      "hint": "have, a brother, who, a doctor",
+      "modelAnswers": [
+        "I have a brother, who is a doctor.",
+        "I have an older brother, who is a doctor.",
+        "I have one brother, who is a doctor."
+      ],
+      "explanation": "계속적 용법은 콤마 + who예요. that은 못 써요.",
+      "trap": "콤마 뒤에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 매일 아침 운동을 하는데, 그것이 그녀를 건강하게 한다.",
+      "hint": "exercise, every morning, which, keep, healthy",
+      "modelAnswers": [
+        "She exercises every morning, which keeps her healthy.",
+        "She works out every morning, which keeps her healthy."
+      ],
+      "explanation": "앞 문장 전체를 받으니 , which예요. which가 받는 일은 하나라 keeps예요.",
+      "trap": "that keeps 쓰기, keep 쓰기"
+    },
+    {
+      "id": "m3-g04-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 내가 함께 일하는 사람이다.",
+      "hint": "the person, with whom, work",
+      "modelAnswers": [
+        "She is the person with whom I work.",
+        "She is the person whom I work with.",
+        "She is the person who I work with.",
+        "She is the person that I work with.",
+        "She is the person I work with."
+      ],
+      "explanation": "work with the person이라 with whom이에요. 전치사 뒤에는 that을 못 써요.",
+      "trap": "with that, with who 쓰기"
+    },
+    {
+      "id": "m3-g04-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리는 부산에 갔는데, 그곳에서 해산물을 많이 먹었다.",
+      "hint": "go to Busan, where, eat, a lot of seafood",
+      "modelAnswers": [
+        "We went to Busan, where we ate a lot of seafood.",
+        "We went to Busan, where we had a lot of seafood."
+      ],
+      "explanation": "장소 + 콤마 where는 and there 뜻이에요.",
+      "trap": "which we ate 쓰기"
+    }
+  ]
+}

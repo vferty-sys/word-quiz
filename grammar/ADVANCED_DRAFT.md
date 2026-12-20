@@ -189,3 +189,13 @@ grammar/advanced/m1-g02.json 파일 하나로 주세요.
 | 중2 8 관계대명사 | `grammar/advanced/m2-g08.json` (20문제) | Claude (2026-12-20) | Gemini·GPT (2026-12-20) | 문제 없음 |
 | 중2 9 분사 | `grammar/advanced/m2-g09.json` (20문제) | Claude (2026-12-20) | Gemini·GPT (2026-12-20) | 문제 없음 |
 | 중2 10 간접의문문 | `grammar/advanced/m2-g10.json` (20문제) | Claude (2026-12-20) | Gemini·GPT (2026-12-20) | 문제 없음 (Claude가 덧붙임: awr03 모범답안에 he'll 추가) |
+| 중3 1 과거완료 | `grammar/advanced/m3-g01.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 2 관계대명사 what | `grammar/advanced/m3-g02.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 3 관계부사 | `grammar/advanced/m3-g03.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 4 관계사 심화 | `grammar/advanced/m3-g04.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 5 분사구문 | `grammar/advanced/m3-g05.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 6 가정법 | `grammar/advanced/m3-g06.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 7 to부정사 심화 | `grammar/advanced/m3-g07.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 8 지각동사·사역동사 | `grammar/advanced/m3-g08.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 9 접속사 심화 | `grammar/advanced/m3-g09.json` (20문제) | Claude (2026-12-20) | | |
+| 중3 10 수동태 심화 | `grammar/advanced/m3-g10.json` (20문제) | Claude (2026-12-20) | | |
