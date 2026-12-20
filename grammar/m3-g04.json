@@ -230,7 +230,7 @@
       "id": "m3-g04-mc14",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "We visited Gyeongju, ___ we saw many old temples.",
+      "text": "My family stayed in Gangneung, ___ we watched the sunrise.",
       "options": [
         "which",
         "where",
@@ -372,10 +372,10 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "This is the house in which I live.",
-        "This is the house which I live in.",
-        "This is the house where I live.",
-        "This is the house in that I live."
+        "This is the hall in which we had the concert.",
+        "This is the hall which we had the concert in.",
+        "This is the hall where we had the concert.",
+        "This is the hall in that we had the concert."
       ],
       "answer": 3,
       "explanation": "전치사 바로 뒤에는 that을 쓰지 않아요. in which가 맞아요."
@@ -458,7 +458,7 @@
       "options": [
         "Jisu, whom I met yesterday, is kind.",
         "The girl whom I met yesterday is Jisu.",
-        "This is the house in which I live.",
+        "That is the bed on which my cat sleeps.",
         "He passed the test, which surprised me."
       ],
       "answer": 1,
@@ -498,11 +498,11 @@
       "id": "m3-g04-sa04",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "This is the room in ___ I sleep. (관계대명사)",
+      "text": "The tree under ___ we rested was very tall. (관계대명사)",
       "answers": [
         "which"
       ],
-      "explanation": "전치사 in 뒤의 사물은 which예요."
+      "explanation": "전치사 under 뒤의 사물은 which예요."
     },
     {
       "id": "m3-g04-sa05",
@@ -581,11 +581,11 @@
       "id": "m3-g04-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 새 휴대폰을 샀는데, 그것은 매우 비쌌다.",
-      "hint": "buy, a new phone, which, very expensive",
+      "korean": "그녀는 나에게 책 한 권을 주었는데, 그것은 아주 재미있었다.",
+      "hint": "give me a book, which, very interesting",
       "modelAnswers": [
-        "She bought a new phone, which was very expensive.",
-        "She bought a new cell phone, which was very expensive."
+        "She gave me a book, which was very interesting.",
+        "She gave me a book, which was really interesting."
       ],
       "explanation": "사물 뒤 계속적 용법은 , which예요."
     },
@@ -593,11 +593,13 @@
       "id": "m3-g04-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 시험에 합격했는데, 그것이 모두를 놀라게 했다.",
-      "hint": "pass the test, which, surprise, everyone",
+      "korean": "그 버스는 30분 늦게 왔는데, 그것이 나를 짜증 나게 했다.",
+      "hint": "the bus, thirty minutes late, which, annoy",
       "modelAnswers": [
-        "He passed the test, which surprised everyone.",
-        "He passed the exam, which surprised everyone."
+        "The bus came thirty minutes late, which annoyed me.",
+        "The bus came 30 minutes late, which annoyed me.",
+        "The bus came thirty minutes late, which made me annoyed.",
+        "The bus came 30 minutes late, which made me annoyed."
       ],
       "explanation": "앞 문장 전체를 받는 , which예요."
     },
@@ -605,14 +607,14 @@
       "id": "m3-g04-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이곳은 내가 사는 집이다.",
-      "hint": "the house, in which, live",
+      "korean": "우리가 휴가를 보낸 그 마을은 조용했다.",
+      "hint": "the village, in which, spend our vacation, quiet",
       "modelAnswers": [
-        "This is the house in which I live.",
-        "This is the house which I live in.",
-        "This is the house that I live in.",
-        "This is the house where I live.",
-        "This is the house I live in."
+        "The village in which we spent our vacation was quiet.",
+        "The village where we spent our vacation was quiet.",
+        "The village which we spent our vacation in was quiet.",
+        "The village that we spent our vacation in was quiet.",
+        "The village we spent our vacation in was quiet."
       ],
       "explanation": "전치사 + 관계대명사 in which예요."
     },
@@ -620,14 +622,14 @@
       "id": "m3-g04-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내가 함께 이야기한 그 소녀는 내 반 친구다.",
-      "hint": "the girl, with whom, talk, my classmate",
+      "korean": "내가 함께 축구를 한 그 소년들은 우리 학교 학생들이다.",
+      "hint": "the boys, with whom, play soccer, students at my school",
       "modelAnswers": [
-        "The girl with whom I talked is my classmate.",
-        "The girl whom I talked with is my classmate.",
-        "The girl who I talked with is my classmate.",
-        "The girl that I talked with is my classmate.",
-        "The girl I talked with is my classmate."
+        "The boys with whom I played soccer are students at my school.",
+        "The boys whom I played soccer with are students at my school.",
+        "The boys who I played soccer with are students at my school.",
+        "The boys that I played soccer with are students at my school.",
+        "The boys I played soccer with are students at my school."
       ],
       "explanation": "사람 앞 전치사는 with whom이에요."
     },
@@ -646,10 +648,10 @@
       "id": "m3-g04-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 Tom을 만났는데, 그가 나에게 그 소식을 말해 주었다.",
-      "hint": "meet Tom, who, tell, the news",
+      "korean": "우리는 한 여행 가이드를 만났는데, 그녀는 우리에게 그 도시를 안내해 주었다.",
+      "hint": "meet a tour guide, who, show us around the city",
       "modelAnswers": [
-        "I met Tom, who told me the news."
+        "We met a tour guide, who showed us around the city."
       ],
       "explanation": "사람 뒤 계속적 용법은 , who예요."
     },
@@ -657,12 +659,12 @@
       "id": "m3-g04-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 나에게 우산을 빌려주었는데, 그것은 친절한 일이었다.",
-      "hint": "lend, her umbrella, which, kind",
+      "korean": "그는 내 숙제를 도와주었는데, 그것은 큰 도움이 되었다.",
+      "hint": "help me with my homework, which, a great help",
       "modelAnswers": [
-        "She lent me her umbrella, which was kind of her.",
-        "She lent me her umbrella, which was kind.",
-        "She lent me her umbrella, which was very kind of her."
+        "He helped me with my homework, which was a great help.",
+        "He helped me with my homework, which was a big help.",
+        "He helped me with my homework, which helped me a lot."
       ],
       "explanation": "앞 문장 전체를 받는 , which예요."
     },
@@ -685,12 +687,12 @@
       "id": "m3-g04-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내가 매우 존경하는 김 선생님은 우리 영어 선생님이시다.",
-      "hint": "Mr. Kim, whom, respect, our English teacher",
+      "korean": "우리 반 모두가 좋아하는 Brown 선생님은 캐나다 출신이다.",
+      "hint": "Mr. Brown, whom, everyone in our class, like, from Canada",
       "modelAnswers": [
-        "Mr. Kim, whom I respect very much, is our English teacher.",
-        "Mr. Kim, who I respect very much, is our English teacher.",
-        "Mr. Kim, whom I really respect, is our English teacher."
+        "Mr. Brown, whom everyone in our class likes, is from Canada.",
+        "Mr. Brown, who everyone in our class likes, is from Canada.",
+        "Mr. Brown, whom everybody in our class likes, is from Canada."
       ],
       "explanation": "사람 뒤 계속적 용법의 목적격은 , whom이에요."
     }

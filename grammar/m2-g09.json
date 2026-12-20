@@ -145,15 +145,15 @@
       "id": "m2-g09-mc08",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "We were ___ after the long hike.",
+      "text": "He was ___ when he fell on the stage.",
       "options": [
-        "tired",
-        "tiring",
-        "tire",
-        "to tire"
+        "embarrassed",
+        "embarrassing",
+        "embarrass",
+        "to embarrass"
       ],
       "answer": 0,
-      "explanation": "우리가 피곤함을 '느끼는' 사람들이라 tired예요."
+      "explanation": "그가 창피함을 '느끼는' 사람이라 embarrassed예요."
     },
     {
       "id": "m2-g09-mc09",
@@ -201,15 +201,15 @@
       "id": "m2-g09-mc12",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "It was an ___ story.",
+      "text": "That was an ___ experience.",
       "options": [
-        "interesting",
-        "interested",
-        "interest",
-        "interests"
+        "amazing",
+        "amazed",
+        "amaze",
+        "amazes"
       ],
       "answer": 0,
-      "explanation": "이야기가 흥미를 '일으키는' 쪽이라 interesting이에요."
+      "explanation": "경험이 놀라움을 '일으키는' 쪽이라 amazing이에요."
     },
     {
       "id": "m2-g09-mc13",
@@ -357,13 +357,13 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "The movie was boring.",
-        "I am interested in music.",
-        "The game was excited.",
-        "She was surprised at the news."
+        "The lecture was boring.",
+        "My dad is interested in cars.",
+        "The concert was excited.",
+        "Everyone was pleased with the gift."
       ],
       "answer": 2,
-      "explanation": "경기가 신남을 일으키니 The game was exciting.이 맞아요."
+      "explanation": "콘서트가 신남을 일으키니 The concert was exciting.이 맞아요."
     },
     {
       "id": "m2-g09-mc24",
@@ -537,11 +537,11 @@
       "id": "m2-g09-sa08",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "This is a book ___ by a famous writer. (write)",
+      "text": "The car ___ by my uncle is very fast. (drive)",
       "answers": [
-        "written"
+        "driven"
       ],
-      "explanation": "'유명한 작가가 쓴'은 과거분사 written이에요."
+      "explanation": "'삼촌이 운전하는(운전되는)' 차는 과거분사 driven이에요."
     },
     {
       "id": "m2-g09-sa09",

@@ -117,7 +117,7 @@
       "id": "m3-g03-mc06",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "This is the restaurant ___ my uncle runs.",
+      "text": "I want to visit the castle ___ the king built.",
       "options": [
         "where",
         "which",
@@ -125,7 +125,7 @@
         "why"
       ],
       "answer": 1,
-      "explanation": "runs의 목적어가 빠져 있으니 관계대명사 which예요."
+      "explanation": "built의 목적어가 빠져 있으니 관계대명사 which예요."
     },
     {
       "id": "m3-g03-mc07",
@@ -285,7 +285,7 @@
       "id": "m3-g03-mc18",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I visited the museum ___ was built in 1900.",
+      "text": "We crossed the bridge ___ connects the two towns.",
       "options": [
         "where",
         "which",
@@ -293,7 +293,7 @@
         "why"
       ],
       "answer": 1,
-      "explanation": "was의 주어가 빠져 있으니 관계대명사 which예요."
+      "explanation": "connects의 주어가 빠져 있으니 관계대명사 which예요."
     },
     {
       "id": "m3-g03-mc19",
@@ -424,16 +424,16 @@
     {
       "id": "m3-g03-mc28",
       "type": "mc",
-      "instruction": "'나는 내가 여기에 처음 온 날을 기억한다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'6월은 우리 학교 축제가 열리는 달이다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "I remember the day where I first came here.",
-        "I remember the day why I first came here.",
-        "I remember the day how I first came here.",
-        "I remember the day when I first came here."
+        "June is the month where our school festival is held.",
+        "June is the month why our school festival is held.",
+        "June is the month how our school festival is held.",
+        "June is the month when our school festival is held."
       ],
       "answer": 3,
-      "explanation": "시간(the day)을 꾸미니 when이에요."
+      "explanation": "시간(the month)을 꾸미니 when이에요."
     },
     {
       "id": "m3-g03-mc29",
@@ -568,11 +568,12 @@
       "id": "m3-g03-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이곳은 내가 태어난 병원이다.",
-      "hint": "this, the hospital, where, be born",
+      "korean": "이곳은 내가 매일 아침 버스를 타는 정류장이다.",
+      "hint": "this, the bus stop, where, take the bus, every morning",
       "modelAnswers": [
-        "This is the hospital where I was born.",
-        "This is the hospital in which I was born."
+        "This is the bus stop where I take the bus every morning.",
+        "This is the bus stop where I get on the bus every morning.",
+        "This is the bus stop at which I take the bus every morning."
       ],
       "explanation": "장소 뒤에 where + 주어 + 동사예요."
     },
@@ -580,13 +581,11 @@
       "id": "m3-g03-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 우리가 처음 만난 날을 기억한다.",
-      "hint": "remember, the day, when, first meet",
+      "korean": "그녀는 아기가 태어난 순간을 기억한다.",
+      "hint": "remember, the moment, when, be born",
       "modelAnswers": [
-        "I remember the day when we first met.",
-        "I remember the day we first met.",
-        "I remember the day when we met first.",
-        "I remember the day we met first."
+        "She remembers the moment when her baby was born.",
+        "She remembers the moment her baby was born."
       ],
       "explanation": "시간 뒤에 when + 주어 + 동사예요."
     },
@@ -594,13 +593,12 @@
       "id": "m3-g03-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "네가 늦은 이유를 말해 줘.",
-      "hint": "tell, the reason, why, late",
+      "korean": "나는 그가 이사 간 이유를 알고 싶다.",
+      "hint": "want to know, the reason, why, move",
       "modelAnswers": [
-        "Tell me the reason why you were late.",
-        "Tell me why you were late.",
-        "Please tell me the reason why you were late.",
-        "Tell me the reason you were late."
+        "I want to know the reason why he moved.",
+        "I want to know why he moved.",
+        "I want to know the reason he moved."
       ],
       "explanation": "이유 뒤에 why + 주어 + 동사예요."
     },
@@ -608,11 +606,13 @@
       "id": "m3-g03-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이것이 내가 그 문제를 푼 방법이다.",
-      "hint": "how, solve, the problem",
+      "korean": "이것이 내가 영어 단어를 외우는 방법이다.",
+      "hint": "how, memorize, English words",
       "modelAnswers": [
-        "This is how I solved the problem.",
-        "This is the way I solved the problem."
+        "This is how I memorize English words.",
+        "This is the way I memorize English words.",
+        "This is how I remember English words.",
+        "This is the way I remember English words."
       ],
       "explanation": "방법은 how 하나만 쓰거나 the way만 써요."
     },
@@ -620,12 +620,12 @@
       "id": "m3-g03-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "여름은 우리가 바다에 가는 계절이다.",
-      "hint": "summer, the season, when, go to the beach",
+      "korean": "토요일 밤은 우리 가족이 함께 영화를 보는 시간이다.",
+      "hint": "Saturday night, the time, when, watch movies together",
       "modelAnswers": [
-        "Summer is the season when we go to the beach.",
-        "Summer is the season we go to the beach.",
-        "Summer is the season when we go to the sea."
+        "Saturday night is the time when my family watches movies together.",
+        "Saturday night is the time my family watches movies together.",
+        "Saturday night is when my family watches movies together."
       ],
       "explanation": "시간 뒤에 when + 주어 + 동사예요."
     },
@@ -645,13 +645,12 @@
       "id": "m3-g03-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그가 화를 낸 이유를 모른다.",
-      "hint": "know, the reason, why, get angry",
+      "korean": "그녀는 자신이 그 시험에 떨어진 이유를 알게 되었다.",
+      "hint": "find out, the reason, why, fail the test",
       "modelAnswers": [
-        "I don't know the reason why he got angry.",
-        "I do not know the reason why he got angry.",
-        "I don't know why he got angry.",
-        "I don't know the reason he got angry."
+        "She found out the reason why she failed the test.",
+        "She found out why she failed the test.",
+        "She found out the reason she failed the test."
       ],
       "explanation": "이유 뒤에 why + 주어 + 동사예요."
     },
@@ -659,14 +658,13 @@
       "id": "m3-g03-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 기계가 작동하는 방법을 나에게 보여 줘.",
-      "hint": "show, how, this machine, work",
+      "korean": "나는 그가 어떻게 그렇게 빨리 달리는지 궁금하다.",
+      "hint": "wonder, how, run so fast",
       "modelAnswers": [
-        "Show me how this machine works.",
-        "Please show me how this machine works.",
-        "Show me the way this machine works."
+        "I wonder how he runs so fast.",
+        "I wonder how he can run so fast."
       ],
-      "explanation": "'작동하는 방법'은 how + 주어 + 동사예요."
+      "explanation": "'달리는 방법'은 how + 주어 + 동사예요."
     },
     {
       "id": "m3-g03-wr09",
@@ -684,12 +682,14 @@
       "id": "m3-g03-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 우리가 함께 캠핑 갔던 때를 기억하니?",
-      "hint": "remember, the time, when, go camping together",
+      "korean": "우리 할머니는 휴대전화가 없던 시절을 기억하신다.",
+      "hint": "remember, the days, when, there were no cell phones",
       "modelAnswers": [
-        "Do you remember the time when we went camping together?",
-        "Do you remember the time we went camping together?",
-        "Do you remember when we went camping together?"
+        "My grandmother remembers the days when there were no cell phones.",
+        "My grandmother remembers the days when there were no mobile phones.",
+        "My grandma remembers the days when there were no cell phones.",
+        "My grandmother remembers the time when there were no cell phones.",
+        "My grandmother remembers the days there were no cell phones."
       ],
       "explanation": "시간 뒤에 when + 주어 + 동사예요."
     }

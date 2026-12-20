@@ -118,15 +118,15 @@
       "id": "m3-g06-mc06",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "If it ___ tomorrow, we will stay home.",
+      "text": "If you ___ him nicely, he will help you.",
       "options": [
-        "rained",
-        "rains",
-        "will rain",
-        "raining"
+        "asked",
+        "ask",
+        "will ask",
+        "asking"
       ],
       "answer": 1,
-      "explanation": "내일 일어날 수 있는 일의 조건이라 현재형 rains예요. (뒤가 will)"
+      "explanation": "일어날 수 있는 일의 조건이라 현재형 ask예요. (뒤가 will)"
     },
     {
       "id": "m3-g06-mc07",
@@ -373,7 +373,7 @@
       "text": "",
       "options": [
         "If I were rich, I would travel.",
-        "If it rains tomorrow, I will stay home.",
+        "If you mix red and blue, you get purple.",
         "She acts as if she knew me.",
         "I wish I have a brother."
       ],
@@ -453,22 +453,22 @@
     {
       "id": "m3-g06-mc30",
       "type": "mc",
-      "instruction": "'그는 마치 모든 것을 아는 것처럼 말한다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'그는 마치 부자인 것처럼 돈을 쓴다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "He talks as if he know everything.",
-        "He talks as if he knew everything.",
-        "He talks as if knowing he everything.",
-        "He talks if as he knew everything."
+        "He spends money as if he be rich.",
+        "He spends money as if he were rich.",
+        "He spends money as if being he rich.",
+        "He spends money if as he were rich."
       ],
       "answer": 1,
-      "explanation": "as if + 주어 + 과거형이에요."
+      "explanation": "as if + 주어 + were예요."
     },
     {
       "id": "m3-g06-sa01",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "If I ___ rich, I would buy a boat. (be)",
+      "text": "If I ___ taller, I could reach the top shelf. (be)",
       "answers": [
         "were"
       ],
@@ -508,11 +508,11 @@
       "id": "m3-g06-sa05",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "If it ___ tomorrow, I will take an umbrella. (rain)",
+      "text": "If my mom ___ me, I will go to the party. (let)",
       "answers": [
-        "rains"
+        "lets"
       ],
-      "explanation": "내일 일어날 수 있는 일의 조건이라 현재형 rains예요."
+      "explanation": "실제로 일어날 수 있는 일의 조건이라 현재형 lets예요."
     },
     {
       "id": "m3-g06-sa06",
@@ -558,7 +558,7 @@
       "id": "m3-g06-sa10",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "She looks as if she ___ a model. (be)",
+      "text": "My cat sleeps as if it ___ the king of the house. (be)",
       "answers": [
         "were"
       ],
@@ -595,22 +595,23 @@
       "id": "m3-g06-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나에게 개가 한 마리 있으면 좋을 텐데.",
-      "hint": "wish, have a dog",
+      "korean": "내 방이 더 크면 좋을 텐데.",
+      "hint": "wish, my room, bigger",
       "modelAnswers": [
-        "I wish I had a dog."
+        "I wish my room were bigger.",
+        "I wish that my room were bigger."
       ],
-      "explanation": "I wish 뒤에는 과거형 had예요."
+      "explanation": "I wish 뒤 be동사는 were예요."
     },
     {
       "id": "m3-g06-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내가 영어를 잘할 수 있으면 좋을 텐데.",
-      "hint": "wish, could, speak English well",
+      "korean": "내가 그 콘서트에 갈 수 있으면 좋을 텐데.",
+      "hint": "wish, could, go to the concert",
       "modelAnswers": [
-        "I wish I could speak English well.",
-        "I wish that I could speak English well."
+        "I wish I could go to the concert.",
+        "I wish that I could go to the concert."
       ],
       "explanation": "I wish 뒤에는 could + 동사원형이에요."
     },
@@ -618,11 +619,12 @@
       "id": "m3-g06-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 마치 선생님인 것처럼 말한다.",
-      "hint": "talk, as if, a teacher",
+      "korean": "그 소년은 마치 어른인 것처럼 행동한다.",
+      "hint": "act, as if, an adult",
       "modelAnswers": [
-        "He talks as if he were a teacher.",
-        "He speaks as if he were a teacher."
+        "The boy acts as if he were an adult.",
+        "The boy behaves as if he were an adult.",
+        "The boy acts as if he were a grown-up."
       ],
       "explanation": "as if 뒤 be동사는 were예요."
     },
@@ -630,53 +632,53 @@
       "id": "m3-g06-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "시간이 더 있다면, 나는 너를 도울 수 있을 텐데.",
-      "hint": "if, more time, could, help",
+      "korean": "내가 자전거가 있다면, 그것을 타고 학교에 갈 텐데.",
+      "hint": "if, have a bike, would, ride, to school",
       "modelAnswers": [
-        "If I had more time, I could help you.",
-        "I could help you if I had more time."
+        "If I had a bike, I would ride it to school.",
+        "If I had a bike, I would ride to school.",
+        "If I had a bicycle, I would ride it to school.",
+        "I would ride it to school if I had a bike.",
+        "If I had a bike, I'd ride it to school."
       ],
-      "explanation": "If + 과거형, could + 동사원형이에요."
+      "explanation": "If + 과거형, would + 동사원형이에요."
     },
     {
       "id": "m3-g06-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "날개가 있다면, 나는 너에게 날아갈 텐데.",
-      "hint": "if, wings, fly to you",
+      "korean": "내가 마법을 쓸 수 있다면, 나는 투명 인간이 될 텐데.",
+      "hint": "if, could, use magic, would, become invisible",
       "modelAnswers": [
-        "If I had wings, I would fly to you.",
-        "If I had wings, I'd fly to you.",
-        "I would fly to you if I had wings.",
-        "If I had wings, I could fly to you."
+        "If I could use magic, I would become invisible.",
+        "I would become invisible if I could use magic.",
+        "If I could do magic, I would become invisible."
       ],
-      "explanation": "If + 과거형, would + 동사원형이에요."
+      "explanation": "If + could, would + 동사원형이에요."
     },
     {
       "id": "m3-g06-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내일 비가 오면, 나는 집에 있을 것이다.",
-      "hint": "if, rain, tomorrow, stay home",
+      "korean": "네가 그 버튼을 누르면, 문이 열릴 거야.",
+      "hint": "if, press the button, the door, open",
       "modelAnswers": [
-        "If it rains tomorrow, I will stay home.",
-        "If it rains tomorrow, I'll stay home.",
-        "I will stay home if it rains tomorrow.",
-        "I'll stay home if it rains tomorrow."
+        "If you press the button, the door will open.",
+        "The door will open if you press the button."
       ],
-      "explanation": "일어날 수 있는 일의 조건이라 현재형 rains, 뒤는 will이에요."
+      "explanation": "일어날 수 있는 일의 조건이라 현재형 press, 뒤는 will이에요."
     },
     {
       "id": "m3-g06-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "복권에 당첨된다면 너는 무엇을 하겠니?",
-      "hint": "what, would, if, win the lottery",
+      "korean": "네가 날 수 있다면 어디에 가겠니?",
+      "hint": "where, would, if, could fly",
       "modelAnswers": [
-        "What would you do if you won the lottery?",
-        "If you won the lottery, what would you do?"
+        "Where would you go if you could fly?",
+        "If you could fly, where would you go?"
       ],
-      "explanation": "if 뒤는 과거형 won, 앞은 would예요."
+      "explanation": "if 뒤는 could fly, 앞은 would예요."
     },
     {
       "id": "m3-g06-wr10",

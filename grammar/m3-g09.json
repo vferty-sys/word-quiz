@@ -439,13 +439,13 @@
     {
       "id": "m3-g09-mc29",
       "type": "mc",
-      "instruction": "'나는 너무 피곤해서 일찍 잤다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'그 길은 너무 미끄러워서 우리는 천천히 걸었다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "I was so tired that I went to bed early.",
-        "I was such tired that I went to bed early.",
-        "I was too tired that I went to bed early.",
-        "I was so tired so that I went to bed early."
+        "The road was so slippery that we walked slowly.",
+        "The road was such slippery that we walked slowly.",
+        "The road was too slippery that we walked slowly.",
+        "The road was so slippery so that we walked slowly."
       ],
       "answer": 0,
       "explanation": "so + 형용사 + that이에요."
@@ -570,11 +570,11 @@
       "id": "m3-g09-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너무 추워서 우리는 집에 있었다.",
-      "hint": "so cold, that, stay home",
+      "korean": "교통이 너무 막혀서 우리는 회의에 늦었다.",
+      "hint": "the traffic, so heavy, that, late for the meeting",
       "modelAnswers": [
-        "It was so cold that we stayed home.",
-        "It was so cold that we stayed at home."
+        "The traffic was so heavy that we were late for the meeting.",
+        "The traffic was so bad that we were late for the meeting."
       ],
       "explanation": "so + 형용사 + that이에요."
     },
@@ -582,11 +582,11 @@
       "id": "m3-g09-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그것은 정말 좋은 영화여서 나는 두 번 봤다.",
-      "hint": "such, a good movie, that, watch it twice",
+      "korean": "그것은 정말 맛있는 피자여서 우리는 한 판 더 주문했다.",
+      "hint": "such, a delicious pizza, that, order another one",
       "modelAnswers": [
-        "It was such a good movie that I watched it twice.",
-        "It was such a good movie that I saw it twice."
+        "It was such a delicious pizza that we ordered another one.",
+        "It was such delicious pizza that we ordered another one."
       ],
       "explanation": "such + a + 형용사 + 명사 + that이에요."
     },
@@ -594,11 +594,12 @@
       "id": "m3-g09-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 첫 버스를 타기 위해 일찍 일어났다.",
-      "hint": "get up early, so that, could, catch the first bus",
+      "korean": "그는 더 잘 보기 위해 앞줄에 앉았다.",
+      "hint": "sit in the front row, so that, could, see better",
       "modelAnswers": [
-        "I got up early so that I could catch the first bus.",
-        "I got up early so I could catch the first bus."
+        "He sat in the front row so that he could see better.",
+        "He sat in the front row so he could see better.",
+        "He sat in the front so that he could see better."
       ],
       "explanation": "목적은 so that + 주어 + could예요."
     },
@@ -621,11 +622,10 @@
       "id": "m3-g09-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 똑똑할 뿐만 아니라 친절하다.",
-      "hint": "not only, but also, smart, kind",
+      "korean": "이 식당은 쌀 뿐만 아니라 깨끗하다.",
+      "hint": "not only, but also, cheap, clean",
       "modelAnswers": [
-        "She is not only smart but also kind.",
-        "She's not only smart but also kind."
+        "This restaurant is not only cheap but also clean."
       ],
       "explanation": "not only A but also B예요."
     },
@@ -633,10 +633,11 @@
       "id": "m3-g09-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 커피도 차도 좋아하지 않는다.",
-      "hint": "neither, nor, coffee, tea",
+      "korean": "그 호텔에는 수영장도 헬스장도 없었다.",
+      "hint": "neither, nor, a pool, a gym",
       "modelAnswers": [
-        "I like neither coffee nor tea."
+        "The hotel had neither a pool nor a gym.",
+        "The hotel had neither a swimming pool nor a gym."
       ],
       "explanation": "neither A nor B예요."
     },
@@ -644,25 +645,25 @@
       "id": "m3-g09-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 상자는 너무 무거워서 나는 그것을 들 수 없었다.",
-      "hint": "so heavy, that, couldn't, lift",
+      "korean": "그 노래는 너무 쉬워서 아이들도 따라 부를 수 있었다.",
+      "hint": "so easy, that, even children, could sing along",
       "modelAnswers": [
-        "The box was so heavy that I couldn't lift it.",
-        "The box was so heavy that I could not lift it."
+        "The song was so easy that even children could sing along.",
+        "The song was so easy that even kids could sing along.",
+        "The song was so easy that even children could sing it."
       ],
-      "explanation": "so + 형용사 + that + 주어 + couldn't예요."
+      "explanation": "so + 형용사 + that + 주어 + could예요."
     },
     {
       "id": "m3-g09-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "모두가 들을 수 있도록 크게 말해 주세요.",
-      "hint": "speak loudly, so that, everyone, can hear",
+      "korean": "식물들이 잘 자랄 수 있도록 매일 물을 줘라.",
+      "hint": "water the plants, every day, so that, can grow well",
       "modelAnswers": [
-        "Please speak loudly so that everyone can hear you.",
-        "Speak loudly so that everyone can hear you.",
-        "Please speak loudly so that everyone can hear.",
-        "Speak loudly so that everyone can hear."
+        "Water the plants every day so that they can grow well.",
+        "Water the plants every day so that they grow well.",
+        "Water the plants every day so they can grow well."
       ],
       "explanation": "목적은 so that + 주어 + can이에요."
     },
@@ -681,13 +682,13 @@
       "id": "m3-g09-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 어렸지만 매우 현명했다.",
-      "hint": "although, young, wise",
+      "korean": "비록 그 방은 작았지만, 매우 편안했다.",
+      "hint": "although, the room, small, comfortable",
       "modelAnswers": [
-        "Although he was young, he was very wise.",
-        "Though he was young, he was very wise.",
-        "He was very wise although he was young.",
-        "He was very wise though he was young."
+        "Although the room was small, it was very comfortable.",
+        "Though the room was small, it was very comfortable.",
+        "The room was very comfortable although it was small.",
+        "The room was very comfortable though it was small."
       ],
       "explanation": "although + 주어 + 동사예요."
     }

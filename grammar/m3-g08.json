@@ -48,12 +48,12 @@
       "id": "m3-g08-mc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "My mom made me ___ my room.",
+      "text": "The joke made my sister ___ out loud.",
       "options": [
-        "clean",
-        "to clean",
-        "cleaning",
-        "cleaned"
+        "laugh",
+        "to laugh",
+        "laughing",
+        "laughed"
       ],
       "answer": 0,
       "explanation": "사역동사 make + 목적어 + 동사원형이에요."
@@ -62,12 +62,12 @@
       "id": "m3-g08-mc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The teacher let us ___ home early.",
+      "text": "My uncle let me ___ his camera.",
       "options": [
-        "to go",
-        "go",
-        "going",
-        "went"
+        "to borrow",
+        "borrow",
+        "borrowing",
+        "borrowed"
       ],
       "answer": 1,
       "explanation": "사역동사 let + 목적어 + 동사원형이에요."
@@ -244,15 +244,15 @@
       "id": "m3-g08-mc15",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The teacher told us ___ quiet.",
+      "text": "The doctor advised me ___ more vegetables.",
       "options": [
-        "be",
-        "being",
-        "to be",
-        "been"
+        "eat",
+        "eating",
+        "to eat",
+        "ate"
       ],
       "answer": 2,
-      "explanation": "tell은 목적어 + to부정사예요."
+      "explanation": "advise는 목적어 + to부정사예요."
     },
     {
       "id": "m3-g08-mc16",
@@ -425,16 +425,16 @@
     {
       "id": "m3-g08-mc28",
       "type": "mc",
-      "instruction": "'나는 그녀가 노래하는 것을 들었다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'나는 누군가 문을 두드리는 것을 들었다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "I heard her to sing.",
-        "I heard she sing.",
-        "I heard her sang.",
-        "I heard her sing."
+        "I heard someone to knock on the door.",
+        "I heard someone knock on the door.",
+        "I heard someone knocked the door on.",
+        "I heard knock someone on the door."
       ],
-      "answer": 3,
-      "explanation": "지각동사 hear + 목적어(목적격) + 동사원형이에요."
+      "answer": 1,
+      "explanation": "지각동사 hear + 목적어 + 동사원형이에요."
     },
     {
       "id": "m3-g08-mc29",
@@ -568,12 +568,13 @@
       "id": "m3-g08-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "엄마는 나에게 내 방을 청소하게 하셨다.",
-      "hint": "make, clean my room",
+      "korean": "아빠는 나에게 쓰레기를 내다 버리게 하셨다.",
+      "hint": "make, take out the trash",
       "modelAnswers": [
-        "Mom made me clean my room.",
-        "My mom made me clean my room.",
-        "My mother made me clean my room."
+        "Dad made me take out the trash.",
+        "My dad made me take out the trash.",
+        "Dad made me take out the garbage.",
+        "My dad made me take out the garbage."
       ],
       "explanation": "사역동사 make + 목적어 + 동사원형이에요."
     },
@@ -581,12 +582,13 @@
       "id": "m3-g08-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "선생님은 우리가 일찍 집에 가게 해 주셨다.",
-      "hint": "let, go home early",
+      "korean": "엄마는 내가 친구 집에서 자고 오는 것을 허락하셨다.",
+      "hint": "let, sleep over, at my friend's house",
       "modelAnswers": [
-        "The teacher let us go home early.",
-        "Our teacher let us go home early.",
-        "My teacher let us go home early."
+        "Mom let me sleep over at my friend's house.",
+        "My mom let me sleep over at my friend's house.",
+        "Mom let me stay over at my friend's house.",
+        "My mom let me stay over at my friend's house."
       ],
       "explanation": "사역동사 let + 목적어 + 동사원형이에요."
     },
@@ -594,11 +596,13 @@
       "id": "m3-g08-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그가 길을 건너는 것을 보았다.",
-      "hint": "see, cross the street",
+      "korean": "나는 그 비행기가 착륙하는 것을 보았다.",
+      "hint": "see, the plane, land",
       "modelAnswers": [
-        "I saw him cross the street.",
-        "I saw him crossing the street."
+        "I saw the plane land.",
+        "I saw the plane landing.",
+        "I watched the plane land.",
+        "I watched the plane landing."
       ],
       "explanation": "지각동사 see + 목적어 + 동사원형(-ing)이에요."
     },
@@ -606,11 +610,13 @@
       "id": "m3-g08-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 누군가 내 이름을 부르는 것을 들었다.",
-      "hint": "hear, someone, call my name",
+      "korean": "우리는 옆집 개가 짖는 것을 들었다.",
+      "hint": "hear, the dog next door, bark",
       "modelAnswers": [
-        "I heard someone call my name.",
-        "I heard someone calling my name."
+        "We heard the dog next door bark.",
+        "We heard the dog next door barking.",
+        "We heard the neighbor's dog bark.",
+        "We heard the neighbor's dog barking."
       ],
       "explanation": "지각동사 hear + 목적어 + 동사원형(-ing)이에요."
     },
@@ -618,15 +624,13 @@
       "id": "m3-g08-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 어제 머리를 잘랐다. (미용실에서 잘리게 했다)",
-      "hint": "have, my hair, cut, yesterday",
+      "korean": "나는 내 코트를 세탁소에서 세탁했다. (세탁하게 했다)",
+      "hint": "have, my coat, clean, at the laundry",
       "modelAnswers": [
-        "I had my hair cut yesterday.",
-        "I got my hair cut yesterday.",
-        "Yesterday I had my hair cut.",
-        "Yesterday, I had my hair cut."
+        "I had my coat cleaned at the laundry.",
+        "I got my coat cleaned at the laundry."
       ],
-      "explanation": "머리카락이 '잘리는' 쪽이라 have + 목적어 + 과거분사예요."
+      "explanation": "코트가 '세탁되는' 쪽이라 have + 목적어 + 과거분사예요."
     },
     {
       "id": "m3-g08-wr06",
@@ -656,11 +660,13 @@
       "id": "m3-g08-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "부모님은 내가 밤에 게임하는 것을 허락하지 않으신다.",
-      "hint": "let, play games, at night",
+      "korean": "선생님은 우리가 수업 중에 휴대폰을 쓰는 것을 허락하지 않으신다.",
+      "hint": "let, use our phones, in class",
       "modelAnswers": [
-        "My parents don't let me play games at night.",
-        "My parents do not let me play games at night."
+        "Our teacher doesn't let us use our phones in class.",
+        "Our teacher does not let us use our phones in class.",
+        "Our teacher doesn't let us use phones in class.",
+        "The teacher doesn't let us use our phones in class."
       ],
       "explanation": "사역동사 let + 목적어 + 동사원형이에요."
     },
@@ -668,11 +674,13 @@
       "id": "m3-g08-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 땅이 흔들리는 것을 느꼈다.",
-      "hint": "feel, the ground, shake",
+      "korean": "나는 내 심장이 빠르게 뛰는 것을 느꼈다.",
+      "hint": "feel, my heart, beat fast",
       "modelAnswers": [
-        "I felt the ground shake.",
-        "I felt the ground shaking."
+        "I felt my heart beat fast.",
+        "I felt my heart beating fast.",
+        "I felt my heart beat quickly.",
+        "I felt my heart beating quickly."
       ],
       "explanation": "지각동사 feel + 목적어 + 동사원형(-ing)이에요."
     },
@@ -680,11 +688,13 @@
       "id": "m3-g08-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 아이들이 공원에서 노는 것을 지켜보았다.",
-      "hint": "watch, the children, play in the park",
+      "korean": "우리는 해가 지는 것을 지켜보았다.",
+      "hint": "watch, the sun, set",
       "modelAnswers": [
-        "I watched the children play in the park.",
-        "I watched the children playing in the park."
+        "We watched the sun set.",
+        "We watched the sun setting.",
+        "We watched the sun go down.",
+        "We watched the sun going down."
       ],
       "explanation": "지각동사 watch + 목적어 + 동사원형(-ing)이에요."
     }

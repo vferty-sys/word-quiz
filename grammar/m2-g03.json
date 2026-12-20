@@ -63,12 +63,12 @@
       "id": "m2-g03-mc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "This box is ___ than that one.",
+      "text": "Jisu looks ___ than before.",
       "options": [
-        "heavyer",
-        "more heavy",
-        "heavier",
-        "heaviest"
+        "happyer",
+        "more happy",
+        "happier",
+        "happiest"
       ],
       "answer": 2,
       "explanation": "자음 + y로 끝나면 y를 i로 바꾸고 -er을 붙여요."
@@ -77,15 +77,15 @@
       "id": "m2-g03-mc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Today is ___ than yesterday.",
+      "text": "My pencil is ___ than yours.",
       "options": [
-        "hoter",
-        "hotter",
-        "more hot",
-        "hottest"
+        "thiner",
+        "thinner",
+        "more thin",
+        "thinnest"
       ],
       "answer": 1,
-      "explanation": "hot처럼 단모음 + 단자음으로 끝나면 자음을 한 번 더 쓰고 -er을 붙여요."
+      "explanation": "thin처럼 단모음 + 단자음으로 끝나면 자음을 한 번 더 쓰고 -er을 붙여요."
     },
     {
       "id": "m2-g03-mc04",
@@ -479,7 +479,7 @@
       "id": "m2-g03-sa02",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "Today is ___ than yesterday. (hot)",
+      "text": "It is ___ in summer than in spring. (hot)",
       "answers": [
         "hotter"
       ],
@@ -499,17 +499,17 @@
       "id": "m2-g03-sa04",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "Your idea is ___ than mine. (good)",
+      "text": "She speaks Chinese ___ than I do. (well)",
       "answers": [
         "better"
       ],
-      "explanation": "good의 비교급은 better예요."
+      "explanation": "well의 비교급도 better예요."
     },
     {
       "id": "m2-g03-sa05",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "He is the ___ singer in Korea. (good)",
+      "text": "He is the ___ player on our team. (good)",
       "answers": [
         "best"
       ],
@@ -519,7 +519,7 @@
       "id": "m2-g03-sa06",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "My cold is ___ today than yesterday. (bad)",
+      "text": "His grades got ___ this year. (bad)",
       "answers": [
         "worse"
       ],
@@ -529,17 +529,17 @@
       "id": "m2-g03-sa07",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "This question is ___ than that one. (easy)",
+      "text": "My room is ___ than my brother's room. (dirty)",
       "answers": [
-        "easier"
+        "dirtier"
       ],
-      "explanation": "easy는 y를 i로 바꾸고 -er을 붙여요."
+      "explanation": "dirty는 y를 i로 바꾸고 -er을 붙여요."
     },
     {
       "id": "m2-g03-sa08",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "I have ___ books than my sister. (many)",
+      "text": "We need ___ chairs for the party. (many)",
       "answers": [
         "more"
       ],
@@ -549,7 +549,7 @@
       "id": "m2-g03-sa09",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "Seoul is one of the ___ cities in the world. (big)",
+      "text": "Jupiter is the ___ planet in our solar system. (big)",
       "answers": [
         "biggest"
       ],
@@ -605,11 +605,11 @@
       "id": "m2-g03-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "오늘은 어제만큼 춥지 않다.",
-      "hint": "not as, cold, yesterday",
+      "korean": "이 버스는 지하철만큼 빠르지 않다.",
+      "hint": "not as, fast, the subway",
       "modelAnswers": [
-        "Today is not as cold as yesterday.",
-        "Today isn't as cold as yesterday."
+        "This bus is not as fast as the subway.",
+        "This bus isn't as fast as the subway."
       ],
       "explanation": "'~만큼 …하지 않은'은 not as + 원급 + as예요."
     },
@@ -617,25 +617,27 @@
       "id": "m2-g03-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 문제는 저 문제보다 훨씬 더 쉽다.",
-      "hint": "much, easier, that one",
+      "korean": "그 시험은 내 생각보다 훨씬 더 어려웠다.",
+      "hint": "much, harder, I thought",
       "modelAnswers": [
-        "This question is much easier than that one.",
-        "This problem is much easier than that one."
+        "The test was much harder than I thought.",
+        "The test was much more difficult than I thought.",
+        "The exam was much harder than I thought."
       ],
-      "explanation": "비교급 easier를 much로 강조해요."
+      "explanation": "비교급을 much로 강조해요."
     },
     {
       "id": "m2-g03-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 우리 반에서 가장 빨리 달린다.",
-      "hint": "run, the fastest, in our class",
+      "korean": "그는 우리 가족 중에서 가장 일찍 일어난다.",
+      "hint": "get up, the earliest, in my family",
       "modelAnswers": [
-        "She runs the fastest in our class.",
-        "She runs fastest in our class."
+        "He gets up the earliest in my family.",
+        "He gets up earliest in my family.",
+        "He gets up the earliest in our family."
       ],
-      "explanation": "최상급 fastest에 '우리 반에서'는 in our class예요."
+      "explanation": "early의 최상급 earliest에 '우리 가족 중에서'는 in my family예요."
     },
     {
       "id": "m2-g03-wr07",
@@ -652,36 +654,34 @@
       "id": "m2-g03-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내 휴대폰은 네 것보다 더 좋다.",
-      "hint": "better, yours",
+      "korean": "축구는 야구보다 더 신난다.",
+      "hint": "more exciting, baseball",
       "modelAnswers": [
-        "My phone is better than yours.",
-        "My cell phone is better than yours.",
-        "My cellphone is better than yours."
+        "Soccer is more exciting than baseball."
       ],
-      "explanation": "good의 비교급 better + than이에요."
+      "explanation": "exciting은 긴 단어라 more exciting이에요."
     },
     {
       "id": "m2-g03-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 가방은 저 가방보다 더 무겁다.",
-      "hint": "heavier, that bag",
+      "korean": "기차가 버스보다 더 빠르다.",
+      "hint": "faster, the bus",
       "modelAnswers": [
-        "This bag is heavier than that bag.",
-        "This bag is heavier than that one."
+        "The train is faster than the bus.",
+        "Trains are faster than buses."
       ],
-      "explanation": "heavy의 비교급은 heavier예요."
+      "explanation": "fast의 비교급은 faster예요."
     },
     {
       "id": "m2-g03-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 그의 아버지만큼 키가 크다.",
-      "hint": "as tall as, his father",
+      "korean": "내 고양이는 개만큼 영리하다.",
+      "hint": "as smart as, a dog",
       "modelAnswers": [
-        "He is as tall as his father.",
-        "He's as tall as his father."
+        "My cat is as smart as a dog.",
+        "My cat is as clever as a dog."
       ],
       "explanation": "'~만큼 …한'은 as + 원급 + as예요."
     }

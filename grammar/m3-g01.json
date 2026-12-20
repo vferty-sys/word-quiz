@@ -286,15 +286,15 @@
       "id": "m3-g01-mc18",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I found the book that I ___.",
+      "text": "She wore the dress that her aunt ___ for her.",
       "options": [
-        "have lost",
-        "had lost",
-        "lose",
-        "am losing"
+        "has made",
+        "had made",
+        "makes",
+        "is making"
       ],
       "answer": 1,
-      "explanation": "찾은 것(과거)보다 잃어버린 것이 먼저라 had lost예요."
+      "explanation": "입은 것(과거)보다 만들어 준 것이 먼저라 had made예요."
     },
     {
       "id": "m3-g01-mc19",
@@ -411,16 +411,16 @@
     {
       "id": "m3-g01-mc27",
       "type": "mc",
-      "instruction": "'내가 도착했을 때 그 버스는 이미 떠났었다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'내가 교실에 들어갔을 때 수업은 이미 끝났었다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "When I arrived, the bus has already left.",
-        "When I had arrived, the bus already leaves.",
-        "When I arrived, the bus had already left.",
-        "When I arrive, the bus had already left."
+        "When I entered the classroom, the class has already ended.",
+        "When I had entered the classroom, the class already ends.",
+        "When I entered the classroom, the class had already ended.",
+        "When I enter the classroom, the class had already ended."
       ],
       "answer": 2,
-      "explanation": "도착한 것은 과거(arrived), 그보다 먼저 떠난 것은 had left예요."
+      "explanation": "들어간 것은 과거(entered), 그보다 먼저 끝난 것은 had ended예요."
     },
     {
       "id": "m3-g01-mc28",
@@ -568,15 +568,14 @@
       "id": "m3-g01-wr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내가 역에 도착했을 때 기차는 이미 떠났었다.",
-      "hint": "when, arrive at the station, already, leave",
+      "korean": "우리가 공원에 갔을 때 비는 이미 그쳤었다.",
+      "hint": "when, go to the park, the rain, already, stop",
       "modelAnswers": [
-        "When I arrived at the station, the train had already left.",
-        "The train had already left when I arrived at the station.",
-        "When I got to the station, the train had already left.",
-        "The train had already left when I got to the station."
+        "When we went to the park, the rain had already stopped.",
+        "The rain had already stopped when we went to the park.",
+        "When we went to the park, it had already stopped raining."
       ],
-      "explanation": "먼저 떠난 일을 had already left로 써요."
+      "explanation": "먼저 그친 일을 had already stopped로 써요."
     },
     {
       "id": "m3-g01-wr02",
@@ -593,67 +592,69 @@
       "id": "m3-g01-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 점심을 먹었기 때문에 배가 고프지 않았다.",
-      "hint": "because, eat lunch, hungry",
+      "korean": "그 소년은 지갑을 잃어버렸기 때문에 울고 있었다.",
+      "hint": "cry, because, lose, wallet",
       "modelAnswers": [
-        "She wasn't hungry because she had eaten lunch.",
-        "She was not hungry because she had eaten lunch.",
-        "Because she had eaten lunch, she wasn't hungry.",
-        "Because she had eaten lunch, she was not hungry."
+        "The boy was crying because he had lost his wallet.",
+        "Because he had lost his wallet, the boy was crying."
       ],
-      "explanation": "배가 안 고팠던 것보다 먼저 먹은 것이라 had eaten이에요."
+      "explanation": "울고 있던 것보다 잃어버린 것이 먼저라 had lost예요."
     },
     {
       "id": "m3-g01-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 엄마가 사 주셨던 시계를 잃어버렸다.",
-      "hint": "lose, the watch, my mom, buy",
+      "korean": "나는 친구가 빌려줬던 우산을 돌려주었다.",
+      "hint": "return, the umbrella, my friend, lend",
       "modelAnswers": [
-        "I lost the watch my mom had bought me.",
-        "I lost the watch that my mom had bought me.",
-        "I lost the watch which my mom had bought me.",
-        "I lost the watch my mom had bought for me.",
-        "I lost the watch that my mom had bought for me."
+        "I returned the umbrella my friend had lent me.",
+        "I returned the umbrella that my friend had lent me.",
+        "I returned the umbrella which my friend had lent me.",
+        "I gave back the umbrella my friend had lent me.",
+        "I returned the umbrella my friend had lent to me."
       ],
-      "explanation": "잃어버린 것보다 사 주신 것이 먼저라 had bought예요."
+      "explanation": "돌려준 것보다 빌려준 것이 먼저라 had lent예요."
     },
     {
       "id": "m3-g01-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "우리가 도착했을 때 영화는 이미 시작했었다.",
-      "hint": "when, arrive, the movie, already, start",
+      "korean": "그녀가 집에 왔을 때 아기는 이미 잠들어 있었다.",
+      "hint": "when, come home, the baby, already, fall asleep",
       "modelAnswers": [
-        "When we arrived, the movie had already started.",
-        "The movie had already started when we arrived."
+        "When she came home, the baby had already fallen asleep.",
+        "The baby had already fallen asleep when she came home.",
+        "When she got home, the baby had already fallen asleep.",
+        "The baby had already fallen asleep when she got home."
       ],
-      "explanation": "먼저 시작한 일을 had already started로 써요."
+      "explanation": "fall의 과거분사는 fallen이라 had already fallen asleep이에요."
     },
     {
       "id": "m3-g01-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 한국에 오기 전에 김치를 먹어 본 적이 없었다.",
-      "hint": "never, eat kimchi, before, come to Korea",
+      "korean": "그들은 그 캠프에 가기 전에 텐트에서 자 본 적이 없었다.",
+      "hint": "never, sleep in a tent, before, go to the camp",
       "modelAnswers": [
-        "He had never eaten kimchi before he came to Korea.",
-        "Before he came to Korea, he had never eaten kimchi."
+        "They had never slept in a tent before they went to the camp.",
+        "Before they went to the camp, they had never slept in a tent."
       ],
-      "explanation": "한국에 오기 전까지의 경험이라 had never eaten이에요."
+      "explanation": "캠프에 가기 전까지의 경험이라 had never slept예요."
     },
     {
       "id": "m3-g01-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그들은 이사하기 전에 10년 동안 거기에서 살았었다.",
-      "hint": "live there, for ten years, before, move",
+      "korean": "우리 할아버지는 은퇴하시기 전에 30년 동안 그 회사에서 일하셨었다.",
+      "hint": "work for the company, for thirty years, before, retire",
       "modelAnswers": [
-        "They had lived there for ten years before they moved.",
-        "They had lived there for 10 years before they moved.",
-        "Before they moved, they had lived there for ten years."
+        "My grandfather had worked for the company for thirty years before he retired.",
+        "My grandfather had worked for the company for 30 years before he retired.",
+        "Before he retired, my grandfather had worked for the company for thirty years.",
+        "Before he retired, my grandfather had worked for the company for 30 years.",
+        "My grandfather had worked at the company for thirty years before he retired."
       ],
-      "explanation": "이사할 때까지 이어진 일이라 had lived예요."
+      "explanation": "은퇴할 때까지 이어진 일이라 had worked예요."
     },
     {
       "id": "m3-g01-wr08",

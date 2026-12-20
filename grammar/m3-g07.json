@@ -62,15 +62,15 @@
       "id": "m3-g07-mc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "It is kind ___ you to help me.",
+      "text": "It was brave of ___ to save the child.",
       "options": [
-        "for",
-        "of",
-        "to",
-        "with"
+        "she",
+        "her",
+        "hers",
+        "herself"
       ],
       "answer": 1,
-      "explanation": "kind는 사람의 성격을 말하는 형용사라 of + 목적격이에요."
+      "explanation": "of 뒤에는 목적격 her예요. brave는 성격 형용사라 of를 써요."
     },
     {
       "id": "m3-g07-mc03",
@@ -104,7 +104,7 @@
       "id": "m3-g07-mc05",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "This box is ___ heavy for me to carry.",
+      "text": "The music was ___ loud for us to hear each other.",
       "options": [
         "too",
         "enough",
@@ -112,7 +112,7 @@
         "very much"
       ],
       "answer": 0,
-      "explanation": "'너무 무거워서 들 수 없다'라 too + 형용사 + to부정사예요."
+      "explanation": "'너무 시끄러워서 ~할 수 없다'라 too + 형용사 + to부정사예요."
     },
     {
       "id": "m3-g07-mc06",
@@ -355,16 +355,16 @@
     {
       "id": "m3-g07-mc23",
       "type": "mc",
-      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nHe is so young that he can't drive.",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nThe bag was so expensive that I couldn't buy it.",
       "text": "",
       "options": [
-        "He is young enough to drive.",
-        "He is too young to not drive.",
-        "He is too young to drive.",
-        "He is enough young to drive."
+        "The bag was expensive enough to buy.",
+        "The bag was too expensive not to buy.",
+        "The bag was too expensive for me to buy.",
+        "The bag was enough expensive for me to buy."
       ],
       "answer": 2,
-      "explanation": "so ~ that + can't = too ~ to예요."
+      "explanation": "so ~ that + couldn't = too ~ to예요. 목적어 it은 빼요."
     },
     {
       "id": "m3-g07-mc24",
@@ -386,13 +386,13 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "It is kind for you to help me.",
-        "It is hard for me to wake up early.",
-        "He is strong enough to lift the box.",
-        "The tea is too hot to drink."
+        "It was generous for him to pay for us.",
+        "It is fun for me to draw cartoons.",
+        "The pool is deep enough to dive into.",
+        "The cake is too sweet for me to eat."
       ],
       "answer": 0,
-      "explanation": "kind는 성격 형용사라 of you가 맞아요."
+      "explanation": "generous는 성격 형용사라 of him이 맞아요."
     },
     {
       "id": "m3-g07-mc26",
@@ -402,7 +402,7 @@
       "options": [
         "It was silly of me to believe him.",
         "She is enough old to vote.",
-        "The bag is too heavy for me to carry.",
+        "The map is too small for me to read.",
         "It is fun for us to play soccer."
       ],
       "answer": 1,
@@ -453,13 +453,13 @@
     {
       "id": "m3-g07-mc30",
       "type": "mc",
-      "instruction": "'그는 그 문제를 풀 만큼 충분히 똑똑하다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'그녀는 그 경주에서 이길 만큼 충분히 빠르다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "He is enough smart to solve the problem.",
-        "He is smart enough to solve the problem.",
-        "He is too smart to solve the problem.",
-        "He is smart enough solving the problem."
+        "She is enough fast to win the race.",
+        "She is fast enough to win the race.",
+        "She is too fast to win the race.",
+        "She is fast enough winning the race."
       ],
       "answer": 1,
       "explanation": "형용사 + enough + to부정사예요."
@@ -580,27 +580,25 @@
       "id": "m3-g07-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나를 도와주다니 너는 친절하구나.",
-      "hint": "it, kind, of you, help me",
+      "korean": "내 생일을 기억해 주다니 너는 참 다정하구나.",
+      "hint": "it, sweet, of you, remember my birthday",
       "modelAnswers": [
-        "It is kind of you to help me.",
-        "It's kind of you to help me.",
-        "It is very kind of you to help me.",
-        "It's very kind of you to help me."
+        "It is sweet of you to remember my birthday.",
+        "It's sweet of you to remember my birthday.",
+        "It is very sweet of you to remember my birthday.",
+        "It's very sweet of you to remember my birthday."
       ],
-      "explanation": "kind는 성격 형용사라 of you예요."
+      "explanation": "sweet는 성격 형용사라 of you예요."
     },
     {
       "id": "m3-g07-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 너무 어려서 운전을 할 수 없다.",
-      "hint": "too, young, drive",
+      "korean": "그 소녀는 너무 수줍어서 무대에서 말할 수 없었다.",
+      "hint": "too shy, speak on the stage",
       "modelAnswers": [
-        "He is too young to drive.",
-        "He's too young to drive.",
-        "He is too young to drive a car.",
-        "He's too young to drive a car."
+        "The girl was too shy to speak on the stage.",
+        "The girl was too shy to speak on stage."
       ],
       "explanation": "too + 형용사 + to부정사예요."
     },
@@ -608,11 +606,11 @@
       "id": "m3-g07-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 혼자 여행할 만큼 충분히 나이가 들었다.",
-      "hint": "old enough, travel alone",
+      "korean": "그 강아지는 그 계단을 오를 만큼 충분히 크지 않다.",
+      "hint": "not big enough, climb the stairs",
       "modelAnswers": [
-        "She is old enough to travel alone.",
-        "She's old enough to travel alone."
+        "The puppy is not big enough to climb the stairs.",
+        "The puppy isn't big enough to climb the stairs."
       ],
       "explanation": "형용사 + enough + to부정사예요."
     },
@@ -620,13 +618,13 @@
       "id": "m3-g07-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 상자는 너무 무거워서 내가 들 수 없다.",
-      "hint": "this box, too heavy, for me, carry",
+      "korean": "그 강물은 너무 더러워서 우리가 마실 수 없다.",
+      "hint": "the river water, too dirty, for us, drink",
       "modelAnswers": [
-        "This box is too heavy for me to carry.",
-        "This box is too heavy for me to lift."
+        "The river water is too dirty for us to drink.",
+        "The water in the river is too dirty for us to drink."
       ],
-      "explanation": "too + 형용사 + for me + to부정사예요. it은 다시 쓰지 않아요."
+      "explanation": "too + 형용사 + for 목적격 + to부정사예요. it은 다시 쓰지 않아요."
     },
     {
       "id": "m3-g07-wr06",
@@ -644,13 +642,14 @@
       "id": "m3-g07-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "아이들이 강 근처에서 노는 것은 위험하다.",
-      "hint": "it, dangerous, for children, play near the river",
+      "korean": "외국인이 한국어를 배우는 것은 쉽지 않다.",
+      "hint": "it, not easy, for foreigners, learn Korean",
       "modelAnswers": [
-        "It is dangerous for children to play near the river.",
-        "It's dangerous for children to play near the river."
+        "It is not easy for foreigners to learn Korean.",
+        "It isn't easy for foreigners to learn Korean.",
+        "It's not easy for foreigners to learn Korean."
       ],
-      "explanation": "의미상 주어는 for children이에요."
+      "explanation": "의미상 주어는 for foreigners예요."
     },
     {
       "id": "m3-g07-wr08",
@@ -669,26 +668,27 @@
       "id": "m3-g07-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 수프는 너무 뜨거워서 먹을 수 없었다.",
-      "hint": "the soup, too hot, eat",
+      "korean": "그 영화는 너무 무서워서 나는 끝까지 볼 수 없었다.",
+      "hint": "the movie, too scary, watch until the end",
       "modelAnswers": [
-        "The soup was too hot to eat.",
-        "The soup was too hot for me to eat.",
-        "The soup was too hot for us to eat."
+        "The movie was too scary for me to watch until the end.",
+        "The movie was too scary for me to watch to the end.",
+        "The movie was too scary for me to watch till the end."
       ],
-      "explanation": "too + 형용사 + to부정사예요."
+      "explanation": "too + 형용사 + for 목적격 + to부정사예요."
     },
     {
       "id": "m3-g07-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 그 시험에 합격할 만큼 충분히 열심히 공부했다.",
-      "hint": "study hard enough, pass the test",
+      "korean": "그는 모두가 들을 수 있을 만큼 충분히 크게 말했다.",
+      "hint": "speak loudly enough, for everyone, hear",
       "modelAnswers": [
-        "He studied hard enough to pass the test.",
-        "He studied hard enough to pass the exam."
+        "He spoke loudly enough for everyone to hear.",
+        "He spoke loud enough for everyone to hear.",
+        "He talked loudly enough for everyone to hear."
       ],
-      "explanation": "부사 + enough + to부정사예요."
+      "explanation": "부사 + enough + for 목적격 + to부정사예요."
     }
   ]
 }

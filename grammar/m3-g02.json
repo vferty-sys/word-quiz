@@ -75,7 +75,7 @@
       "id": "m3-g02-mc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "This is the bag ___ I bought at the market.",
+      "text": "Where is the cap ___ I put on the table?",
       "options": [
         "what",
         "who",
@@ -83,7 +83,7 @@
         "whose"
       ],
       "answer": 2,
-      "explanation": "선행사 the bag이 있으니 what이 아니라 which예요."
+      "explanation": "선행사 the cap이 있으니 what이 아니라 which예요."
     },
     {
       "id": "m3-g02-mc04",
@@ -131,7 +131,7 @@
       "id": "m3-g02-mc07",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I know ___ he is honest.",
+      "text": "We all hope ___ it will be sunny tomorrow.",
       "options": [
         "what",
         "which",
@@ -159,7 +159,7 @@
       "id": "m3-g02-mc09",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Tell me ___ you saw last night.",
+      "text": "Let's talk about ___ we learned in class today.",
       "options": [
         "what",
         "that",
@@ -167,7 +167,7 @@
         "who"
       ],
       "answer": 0,
-      "explanation": "saw의 목적어가 빠져 있고 '네가 본 것'이라 what이에요."
+      "explanation": "learned의 목적어가 빠져 있고 '우리가 배운 것'이라 what이에요."
     },
     {
       "id": "m3-g02-mc10",
@@ -257,7 +257,7 @@
       "id": "m3-g02-mc16",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Is this the movie ___ you told me about?",
+      "text": "These are the cookies ___ my sister baked.",
       "options": [
         "what",
         "who",
@@ -265,7 +265,7 @@
         "that"
       ],
       "answer": 3,
-      "explanation": "선행사 the movie가 있으니 that이에요."
+      "explanation": "선행사 the cookies가 있으니 that이에요."
     },
     {
       "id": "m3-g02-mc17",
@@ -357,13 +357,13 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "What I want is a new phone.",
-        "I don't understand what you said.",
-        "This is the thing what I wanted.",
-        "Tell me what you need."
+        "What he found was an old map.",
+        "I can't remember what I wrote.",
+        "He told me the story what he heard.",
+        "Write down what you heard."
       ],
       "answer": 2,
-      "explanation": "선행사 the thing이 있으니 what이 아니라 that(which)이에요."
+      "explanation": "선행사 the story가 있으니 what이 아니라 that(which)이에요."
     },
     {
       "id": "m3-g02-mc24",
@@ -371,13 +371,13 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "What he said was funny.",
-        "This is what I made.",
-        "She gave me what I needed.",
-        "I know what he is a doctor."
+        "What she drew was a cat.",
+        "This is what we planned.",
+        "He ate what was on the plate.",
+        "I heard what she won the prize."
       ],
       "answer": 3,
-      "explanation": "뒤 문장(he is a doctor)에 빠진 것이 없으니 what이 아니라 that이에요."
+      "explanation": "뒤 문장(she won the prize)에 빠진 것이 없으니 what이 아니라 that이에요."
     },
     {
       "id": "m3-g02-mc25",
@@ -433,7 +433,7 @@
         "What you said made me sad."
       ],
       "answer": 3,
-      "explanation": "첫 문장의 What은 '네가 말한 것'이라 관계대명사예요. 나머지는 '무엇'이라는 의문사예요."
+      "explanation": "What you said made me sad.의 What은 '네가 말한 것'이라 관계대명사예요. 나머지는 '무엇'이라는 의문사예요."
     },
     {
       "id": "m3-g02-mc29",
@@ -507,12 +507,12 @@
       "id": "m3-g02-sa05",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "The thing ___ I like most is reading. (관계대명사, what 말고)",
+      "text": "The present ___ I got from Grandma was a scarf. (관계대명사, what 말고)",
       "answers": [
         "that",
         "which"
       ],
-      "explanation": "선행사 The thing이 있으니 that(which)이에요."
+      "explanation": "선행사 The present가 있으니 that(which)이에요."
     },
     {
       "id": "m3-g02-sa06",
@@ -579,37 +579,39 @@
       "id": "m3-g02-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그가 말한 것은 사실이었다.",
-      "hint": "what, say, true",
+      "korean": "우리가 그 섬에서 본 것은 정말 아름다웠다.",
+      "hint": "what, see, on the island, beautiful",
       "modelAnswers": [
-        "What he said was true."
+        "What we saw on the island was really beautiful.",
+        "What we saw on the island was very beautiful."
       ],
-      "explanation": "'그가 말한 것'은 What he said예요."
+      "explanation": "'우리가 본 것'은 What we saw예요."
     },
     {
       "id": "m3-g02-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 네가 뜻하는 것을 이해하지 못하겠다.",
-      "hint": "understand, what, mean",
+      "korean": "내가 들은 것을 너에게 말해 줄게.",
+      "hint": "tell, what, hear",
       "modelAnswers": [
-        "I don't understand what you mean.",
-        "I do not understand what you mean.",
-        "I can't understand what you mean.",
-        "I cannot understand what you mean."
+        "I will tell you what I heard.",
+        "I'll tell you what I heard."
       ],
-      "explanation": "'네가 뜻하는 것'은 what you mean이에요."
+      "explanation": "'내가 들은 것'은 what I heard예요."
     },
     {
       "id": "m3-g02-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이것이 내가 어제 산 것이다.",
-      "hint": "this, what, buy, yesterday",
+      "korean": "이것이 내가 생일 선물로 받은 것이다.",
+      "hint": "this, what, get, for my birthday",
       "modelAnswers": [
-        "This is what I bought yesterday."
+        "This is what I got for my birthday.",
+        "This is what I received for my birthday.",
+        "This is what I got as a birthday present.",
+        "This is what I received as a birthday present."
       ],
-      "explanation": "'내가 산 것'은 what I bought예요."
+      "explanation": "'내가 받은 것'은 what I got이에요."
     },
     {
       "id": "m3-g02-wr05",
@@ -638,14 +640,15 @@
       "id": "m3-g02-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "네가 해 준 것에 대해 고마워.",
-      "hint": "thank, for, what, do for me",
+      "korean": "나는 내가 한 것이 자랑스럽다.",
+      "hint": "proud of, what, do",
       "modelAnswers": [
-        "Thank you for what you did for me.",
-        "Thank you for what you have done for me.",
-        "Thanks for what you did for me."
+        "I'm proud of what I did.",
+        "I am proud of what I did.",
+        "I'm proud of what I have done.",
+        "I am proud of what I have done."
       ],
-      "explanation": "전치사 for 뒤에 what + 주어 + 동사예요."
+      "explanation": "전치사 of 뒤에 what + 주어 + 동사예요."
     },
     {
       "id": "m3-g02-wr08",

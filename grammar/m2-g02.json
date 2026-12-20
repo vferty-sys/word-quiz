@@ -580,23 +580,27 @@
       "id": "m2-g02-wr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "도와줘서 고마워.",
-      "hint": "Thank you, help, me",
+      "korean": "그는 아침을 먹지 않고 학교에 갔다.",
+      "hint": "without, eat breakfast",
       "modelAnswers": [
-        "Thank you for helping me."
+        "He went to school without eating breakfast.",
+        "He went to school without having breakfast."
       ],
-      "explanation": "Thank you for 뒤에는 동명사가 와요."
+      "explanation": "전치사 without 뒤에는 동명사가 와요."
     },
     {
       "id": "m2-g02-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 숙제하는 것을 끝냈다.",
-      "hint": "finish, do his homework",
+      "korean": "그 아기는 갑자기 울기 시작했다.",
+      "hint": "start, cry, suddenly",
       "modelAnswers": [
-        "He finished doing his homework."
+        "The baby suddenly started crying.",
+        "The baby started crying suddenly.",
+        "The baby suddenly started to cry.",
+        "Suddenly, the baby started crying."
       ],
-      "explanation": "finish 뒤에는 동명사, 과거라서 finished예요."
+      "explanation": "start 뒤에는 동명사와 to부정사가 둘 다 올 수 있어요."
     },
     {
       "id": "m2-g02-wr04",
@@ -626,12 +630,13 @@
       "id": "m2-g02-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "점심을 같이 먹는 게 어때?",
-      "hint": "How about, have lunch, together",
+      "korean": "그녀는 그림을 그리면서 주말을 보낸다.",
+      "hint": "spend, her weekends, draw",
       "modelAnswers": [
-        "How about having lunch together?"
+        "She spends her weekends drawing pictures.",
+        "She spends her weekends drawing."
       ],
-      "explanation": "How about 뒤에는 동명사가 와요."
+      "explanation": "spend + 시간 + -ing는 '~하면서 시간을 보내다'예요."
     },
     {
       "id": "m2-g02-wr07",

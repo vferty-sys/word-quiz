@@ -47,7 +47,7 @@
       "id": "m2-g08-mc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I have a friend ___ lives in Canada.",
+      "text": "The woman ___ works at the bank is my aunt.",
       "options": [
         "which",
         "who",
@@ -55,7 +55,7 @@
         "what"
       ],
       "answer": 1,
-      "explanation": "선행사가 사람(a friend)이고 뒤에 동사가 오니 주격 who예요."
+      "explanation": "선행사가 사람(The woman)이고 뒤에 동사가 오니 주격 who예요."
     },
     {
       "id": "m2-g08-mc02",
@@ -598,26 +598,26 @@
       "id": "m2-g08-wr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 아버지가 경찰관인 남자아이를 안다.",
-      "hint": "a boy, whose, a police officer",
+      "korean": "나는 표지가 빨간 책을 샀다.",
+      "hint": "a book, whose, cover, red",
       "modelAnswers": [
-        "I know a boy whose father is a police officer.",
-        "I know a boy whose dad is a police officer."
+        "I bought a book whose cover is red.",
+        "I bought a book whose cover was red."
       ],
-      "explanation": "'그의 아버지'는 whose father예요."
+      "explanation": "'그것의 표지'는 whose cover예요."
     },
     {
       "id": "m2-g08-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "소파 위에서 자고 있는 그 고양이는 귀엽다.",
-      "hint": "the cat, which, sleep, on the sofa, cute",
+      "korean": "탁자 위에서 울리고 있는 그 전화기는 내 것이다.",
+      "hint": "the phone, which, ring, on the table, mine",
       "modelAnswers": [
-        "The cat which is sleeping on the sofa is cute.",
-        "The cat that is sleeping on the sofa is cute.",
-        "The cat sleeping on the sofa is cute."
+        "The phone which is ringing on the table is mine.",
+        "The phone that is ringing on the table is mine.",
+        "The phone ringing on the table is mine."
       ],
-      "explanation": "The cat + which is sleeping ~ + is cute예요."
+      "explanation": "The phone + which is ringing ~ + is mine이에요."
     },
     {
       "id": "m2-g08-wr05",
@@ -687,14 +687,14 @@
       "id": "m2-g08-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이것은 내가 가장 좋아하는 노래다.",
-      "hint": "the song, which, like, most",
+      "korean": "이것은 우리 할머니가 만들어 주신 스웨터다.",
+      "hint": "the sweater, which, my grandma, make",
       "modelAnswers": [
-        "This is the song which I like most.",
-        "This is the song that I like most.",
-        "This is the song I like most.",
-        "This is the song which I like the most.",
-        "This is the song that I like the most."
+        "This is the sweater which my grandma made.",
+        "This is the sweater that my grandma made.",
+        "This is the sweater my grandma made.",
+        "This is the sweater which my grandmother made.",
+        "This is the sweater that my grandmother made."
       ],
       "explanation": "사물 선행사 + which + 주어 + 동사예요."
     }

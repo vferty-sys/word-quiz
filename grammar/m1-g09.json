@@ -347,7 +347,7 @@
         "You may go home now."
       ],
       "answer": 0,
-      "explanation": "첫 문장의 may는 '~일지도 모른다(추측)', 나머지는 '~해도 된다(허락)'예요."
+      "explanation": "It may rain tonight.의 may는 '~일지도 모른다(추측)', 나머지는 '~해도 된다(허락)'예요."
     },
     {
       "id": "m1-g09-mc23",

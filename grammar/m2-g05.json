@@ -105,12 +105,12 @@
       "id": "m2-g05-mc05",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "If it ___ tomorrow, I will stay home.",
+      "text": "If you ___ me the truth, I will forgive you.",
       "options": [
-        "rains",
-        "will rain",
-        "rained",
-        "raining"
+        "tell",
+        "will tell",
+        "told",
+        "telling"
       ],
       "answer": 0,
       "explanation": "조건을 나타내는 if 뒤에서는 미래의 일도 현재시제로 써요."
@@ -412,16 +412,16 @@
     {
       "id": "m2-g05-mc27",
       "type": "mc",
-      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nI went to bed early because I was tired.",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nI turned on the fan because it was hot.",
       "text": "",
       "options": [
-        "I went to bed early, so I was tired.",
-        "I was tired because I went to bed early.",
-        "I was tired, so I went to bed early.",
-        "I went to bed early, but I was tired."
+        "I turned on the fan, so it was hot.",
+        "It was hot because I turned on the fan.",
+        "It was hot, so I turned on the fan.",
+        "I turned on the fan, but it was hot."
       ],
       "answer": 2,
-      "explanation": "피곤해서(이유) 일찍 잤으니(결과) 'I was tired, so ~'와 뜻이 같아요."
+      "explanation": "더워서(이유) 선풍기를 켰으니(결과) 'It was hot, so ~'와 뜻이 같아요."
     },
     {
       "id": "m2-g05-mc28",
@@ -608,29 +608,29 @@
       "id": "m2-g05-wr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내일 눈이 오면 나는 눈사람을 만들 것이다.",
-      "hint": "if, snow, tomorrow, make a snowman",
+      "korean": "네가 열심히 연습하면 시합에서 이길 것이다.",
+      "hint": "if, practice hard, win the game",
       "modelAnswers": [
-        "If it snows tomorrow, I will make a snowman.",
-        "If it snows tomorrow, I'll make a snowman.",
-        "I will make a snowman if it snows tomorrow.",
-        "I'll make a snowman if it snows tomorrow."
+        "If you practice hard, you will win the game.",
+        "If you practice hard, you'll win the game.",
+        "You will win the game if you practice hard.",
+        "You'll win the game if you practice hard."
       ],
-      "explanation": "if 뒤는 현재시제(snows), 앞으로 할 일은 will이에요."
+      "explanation": "if 뒤는 현재시제(practice), 앞으로 일어날 일은 will이에요."
     },
     {
       "id": "m2-g05-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그녀가 친절하다고 생각한다.",
-      "hint": "think, that, kind",
+      "korean": "그 소문이 사실이 아니라는 것을 모두가 안다.",
+      "hint": "Everyone, know, that, the rumor, not true",
       "modelAnswers": [
-        "I think that she is kind.",
-        "I think she is kind.",
-        "I think that she's kind.",
-        "I think she's kind."
+        "Everyone knows that the rumor is not true.",
+        "Everyone knows that the rumor isn't true.",
+        "Everyone knows the rumor is not true.",
+        "Everyone knows the rumor isn't true."
       ],
-      "explanation": "think that + 주어 + 동사예요."
+      "explanation": "know that + 주어 + 동사예요. that은 생략할 수 있어요."
     },
     {
       "id": "m2-g05-wr06",
@@ -686,15 +686,15 @@
       "id": "m2-g05-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "교통 체증 때문에 나는 늦었다.",
-      "hint": "because of, the traffic, late",
+      "korean": "나는 시끄러운 소음 때문에 잠을 잘 수 없었다.",
+      "hint": "because of, the loud noise, sleep",
       "modelAnswers": [
-        "I was late because of the traffic.",
-        "Because of the traffic, I was late.",
-        "I was late because of the traffic jam.",
-        "Because of the traffic jam, I was late."
+        "I couldn't sleep because of the loud noise.",
+        "I could not sleep because of the loud noise.",
+        "Because of the loud noise, I couldn't sleep.",
+        "Because of the loud noise, I could not sleep."
       ],
-      "explanation": "뒤에 명사가 오면 because of예요."
+      "explanation": "뒤에 명사(the loud noise)가 오면 because of예요."
     }
   ]
 }

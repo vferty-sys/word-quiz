@@ -616,11 +616,11 @@
       "id": "m2-g07-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 상자는 책으로 가득 차 있다.",
-      "hint": "the box, fill, books",
+      "korean": "그 정원은 아름다운 꽃들로 가득 차 있다.",
+      "hint": "the garden, fill, beautiful flowers",
       "modelAnswers": [
-        "The box is filled with books.",
-        "The box is full of books."
+        "The garden is filled with beautiful flowers.",
+        "The garden is full of beautiful flowers."
       ],
       "explanation": "be filled with예요."
     },
@@ -628,13 +628,13 @@
       "id": "m2-g07-wr06",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 역사에 관심이 있다.",
-      "hint": "interested, history",
+      "korean": "그녀는 그 시험에 대해 걱정한다.",
+      "hint": "worried, the test",
       "modelAnswers": [
-        "I am interested in history.",
-        "I'm interested in history."
+        "She is worried about the test.",
+        "She's worried about the test."
       ],
-      "explanation": "be interested in이에요."
+      "explanation": "be worried about이에요."
     },
     {
       "id": "m2-g07-wr07",
@@ -651,11 +651,11 @@
       "id": "m2-g07-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 방은 어제 청소되지 않았다.",
-      "hint": "the room, clean, yesterday",
+      "korean": "그 문은 어젯밤에 잠기지 않았다.",
+      "hint": "the door, lock, last night",
       "modelAnswers": [
-        "The room wasn't cleaned yesterday.",
-        "The room was not cleaned yesterday."
+        "The door wasn't locked last night.",
+        "The door was not locked last night."
       ],
       "explanation": "수동태 부정문은 wasn't + 과거분사예요."
     },
@@ -675,13 +675,12 @@
       "id": "m2-g07-wr10",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 노래는 많은 사람들에게 사랑받는다.",
-      "hint": "the song, love, many people",
+      "korean": "이 빵은 매일 아침 구워진다.",
+      "hint": "this bread, bake, every morning",
       "modelAnswers": [
-        "The song is loved by many people.",
-        "That song is loved by many people."
+        "This bread is baked every morning."
       ],
-      "explanation": "현재 수동태 is loved by예요."
+      "explanation": "현재 수동태 is baked예요."
     }
   ]
 }

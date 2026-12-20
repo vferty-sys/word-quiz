@@ -439,16 +439,16 @@
     {
       "id": "m2-g04-mc29",
       "type": "mc",
-      "instruction": "'그 노래는 나를 슬프게 만들었다.'를 바르게 영작한 것을 고르세요.",
+      "instruction": "'나는 그 책이 재미있다는 것을 알았다.'를 바르게 영작한 것을 고르세요.",
       "text": "",
       "options": [
-        "The song made me sadly.",
-        "The song made me sad.",
-        "The song made sad me.",
-        "The song made to me sad."
+        "I found the book interestingly.",
+        "I found the book interesting.",
+        "I found interesting the book.",
+        "I found the book to interesting."
       ],
       "answer": 1,
-      "explanation": "make + 목적어 + 형용사 순서예요."
+      "explanation": "find + 목적어 + 형용사 순서예요. 부사는 쓰지 않아요."
     },
     {
       "id": "m2-g04-mc30",
@@ -642,12 +642,11 @@
       "id": "m2-g04-wr07",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "엄마는 내가 일찍 자기를 원하신다.",
-      "hint": "my mom, want, me, go to bed early",
+      "korean": "선생님은 우리가 매일 책을 읽기를 원하신다.",
+      "hint": "our teacher, want, us, read books",
       "modelAnswers": [
-        "My mom wants me to go to bed early.",
-        "Mom wants me to go to bed early.",
-        "My mother wants me to go to bed early."
+        "Our teacher wants us to read books every day.",
+        "The teacher wants us to read books every day."
       ],
       "explanation": "want + 사람 + to부정사예요."
     },
@@ -655,10 +654,10 @@
       "id": "m2-g04-wr08",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 나에게 창문을 닫아 달라고 부탁했다.",
-      "hint": "ask, me, close the window",
+      "korean": "그는 나에게 그 상자를 옮겨 달라고 부탁했다.",
+      "hint": "ask, me, carry the box",
       "modelAnswers": [
-        "She asked me to close the window."
+        "He asked me to carry the box."
       ],
       "explanation": "ask + 사람 + to부정사예요."
     },
@@ -666,11 +665,11 @@
       "id": "m2-g04-wr09",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그거 좋은 생각 같다.",
-      "hint": "sound like, a good idea",
+      "korean": "그녀의 목소리는 천사처럼 들린다.",
+      "hint": "voice, sound like, an angel",
       "modelAnswers": [
-        "That sounds like a good idea.",
-        "It sounds like a good idea."
+        "Her voice sounds like an angel.",
+        "Her voice sounds like an angel's."
       ],
       "explanation": "sound 뒤에 명사가 오면 sound like예요."
     },
