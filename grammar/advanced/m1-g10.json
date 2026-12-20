@@ -177,7 +177,7 @@
       "options": [
         "Where ___ your sister work?",
         "What ___ Tom want for his birthday?",
-        "How ___ you get to school?",
+        "How ___ you usually spend your weekends?",
         "When ___ the bus leave?"
       ],
       "answer": 2,
@@ -258,13 +258,13 @@
       "id": "m1-g10-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 어제 왜 학교에 늦었니?",
-      "hint": "Why, late for school, yesterday",
+      "korean": "너는 어제 왜 그렇게 바빴니?",
+      "hint": "Why, so busy, yesterday",
       "modelAnswers": [
-        "Why were you late for school yesterday?"
+        "Why were you so busy yesterday?"
       ],
-      "explanation": "late는 형용사라서 be동사 문장이에요. 과거이고 you라서 were예요.",
-      "trap": "Why did you late ~?처럼 did 쓰기"
+      "explanation": "busy는 형용사라서 be동사 문장이에요. 과거이고 you라서 were예요.",
+      "trap": "Why did you busy ~?처럼 did 쓰기"
     },
     {
       "id": "m1-g10-awr04",

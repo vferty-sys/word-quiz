@@ -102,7 +102,7 @@
       "options": [
         "I drink a glass of milk every morning.",
         "There are two pieces of bread on the plate.",
-        "I have a lot of homeworks today.",
+        "Our teacher gives us a lot of homeworks.",
         "The sun is very hot today."
       ],
       "answer": 2,
@@ -210,11 +210,11 @@
       "id": "m1-g03-asa03",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "This is ___ useful map. (알맞은 관사)",
+      "text": "My dad bought ___ used car. (알맞은 관사)",
       "answers": [
         "a"
       ],
-      "explanation": "useful은 u로 시작하지만 [유] 소리라서 a를 써요.",
+      "explanation": "used는 u로 시작하지만 [유] 소리라서 a를 써요.",
       "trap": "u 철자만 보고 an 쓰기"
     },
     {
@@ -232,13 +232,14 @@
       "id": "m1-g03-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 매일 아침 물 두 병을 마신다.",
-      "hint": "two bottles, water, every morning",
+      "korean": "나는 오늘 종이 세 장이 필요하다.",
+      "hint": "need, three sheets of paper, today",
       "modelAnswers": [
-        "I drink two bottles of water every morning."
+        "I need three sheets of paper today.",
+        "Today I need three sheets of paper."
       ],
-      "explanation": "water는 셀 수 없어서 bottle(병)을 복수로 세요. two bottles of water가 맞아요.",
-      "trap": "two bottles of waters처럼 water에 -s 붙이기, two bottle 쓰기"
+      "explanation": "paper는 셀 수 없어서 sheet(장)를 복수로 세요. three sheets of paper가 맞아요.",
+      "trap": "three sheets of papers처럼 paper에 -s 붙이기, three sheet 쓰기"
     },
     {
       "id": "m1-g03-awr02",

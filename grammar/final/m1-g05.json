@@ -28,7 +28,7 @@
         "He runs fast.",
         "She sings beautiful.",
         "They work hard.",
-        "The baby sleeps quietly."
+        "The old man walks slowly."
       ],
       "answer": 1,
       "explanation": "동사 sings를 꾸미는 말은 부사 beautifully예요.",
@@ -70,9 +70,9 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "There are a few eggs in the fridge.",
-        "There is a little milk in the glass.",
-        "We have a lot of homework today.",
+        "There are a few cookies on the plate.",
+        "There is a little coffee in the cup.",
+        "We need a lot of paper for the poster.",
         "I have a little friends in Busan."
       ],
       "answer": 3,
@@ -130,13 +130,13 @@
       "instruction": "빈칸에 good을 쓸 수 없는 것을 고르세요.",
       "text": "",
       "options": [
-        "My sister is a ___ swimmer.",
-        "She swims very ___.",
-        "The weather is ___ today.",
-        "This is a ___ idea."
+        "My uncle is a ___ cook.",
+        "He cooks very ___.",
+        "The food at this restaurant is ___.",
+        "Today is a ___ day for a picnic."
       ],
       "answer": 1,
-      "explanation": "동사 swims를 꾸미는 말은 부사 well이에요. 나머지는 형용사 good이 들어가요.",
+      "explanation": "동사 cooks를 꾸미는 말은 부사 well이에요. 나머지는 형용사 good이 들어가요.",
       "trap": "very 뒤라서 good을 써도 된다고 생각하기"
     },
     {
@@ -245,16 +245,16 @@
       "id": "m1-g05-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "우리 반에는 학생이 많지 않다.",
-      "hint": "There, many students, in our class",
+      "korean": "이 마을에는 가게가 많지 않다.",
+      "hint": "There, many stores, in this town",
       "modelAnswers": [
-        "There aren't many students in our class.",
-        "There are not many students in our class.",
-        "There aren't many students in my class.",
-        "There are not many students in my class."
+        "There aren't many stores in this town.",
+        "There are not many stores in this town.",
+        "There aren't many shops in this town.",
+        "There are not many shops in this town."
       ],
-      "explanation": "students는 셀 수 있어서 many, 복수라서 There aren't예요.",
-      "trap": "much students 쓰기, There isn't 쓰기"
+      "explanation": "stores는 셀 수 있어서 many, 복수라서 There aren't예요.",
+      "trap": "much stores 쓰기, There isn't 쓰기"
     },
     {
       "id": "m1-g05-fwr03",

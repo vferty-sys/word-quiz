@@ -100,10 +100,10 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Will you can come tomorrow?",
-        "Do you can come tomorrow?",
-        "Will you be able to come tomorrow?",
-        "Will you able to come tomorrow?"
+        "Will you can come to my party?",
+        "Do you can come to my party?",
+        "Will you be able to come to my party?",
+        "Will you able to come to my party?"
       ],
       "answer": 2,
       "explanation": "will과 can은 같이 쓸 수 없어서 will be able to를 써요.",
@@ -118,7 +118,7 @@
         "We ___ keep our classroom clean.",
         "Students ___ run in the hallway.",
         "I ___ finish my homework today.",
-        "You ___ wear a seat belt in the car."
+        "Drivers ___ stop at a red light."
       ],
       "answer": 1,
       "explanation": "복도에서는 뛰면 안 되니 must not이에요. 나머지는 must(해야 한다)가 어울려요.",
@@ -145,10 +145,10 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Does she has to go now?",
-        "Does she have to go now?",
-        "Has she to go now?",
-        "Do she have to go now?"
+        "Does he has to clean the classroom today?",
+        "Does he have to clean the classroom today?",
+        "Has he to clean the classroom today?",
+        "Do he have to clean the classroom today?"
       ],
       "answer": 1,
       "explanation": "have to 의문문은 Does + 주어 + have to + 동사원형이에요.",
@@ -248,13 +248,13 @@
       "id": "m1-g09-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 기타를 칠 수 있니?",
-      "hint": "can, play the guitar",
+      "korean": "그는 한국어를 읽을 수 있니?",
+      "hint": "can, read Korean",
       "modelAnswers": [
-        "Can she play the guitar?"
+        "Can he read Korean?"
       ],
       "explanation": "can 의문문은 Can + 주어 + 동사원형이에요.",
-      "trap": "Does she can, Can she plays 쓰기"
+      "trap": "Does he can, Can he reads 쓰기"
     },
     {
       "id": "m1-g09-fwr03",

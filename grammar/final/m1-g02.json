@@ -38,7 +38,7 @@
       "id": "m1-g02-fmc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: Does your brother like cats?\nB: No, he ___. He likes dogs.",
+      "text": "A: Does your aunt live in Seoul?\nB: No, she ___. She lives in Daegu.",
       "options": [
         "don't",
         "isn't",
@@ -46,7 +46,7 @@
         "not"
       ],
       "answer": 2,
-      "explanation": "Does로 물으면 does로 대답해요. he는 3인칭 단수라서 doesn't예요.",
+      "explanation": "Does로 물으면 does로 대답해요. she는 3인칭 단수라서 doesn't예요.",
       "trap": "일반동사 질문에 isn't로 대답하기"
     },
     {
@@ -73,7 +73,7 @@
         "He watchs TV after dinner.",
         "She washes the dishes every night.",
         "My dad fixes my bike.",
-        "The baby cries at night."
+        "The bird flies very high."
       ],
       "answer": 0,
       "explanation": "-ch로 끝나는 watch는 -es를 붙여 watches예요.",
@@ -142,17 +142,17 @@
     {
       "id": "m1-g02-fmc10",
       "type": "mc",
-      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nMy sister studies at night.",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nMy uncle teaches math.",
       "text": "",
       "options": [
-        "My sister doesn't studies at night.",
-        "My sister doesn't study at night.",
-        "My sister don't study at night.",
-        "My sister isn't study at night."
+        "My uncle doesn't teaches math.",
+        "My uncle doesn't teach math.",
+        "My uncle don't teach math.",
+        "My uncle isn't teach math."
       ],
       "answer": 1,
-      "explanation": "doesn't 뒤에는 동사원형 study가 와요.",
-      "trap": "doesn't 뒤에 studies를 그대로 쓰기"
+      "explanation": "doesn't 뒤에는 동사원형 teach가 와요.",
+      "trap": "doesn't 뒤에 teaches를 그대로 쓰기"
     },
     {
       "id": "m1-g02-fmc11",
@@ -261,13 +261,14 @@
       "id": "m1-g02-fwr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너의 언니는 피아노를 치니?",
-      "hint": "your sister, play the piano",
+      "korean": "너의 아빠는 매일 운동하시니?",
+      "hint": "your dad, exercise, every day",
       "modelAnswers": [
-        "Does your sister play the piano?"
+        "Does your dad exercise every day?",
+        "Does your father exercise every day?"
       ],
-      "explanation": "your sister는 3인칭 단수라서 Does + 동사원형 play예요.",
-      "trap": "Is your sister play ~? 또는 Does ~ plays 쓰기"
+      "explanation": "your dad는 3인칭 단수라서 Does + 동사원형 exercise예요.",
+      "trap": "Is your dad exercise ~? 또는 Does ~ exercises 쓰기"
     },
     {
       "id": "m1-g02-fwr04",

@@ -56,7 +56,7 @@
       "text": "",
       "options": [
         "The mice in the kitchen are small.",
-        "My feet are cold.",
+        "Her teeth are very white.",
         "Two women live next door.",
         "Many sheeps eat grass on the hill."
       ],
@@ -70,13 +70,13 @@
       "instruction": "빈칸에 an이 들어갈 수 없는 것을 고르세요.",
       "text": "",
       "options": [
-        "It is ___ useful map.",
+        "My brother is ___ university student.",
         "She is ___ English teacher.",
         "It takes ___ hour by bus.",
         "He has ___ old watch."
       ],
       "answer": 0,
-      "explanation": "useful은 [유] 소리로 시작해서 a예요. English·hour·old 앞은 모음 소리라 an이에요.",
+      "explanation": "university는 [유] 소리로 시작해서 a예요. English·hour·old 앞은 모음 소리라 an이에요.",
       "trap": "u로 시작하니 an, h로 시작하니 a라고 글자만 보기"
     },
     {
@@ -145,14 +145,14 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Two glass of milk are on the table.",
-        "Two glasses of milk are on the table.",
-        "Two glasses of milks are on the table.",
-        "Two glasses of milk is on the table."
+        "Four slice of cheese are on the plate.",
+        "Four slices of cheese are on the plate.",
+        "Four slices of cheeses are on the plate.",
+        "Four slices of cheese is on the plate."
       ],
       "answer": 1,
-      "explanation": "주어는 Two glasses(두 잔)라서 are예요. milk에는 -s를 붙이지 않아요.",
-      "trap": "milk에 -s 붙이기, milk(셀 수 없음)에 맞춰 is 쓰기"
+      "explanation": "주어는 Four slices(네 장)라서 are예요. cheese에는 -s를 붙이지 않아요.",
+      "trap": "cheese에 -s 붙이기, cheese(셀 수 없음)에 맞춰 is 쓰기"
     },
     {
       "id": "m1-g03-fmc11",
@@ -232,13 +232,13 @@
       "id": "m1-g03-fwr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 아이들은 매일 우유 두 잔을 마신다.",
-      "hint": "the children, two glasses of milk, every day",
+      "korean": "그 아이들은 매일 물 세 병을 마신다.",
+      "hint": "the children, three bottles of water, every day",
       "modelAnswers": [
-        "The children drink two glasses of milk every day."
+        "The children drink three bottles of water every day."
       ],
-      "explanation": "주어 The children은 복수라 drink, 우유는 glasses로 세요.",
-      "trap": "drinks 쓰기, milks 쓰기"
+      "explanation": "주어 The children은 복수라 drink, 물은 bottles로 세요.",
+      "trap": "drinks 쓰기, waters 쓰기"
     },
     {
       "id": "m1-g03-fwr02",

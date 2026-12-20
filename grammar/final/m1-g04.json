@@ -41,7 +41,7 @@
       "text": "",
       "options": [
         "These are my books. Those are ___.",
-        "Is this umbrella ___?",
+        "Is this red cap ___?",
         "This is my pencil. That one is ___.",
         "Where is ___ bag?"
       ],
@@ -55,13 +55,13 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "This cookies are delicious.",
-        "These cookie are delicious.",
-        "These cookies is delicious.",
-        "These cookies are delicious."
+        "This flowers are beautiful.",
+        "These flower are beautiful.",
+        "These flowers is beautiful.",
+        "These flowers are beautiful."
       ],
       "answer": 3,
-      "explanation": "these는 복수 명사(cookies)와 함께, 동사도 are를 써요.",
+      "explanation": "these는 복수 명사(flowers)와 함께, 동사도 are를 써요.",
       "trap": "this와 복수 명사 쓰기"
     },
     {
@@ -70,7 +70,7 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "The dog wags its tail.",
+        "The rabbit moves its ears.",
         "Mina and Jisu love their dog.",
         "The cat is in it's bed.",
         "My parents and I visit our grandma."
@@ -102,11 +102,11 @@
       "options": [
         "___ is my new watch.",
         "___ is very windy outside.",
-        "___ is Sunday today.",
-        "___ is five o'clock now."
+        "___ is the first of May.",
+        "___ is time for lunch."
       ],
       "answer": 0,
-      "explanation": "my new watch를 가리키는 '그것'은 비인칭 주어가 아니에요. 나머지는 날씨·시간·요일의 비인칭 주어 It이에요.",
+      "explanation": "my new watch를 가리키는 '그것'은 비인칭 주어가 아니에요. 나머지는 날씨·날짜·시간의 비인칭 주어 It이에요.",
       "trap": "모두 같은 It이라고 생각하기"
     },
     {
@@ -133,7 +133,7 @@
         "Her and I are in the same club.",
         "She and I are in the same club.",
         "Mina and I like our teacher.",
-        "He likes her very much."
+        "Our teacher helps us a lot."
       ],
       "answer": 0,
       "explanation": "주어 자리에는 주격 She를 써요. Her는 주어가 될 수 없어요.",

@@ -56,7 +56,7 @@
       "text": "",
       "options": [
         "There ___ a few apples in the box.",
-        "There ___ many people in the room.",
+        "There ___ many students on the bus.",
         "There ___ a little water in the glass.",
         "There ___ some eggs in the fridge."
       ],
@@ -73,10 +73,10 @@
         "I need a little sugar.",
         "He has a few good friends.",
         "There is a little bread on the table.",
-        "She drinks a few water every day."
+        "My mom puts a few salt in the soup."
       ],
       "answer": 3,
-      "explanation": "water는 셀 수 없는 명사라서 a few가 아니라 a little을 써요.",
+      "explanation": "salt는 셀 수 없는 명사라서 a few가 아니라 a little을 써요.",
       "trap": "a few와 a little을 '조금'이라는 뜻으로만 생각하기"
     },
     {
@@ -130,20 +130,20 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "He is a good swimmer.",
-        "He swims well.",
-        "She speaks English good.",
-        "The weather is good today."
+        "My aunt is a good dancer.",
+        "She dances well.",
+        "My brother draws pictures good.",
+        "The pizza here is really good."
       ],
       "answer": 2,
-      "explanation": "speaks(동사)를 꾸미는 말은 부사라서 good이 아니라 well을 써요.",
+      "explanation": "draws(동사)를 꾸미는 말은 부사라서 good이 아니라 well을 써요.",
       "trap": "'잘'이라는 뜻이라 형용사 good을 동사 뒤에 쓰기"
     },
     {
       "id": "m1-g05-amc10",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A few students ___ in the classroom.",
+      "text": "A few students ___ absent today.",
       "options": [
         "is",
         "are",
@@ -246,13 +246,14 @@
       "id": "m1-g05-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 이 도시에 친구가 몇 명 있다.",
-      "hint": "a few, friends, this city",
+      "korean": "내 필통에는 펜이 몇 개 있다.",
+      "hint": "There, a few, pens, my pencil case",
       "modelAnswers": [
-        "I have a few friends in this city."
+        "There are a few pens in my pencil case.",
+        "I have a few pens in my pencil case."
       ],
-      "explanation": "friends는 셀 수 있는 명사의 복수라서 a few를 써요.",
-      "trap": "a little friends처럼 쓰기"
+      "explanation": "pens는 셀 수 있는 명사의 복수라서 a few를 써요.",
+      "trap": "a little pens처럼 쓰기"
     },
     {
       "id": "m1-g05-awr03",

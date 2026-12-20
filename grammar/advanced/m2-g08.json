@@ -8,7 +8,7 @@
       "id": "m2-g08-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The man ___ fixed our car was very kind.",
+      "text": "The doctor ___ helped my grandma was very kind.",
       "options": [
         "who",
         "which",
@@ -16,7 +16,7 @@
         "what"
       ],
       "answer": 0,
-      "explanation": "선행사가 사람(The man)이고 뒤에 동사가 오니 주격 who예요.",
+      "explanation": "선행사가 사람(The doctor)이고 뒤에 동사가 오니 주격 who예요.",
       "trap": "사람 선행사에 which 쓰기"
     },
     {
@@ -40,7 +40,7 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "The cake which she made was delicious.",
+        "The shoes which I bought online were too small.",
         "The movie which we watched it yesterday was fun.",
         "I know a woman whose son is a firefighter.",
         "The man who called me is my uncle."

@@ -25,14 +25,14 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "They are swiming in the pool.",
+        "My dog is runing after the ball.",
         "My mom is cooking dinner now.",
-        "He is writing a letter.",
-        "We are sitting on the bench."
+        "He is drawing a picture.",
+        "I am cutting some paper."
       ],
       "answer": 0,
-      "explanation": "swim은 단모음 + 단자음이라 m을 한 번 더 써서 swimming이에요.",
-      "trap": "자음을 겹치지 않고 swiming 쓰기"
+      "explanation": "run은 단모음 + 단자음이라 n을 한 번 더 써서 running이에요.",
+      "trap": "자음을 겹치지 않고 runing 쓰기"
     },
     {
       "id": "m1-g06-fmc03",
@@ -40,8 +40,8 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "She is having lunch now.",
-        "Look! The boys are running.",
+        "We are having a great time.",
+        "Listen! The baby is crying.",
         "I am knowing his phone number.",
         "My dad is washing his car."
       ],
@@ -160,28 +160,28 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Mina wants a new phone.",
-        "Mina want a new phone.",
-        "Mina is wanting a new phone.",
-        "Mina is want a new phone."
+        "My brother wants a new bike.",
+        "My brother want a new bike.",
+        "My brother is wanting a new bike.",
+        "My brother is want a new bike."
       ],
       "answer": 0,
-      "explanation": "want는 마음 상태라 진행형으로 쓰지 않고, Mina는 단수라 wants예요.",
+      "explanation": "want는 마음 상태라 진행형으로 쓰지 않고, My brother는 단수라 wants예요.",
       "trap": "지금 원하니까 진행형 쓰기"
     },
     {
       "id": "m1-g06-fmc12",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "It ___ now. Take your umbrella.",
+      "text": "Shh! The baby ___ now. Please be quiet.",
       "options": [
-        "rains",
-        "is rain",
-        "raining",
-        "is raining"
+        "sleeps",
+        "is sleep",
+        "sleeping",
+        "is sleeping"
       ],
       "answer": 3,
-      "explanation": "now(지금)가 있어 현재진행형 is raining이에요.",
+      "explanation": "now(지금)가 있어 현재진행형 is sleeping이에요.",
       "trap": "be동사 빠뜨리기"
     },
     {

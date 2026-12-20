@@ -23,7 +23,7 @@
       "id": "m1-g10-fmc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: How ___ does your brother play computer games?\nB: Twice a week.",
+      "text": "A: How ___ do you visit your grandparents?\nB: Once a month.",
       "options": [
         "many",
         "often",
@@ -31,7 +31,7 @@
         "long"
       ],
       "answer": 1,
-      "explanation": "Twice a week(일주일에 두 번)은 횟수라서 How often이에요.",
+      "explanation": "Once a month(한 달에 한 번)는 횟수라서 How often이에요.",
       "trap": "횟수라서 How many 고르기"
     },
     {
@@ -53,7 +53,7 @@
       "id": "m1-g10-fmc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: ___ is that tall man next to your mom?\nB: He is my uncle.",
+      "text": "A: ___ is the girl in the red hat?\nB: She is my cousin.",
       "options": [
         "Whose",
         "Where",
@@ -62,7 +62,7 @@
       ],
       "answer": 3,
       "explanation": "'누구'인지 사람을 물으니 Who예요. Whose는 '누구의'예요.",
-      "trap": "Who와 Whose 헷갈리기, next to를 보고 Where 고르기"
+      "trap": "Who와 Whose 헷갈리기, in the red hat을 보고 Where 고르기"
     },
     {
       "id": "m1-g10-fmc05",
@@ -98,12 +98,12 @@
       "id": "m1-g10-fmc07",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: Why were you late for school?\nB: ___",
+      "text": "A: Why are you so happy today?\nB: ___",
       "options": [
-        "At eight thirty.",
-        "By bus.",
-        "Because I missed the bus.",
-        "Yes, I was."
+        "At three o'clock.",
+        "With my friends.",
+        "Because I got a perfect score.",
+        "Yes, I am."
       ],
       "answer": 2,
       "explanation": "Why(왜)로 물으면 Because로 이유를 말해요.",
@@ -158,7 +158,7 @@
       "id": "m1-g10-fmc11",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "A: How many students ___ in the gym now?\nB: About twenty.",
+      "text": "A: How many books ___ on your desk?\nB: Only three.",
       "options": [
         "there are",
         "is there",
@@ -233,26 +233,28 @@
       "id": "m1-g10-fwr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너의 언니는 어디에서 일하니?",
-      "hint": "where, your sister, work",
+      "korean": "너의 형은 보통 몇 시에 일어나니?",
+      "hint": "what time, your brother, usually, get up",
       "modelAnswers": [
-        "Where does your sister work?"
+        "What time does your brother usually get up?",
+        "When does your brother usually get up?"
       ],
       "explanation": "의문사 + does + 주어 + 동사원형 순서예요.",
-      "trap": "Where your sister works, Where does your sister works 쓰기"
+      "trap": "What time your brother gets up, What time does your brother gets up 쓰기"
     },
     {
       "id": "m1-g10-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 왜 어제 학교에 오지 않았니?",
-      "hint": "why, come to school, yesterday",
+      "korean": "너는 왜 어젯밤에 내 전화를 받지 않았니?",
+      "hint": "why, answer my call, last night",
       "modelAnswers": [
-        "Why didn't you come to school yesterday?",
-        "Why did you not come to school yesterday?"
+        "Why didn't you answer my call last night?",
+        "Why did you not answer my call last night?",
+        "Why didn't you answer my phone call last night?"
       ],
       "explanation": "Why + didn't + 주어 + 동사원형 순서예요.",
-      "trap": "Why you didn't come 쓰기"
+      "trap": "Why you didn't answer 쓰기"
     },
     {
       "id": "m1-g10-fwr03",

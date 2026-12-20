@@ -25,10 +25,10 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "It will be cold tomorrow.",
-        "She will is a doctor someday.",
-        "We will not go camping this weekend.",
-        "Will you help me tomorrow?"
+        "It will be windy this evening.",
+        "My sister will is a nurse someday.",
+        "We won't be late again.",
+        "Will you open the door for me?"
       ],
       "answer": 1,
       "explanation": "will 뒤에는 동사원형이 와서 will be예요.",
@@ -53,7 +53,7 @@
       "id": "m1-g08-fmc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Look at those dark clouds. It ___ rain soon.",
+      "text": "Watch out! That box is shaking. It ___ fall.",
       "options": [
         "going to",
         "is go to",
@@ -61,7 +61,7 @@
         "is going to"
       ],
       "answer": 3,
-      "explanation": "눈앞의 근거(먹구름)를 보고 할 말은 be going to + 동사원형이에요.",
+      "explanation": "눈앞의 근거(흔들리는 상자)를 보고 할 말은 be going to + 동사원형이에요.",
       "trap": "be동사를 빼거나 will과 함께 쓰기"
     },
     {
@@ -70,13 +70,13 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "I will call you tomorrow.",
-        "I will called you tomorrow.",
-        "I will calling you tomorrow.",
-        "I wills call you tomorrow."
+        "She will clean her room this Sunday.",
+        "She will cleaned her room this Sunday.",
+        "She will cleaning her room this Sunday.",
+        "She wills clean her room this Sunday."
       ],
       "answer": 0,
-      "explanation": "will 뒤에는 동사원형 call이에요. will에는 -s를 붙이지 않아요.",
+      "explanation": "will 뒤에는 동사원형 clean이에요. will에는 -s를 붙이지 않아요.",
       "trap": "will 뒤에 과거형이나 -ing 쓰기"
     },
     {
@@ -188,12 +188,12 @@
       "id": "m1-g08-fsa01",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "I think it ___ sunny this afternoon. (be, will을 써서)",
+      "text": "I'm sure you ___ happy with the gift. (be, will을 써서)",
       "answers": [
         "will be"
       ],
       "explanation": "will 뒤에는 동사원형 be를 써요.",
-      "trap": "will is 쓰기"
+      "trap": "will are 쓰기"
     },
     {
       "id": "m1-g08-fsa02",
@@ -222,12 +222,12 @@
       "id": "m1-g08-fsa04",
       "type": "short",
       "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
-      "text": "My dad ___ a new computer next month. (buy, be going to를 써서)",
+      "text": "My grandma ___ us next weekend. (visit, be going to를 써서)",
       "answers": [
-        "is going to buy"
+        "is going to visit"
       ],
-      "explanation": "My dad는 단수라서 is going to + 동사원형 buy예요.",
-      "trap": "are going to, going to buys 쓰기"
+      "explanation": "My grandma는 단수라서 is going to + 동사원형 visit이에요.",
+      "trap": "are going to, going to visits 쓰기"
     },
     {
       "id": "m1-g08-fwr01",
@@ -248,12 +248,12 @@
       "id": "m1-g08-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 오늘 밤에 TV를 보지 않을 것이다.",
-      "hint": "be going to, watch TV, tonight",
+      "korean": "그는 내일 학교에 걸어가지 않을 것이다.",
+      "hint": "be going to, walk to school, tomorrow",
       "modelAnswers": [
-        "He is not going to watch TV tonight.",
-        "He isn't going to watch TV tonight.",
-        "He's not going to watch TV tonight."
+        "He is not going to walk to school tomorrow.",
+        "He isn't going to walk to school tomorrow.",
+        "He's not going to walk to school tomorrow."
       ],
       "explanation": "be going to 부정은 be동사 뒤에 not이에요.",
       "trap": "doesn't going to 쓰기"
@@ -275,12 +275,12 @@
       "id": "m1-g08-fwr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "다음 주에 큰 축제가 있을 것이다.",
-      "hint": "There, will, a big festival, next week",
+      "korean": "내일 수학 시험이 있을 것이다.",
+      "hint": "There, will, a math test, tomorrow",
       "modelAnswers": [
-        "There will be a big festival next week.",
-        "Next week there will be a big festival.",
-        "Next week, there will be a big festival."
+        "There will be a math test tomorrow.",
+        "Tomorrow there will be a math test.",
+        "Tomorrow, there will be a math test."
       ],
       "explanation": "There will be + 명사예요.",
       "trap": "There will is, There is will 쓰기"

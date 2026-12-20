@@ -98,7 +98,7 @@
       "id": "m1-g07-amc07",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "___ your parents at home last night?",
+      "text": "___ your grandparents tired after the trip?",
       "options": [
         "Did",
         "Were",
@@ -106,7 +106,7 @@
         "Do"
       ],
       "answer": 1,
-      "explanation": "at home(집에 있다)은 be동사 문장이에요. 과거이고 your parents가 복수라 Were예요.",
+      "explanation": "tired(피곤한)는 형용사라 be동사 문장이에요. 과거이고 your grandparents가 복수라 Were예요.",
       "trap": "과거 의문문은 늘 Did라고 생각하기, your를 보고 Was 쓰기"
     },
     {
@@ -127,17 +127,17 @@
     {
       "id": "m1-g07-amc09",
       "type": "mc",
-      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nHe went to the library yesterday.",
+      "instruction": "다음 문장을 부정문으로 바르게 바꾼 것을 고르세요.\nShe bought a new hat last week.",
       "text": "",
       "options": [
-        "He didn't went to the library yesterday.",
-        "He didn't go to the library yesterday.",
-        "He wasn't go to the library yesterday.",
-        "He doesn't go to the library yesterday."
+        "She didn't bought a new hat last week.",
+        "She didn't buy a new hat last week.",
+        "She wasn't buy a new hat last week.",
+        "She doesn't buy a new hat last week."
       ],
       "answer": 1,
-      "explanation": "과거 부정은 didn't + 동사원형이라 went가 go로 바뀌어요.",
-      "trap": "didn't 뒤에 과거형 went를 그대로 두기, wasn't 쓰기"
+      "explanation": "과거 부정은 didn't + 동사원형이라 bought가 buy로 바뀌어요.",
+      "trap": "didn't 뒤에 과거형 bought를 그대로 두기, wasn't 쓰기"
     },
     {
       "id": "m1-g07-amc10",
@@ -247,10 +247,10 @@
       "id": "m1-g07-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 어제 그 책을 읽었니?",
-      "hint": "read, the book, yesterday",
+      "korean": "너는 어젯밤에 그 편지를 읽었니?",
+      "hint": "read, the letter, last night",
       "modelAnswers": [
-        "Did you read the book yesterday?"
+        "Did you read the letter last night?"
       ],
       "explanation": "과거 의문문은 Did + 주어 + 동사원형이에요. 원형 read를 써요.",
       "trap": "Did you readed ~?처럼 과거형 쓰기"

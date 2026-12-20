@@ -173,16 +173,16 @@
       "id": "m1-g02-amc12",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Mina's brothers ___ soccer after school.",
+      "text": "Jisu's parents ___ in a bank.",
       "options": [
-        "plays",
-        "play",
-        "playing",
-        "is play"
+        "works",
+        "work",
+        "working",
+        "is work"
       ],
       "answer": 1,
-      "explanation": "주어는 Mina가 아니라 Mina's brothers(미나의 오빠들, 복수)라서 play예요.",
-      "trap": "Mina's를 보고 주어를 Mina(단수)로 착각해 plays 고르기"
+      "explanation": "주어는 Jisu가 아니라 Jisu's parents(지수의 부모님, 복수)라서 work예요.",
+      "trap": "Jisu's를 보고 주어를 Jisu(단수)로 착각해 works 고르기"
     },
     {
       "id": "m1-g02-asa01",

@@ -142,13 +142,13 @@
     {
       "id": "m3-g09-amc10",
       "type": "mc",
-      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nShe studied hard to pass the exam.",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nHe saved money to buy a new laptop.",
       "text": "",
       "options": [
-        "She studied hard so that she could pass the exam.",
-        "She studied hard so she could not pass the exam.",
-        "She studied hard so as she could pass the exam.",
-        "She studied hard although she could pass the exam."
+        "He saved money so that he could buy a new laptop.",
+        "He saved money so he could not buy a new laptop.",
+        "He saved money so as he could buy a new laptop.",
+        "He saved money although he could buy a new laptop."
       ],
       "answer": 0,
       "explanation": "목적의 to부정사 = so that + 주어 + can/could예요.",

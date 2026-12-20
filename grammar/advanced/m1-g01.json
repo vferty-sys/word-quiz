@@ -234,12 +234,14 @@
       "id": "m1-g01-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내 친구와 나는 같은 동아리에 있다.",
-      "hint": "My friend and I, in the same club",
+      "korean": "우리 엄마와 나는 지금 부엌에 있다.",
+      "hint": "My mom and I, in the kitchen, now",
       "modelAnswers": [
-        "My friend and I are in the same club."
+        "My mom and I are in the kitchen now.",
+        "My mother and I are in the kitchen now.",
+        "Now my mom and I are in the kitchen."
       ],
-      "explanation": "My friend and I는 두 사람(복수)이라서 are를 써요.",
+      "explanation": "My mom and I는 두 사람(복수)이라서 are를 써요.",
       "trap": "바로 앞 I에 맞춰 am 쓰기"
     },
     {

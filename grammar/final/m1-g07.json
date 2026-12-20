@@ -70,13 +70,13 @@
       "instruction": "동사의 과거형이 둘 다 바르게 짝지어진 것을 고르세요.",
       "text": "",
       "options": [
-        "study - studied, play - played",
-        "stop - stoped, cry - cried",
-        "plan - planed, try - tried",
-        "enjoy - enjoied, drop - dropped"
+        "carry - carried, pray - prayed",
+        "shop - shoped, fry - fried",
+        "drop - droped, worry - worried",
+        "obey - obeied, hug - hugged"
       ],
       "answer": 0,
-      "explanation": "자음 + y는 -ied(studied), 모음 + y는 -ed(played)예요. stop은 stopped예요.",
+      "explanation": "자음 + y는 -ied(carried), 모음 + y는 -ed(prayed)예요. shop·drop은 shopped·dropped예요.",
       "trap": "y를 모두 i로 바꾸기, 자음을 겹치지 않기"
     },
     {
@@ -247,16 +247,14 @@
       "id": "m1-g07-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 영화는 지루하지 않았다.",
-      "hint": "the movie, boring",
+      "korean": "그 수프는 뜨겁지 않았다.",
+      "hint": "the soup, hot",
       "modelAnswers": [
-        "The movie wasn't boring.",
-        "The movie was not boring.",
-        "That movie wasn't boring.",
-        "That movie was not boring."
+        "The soup wasn't hot.",
+        "The soup was not hot."
       ],
-      "explanation": "boring(형용사) 문장이라 be동사 과거 부정 wasn't예요.",
-      "trap": "didn't boring 쓰기"
+      "explanation": "hot(형용사) 문장이라 be동사 과거 부정 wasn't예요.",
+      "trap": "didn't hot 쓰기"
     },
     {
       "id": "m1-g07-fwr03",
