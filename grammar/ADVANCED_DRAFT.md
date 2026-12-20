@@ -179,3 +179,13 @@ grammar/advanced/m1-g02.json 파일 하나로 주세요.
 | 8 미래 표현 | `grammar/advanced/m1-g08.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | GPT 의견으로 awr02 모범답안 2개 뺌 (할머니 "댁"이라 뜻이 달라서). 정답 오류 없음 |
 | 9 조동사 | `grammar/advanced/m1-g09.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
 | 10 의문사 의문문 | `grammar/advanced/m1-g10.json` (20문제) | Claude (2026-12-19) | Gemini·GPT (2026-12-19) | Gemini·GPT 모두 문제 없음 |
+| 중2 1 to부정사 | `grammar/advanced/m2-g01.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 2 동명사 | `grammar/advanced/m2-g02.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 3 비교 표현 | `grammar/advanced/m2-g03.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 4 문장의 형식 | `grammar/advanced/m2-g04.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 5 접속사 | `grammar/advanced/m2-g05.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 6 현재완료 | `grammar/advanced/m2-g06.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 7 수동태 | `grammar/advanced/m2-g07.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 8 관계대명사 | `grammar/advanced/m2-g08.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 9 분사 | `grammar/advanced/m2-g09.json` (20문제) | Claude (2026-12-20) | | |
+| 중2 10 간접의문문 | `grammar/advanced/m2-g10.json` (20문제) | Claude (2026-12-20) | | |

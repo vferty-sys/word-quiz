@@ -1,0 +1,292 @@
+{
+  "unitId": "m2-g05",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "접속사 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g05-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If it ___ tomorrow, we will stay home.",
+      "options": [
+        "rains",
+        "will rain",
+        "rain",
+        "rained"
+      ],
+      "answer": 0,
+      "explanation": "조건의 if 뒤에서는 미래의 일도 현재시제 rains를 써요.",
+      "trap": "tomorrow를 보고 will rain 쓰기"
+    },
+    {
+      "id": "m2-g05-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We stayed inside ___ the heavy rain.",
+      "options": [
+        "because of",
+        "because",
+        "so",
+        "while"
+      ],
+      "answer": 0,
+      "explanation": "뒤에 명사(the heavy rain)가 오니 because of예요.",
+      "trap": "명사 앞에 because 쓰기"
+    },
+    {
+      "id": "m2-g05-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I fell asleep ___ the movie.",
+      "options": [
+        "during",
+        "while",
+        "when",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "명사(the movie) 앞에는 전치사 during이에요. while 뒤에는 주어 + 동사가 와요.",
+      "trap": "명사 앞에 while 쓰기"
+    },
+    {
+      "id": "m2-g05-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I'll call you when I arrive.",
+        "I'll call you after I will finish my homework.",
+        "Wait here until I come back.",
+        "She was cooking while I was reading."
+      ],
+      "answer": 1,
+      "explanation": "시간의 after 뒤에서는 미래도 현재시제라 after I finish예요.",
+      "trap": "after 뒤에 will 쓰기"
+    },
+    {
+      "id": "m2-g05-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Both my brother and my sister ___ good at math.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "both A and B는 둘이라서 복수 동사 are예요.",
+      "trap": "가까운 my sister에 맞춰 is 쓰기"
+    },
+    {
+      "id": "m2-g05-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was very cold, ___ I wore a thick coat.",
+      "options": [
+        "so",
+        "because",
+        "if",
+        "until"
+      ],
+      "answer": 0,
+      "explanation": "추워서 '그래서' 코트를 입었으니 결과의 so예요.",
+      "trap": "원인과 결과 접속사 헷갈리기"
+    },
+    {
+      "id": "m2-g05-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Because of it was late, I took a taxi.",
+        "Because it was late, I took a taxi.",
+        "Because late, I took a taxi.",
+        "So it was late, I took a taxi."
+      ],
+      "answer": 1,
+      "explanation": "뒤에 주어 + 동사(it was)가 오니 because예요.",
+      "trap": "주어 + 동사 앞에 because of 쓰기"
+    },
+    {
+      "id": "m2-g05-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "You can have either tea ___ coffee.",
+      "options": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "answer": 0,
+      "explanation": "either A or B(A나 B 둘 중 하나)예요.",
+      "trap": "either와 and 짝짓기"
+    },
+    {
+      "id": "m2-g05-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I hope ___ you get well soon.",
+      "options": [
+        "that",
+        "what",
+        "if",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "'~라는 것'을 바라니 that + 주어 + 동사예요.",
+      "trap": "what이나 if 쓰기"
+    },
+    {
+      "id": "m2-g05-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I was late ___ the traffic jam.",
+        "I was late ___ I missed the bus.",
+        "The game was canceled ___ the snow.",
+        "We couldn't sleep ___ the noise."
+      ],
+      "answer": 1,
+      "explanation": "주어 + 동사(I missed) 앞은 because, 나머지는 명사 앞이라 because of예요.",
+      "trap": "모든 이유에 because 쓰기"
+    },
+    {
+      "id": "m2-g05-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I will wait for you until you ___ back.",
+      "options": [
+        "come",
+        "will come",
+        "came",
+        "coming"
+      ],
+      "answer": 0,
+      "explanation": "시간의 until 뒤에서는 미래도 현재시제 come이에요.",
+      "trap": "until 뒤에 will 쓰기"
+    },
+    {
+      "id": "m2-g05-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Both Tom and Mina like pizza.",
+        "Both Tom and Mina likes pizza.",
+        "Both Tom or Mina like pizza.",
+        "Both Tom and Mina is like pizza."
+      ],
+      "answer": 0,
+      "explanation": "both A and B예요. 두 사람이라 복수 동사 like를 써요.",
+      "trap": "both와 or 짝짓기, 3인칭 단수 동사 쓰기"
+    },
+    {
+      "id": "m2-g05-asa01",
+      "type": "short",
+      "instruction": "우리말 뜻에 맞게 빈칸에 알맞은 접속사를 쓰세요.",
+      "text": "___ I was walking home, I saw an old friend. (집에 걸어가는 동안)",
+      "answers": [
+        "While",
+        "As"
+      ],
+      "explanation": "'~하는 동안'은 while + 주어 + 동사예요.",
+      "trap": "During 쓰기"
+    },
+    {
+      "id": "m2-g05-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "If it ___ sunny tomorrow, we will go on a picnic. (be)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "조건의 if 뒤에서는 미래도 현재시제라 is예요.",
+      "trap": "will be 쓰기"
+    },
+    {
+      "id": "m2-g05-asa03",
+      "type": "short",
+      "instruction": "빈칸에 because와 because of 중 알맞은 것을 쓰세요.",
+      "text": "I didn't go out ___ the cold weather.",
+      "answers": [
+        "because of"
+      ],
+      "explanation": "뒤에 명사(the cold weather)가 오니 because of예요.",
+      "trap": "because만 쓰기"
+    },
+    {
+      "id": "m2-g05-asa04",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "I think ___ he is honest.",
+      "answers": [
+        "that"
+      ],
+      "explanation": "'~라는 것'을 생각하니 that + 주어 + 동사예요.",
+      "trap": "what 쓰기"
+    },
+    {
+      "id": "m2-g05-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내일 비가 오면, 나는 집에 있을 것이다.",
+      "hint": "if, rain, tomorrow, stay home",
+      "modelAnswers": [
+        "If it rains tomorrow, I will stay home.",
+        "I will stay home if it rains tomorrow.",
+        "If it rains tomorrow, I'll stay home.",
+        "I'll stay home if it rains tomorrow."
+      ],
+      "explanation": "if 뒤에서는 미래도 현재시제 rains, 주절은 will stay예요.",
+      "trap": "If it will rain 쓰기"
+    },
+    {
+      "id": "m2-g05-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 감기 때문에 학교에 가지 못했다.",
+      "hint": "because of, a cold, couldn't",
+      "modelAnswers": [
+        "I couldn't go to school because of a cold.",
+        "I could not go to school because of a cold.",
+        "I couldn't go to school because of my cold."
+      ],
+      "explanation": "명사 a cold 앞이라 because of예요.",
+      "trap": "because a cold 쓰기"
+    },
+    {
+      "id": "m2-g05-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나의 엄마와 아빠 둘 다 선생님이다.",
+      "hint": "both, teachers",
+      "modelAnswers": [
+        "Both my mom and my dad are teachers.",
+        "Both my mom and dad are teachers.",
+        "Both my mother and my father are teachers.",
+        "Both my mother and father are teachers."
+      ],
+      "explanation": "both A and B는 복수라서 are예요.",
+      "trap": "is 쓰기, teacher 단수로 쓰기"
+    },
+    {
+      "id": "m2-g05-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 숙제를 끝낸 후에 TV를 볼 것이다.",
+      "hint": "after, finish, my homework, watch TV",
+      "modelAnswers": [
+        "I will watch TV after I finish my homework.",
+        "After I finish my homework, I will watch TV.",
+        "I'll watch TV after I finish my homework.",
+        "After I finish my homework, I'll watch TV."
+      ],
+      "explanation": "시간의 after 뒤에서는 미래도 현재시제 finish예요.",
+      "trap": "after I will finish 쓰기"
+    }
+  ]
+}

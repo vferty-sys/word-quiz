@@ -1,0 +1,285 @@
+{
+  "unitId": "m2-g03",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "비교 표현 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g03-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My new phone is ___ lighter than my old one.",
+      "options": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "answer": 0,
+      "explanation": "비교급을 강조할 때는 much(훨씬)를 써요. very는 비교급 앞에 못 써요.",
+      "trap": "비교급 앞에 very 쓰기"
+    },
+    {
+      "id": "m2-g03-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Seoul is one of the ___ in the world.",
+      "options": [
+        "biggest cities",
+        "biggest city",
+        "most biggest cities",
+        "most big city"
+      ],
+      "answer": 0,
+      "explanation": "one of the + 최상급 + 복수 명사예요: the biggest cities.",
+      "trap": "one of 뒤에 단수 명사, most + -est 함께 쓰기"
+    },
+    {
+      "id": "m2-g03-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My bag is lighter than yours.",
+        "He is more taller than his father.",
+        "She runs faster than her brother.",
+        "Today is hotter than yesterday."
+      ],
+      "answer": 1,
+      "explanation": "taller가 이미 비교급이라 more를 또 쓰지 않아요.",
+      "trap": "more와 -er을 함께 쓰기"
+    },
+    {
+      "id": "m2-g03-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tom is not as ___ as his brother.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": 0,
+      "explanation": "as와 as 사이에는 원급(tall)이 와요. not이 있어도 같아요.",
+      "trap": "not이 있으면 비교급을 쓴다고 생각하기"
+    },
+    {
+      "id": "m2-g03-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My English is gooder than before.",
+        "My English is better than before.",
+        "My English is more good than before.",
+        "My English is best than before."
+      ],
+      "answer": 1,
+      "explanation": "good의 비교급은 불규칙 better예요.",
+      "trap": "good에 -er이나 more 붙이기"
+    },
+    {
+      "id": "m2-g03-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Of the three boys, Minho is ___.",
+      "options": [
+        "the tallest",
+        "the taller",
+        "taller",
+        "most tall"
+      ],
+      "answer": 0,
+      "explanation": "셋 이상 중에서 '가장'은 the + 최상급이에요.",
+      "trap": "셋을 비교할 때 비교급 쓰기"
+    },
+    {
+      "id": "m2-g03-amc07",
+      "type": "mc",
+      "instruction": "비교급이 둘 다 바르게 짝지어진 것을 고르세요.",
+      "text": "",
+      "options": [
+        "big - biger, happy - happier",
+        "hot - hoter, large - larger",
+        "thin - thinner, busy - busier",
+        "famous - famouser, sad - sadder"
+      ],
+      "answer": 2,
+      "explanation": "thin은 단모음 + 단자음이라 n을 한 번 더, busy는 y를 i로 바꿔 -er이에요.",
+      "trap": "자음 두 번 쓰기, -ful·-ous 말에 -er 붙이기"
+    },
+    {
+      "id": "m2-g03-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The weather today is ___ than yesterday.",
+      "options": [
+        "worse",
+        "badder",
+        "more bad",
+        "worst"
+      ],
+      "answer": 0,
+      "explanation": "bad의 비교급은 불규칙 worse예요. than이 있으니 최상급 worst는 안 돼요.",
+      "trap": "bad에 -er 붙이기, 최상급 쓰기"
+    },
+    {
+      "id": "m2-g03-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 more를 쓸 수 없는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "This movie is ___ exciting than that one.",
+        "He can run ___ fast than me.",
+        "She is ___ famous than her sister.",
+        "Math is ___ difficult than science."
+      ],
+      "answer": 1,
+      "explanation": "fast는 짧은 말이라 faster예요. 나머지는 긴 말이라 more를 써요.",
+      "trap": "모든 비교급에 more 쓰기"
+    },
+    {
+      "id": "m2-g03-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have ___ money than you, so I can't buy it.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "least"
+      ],
+      "answer": 0,
+      "explanation": "money는 셀 수 없어서 little의 비교급 less예요. than이 있으니 비교급이에요.",
+      "trap": "셀 수 없는 명사에 fewer 쓰기"
+    },
+    {
+      "id": "m2-g03-amc11",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My bike is as newer as yours.",
+        "My bike is as new as yours.",
+        "My bike is so new as yours.",
+        "My bike is as new than yours."
+      ],
+      "answer": 1,
+      "explanation": "as + 원급 + as예요. as 사이에 비교급을 쓰거나 than을 쓰지 않아요.",
+      "trap": "as ~ as에 비교급이나 than 섞기"
+    },
+    {
+      "id": "m2-g03-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He is one of the ___ singers in Korea.",
+      "options": [
+        "most famous",
+        "famousest",
+        "most famousest",
+        "much famous"
+      ],
+      "answer": 0,
+      "explanation": "famous는 긴 말이라 most famous예요. one of the 뒤에는 최상급이에요.",
+      "trap": "famous에 -est 붙이기"
+    },
+    {
+      "id": "m2-g03-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "This puzzle is much ___ than that one. (easy)",
+      "answers": [
+        "easier"
+      ],
+      "explanation": "자음 + y는 y를 i로 바꿔 easier예요. much가 있어도 비교급이에요.",
+      "trap": "more easy, easyer 쓰기"
+    },
+    {
+      "id": "m2-g03-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Summer is the ___ season of the year. (hot)",
+      "answers": [
+        "hottest"
+      ],
+      "explanation": "hot은 단모음 + 단자음이라 t를 한 번 더 써서 hottest예요.",
+      "trap": "hotest 쓰기"
+    },
+    {
+      "id": "m2-g03-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "My sister is not as ___ as me. (busy)",
+      "answers": [
+        "busy"
+      ],
+      "explanation": "as ~ as 사이에는 원급이라 busy 그대로예요.",
+      "trap": "busier로 바꾸기"
+    },
+    {
+      "id": "m2-g03-asa04",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "Health is the ___ important thing in life.",
+      "answers": [
+        "most"
+      ],
+      "explanation": "important는 긴 말이라 최상급이 the most important예요.",
+      "trap": "more나 much 쓰기"
+    },
+    {
+      "id": "m2-g03-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 새 휴대폰은 옛날 것보다 훨씬 더 가볍다.",
+      "hint": "much, light, my old one",
+      "modelAnswers": [
+        "My new phone is much lighter than my old one.",
+        "My new phone is much lighter than my old phone."
+      ],
+      "explanation": "비교급 강조는 much + lighter than이에요.",
+      "trap": "very lighter, more lighter 쓰기"
+    },
+    {
+      "id": "m2-g03-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 우리 학교에서 가장 빠른 학생 중 한 명이다.",
+      "hint": "one of, fast, student, our school",
+      "modelAnswers": [
+        "He is one of the fastest students in our school.",
+        "He's one of the fastest students in our school."
+      ],
+      "explanation": "one of the + 최상급 + 복수 명사(students)예요. 장소 앞에는 in이에요.",
+      "trap": "student를 단수로 쓰기"
+    },
+    {
+      "id": "m2-g03-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 방은 네 방만큼 크지 않다.",
+      "hint": "not as, big, yours",
+      "modelAnswers": [
+        "My room is not as big as yours.",
+        "My room isn't as big as yours.",
+        "My room is not as big as your room."
+      ],
+      "explanation": "not as + 원급 + as예요. big 그대로 써요.",
+      "trap": "as bigger as 쓰기"
+    },
+    {
+      "id": "m2-g03-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 셋 중에서 가장 키가 크다.",
+      "hint": "tall, of the three",
+      "modelAnswers": [
+        "She is the tallest of the three.",
+        "She's the tallest of the three."
+      ],
+      "explanation": "최상급 앞에는 the, '셋 중에서'는 of the three예요.",
+      "trap": "the 빼기, in the three 쓰기"
+    }
+  ]
+}

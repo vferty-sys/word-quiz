@@ -1,0 +1,287 @@
+{
+  "unitId": "m2-g01",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "to부정사 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g01-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It is not easy ___ a new language in a short time.",
+      "options": [
+        "to learn",
+        "learn",
+        "learned",
+        "to learning"
+      ],
+      "answer": 0,
+      "explanation": "가주어 It이 앞에 있으면 진짜 주어는 뒤의 to부정사(to learn)예요. to 뒤에는 동사원형이에요.",
+      "trap": "가주어 It 뒤의 진주어 모양 헷갈리기, to + -ing"
+    },
+    {
+      "id": "m2-g01-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It's so hot today. I want ___.",
+      "options": [
+        "something cold to drink",
+        "cold something to drink",
+        "something to cold drink",
+        "something cold drink"
+      ],
+      "answer": 0,
+      "explanation": "-thing으로 끝나는 말은 형용사가 뒤에, to부정사는 그다음에 와요: something cold to drink.",
+      "trap": "형용사를 something 앞에 두기"
+    },
+    {
+      "id": "m2-g01-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She decided to study abroad.",
+        "We hope seeing you again soon.",
+        "My plan is to visit Jeju this summer.",
+        "He went to the store to buy some milk."
+      ],
+      "answer": 1,
+      "explanation": "hope 뒤에는 to부정사가 와서 hope to see예요. 나머지는 모두 맞는 문장이에요.",
+      "trap": "hope 뒤에 동명사 쓰기"
+    },
+    {
+      "id": "m2-g01-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was too late, so I decided ___ to the party.",
+      "options": [
+        "not to go",
+        "to go not",
+        "not going",
+        "don't go"
+      ],
+      "answer": 0,
+      "explanation": "to부정사의 부정은 to 앞에 not을 써요: not to go.",
+      "trap": "not을 to 뒤에 쓰거나 don't 쓰기"
+    },
+    {
+      "id": "m2-g01-amc05",
+      "type": "mc",
+      "instruction": "to부정사의 쓰임이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I have a lot of homework to do.",
+        "She has no friends to help her.",
+        "Give me something to eat.",
+        "He went to the library to borrow a book."
+      ],
+      "answer": 3,
+      "explanation": "도서관에 '빌리기 위해' 간 것은 부사적 용법(목적)이에요. 나머지는 앞의 명사를 꾸미는 형용사적 용법이에요.",
+      "trap": "to부정사가 모두 같은 쓰임이라고 생각하기"
+    },
+    {
+      "id": "m2-g01-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't know ___ next. Can you help me?",
+      "options": [
+        "what to do",
+        "what do",
+        "to do what",
+        "what doing"
+      ],
+      "answer": 0,
+      "explanation": "'무엇을 ~할지'는 의문사 + to부정사로 what to do예요.",
+      "trap": "what 뒤에 동사원형만 쓰기"
+    },
+    {
+      "id": "m2-g01-amc07",
+      "type": "mc",
+      "instruction": "to부정사가 '~하기 위해'(목적)의 뜻으로 쓰인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I want to be a doctor.",
+        "She saved money to buy a bike.",
+        "It's time to go home.",
+        "My dream is to travel the world."
+      ],
+      "answer": 1,
+      "explanation": "자전거를 '사기 위해' 돈을 모았으니 목적이에요. 나머지는 '~하는 것'(명사적)이나 '~할'(형용사적)이에요.",
+      "trap": "모든 to부정사를 '~하기 위해'로 해석하기"
+    },
+    {
+      "id": "m2-g01-amc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "To exercise every day are good for your health.",
+        "To exercise every day is good for your health.",
+        "To exercising every day is good for your health.",
+        "It is good for your health exercise every day."
+      ],
+      "answer": 1,
+      "explanation": "to부정사 주어는 하나로 보아 is를 써요. day에 속아 are를 쓰지 마세요.",
+      "trap": "to부정사 주어에 복수 동사 쓰기"
+    },
+    {
+      "id": "m2-g01-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We were sad ___ goodbye to our teacher.",
+      "options": [
+        "to say",
+        "say",
+        "to saying",
+        "said"
+      ],
+      "answer": 0,
+      "explanation": "감정(sad) 뒤의 to부정사는 '~해서'라는 원인이에요. to 뒤에는 동사원형 say예요.",
+      "trap": "감정 형용사 뒤에 to + -ing 쓰기"
+    },
+    {
+      "id": "m2-g01-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We couldn't decide ___ for our trip.",
+      "options": [
+        "where to go",
+        "where going",
+        "to go where",
+        "where go"
+      ],
+      "answer": 0,
+      "explanation": "'어디로 ~할지'는 where to go예요. 의문사 바로 뒤에 to부정사가 와요.",
+      "trap": "의문사 뒤에 동사원형이나 -ing 쓰기"
+    },
+    {
+      "id": "m2-g01-amc11",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nTo ride a bike without a helmet is dangerous.",
+      "text": "",
+      "options": [
+        "It is dangerous to ride a bike without a helmet.",
+        "It is dangerous ride a bike without a helmet.",
+        "That is dangerous to ride a bike without a helmet.",
+        "It is dangerous to riding a bike without a helmet."
+      ],
+      "answer": 0,
+      "explanation": "가주어는 It만 쓸 수 있어요(That ✗). 진짜 주어 to ride는 뒤로 보내요.",
+      "trap": "가주어 자리에 That 쓰기, to 빼기"
+    },
+    {
+      "id": "m2-g01-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He promised ___ me with my homework.",
+      "options": [
+        "to help",
+        "helping",
+        "help",
+        "to helping"
+      ],
+      "answer": 0,
+      "explanation": "promise 뒤에는 to부정사가 와요: promised to help.",
+      "trap": "promise 뒤에 동명사 쓰기"
+    },
+    {
+      "id": "m2-g01-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용해 '~하기 위해'의 뜻이 되도록 빈칸에 쓰세요.",
+      "text": "I went to the bakery ___ some bread. (buy)",
+      "answers": [
+        "to buy",
+        "in order to buy"
+      ],
+      "explanation": "'빵을 사기 위해' 갔으니 목적의 to부정사 to buy예요.",
+      "trap": "buying이나 for buy 쓰기"
+    },
+    {
+      "id": "m2-g01-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
+      "text": "I don't know ___ this machine. (use, to, how)",
+      "answers": [
+        "how to use"
+      ],
+      "explanation": "'~하는 방법'은 how to + 동사원형이에요.",
+      "trap": "to how use처럼 순서 바꾸기"
+    },
+    {
+      "id": "m2-g01-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
+      "text": "Do you have ___? (to, anything, read, interesting)",
+      "answers": [
+        "anything interesting to read"
+      ],
+      "explanation": "-thing 뒤에 형용사, 그다음 to부정사 순서예요.",
+      "trap": "interesting을 anything 앞에 두기"
+    },
+    {
+      "id": "m2-g01-asa04",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "___ is fun to play soccer with friends.",
+      "answers": [
+        "It"
+      ],
+      "explanation": "진짜 주어 to play ~가 뒤에 있으니 앞에는 가주어 It을 써요.",
+      "trap": "This나 That 쓰기"
+    },
+    {
+      "id": "m2-g01-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 내일 입을 것이 없다.",
+      "hint": "nothing, wear, tomorrow",
+      "modelAnswers": [
+        "I have nothing to wear tomorrow.",
+        "I don't have anything to wear tomorrow.",
+        "I do not have anything to wear tomorrow."
+      ],
+      "explanation": "'입을 것'은 nothing to wear처럼 명사 뒤에 to부정사를 써요.",
+      "trap": "to wear를 nothing 앞에 두기"
+    },
+    {
+      "id": "m2-g01-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 그 소식을 듣고 놀랐다.",
+      "hint": "surprised, hear, the news",
+      "modelAnswers": [
+        "She was surprised to hear the news.",
+        "She was surprised to hear that news."
+      ],
+      "explanation": "감정의 원인 '~해서'는 감정 형용사 뒤에 to부정사예요.",
+      "trap": "surprised hearing 쓰기"
+    },
+    {
+      "id": "m2-g01-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "외국어를 배우는 것은 쉽지 않다.",
+      "hint": "it, easy, learn, a foreign language",
+      "modelAnswers": [
+        "It is not easy to learn a foreign language.",
+        "It isn't easy to learn a foreign language.",
+        "It's not easy to learn a foreign language."
+      ],
+      "explanation": "가주어 It을 앞에 두고 진짜 주어 to learn ~을 뒤로 보내요.",
+      "trap": "It is not easy learn 쓰기"
+    },
+    {
+      "id": "m2-g01-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 무엇을 말해야 할지 몰랐다.",
+      "hint": "know, what, say",
+      "modelAnswers": [
+        "I didn't know what to say.",
+        "I did not know what to say."
+      ],
+      "explanation": "'무엇을 ~할지'는 what to + 동사원형이에요. 과거라서 didn't know예요.",
+      "trap": "what say, don't know 쓰기"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "unitId": "m2-g08",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "관계대명사 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g08-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I have a friend ___ lives in Busan.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "선행사가 사람(a friend)이고 뒤에 동사가 오니 주격 who예요.",
+      "trap": "사람 선행사에 which 쓰기"
+    },
+    {
+      "id": "m2-g08-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The girls who ___ next to me are my classmates.",
+      "options": [
+        "sit",
+        "sits",
+        "sitting",
+        "is sitting"
+      ],
+      "answer": 0,
+      "explanation": "주격 관계대명사 뒤 동사는 선행사(The girls, 복수)에 맞춰 sit이에요.",
+      "trap": "me에 맞추거나 3인칭 단수 쓰기"
+    },
+    {
+      "id": "m2-g08-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "This is the dog which I found yesterday.",
+        "This is the book which I read it last week.",
+        "I know a boy whose sister is a singer.",
+        "The man who called me is my uncle."
+      ],
+      "answer": 1,
+      "explanation": "관계대명사 뒤 문장에는 선행사를 가리키는 it을 다시 쓰지 않아요.",
+      "trap": "목적어 it을 한 번 더 쓰기"
+    },
+    {
+      "id": "m2-g08-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I met a girl ___ father is a pilot.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "who's"
+      ],
+      "answer": 0,
+      "explanation": "'그녀의' 아버지라 소유격 whose + 명사예요. who's는 who is예요.",
+      "trap": "whose와 who's 헷갈리기"
+    },
+    {
+      "id": "m2-g08-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The cake ___ my mom made was delicious.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "사물 선행사(The cake)이고 뒤에 주어 + 동사가 오니 목적격 which예요.",
+      "trap": "선행사가 있는데 what 쓰기"
+    },
+    {
+      "id": "m2-g08-amc06",
+      "type": "mc",
+      "instruction": "관계대명사를 생략할 수 있는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The movie that I watched last night was fun.",
+        "The boy who sings well is my brother.",
+        "I have a cat which has blue eyes.",
+        "She is the girl whose bag is red."
+      ],
+      "answer": 0,
+      "explanation": "목적격 관계대명사(that I watched)는 생략할 수 있어요. 주격·소유격은 생략하지 않아요.",
+      "trap": "주격 관계대명사도 생략된다고 생각하기"
+    },
+    {
+      "id": "m2-g08-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The students who study hard get good grades.",
+        "The students who studies hard get good grades.",
+        "The students which study hard get good grades.",
+        "The students who study hard gets good grades."
+      ],
+      "answer": 0,
+      "explanation": "사람은 who, 동사 study·get은 복수 선행사 The students에 맞춰요.",
+      "trap": "관계대명사 뒤 동사 수 일치, 사람에 which 쓰기"
+    },
+    {
+      "id": "m2-g08-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the house ___ I lived in when I was young.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "사물 선행사(the house)이고 in의 목적어 자리라 which예요.",
+      "trap": "선행사가 있는데 what 쓰기"
+    },
+    {
+      "id": "m2-g08-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I have a friend ___ mother is a cook.",
+        "This is the boy ___ dog is very big.",
+        "She is the teacher ___ teaches us science.",
+        "I know a girl ___ name is Mina."
+      ],
+      "answer": 2,
+      "explanation": "teaches 앞은 주격 who(that), 나머지는 명사 앞 소유격 whose예요.",
+      "trap": "모든 빈칸에 whose 쓰기"
+    },
+    {
+      "id": "m2-g08-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The man ___ you met yesterday is my teacher.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "사람 선행사이고 met의 목적어 자리라 who(m)예요.",
+      "trap": "사람 선행사에 which 쓰기"
+    },
+    {
+      "id": "m2-g08-amc11",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 연결한 것을 고르세요.\nI have a bag. It is very heavy.",
+      "text": "",
+      "options": [
+        "I have a bag which is very heavy.",
+        "I have a bag who is very heavy.",
+        "I have a bag which it is very heavy.",
+        "I have a bag whose is very heavy."
+      ],
+      "answer": 0,
+      "explanation": "사물(a bag)이니 which, 뒤에 it을 다시 쓰지 않아요.",
+      "trap": "사물에 who, 주어 it 다시 쓰기"
+    },
+    {
+      "id": "m2-g08-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina is the girl ___ I told you about.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "사람 선행사이고 about의 목적어 자리라 who(m)예요.",
+      "trap": "전치사 앞이라 which 쓰기"
+    },
+    {
+      "id": "m2-g08-asa01",
+      "type": "short",
+      "instruction": "두 문장을 한 문장으로 만들 때 빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "I know a boy. His brother is a famous dancer.\n= I know a boy ___ brother is a famous dancer.",
+      "answers": [
+        "whose"
+      ],
+      "explanation": "His(그의)를 대신하는 소유격 관계대명사 whose예요.",
+      "trap": "who 쓰기"
+    },
+    {
+      "id": "m2-g08-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The pictures which ___ on the wall are beautiful. (be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "which 뒤 동사는 선행사 The pictures(복수)에 맞춰 are예요.",
+      "trap": "the wall에 맞춰 is 쓰기"
+    },
+    {
+      "id": "m2-g08-asa03",
+      "type": "short",
+      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
+      "text": "This is the bike ___ my uncle gave me.",
+      "answers": [
+        "which",
+        "that"
+      ],
+      "explanation": "사물 선행사의 목적격 관계대명사는 which나 that이에요.",
+      "trap": "who나 what 쓰기"
+    },
+    {
+      "id": "m2-g08-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Do you know the man who ___ next door? (live)",
+      "answers": [
+        "lives"
+      ],
+      "explanation": "who 뒤 동사는 선행사 the man(단수)에 맞춰 lives예요.",
+      "trap": "live 쓰기"
+    },
+    {
+      "id": "m2-g08-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 영어를 잘하는 친구가 있다.",
+      "hint": "a friend, who, speak English well",
+      "modelAnswers": [
+        "I have a friend who speaks English well.",
+        "I have a friend that speaks English well."
+      ],
+      "explanation": "주격 who 뒤 동사는 선행사 a friend에 맞춰 speaks예요.",
+      "trap": "who speak 쓰기"
+    },
+    {
+      "id": "m2-g08-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것이 내가 어제 산 가방이다.",
+      "hint": "the bag, which, buy, yesterday",
+      "modelAnswers": [
+        "This is the bag which I bought yesterday.",
+        "This is the bag that I bought yesterday.",
+        "This is the bag I bought yesterday."
+      ],
+      "explanation": "목적격 which + 주어 + 동사 순서예요. bought 뒤에 it을 쓰지 않아요.",
+      "trap": "bought it yesterday 쓰기"
+    },
+    {
+      "id": "m2-g08-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 아버지가 의사인 소녀를 안다.",
+      "hint": "a girl, whose, father, doctor",
+      "modelAnswers": [
+        "I know a girl whose father is a doctor."
+      ],
+      "explanation": "'그 소녀의' 아버지라 whose + father예요.",
+      "trap": "who father, who's father 쓰기"
+    },
+    {
+      "id": "m2-g08-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "파란 눈을 가진 그 고양이는 내 것이다.",
+      "hint": "the cat, which, blue eyes, mine",
+      "modelAnswers": [
+        "The cat which has blue eyes is mine.",
+        "The cat that has blue eyes is mine.",
+        "The cat with blue eyes is mine."
+      ],
+      "explanation": "which 뒤 동사는 the cat에 맞춰 has, 문장 전체 동사는 is예요.",
+      "trap": "which have 쓰기"
+    }
+  ]
+}

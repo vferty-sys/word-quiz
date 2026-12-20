@@ -1,0 +1,284 @@
+{
+  "unitId": "m2-g09",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "분사 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g09-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Look at the ___ baby. Don't wake her up.",
+      "options": [
+        "sleeping",
+        "slept",
+        "sleeps",
+        "to sleep"
+      ],
+      "answer": 0,
+      "explanation": "'자고 있는' 아기는 현재분사 sleeping이에요.",
+      "trap": "명사 앞에 동사 모양 그대로 쓰기"
+    },
+    {
+      "id": "m2-g09-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I found a ___ window in the classroom.",
+      "options": [
+        "broken",
+        "breaking",
+        "broke",
+        "breaks"
+      ],
+      "answer": 0,
+      "explanation": "'깨진' 창문은 수동이라 과거분사 broken이에요. broke는 과거형이에요.",
+      "trap": "과거형 broke를 과거분사로 쓰기"
+    },
+    {
+      "id": "m2-g09-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The movie was very ___, so I fell asleep.",
+      "options": [
+        "boring",
+        "bored",
+        "bore",
+        "to bore"
+      ],
+      "answer": 0,
+      "explanation": "영화가 지루함을 일으키니 boring이에요. 사람이 지루함을 느끼면 bored예요.",
+      "trap": "감정 분사 -ing와 p.p. 헷갈리기"
+    },
+    {
+      "id": "m2-g09-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I was ___ at the news.",
+      "options": [
+        "surprised",
+        "surprising",
+        "surprise",
+        "to surprise"
+      ],
+      "answer": 0,
+      "explanation": "내가 놀람을 느꼈으니 surprised예요.",
+      "trap": "사람 주어에 -ing 쓰기"
+    },
+    {
+      "id": "m2-g09-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The boy playing soccer is my brother.",
+        "I read a book writing in English.",
+        "There is a dog sleeping under the tree.",
+        "This is a car made in Korea."
+      ],
+      "answer": 1,
+      "explanation": "책은 영어로 '쓰인' 것이라 과거분사 written이에요.",
+      "trap": "수동의 뜻에 현재분사 쓰기"
+    },
+    {
+      "id": "m2-g09-amc06",
+      "type": "mc",
+      "instruction": "-ing가 '~하는, ~하고 있는'(현재분사)의 뜻으로 쓰인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "a swimming pool",
+        "a sleeping bag",
+        "a running boy",
+        "a waiting room"
+      ],
+      "answer": 2,
+      "explanation": "a running boy는 '달리고 있는' 소년이라 현재분사예요. 나머지는 '~용'(동명사)이에요.",
+      "trap": "-ing를 모두 현재분사로 보기"
+    },
+    {
+      "id": "m2-g09-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I'm interesting in music.",
+        "The game was exciting.",
+        "We were exciting about the trip.",
+        "She was boring with the class."
+      ],
+      "answer": 1,
+      "explanation": "경기가 신남을 일으키니 exciting이에요. 사람이 느끼면 interested·excited·bored예요.",
+      "trap": "사람 주어에 -ing 감정 분사 쓰기"
+    },
+    {
+      "id": "m2-g09-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The girl ___ a red hat is my sister.",
+      "options": [
+        "wearing",
+        "wears",
+        "worn",
+        "wore"
+      ],
+      "answer": 0,
+      "explanation": "'모자를 쓰고 있는' 소녀라 현재분사가 뒤에서 꾸며요.",
+      "trap": "문장에 동사를 하나 더 쓰기"
+    },
+    {
+      "id": "m2-g09-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know the language ___ in Brazil?",
+      "options": [
+        "spoken",
+        "speaking",
+        "speaks",
+        "spoke"
+      ],
+      "answer": 0,
+      "explanation": "언어는 '말해지는' 것이라 과거분사 spoken이에요.",
+      "trap": "능동의 현재분사 쓰기"
+    },
+    {
+      "id": "m2-g09-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 괄호 안 말의 분사를 넣을 때, 과거분사가 들어가는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Who is the man ___ to Mr. Kim? (talk)",
+        "I have a letter ___ by my grandma. (write)",
+        "The children ___ in the park are noisy. (play)",
+        "Look at the bird ___ on the roof. (sit)"
+      ],
+      "answer": 1,
+      "explanation": "편지는 '쓰인' 것이라 written(과거분사), 나머지는 talking·playing·sitting이에요.",
+      "trap": "모든 빈칸에 -ing 쓰기"
+    },
+    {
+      "id": "m2-g09-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The students were ___ after the long test.",
+      "options": [
+        "tired",
+        "tiring",
+        "tire",
+        "to tire"
+      ],
+      "answer": 0,
+      "explanation": "학생들이 피곤함을 느꼈으니 tired예요.",
+      "trap": "사람 주어에 tiring 쓰기"
+    },
+    {
+      "id": "m2-g09-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The cookies ___ by my mom were delicious.",
+      "options": [
+        "baked",
+        "baking",
+        "bakes",
+        "to bake"
+      ],
+      "answer": 0,
+      "explanation": "쿠키는 '구워진' 것이라 과거분사 baked가 뒤에서 꾸며요.",
+      "trap": "능동의 현재분사 쓰기"
+    },
+    {
+      "id": "m2-g09-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "The news was ___. Everyone was surprised. (shock)",
+      "answers": [
+        "shocking"
+      ],
+      "explanation": "소식이 충격을 일으키니 shocking이에요.",
+      "trap": "shocked 쓰기"
+    },
+    {
+      "id": "m2-g09-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Who is the boy ___ the piano? (play)",
+      "answers": [
+        "playing"
+      ],
+      "explanation": "'피아노를 치고 있는' 소년이라 현재분사가 뒤에서 꾸며요.",
+      "trap": "plays, played 쓰기"
+    },
+    {
+      "id": "m2-g09-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "This is a picture ___ by my brother. (paint)",
+      "answers": [
+        "painted"
+      ],
+      "explanation": "그림은 '그려진' 것이라 과거분사 painted예요.",
+      "trap": "painting 쓰기"
+    },
+    {
+      "id": "m2-g09-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I was so ___ that I went to bed early. (tire)",
+      "answers": [
+        "tired"
+      ],
+      "explanation": "내가 피곤함을 느꼈으니 tired예요.",
+      "trap": "tiring 쓰기"
+    },
+    {
+      "id": "m2-g09-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 이야기에 흥미가 있었다.",
+      "hint": "interested, the story",
+      "modelAnswers": [
+        "I was interested in the story."
+      ],
+      "explanation": "내가 흥미를 느끼면 interested, '~에'는 in이에요.",
+      "trap": "interesting, interested at 쓰기"
+    },
+    {
+      "id": "m2-g09-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "벤치에 앉아 있는 그 소녀는 나의 사촌이다.",
+      "hint": "the girl, sit, on the bench, cousin",
+      "modelAnswers": [
+        "The girl sitting on the bench is my cousin.",
+        "The girl who is sitting on the bench is my cousin."
+      ],
+      "explanation": "뒤에 말이 붙은 현재분사는 명사 뒤에서 꾸며요: The girl sitting on the bench.",
+      "trap": "sitting을 girl 앞에 두기, sits 쓰기"
+    },
+    {
+      "id": "m2-g09-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 중국에서 만들어진 장난감을 샀다.",
+      "hint": "a toy, make, in China",
+      "modelAnswers": [
+        "I bought a toy made in China.",
+        "I bought a toy that was made in China.",
+        "I bought a toy which was made in China."
+      ],
+      "explanation": "'만들어진'은 과거분사 made, 뒤에 말이 붙어 명사 뒤에 와요.",
+      "trap": "making 쓰기"
+    },
+    {
+      "id": "m2-g09-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 축구 경기는 매우 신났다.",
+      "hint": "the soccer game, excite",
+      "modelAnswers": [
+        "The soccer game was very exciting.",
+        "The soccer game was so exciting."
+      ],
+      "explanation": "경기가 신남을 일으키니 exciting이에요.",
+      "trap": "excited 쓰기"
+    }
+  ]
+}

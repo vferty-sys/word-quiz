@@ -1,0 +1,284 @@
+{
+  "unitId": "m2-g10",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "간접의문문 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g10-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't know where ___.",
+      "options": [
+        "he lives",
+        "does he live",
+        "he live",
+        "lives he"
+      ],
+      "answer": 0,
+      "explanation": "간접의문문은 의문사 + 주어 + 동사예요. does는 빼고 lives로 써요.",
+      "trap": "의문문 순서 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Can you tell me what time ___?",
+      "options": [
+        "it is",
+        "is it",
+        "it does",
+        "does it be"
+      ],
+      "answer": 0,
+      "explanation": "what time 다음에 주어 + 동사(it is) 순서예요.",
+      "trap": "is it처럼 의문문 순서 쓰기"
+    },
+    {
+      "id": "m2-g10-amc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wonder ___ she will come to the party.",
+      "options": [
+        "if",
+        "what",
+        "that",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "의문사가 없는 의문문(Will she come?)은 if로 이어요.",
+      "trap": "if 대신 that 쓰기"
+    },
+    {
+      "id": "m2-g10-amc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I know who broke the window.",
+        "Tell me what does she want.",
+        "Do you know how old he is?",
+        "I wonder if it will rain."
+      ],
+      "answer": 1,
+      "explanation": "간접의문문에서는 does를 빼고 what she wants로 써요.",
+      "trap": "간접의문문에 does 남기기"
+    },
+    {
+      "id": "m2-g10-amc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you know where is the bank?",
+        "Do you know where the bank is?",
+        "Do you know where the bank is it?",
+        "Do you know where does the bank is?"
+      ],
+      "answer": 1,
+      "explanation": "의문사 + 주어(the bank) + 동사(is) 순서예요.",
+      "trap": "where is the bank 순서 그대로 쓰기"
+    },
+    {
+      "id": "m2-g10-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Please tell me ___ this book.",
+      "options": [
+        "who wrote",
+        "who did wrote",
+        "who writed",
+        "did who write"
+      ],
+      "answer": 0,
+      "explanation": "의문사 who가 주어라서 순서 그대로 who wrote예요.",
+      "trap": "did 넣기, write에 -ed 붙이기"
+    },
+    {
+      "id": "m2-g10-amc07",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI don't know. + How many brothers does he have?",
+      "text": "",
+      "options": [
+        "I don't know how many brothers he has.",
+        "I don't know how many brothers does he have.",
+        "I don't know how many brothers he have.",
+        "I don't know how many he has brothers."
+      ],
+      "answer": 0,
+      "explanation": "how many brothers를 함께 앞에 두고 주어 + 동사(he has)예요.",
+      "trap": "does 남기기, how many와 명사 떼기"
+    },
+    {
+      "id": "m2-g10-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm not sure ___ he is at home now.",
+      "options": [
+        "whether",
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "의문사가 없는 의문문(Is he at home?)은 whether(if)로 이어요.",
+      "trap": "what 쓰기"
+    },
+    {
+      "id": "m2-g10-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I don't know ___ he is busy now.",
+        "Ask him ___ he likes pizza.",
+        "I wonder ___ she bought yesterday.",
+        "Can you check ___ the store is open?"
+      ],
+      "answer": 2,
+      "explanation": "bought의 목적어를 묻는 what, 나머지는 '~인지'라서 if예요.",
+      "trap": "모든 빈칸에 if 쓰기"
+    },
+    {
+      "id": "m2-g10-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Do you know how ___?",
+      "options": [
+        "old your teacher is",
+        "your teacher is old",
+        "old is your teacher",
+        "is your teacher old"
+      ],
+      "answer": 0,
+      "explanation": "how old를 함께 두고 주어 + 동사(your teacher is) 순서예요.",
+      "trap": "how와 old 떼기"
+    },
+    {
+      "id": "m2-g10-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I don't remember when ___ here.",
+      "options": [
+        "we came",
+        "did we come",
+        "came we",
+        "did we came"
+      ],
+      "answer": 0,
+      "explanation": "간접의문문은 did를 빼고 동사를 과거형 came으로 써요.",
+      "trap": "did 남기기"
+    },
+    {
+      "id": "m2-g10-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Do you know what he bought yesterday?",
+        "Do you know what did he buy yesterday?",
+        "Do you know what he buy yesterday?",
+        "Do you know what he buys yesterday?"
+      ],
+      "answer": 0,
+      "explanation": "간접의문문은 did를 빼고 동사를 과거형 bought로 써요. yesterday라서 과거예요.",
+      "trap": "did 남기기, 시제 안 맞추기"
+    },
+    {
+      "id": "m2-g10-asa01",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Where does Mina live?\n→ I don't know where Mina ___.",
+      "answers": [
+        "lives"
+      ],
+      "explanation": "does를 빼고 동사에 -s를 붙여 lives예요.",
+      "trap": "live, does live 쓰기"
+    },
+    {
+      "id": "m2-g10-asa02",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Is the store open?\n→ I wonder ___ the store is open.",
+      "answers": [
+        "if",
+        "whether"
+      ],
+      "explanation": "의문사가 없는 의문문은 if나 whether로 이어요.",
+      "trap": "that 쓰기"
+    },
+    {
+      "id": "m2-g10-asa03",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "What did you eat for lunch?\n→ Tell me what you ___ for lunch.",
+      "answers": [
+        "ate"
+      ],
+      "explanation": "did를 빼고 동사를 과거형 ate로 써요.",
+      "trap": "eat, did eat 쓰기"
+    },
+    {
+      "id": "m2-g10-asa04",
+      "type": "short",
+      "instruction": "의문문을 간접의문문으로 바꿀 때 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Who made this cake?\n→ I want to know who ___ this cake.",
+      "answers": [
+        "made"
+      ],
+      "explanation": "의문사 who가 주어라서 순서 그대로 made예요.",
+      "trap": "did make 쓰기"
+    },
+    {
+      "id": "m2-g10-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 그가 어디에 사는지 아니?",
+      "hint": "know, where, live",
+      "modelAnswers": [
+        "Do you know where he lives?"
+      ],
+      "explanation": "의문사 + 주어 + 동사 순서, does를 빼고 lives예요.",
+      "trap": "where does he live 쓰기"
+    },
+    {
+      "id": "m2-g10-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그녀가 몇 살인지 모른다.",
+      "hint": "know, how old",
+      "modelAnswers": [
+        "I don't know how old she is.",
+        "I do not know how old she is."
+      ],
+      "explanation": "how old를 함께 두고 주어 + 동사(she is) 순서예요.",
+      "trap": "how old is she 쓰기"
+    },
+    {
+      "id": "m2-g10-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그가 내일 올지 궁금하다.",
+      "hint": "wonder, if, come, tomorrow",
+      "modelAnswers": [
+        "I wonder if he will come tomorrow.",
+        "I wonder whether he will come tomorrow."
+      ],
+      "explanation": "'~인지'는 if예요. 이때 if 뒤에는 미래 일을 will로 써요.",
+      "trap": "if he comes(조건의 if처럼) 쓰기"
+    },
+    {
+      "id": "m2-g10-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "누가 창문을 깼는지 말해 줘.",
+      "hint": "tell, who, break, the window",
+      "modelAnswers": [
+        "Tell me who broke the window.",
+        "Please tell me who broke the window."
+      ],
+      "explanation": "의문사 who가 주어라서 who broke 순서 그대로예요.",
+      "trap": "who did break 쓰기"
+    }
+  ]
+}

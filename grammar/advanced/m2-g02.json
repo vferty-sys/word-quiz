@@ -1,0 +1,283 @@
+{
+  "unitId": "m2-g02",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "동명사 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g02-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Watching movies with friends ___ my favorite thing to do.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "동명사 주어(Watching ~)는 하나로 보아 is예요. movies·friends에 속지 마세요.",
+      "trap": "가까운 복수 명사에 맞춰 are 쓰기"
+    },
+    {
+      "id": "m2-g02-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Would you mind ___ the window?",
+      "options": [
+        "opening",
+        "to open",
+        "open",
+        "opened"
+      ],
+      "answer": 0,
+      "explanation": "mind 뒤에는 동명사가 와요: mind opening.",
+      "trap": "mind 뒤에 to부정사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She finished doing her homework.",
+        "He gave up eating fast food.",
+        "We decided going on a picnic.",
+        "They kept talking during the movie."
+      ],
+      "answer": 2,
+      "explanation": "decide 뒤에는 to부정사가 와서 decided to go예요.",
+      "trap": "decide 뒤에 동명사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Thank you for ___ me to your party.",
+      "options": [
+        "inviting",
+        "invite",
+        "to invite",
+        "invited"
+      ],
+      "answer": 0,
+      "explanation": "전치사 for 뒤에는 동명사 inviting이에요.",
+      "trap": "전치사 뒤에 동사원형이나 to부정사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Let's go ___ at the lake this weekend.",
+      "options": [
+        "fishing",
+        "fish",
+        "to fishing",
+        "fished"
+      ],
+      "answer": 0,
+      "explanation": "'~하러 가다'는 go + -ing로 go fishing이에요.",
+      "trap": "go to fishing처럼 to 넣기"
+    },
+    {
+      "id": "m2-g02-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I was walking home. When I saw a cute cat, I stopped ___ a picture of it.",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "걷다가 사진을 '찍으려고' 멈췄으니 stop to take예요. stop taking은 찍던 것을 멈추는 거예요.",
+      "trap": "stop 뒤에 늘 동명사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Remember ___ the door when you leave.",
+      "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+      ],
+      "answer": 0,
+      "explanation": "앞으로 '할 일'을 기억하는 것은 remember to예요. remember -ing는 지난 일을 기억하는 거예요.",
+      "trap": "remember 뒤에 늘 동명사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I'm interested in to learn Chinese.",
+        "I'm interested in learning Chinese.",
+        "I'm interested in learn Chinese.",
+        "I'm interesting in learning Chinese."
+      ],
+      "answer": 1,
+      "explanation": "전치사 in 뒤에는 동명사 learning, 내가 흥미를 느끼면 interested예요.",
+      "trap": "전치사 뒤 to부정사, interesting 쓰기"
+    },
+    {
+      "id": "m2-g02-amc09",
+      "type": "mc",
+      "instruction": "빈칸에 go를 알맞은 모양으로 넣을 때, 모양이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I enjoy ___ to concerts.",
+        "She is afraid of ___ out at night.",
+        "How about ___ to the movies?",
+        "We hope ___ to Jeju next year."
+      ],
+      "answer": 3,
+      "explanation": "hope 뒤에는 to go, 나머지는 enjoy·전치사(of, about) 뒤라서 going이에요.",
+      "trap": "모든 빈칸에 going 쓰기"
+    },
+    {
+      "id": "m2-g02-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My brother practices ___ the piano every day.",
+      "options": [
+        "playing",
+        "to play",
+        "play",
+        "plays"
+      ],
+      "answer": 0,
+      "explanation": "practice 뒤에는 동명사가 와요: practices playing.",
+      "trap": "practice 뒤에 to부정사 쓰기"
+    },
+    {
+      "id": "m2-g02-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 to부정사와 동명사를 둘 다 쓸 수 있는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I finished ___ the book.",
+        "It started ___ heavily.",
+        "He wants ___ a pilot.",
+        "She avoided ___ him."
+      ],
+      "answer": 1,
+      "explanation": "start는 to rain, raining 둘 다 돼요. finish·avoid는 동명사만, want는 to부정사만 돼요.",
+      "trap": "start도 한쪽만 된다고 생각하기"
+    },
+    {
+      "id": "m2-g02-amc12",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Reading comic books are fun.",
+        "Reading comic books is fun.",
+        "Read comic books is fun.",
+        "To reading comic books is fun."
+      ],
+      "answer": 1,
+      "explanation": "동명사 주어 Reading ~은 하나로 보아 is예요. comic books에 속지 마세요.",
+      "trap": "동명사 주어에 복수 동사 쓰기"
+    },
+    {
+      "id": "m2-g02-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "My dad gave up ___ last year. (smoke)",
+      "answers": [
+        "smoking"
+      ],
+      "explanation": "give up 뒤에는 동명사가 와요. smoke는 e를 빼고 -ing를 붙여요.",
+      "trap": "to smoke, smokeing 쓰기"
+    },
+    {
+      "id": "m2-g02-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "She left without ___ goodbye. (say)",
+      "answers": [
+        "saying"
+      ],
+      "explanation": "전치사 without 뒤에는 동명사 saying이에요.",
+      "trap": "without 뒤에 to say 쓰기"
+    },
+    {
+      "id": "m2-g02-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Remember ___ your umbrella tomorrow. It will rain. (bring)",
+      "answers": [
+        "to bring"
+      ],
+      "explanation": "내일 '할 일'을 기억하라는 뜻이라 remember to bring이에요.",
+      "trap": "remember 뒤에 bringing 쓰기"
+    },
+    {
+      "id": "m2-g02-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "I'm sorry for not ___ you earlier. (call)",
+      "answers": [
+        "calling"
+      ],
+      "explanation": "전치사 for 뒤 동명사의 부정은 not + -ing예요: for not calling.",
+      "trap": "not 뒤에 to call 쓰기"
+    },
+    {
+      "id": "m2-g02-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 이 책을 다 읽었다.",
+      "hint": "finish, read, this book",
+      "modelAnswers": [
+        "I finished reading this book.",
+        "I have finished reading this book."
+      ],
+      "explanation": "finish 뒤에는 동명사가 와서 finished reading이에요.",
+      "trap": "finished to read 쓰기"
+    },
+    {
+      "id": "m2-g02-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 지난여름 그 박물관에 갔던 것을 기억한다.",
+      "hint": "remember, visit, the museum, last summer",
+      "modelAnswers": [
+        "I remember visiting the museum last summer.",
+        "I remember going to the museum last summer."
+      ],
+      "explanation": "지난 일을 기억하는 것은 remember + -ing예요.",
+      "trap": "remember to visit 쓰기"
+    },
+    {
+      "id": "m2-g02-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그들은 지난 주말에 쇼핑하러 갔다.",
+      "hint": "go shopping, last weekend",
+      "modelAnswers": [
+        "They went shopping last weekend."
+      ],
+      "explanation": "'~하러 가다'는 go + -ing, 과거라서 went shopping이에요.",
+      "trap": "went to shopping 쓰기"
+    },
+    {
+      "id": "m2-g02-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "외국어를 공부하는 것은 재미있다.",
+      "hint": "studying, foreign languages, fun",
+      "modelAnswers": [
+        "Studying foreign languages is fun.",
+        "Studying a foreign language is fun."
+      ],
+      "explanation": "동명사 주어는 하나로 보아 is예요.",
+      "trap": "languages에 맞춰 are 쓰기"
+    }
+  ]
+}

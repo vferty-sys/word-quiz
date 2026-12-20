@@ -1,0 +1,284 @@
+{
+  "unitId": "m2-g07",
+  "level": "advanced",
+  "grade": "중2",
+  "title": "수동태 · 고난이도",
+  "questions": [
+    {
+      "id": "m2-g07-amc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This bridge ___ in 1990.",
+      "options": [
+        "was built",
+        "built",
+        "is built",
+        "was build"
+      ],
+      "answer": 0,
+      "explanation": "다리는 지어지는 것이라 수동태, 1990년은 과거라서 was built예요.",
+      "trap": "능동태 built나 현재 is built 쓰기"
+    },
+    {
+      "id": "m2-g07-amc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "English ___ in many countries.",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking",
+        "spoken"
+      ],
+      "answer": 0,
+      "explanation": "영어는 말해지는 것이라 수동태 is spoken이에요.",
+      "trap": "사물 주어에 능동태 쓰기"
+    },
+    {
+      "id": "m2-g07-amc03",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The cake was made by my sister.",
+        "The window was broke by Tom.",
+        "The letters were sent yesterday.",
+        "This song is loved by many people."
+      ],
+      "answer": 1,
+      "explanation": "수동태는 be + 과거분사라서 was broken이에요. broke는 과거형이에요.",
+      "trap": "과거형과 과거분사 헷갈리기"
+    },
+    {
+      "id": "m2-g07-amc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The box is filled ___ old toys.",
+      "options": [
+        "with",
+        "by",
+        "of",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "be filled with(~로 가득 차 있다)예요.",
+      "trap": "수동태에는 늘 by를 쓴다고 생각하기"
+    },
+    {
+      "id": "m2-g07-amc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Are you interested ___ science?",
+      "options": [
+        "in",
+        "by",
+        "at",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "be interested in(~에 관심이 있다)예요.",
+      "trap": "수동태에는 늘 by를 쓴다고 생각하기"
+    },
+    {
+      "id": "m2-g07-amc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The song ___ by a famous singer next month.",
+      "options": [
+        "will be sung",
+        "will sing",
+        "will be sang",
+        "will sung"
+      ],
+      "answer": 0,
+      "explanation": "다음 달이라 미래 수동태 will be + 과거분사 sung이에요.",
+      "trap": "will 뒤에 과거형 sang 쓰기"
+    },
+    {
+      "id": "m2-g07-amc07",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Was the car wash by your dad?",
+        "Was the car washed by your dad?",
+        "Did the car washed by your dad?",
+        "Was washed the car by your dad?"
+      ],
+      "answer": 1,
+      "explanation": "수동태 의문문은 be동사 + 주어 + 과거분사예요.",
+      "trap": "수동태 의문문에 Did 쓰기"
+    },
+    {
+      "id": "m2-g07-amc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "These pictures ___ by my grandfather a long time ago.",
+      "options": [
+        "were taken",
+        "was taken",
+        "were took",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "주어가 복수(These pictures)이고 과거라서 were taken이에요.",
+      "trap": "복수 주어에 was, 과거분사 자리에 took 쓰기"
+    },
+    {
+      "id": "m2-g07-amc09",
+      "type": "mc",
+      "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nShe cleans the kitchen every day.",
+      "text": "",
+      "options": [
+        "The kitchen is cleaned by her every day.",
+        "The kitchen is cleaned by she every day.",
+        "The kitchen was cleaned by her every day.",
+        "The kitchen is clean by her every day."
+      ],
+      "answer": 0,
+      "explanation": "현재(cleans)라서 is cleaned, by 뒤에는 목적격 her예요.",
+      "trap": "by 뒤에 주격, 시제 바꾸기"
+    },
+    {
+      "id": "m2-g07-amc10",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "The mountain is covered ___ snow.",
+        "The bottle is filled ___ water.",
+        "The singer is known ___ everyone.",
+        "The room was filled ___ people."
+      ],
+      "answer": 2,
+      "explanation": "be known to(~에게 알려져 있다)는 to, 나머지는 with예요.",
+      "trap": "모든 빈칸에 with 쓰기"
+    },
+    {
+      "id": "m2-g07-amc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The thief ___ by the police yesterday.",
+      "options": [
+        "was caught",
+        "caught",
+        "was catched",
+        "is caught"
+      ],
+      "answer": 0,
+      "explanation": "도둑은 잡힌 것이라 수동태, catch의 과거분사는 caught예요.",
+      "trap": "catched처럼 -ed 붙이기"
+    },
+    {
+      "id": "m2-g07-amc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Many trees ___ in the park every year.",
+      "options": [
+        "are planted",
+        "is planted",
+        "are plant",
+        "plant"
+      ],
+      "answer": 0,
+      "explanation": "나무는 심어지는 것이고 복수라서 are planted예요.",
+      "trap": "Many trees에 is 쓰기, 과거분사 빼기"
+    },
+    {
+      "id": "m2-g07-asa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용해 수동태로 빈칸에 쓰세요.",
+      "text": "This book ___ by many students these days. (read)",
+      "answers": [
+        "is read"
+      ],
+      "explanation": "요즘 읽히는 것이라 현재 수동태 is read예요. read의 과거분사는 read예요.",
+      "trap": "is readed 쓰기"
+    },
+    {
+      "id": "m2-g07-asa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용해 수동태로 빈칸에 쓰세요.",
+      "text": "The cookies ___ by my sister yesterday. (bake)",
+      "answers": [
+        "were baked"
+      ],
+      "explanation": "주어가 복수이고 과거라서 were baked예요.",
+      "trap": "was baked 쓰기"
+    },
+    {
+      "id": "m2-g07-asa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용해 수동태로 빈칸에 쓰세요.",
+      "text": "The room ___ tomorrow. (clean)",
+      "answers": [
+        "will be cleaned"
+      ],
+      "explanation": "내일이라 미래 수동태 will be cleaned예요.",
+      "trap": "will cleaned 쓰기"
+    },
+    {
+      "id": "m2-g07-asa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용해 수동태로 빈칸에 쓰세요.",
+      "text": "The window ___ by Tom. Someone else broke it. (not, break)",
+      "answers": [
+        "wasn't broken",
+        "was not broken"
+      ],
+      "explanation": "과거 수동태의 부정은 was not + 과거분사 broken이에요.",
+      "trap": "didn't broken 쓰기"
+    },
+    {
+      "id": "m2-g07-awr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 집은 100년 전에 지어졌다.",
+      "hint": "this house, build, 100 years ago",
+      "modelAnswers": [
+        "This house was built 100 years ago.",
+        "This house was built a hundred years ago.",
+        "This house was built one hundred years ago."
+      ],
+      "explanation": "집은 지어진 것이라 수동태 was built예요.",
+      "trap": "This house built 쓰기"
+    },
+    {
+      "id": "m2-g07-awr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 산은 눈으로 덮여 있다.",
+      "hint": "the mountain, cover, snow",
+      "modelAnswers": [
+        "The mountain is covered with snow.",
+        "The mountain is covered in snow."
+      ],
+      "explanation": "be covered with(~로 덮여 있다)예요.",
+      "trap": "covered by snow 쓰기"
+    },
+    {
+      "id": "m2-g07-awr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이 노래는 많은 사람들에게 사랑받는다.",
+      "hint": "this song, love, many people",
+      "modelAnswers": [
+        "This song is loved by many people."
+      ],
+      "explanation": "노래는 사랑받는 것이라 is loved by예요.",
+      "trap": "This song loves 쓰기"
+    },
+    {
+      "id": "m2-g07-awr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 편지는 영어로 쓰였니?",
+      "hint": "the letter, write, in English",
+      "modelAnswers": [
+        "Was the letter written in English?"
+      ],
+      "explanation": "수동태 의문문은 Was + 주어 + 과거분사 written이에요.",
+      "trap": "Did the letter written 쓰기"
+    }
+  ]
+}
