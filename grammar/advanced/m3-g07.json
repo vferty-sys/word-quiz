@@ -232,15 +232,14 @@
       "id": "m3-g07-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "네가 나를 기다려 준 것은 친절했다.",
-      "hint": "It, kind, of you, wait for",
+      "korean": "그녀가 사실대로 말한 것은 정직했다.",
+      "hint": "It, honest, of her, tell the truth",
       "modelAnswers": [
-        "It was kind of you to wait for me.",
-        "It was very kind of you to wait for me.",
-        "It was nice of you to wait for me."
+        "It was honest of her to tell the truth.",
+        "It was very honest of her to tell the truth."
       ],
-      "explanation": "성격(kind)을 말할 때는 It ~ of + 목적격 + to부정사예요.",
-      "trap": "for you 쓰기"
+      "explanation": "성격(honest)을 말할 때는 It ~ of + 목적격 + to부정사예요.",
+      "trap": "for her 쓰기"
     },
     {
       "id": "m3-g07-awr02",

@@ -100,10 +100,10 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Will you can come to my party?",
-        "Do you can come to my party?",
-        "Will you be able to come to my party?",
-        "Will you able to come to my party?"
+        "Will you can finish the work by Friday?",
+        "Do you can finish the work by Friday?",
+        "Will you be able to finish the work by Friday?",
+        "Will you able to finish the work by Friday?"
       ],
       "answer": 2,
       "explanation": "will과 can은 같이 쓸 수 없어서 will be able to를 써요.",

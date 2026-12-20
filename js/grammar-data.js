@@ -2757,9 +2757,9 @@ window.GRAMMAR_BANK = {
      "text": "___ is very dark in this room.",
      "options": [
       "It",
-      "This",
+      "They",
       "There",
-      "That"
+      "Its"
      ],
      "answer": 0,
      "explanation": "밝고 어두운 것을 말할 때는 비인칭 주어 It을 써요."
@@ -16979,9 +16979,7 @@ window.GRAMMAR_BANK = {
      "hint": "the bus, thirty minutes late, which, annoy",
      "modelAnswers": [
       "The bus came thirty minutes late, which annoyed me.",
-      "The bus came 30 minutes late, which annoyed me.",
-      "The bus came thirty minutes late, which made me annoyed.",
-      "The bus came 30 minutes late, which made me annoyed."
+      "The bus came 30 minutes late, which annoyed me."
      ],
      "explanation": "앞 문장 전체를 받는 , which예요."
     },
@@ -18150,7 +18148,7 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
      "text": "",
      "options": [
-      "If I were rich, I would travel.",
+      "If we had a boat, we could cross the river.",
       "If you mix red and blue, you get purple.",
       "She acts as if she knew me.",
       "I wish I have a brother."
@@ -20492,7 +20490,7 @@ window.GRAMMAR_BANK = {
      "id": "m3-g09-wr05",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "이 식당은 쌀 뿐만 아니라 깨끗하다.",
+     "korean": "이 식당은 값이 쌀 뿐만 아니라 깨끗하기도 하다.",
      "hint": "not only, but also, cheap, clean",
      "modelAnswers": [
       "This restaurant is not only cheap but also clean."
@@ -22464,11 +22462,11 @@ window.GRAMMAR_BANK = {
      "options": [
       "There ___ a few apples in the box.",
       "There ___ many students on the bus.",
-      "There ___ a little water in the glass.",
+      "There ___ a little time before the movie starts.",
       "There ___ some eggs in the fridge."
      ],
      "answer": 2,
-     "explanation": "a little 뒤의 water는 셀 수 없어서 is예요. 나머지는 복수 명사라 are예요.",
+     "explanation": "a little 뒤의 time은 셀 수 없어서 is예요. 나머지는 복수 명사라 are예요.",
      "trap": "'조금'이라는 뜻만 보고 a few와 a little을 같게 생각하기"
     },
     {
@@ -24170,12 +24168,12 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "She decided to study abroad.",
-      "We hope seeing you again soon.",
-      "My plan is to visit Jeju this summer.",
+      "They hope winning the contest this year.",
+      "Her goal is to read fifty books this year.",
       "He saved his allowance to buy a new game."
      ],
      "answer": 1,
-     "explanation": "hope 뒤에는 to부정사가 와서 hope to see예요. 나머지는 모두 맞는 문장이에요.",
+     "explanation": "hope 뒤에는 to부정사가 와서 hope to win이에요. 나머지는 모두 맞는 문장이에요.",
      "trap": "hope 뒤에 동명사 쓰기"
     },
     {
@@ -24809,7 +24807,7 @@ window.GRAMMAR_BANK = {
      ],
      "answer": 2,
      "explanation": "thin은 단모음 + 단자음이라 n을 한 번 더, busy는 y를 i로 바꿔 -er이에요.",
-     "trap": "자음 두 번 쓰기, -ful·-ous 말에 -er 붙이기"
+     "trap": "자음 두 번 쓰기, -ous 말에 -er 붙이기"
     },
     {
      "id": "m2-g03-amc08",
@@ -26692,15 +26690,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-awr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그 롤러코스터는 정말 신났다.",
-     "hint": "the roller coaster, excite",
+     "korean": "그 영화의 결말은 정말 실망스러웠다.",
+     "hint": "the ending of the movie, disappoint",
      "modelAnswers": [
-      "The roller coaster was very exciting.",
-      "The roller coaster was so exciting.",
-      "The roller coaster was really exciting."
+      "The ending of the movie was really disappointing.",
+      "The ending of the movie was very disappointing.",
+      "The movie's ending was really disappointing.",
+      "The movie's ending was very disappointing."
      ],
-     "explanation": "롤러코스터가 신남을 일으키니 exciting이에요.",
-     "trap": "excited 쓰기"
+     "explanation": "결말이 실망을 일으키니 disappointing이에요.",
+     "trap": "disappointed 쓰기"
     }
    ]
   },
@@ -26783,7 +26782,7 @@ window.GRAMMAR_BANK = {
      ],
      "answer": 1,
      "explanation": "의문사 + 주어(the nearest subway station) + 동사(is) 순서예요.",
-     "trap": "where is the bank 순서 그대로 쓰기"
+     "trap": "where is the station 순서 그대로 쓰기"
     },
     {
      "id": "m2-g10-amc06",
@@ -27274,7 +27273,7 @@ window.GRAMMAR_BANK = {
       "Had you memorized those words before the test?"
      ],
      "explanation": "과거완료 의문문은 Had + 주어 + 과거분사예요.",
-     "trap": "Have you met, Did you met 쓰기"
+     "trap": "Have you memorized, Did you memorized 쓰기"
     }
    ]
   },
@@ -27338,7 +27337,7 @@ window.GRAMMAR_BANK = {
       "What he cooked tasted great.",
       "I'll give you that you want.",
       "Tell me what happened.",
-      "This is what I was looking for."
+      "Nobody knew what he wanted."
      ],
      "answer": 1,
      "explanation": "선행사 없이 '~하는 것'은 what이에요: what you want.",
@@ -27441,7 +27440,7 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "What I like about him is his honesty.",
-      "I'll do what I can for you.",
+      "Money is not what makes people happy.",
       "The book what I borrowed was interesting.",
       "What we saw last night was amazing."
      ],
@@ -28091,12 +28090,11 @@ window.GRAMMAR_BANK = {
      "id": "m3-g04-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 형이 하나 있는데, 그는 의사이다.",
-     "hint": "have, a brother, who, a doctor",
+     "korean": "나는 Emma를 존경하는데, 그녀는 다섯 개의 언어를 말한다.",
+     "hint": "respect Emma, who, speak five languages",
      "modelAnswers": [
-      "I have a brother, who is a doctor.",
-      "I have an older brother, who is a doctor.",
-      "I have one brother, who is a doctor."
+      "I respect Emma, who speaks five languages.",
+      "I respect Emma, who can speak five languages."
      ],
      "explanation": "계속적 용법은 콤마 + who예요. that은 못 써요.",
      "trap": "콤마 뒤에 that 쓰기"
@@ -28412,14 +28410,15 @@ window.GRAMMAR_BANK = {
      "id": "m3-g05-awr03",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "무엇을 해야 할지 몰라서 나는 엄마에게 전화했다.",
-     "hint": "not know, what to do, call my mom",
+     "korean": "아기를 깨우고 싶지 않아서, 그녀는 조용히 걸었다.",
+     "hint": "not want, wake the baby, walk quietly",
      "modelAnswers": [
-      "Not knowing what to do, I called my mom.",
-      "Not knowing what to do, I called my mother."
+      "Not wanting to wake the baby, she walked quietly.",
+      "Not wanting to wake up the baby, she walked quietly.",
+      "Not wanting to wake the baby up, she walked quietly."
      ],
      "explanation": "부정 분사구문은 Not + -ing로 시작해요.",
-     "trap": "Knowing not, Don't knowing 쓰기"
+     "trap": "Wanting not, Don't wanting 쓰기"
     },
     {
      "id": "m3-g05-awr04",
@@ -28655,7 +28654,7 @@ window.GRAMMAR_BANK = {
       "would win"
      ],
      "explanation": "If + 과거형이면 뒤는 would + 동사원형이에요.",
-     "trap": "will pass, would passed 쓰기"
+     "trap": "will win, would won 쓰기"
     },
     {
      "id": "m3-g06-asa04",
@@ -28963,15 +28962,14 @@ window.GRAMMAR_BANK = {
      "id": "m3-g07-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "네가 나를 기다려 준 것은 친절했다.",
-     "hint": "It, kind, of you, wait for",
+     "korean": "그녀가 사실대로 말한 것은 정직했다.",
+     "hint": "It, honest, of her, tell the truth",
      "modelAnswers": [
-      "It was kind of you to wait for me.",
-      "It was very kind of you to wait for me.",
-      "It was nice of you to wait for me."
+      "It was honest of her to tell the truth.",
+      "It was very honest of her to tell the truth."
      ],
-     "explanation": "성격(kind)을 말할 때는 It ~ of + 목적격 + to부정사예요.",
-     "trap": "for you 쓰기"
+     "explanation": "성격(honest)을 말할 때는 It ~ of + 목적격 + to부정사예요.",
+     "trap": "for her 쓰기"
     },
     {
      "id": "m3-g07-awr02",
@@ -29244,7 +29242,7 @@ window.GRAMMAR_BANK = {
       "to take"
      ],
      "explanation": "ask + 목적어 + to부정사예요.",
-     "trap": "close, closing 쓰기"
+     "trap": "take, taking 쓰기"
     },
     {
      "id": "m3-g08-awr01",
@@ -29448,13 +29446,13 @@ window.GRAMMAR_BANK = {
     {
      "id": "m3-g09-amc10",
      "type": "mc",
-     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nHe saved money to buy a new laptop.",
+     "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nShe wore glasses to read the small letters.",
      "text": "",
      "options": [
-      "He saved money so that he could buy a new laptop.",
-      "He saved money so he could not buy a new laptop.",
-      "He saved money so as he could buy a new laptop.",
-      "He saved money although he could buy a new laptop."
+      "She wore glasses so that she could read the small letters.",
+      "She wore glasses so she could not read the small letters.",
+      "She wore glasses so as she could read the small letters.",
+      "She wore glasses although she could read the small letters."
      ],
      "answer": 0,
      "explanation": "목적의 to부정사 = so that + 주어 + can/could예요.",
@@ -29801,7 +29799,7 @@ window.GRAMMAR_BANK = {
       "crying"
      ],
      "explanation": "지각동사 수동태에서 동사원형은 to부정사로 바뀌어요 (-ing도 돼요).",
-     "trap": "sing 쓰기"
+     "trap": "cry, cried 쓰기"
     },
     {
      "id": "m3-g10-asa03",
@@ -31103,7 +31101,7 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "There are a few cookies on the plate.",
-      "There is a little coffee in the cup.",
+      "My dad drinks a little coffee every morning.",
       "We need a lot of paper for the poster.",
       "I have a little friends in Busan."
      ],
@@ -31344,7 +31342,7 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "My dog is runing after the ball.",
-      "My mom is cooking dinner now.",
+      "My mom is planting flowers in the garden.",
       "He is drawing a picture.",
       "I am cutting some paper."
      ],
@@ -32280,10 +32278,10 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
      "text": "",
      "options": [
-      "Will you can come to my party?",
-      "Do you can come to my party?",
-      "Will you be able to come to my party?",
-      "Will you able to come to my party?"
+      "Will you can finish the work by Friday?",
+      "Do you can finish the work by Friday?",
+      "Will you be able to finish the work by Friday?",
+      "Will you able to finish the work by Friday?"
      ],
      "answer": 2,
      "explanation": "will과 can은 같이 쓸 수 없어서 will be able to를 써요.",

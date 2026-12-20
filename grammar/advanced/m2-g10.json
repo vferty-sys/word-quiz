@@ -77,7 +77,7 @@
       ],
       "answer": 1,
       "explanation": "의문사 + 주어(the nearest subway station) + 동사(is) 순서예요.",
-      "trap": "where is the bank 순서 그대로 쓰기"
+      "trap": "where is the station 순서 그대로 쓰기"
     },
     {
       "id": "m2-g10-amc06",

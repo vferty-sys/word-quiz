@@ -271,15 +271,16 @@
       "id": "m2-g09-awr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 롤러코스터는 정말 신났다.",
-      "hint": "the roller coaster, excite",
+      "korean": "그 영화의 결말은 정말 실망스러웠다.",
+      "hint": "the ending of the movie, disappoint",
       "modelAnswers": [
-        "The roller coaster was very exciting.",
-        "The roller coaster was so exciting.",
-        "The roller coaster was really exciting."
+        "The ending of the movie was really disappointing.",
+        "The ending of the movie was very disappointing.",
+        "The movie's ending was really disappointing.",
+        "The movie's ending was very disappointing."
       ],
-      "explanation": "롤러코스터가 신남을 일으키니 exciting이에요.",
-      "trap": "excited 쓰기"
+      "explanation": "결말이 실망을 일으키니 disappointing이에요.",
+      "trap": "disappointed 쓰기"
     }
   ]
 }

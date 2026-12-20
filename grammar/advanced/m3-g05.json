@@ -265,14 +265,15 @@
       "id": "m3-g05-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "무엇을 해야 할지 몰라서 나는 엄마에게 전화했다.",
-      "hint": "not know, what to do, call my mom",
+      "korean": "아기를 깨우고 싶지 않아서, 그녀는 조용히 걸었다.",
+      "hint": "not want, wake the baby, walk quietly",
       "modelAnswers": [
-        "Not knowing what to do, I called my mom.",
-        "Not knowing what to do, I called my mother."
+        "Not wanting to wake the baby, she walked quietly.",
+        "Not wanting to wake up the baby, she walked quietly.",
+        "Not wanting to wake the baby up, she walked quietly."
       ],
       "explanation": "부정 분사구문은 Not + -ing로 시작해요.",
-      "trap": "Knowing not, Don't knowing 쓰기"
+      "trap": "Wanting not, Don't wanting 쓰기"
     },
     {
       "id": "m3-g05-awr04",

@@ -622,7 +622,7 @@
       "id": "m3-g09-wr05",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 식당은 쌀 뿐만 아니라 깨끗하다.",
+      "korean": "이 식당은 값이 쌀 뿐만 아니라 깨끗하기도 하다.",
       "hint": "not only, but also, cheap, clean",
       "modelAnswers": [
         "This restaurant is not only cheap but also clean."

@@ -142,13 +142,13 @@
     {
       "id": "m3-g09-amc10",
       "type": "mc",
-      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nHe saved money to buy a new laptop.",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nShe wore glasses to read the small letters.",
       "text": "",
       "options": [
-        "He saved money so that he could buy a new laptop.",
-        "He saved money so he could not buy a new laptop.",
-        "He saved money so as he could buy a new laptop.",
-        "He saved money although he could buy a new laptop."
+        "She wore glasses so that she could read the small letters.",
+        "She wore glasses so she could not read the small letters.",
+        "She wore glasses so as she could read the small letters.",
+        "She wore glasses although she could read the small letters."
       ],
       "answer": 0,
       "explanation": "목적의 to부정사 = so that + 주어 + can/could예요.",

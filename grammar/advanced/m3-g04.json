@@ -232,12 +232,11 @@
       "id": "m3-g04-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 형이 하나 있는데, 그는 의사이다.",
-      "hint": "have, a brother, who, a doctor",
+      "korean": "나는 Emma를 존경하는데, 그녀는 다섯 개의 언어를 말한다.",
+      "hint": "respect Emma, who, speak five languages",
       "modelAnswers": [
-        "I have a brother, who is a doctor.",
-        "I have an older brother, who is a doctor.",
-        "I have one brother, who is a doctor."
+        "I respect Emma, who speaks five languages.",
+        "I respect Emma, who can speak five languages."
       ],
       "explanation": "계속적 용법은 콤마 + who예요. that은 못 써요.",
       "trap": "콤마 뒤에 that 쓰기"

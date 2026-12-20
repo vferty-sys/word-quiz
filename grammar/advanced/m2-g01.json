@@ -41,12 +41,12 @@
       "text": "",
       "options": [
         "She decided to study abroad.",
-        "We hope seeing you again soon.",
-        "My plan is to visit Jeju this summer.",
+        "They hope winning the contest this year.",
+        "Her goal is to read fifty books this year.",
         "He saved his allowance to buy a new game."
       ],
       "answer": 1,
-      "explanation": "hope 뒤에는 to부정사가 와서 hope to see예요. 나머지는 모두 맞는 문장이에요.",
+      "explanation": "hope 뒤에는 to부정사가 와서 hope to win이에요. 나머지는 모두 맞는 문장이에요.",
       "trap": "hope 뒤에 동명사 쓰기"
     },
     {

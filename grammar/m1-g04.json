@@ -160,9 +160,9 @@
       "text": "___ is very dark in this room.",
       "options": [
         "It",
-        "This",
+        "They",
         "There",
-        "That"
+        "Its"
       ],
       "answer": 0,
       "explanation": "밝고 어두운 것을 말할 때는 비인칭 주어 It을 써요."

@@ -58,7 +58,7 @@
         "What he cooked tasted great.",
         "I'll give you that you want.",
         "Tell me what happened.",
-        "This is what I was looking for."
+        "Nobody knew what he wanted."
       ],
       "answer": 1,
       "explanation": "선행사 없이 '~하는 것'은 what이에요: what you want.",
@@ -161,7 +161,7 @@
       "text": "",
       "options": [
         "What I like about him is his honesty.",
-        "I'll do what I can for you.",
+        "Money is not what makes people happy.",
         "The book what I borrowed was interesting.",
         "What we saw last night was amazing."
       ],

@@ -597,9 +597,7 @@
       "hint": "the bus, thirty minutes late, which, annoy",
       "modelAnswers": [
         "The bus came thirty minutes late, which annoyed me.",
-        "The bus came 30 minutes late, which annoyed me.",
-        "The bus came thirty minutes late, which made me annoyed.",
-        "The bus came 30 minutes late, which made me annoyed."
+        "The bus came 30 minutes late, which annoyed me."
       ],
       "explanation": "앞 문장 전체를 받는 , which예요."
     },

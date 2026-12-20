@@ -57,11 +57,11 @@
       "options": [
         "There ___ a few apples in the box.",
         "There ___ many students on the bus.",
-        "There ___ a little water in the glass.",
+        "There ___ a little time before the movie starts.",
         "There ___ some eggs in the fridge."
       ],
       "answer": 2,
-      "explanation": "a little 뒤의 water는 셀 수 없어서 is예요. 나머지는 복수 명사라 are예요.",
+      "explanation": "a little 뒤의 time은 셀 수 없어서 is예요. 나머지는 복수 명사라 are예요.",
       "trap": "'조금'이라는 뜻만 보고 a few와 a little을 같게 생각하기"
     },
     {
