@@ -30,7 +30,7 @@
         "He is writing a letter.",
         "We are sitting on the bench."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "swim은 단모음 + 단자음이라 m을 한 번 더 써서 swimming이에요.",
       "trap": "자음을 겹치지 않고 swiming 쓰기"
     },
@@ -165,7 +165,7 @@
         "Mina is wanting a new phone.",
         "Mina is want a new phone."
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "want는 마음 상태라 진행형으로 쓰지 않고, Mina는 단수라 wants예요.",
       "trap": "지금 원하니까 진행형 쓰기"
     },

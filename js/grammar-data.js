@@ -24544,7 +24544,7 @@ window.GRAMMAR_BANK = {
       "Do your brother and sister ___ the same school?",
       "Does your dad ___ to work by bus?"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "Tom and Jerry 문장은 명사 classmates 앞이라 be동사 are가 들어가고, 나머지는 일반동사(go, play 등)가 들어가요.",
      "trap": "모든 문장에 일반동사가 들어간다고 생각하기"
     },
@@ -24784,7 +24784,7 @@ window.GRAMMAR_BANK = {
       "We have lunch at ___ noon.",
       "Can you pass me ___ salt, please?"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "noon(정오) 앞에는 관사를 쓰지 않아요. 나머지는 모두 the가 들어가요.",
      "trap": "시간 앞에도 the를 쓴다고 생각하기"
     },
@@ -24995,7 +24995,7 @@ window.GRAMMAR_BANK = {
       "This is my pencil. That one is ___.",
       "Where is ___ bag?"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "명사 bag 앞에는 소유격 your를 써요. yours(너의 것)는 뒤에 명사 없이 써요.",
      "trap": "명사 앞에도 yours를 쓴다고 생각하기"
     },
@@ -25025,7 +25025,7 @@ window.GRAMMAR_BANK = {
       "The cat is in it's bed.",
       "My parents and I visit our grandma."
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "고양이의(소유격)는 its예요. it's는 it is를 줄인 말이에요.",
      "trap": "소유격 its와 it's 헷갈리기"
     },
@@ -25055,7 +25055,7 @@ window.GRAMMAR_BANK = {
       "___ is Sunday today.",
       "___ is five o'clock now."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "my new watch를 가리키는 '그것'은 비인칭 주어가 아니에요. 나머지는 날씨·시간·요일의 비인칭 주어 It이에요.",
      "trap": "모두 같은 It이라고 생각하기"
     },
@@ -25314,7 +25314,7 @@ window.GRAMMAR_BANK = {
       "We have a lot of homework today.",
       "I have a little friends in Busan."
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "friends는 셀 수 있는 명사라서 a few friends예요.",
      "trap": "a little을 셀 수 있는 명사와 쓰기"
     },
@@ -25374,7 +25374,7 @@ window.GRAMMAR_BANK = {
       "The weather is ___ today.",
       "This is a ___ idea."
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "동사 swims를 꾸미는 말은 부사 well이에요. 나머지는 형용사 good이 들어가요.",
      "trap": "very 뒤라서 good을 써도 된다고 생각하기"
     },
@@ -25555,7 +25555,7 @@ window.GRAMMAR_BANK = {
       "He is writing a letter.",
       "We are sitting on the bench."
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "swim은 단모음 + 단자음이라 m을 한 번 더 써서 swimming이에요.",
      "trap": "자음을 겹치지 않고 swiming 쓰기"
     },
@@ -25690,7 +25690,7 @@ window.GRAMMAR_BANK = {
       "Mina is wanting a new phone.",
       "Mina is want a new phone."
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "want는 마음 상태라 진행형으로 쓰지 않고, Mina는 단수라 wants예요.",
      "trap": "지금 원하니까 진행형 쓰기"
     },
@@ -26280,7 +26280,7 @@ window.GRAMMAR_BANK = {
       "This weekend, they ___ a movie.",
       "Tomorrow, I ___ my room."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "Yesterday(어제)는 과거라서 will을 쓸 수 없어요. 나머지는 미래라서 will이 들어가요.",
      "trap": "문장 끝만 보고 시간 표현 놓치기"
     },
@@ -26509,7 +26509,7 @@ window.GRAMMAR_BANK = {
       "I ___ finish my homework today.",
       "You ___ wear a seat belt in the car."
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "복도에서는 뛰면 안 되니 must not이에요. 나머지는 must(해야 한다)가 어울려요.",
      "trap": "문장 뜻을 보지 않고 모두 must 넣기"
     },
@@ -26755,7 +26755,7 @@ window.GRAMMAR_BANK = {
       "Why is she crying now?",
       "How many brother do you have?"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "How many 뒤에는 복수 명사가 와서 brothers예요.",
      "trap": "How many 뒤에 단수 쓰기"
     },
@@ -26815,7 +26815,7 @@ window.GRAMMAR_BANK = {
       "___ tall is your father?",
       "___ is your favorite singer?"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "마지막은 사람(가수)을 물어서 Who가 들어가요. 나머지는 How예요.",
      "trap": "favorite를 보고 How 넣기"
     },

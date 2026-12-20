@@ -75,7 +75,7 @@
         "We have a lot of homework today.",
         "I have a little friends in Busan."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "friends는 셀 수 있는 명사라서 a few friends예요.",
       "trap": "a little을 셀 수 있는 명사와 쓰기"
     },
@@ -135,7 +135,7 @@
         "The weather is ___ today.",
         "This is a ___ idea."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "동사 swims를 꾸미는 말은 부사 well이에요. 나머지는 형용사 good이 들어가요.",
       "trap": "very 뒤라서 good을 써도 된다고 생각하기"
     },

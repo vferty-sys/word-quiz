@@ -120,7 +120,7 @@
         "I ___ finish my homework today.",
         "You ___ wear a seat belt in the car."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "복도에서는 뛰면 안 되니 must not이에요. 나머지는 must(해야 한다)가 어울려요.",
       "trap": "문장 뜻을 보지 않고 모두 must 넣기"
     },

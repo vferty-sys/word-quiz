@@ -120,7 +120,7 @@
         "We have lunch at ___ noon.",
         "Can you pass me ___ salt, please?"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "noon(정오) 앞에는 관사를 쓰지 않아요. 나머지는 모두 the가 들어가요.",
       "trap": "시간 앞에도 the를 쓴다고 생각하기"
     },

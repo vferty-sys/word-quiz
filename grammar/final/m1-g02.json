@@ -165,7 +165,7 @@
         "Do your brother and sister ___ the same school?",
         "Does your dad ___ to work by bus?"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Tom and Jerry 문장은 명사 classmates 앞이라 be동사 are가 들어가고, 나머지는 일반동사(go, play 등)가 들어가요.",
       "trap": "모든 문장에 일반동사가 들어간다고 생각하기"
     },

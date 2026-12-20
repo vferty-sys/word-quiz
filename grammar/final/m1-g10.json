@@ -75,7 +75,7 @@
         "Why is she crying now?",
         "How many brother do you have?"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "How many 뒤에는 복수 명사가 와서 brothers예요.",
       "trap": "How many 뒤에 단수 쓰기"
     },
@@ -135,7 +135,7 @@
         "___ tall is your father?",
         "___ is your favorite singer?"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "마지막은 사람(가수)을 물어서 Who가 들어가요. 나머지는 How예요.",
       "trap": "favorite를 보고 How 넣기"
     },

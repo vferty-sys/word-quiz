@@ -180,7 +180,7 @@
         "This weekend, they ___ a movie.",
         "Tomorrow, I ___ my room."
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Yesterday(어제)는 과거라서 will을 쓸 수 없어요. 나머지는 미래라서 will이 들어가요.",
       "trap": "문장 끝만 보고 시간 표현 놓치기"
     },
