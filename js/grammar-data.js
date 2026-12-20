@@ -1349,7 +1349,7 @@ window.GRAMMAR_BANK = {
      {
       "title": "부정·의문",
       "points": [
-       "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
+       "부정문: don't / doesn't + 동사원형 (I don't like it. / He doesn't like it.)",
        "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
       ]
      },
@@ -2085,7 +2085,7 @@ window.GRAMMAR_BANK = {
         ],
         [
          "-f, -fe",
-         "-ves",
+         "대부분 -ves",
          "knife → knives"
         ],
         [
@@ -2123,7 +2123,7 @@ window.GRAMMAR_BANK = {
         ],
         [
          "쓰지 않음",
-         "운동(play soccer), 식사(have lunch)\nby + 교통수단(by bus), 나라·사람 이름"
+         "운동(play soccer), 식사(have lunch)\nby + 교통수단(by bus)\n대부분의 나라·사람 이름 (Korea, Mina)"
         ]
        ]
       }
@@ -3656,7 +3656,7 @@ window.GRAMMAR_BANK = {
         ],
         [
          "몇 개의 / 약간의",
-         "a few",
+         "a few + 복수",
          "a little"
         ],
         [
@@ -4385,7 +4385,7 @@ window.GRAMMAR_BANK = {
          "lie → lying, die → dying"
         ],
         [
-         "단모음 + 단자음",
+         "1음절 단어가\n단모음 + 단자음",
          "자음을 한 번 더\n+ ing",
          "run → running, swim → swimming\nsit → sitting"
         ]
@@ -5133,9 +5133,9 @@ window.GRAMMAR_BANK = {
          "study → studied"
         ],
         [
-         "단모음 + 단자음",
+         "1음절 단어가\n단모음 + 단자음",
          "자음을 한 번 더\n+ ed",
-         "stop → stopped"
+         "stop → stopped\n(비교: visit → visited)"
         ],
         [
          "불규칙",
@@ -5871,7 +5871,7 @@ window.GRAMMAR_BANK = {
         [
          "부정",
          "will not = won't + 동사원형",
-         "be동사 + not + going to"
+         "be동사 + not + going to\n(isn't / aren't going to)"
         ],
         [
          "의문",
@@ -6615,7 +6615,7 @@ window.GRAMMAR_BANK = {
         [
          "can",
          "~할 수 있다(능력)\n~해도 된다(허락)",
-         "능력의 can = be able to"
+         "능력의 can = be able to\n(be동사는 주어에 맞춰 am / are / is)"
         ],
         [
          "may",
@@ -6649,7 +6649,7 @@ window.GRAMMAR_BANK = {
         ],
         [
          "don't have to",
-         "~할 필요가 없다 (불필요)"
+         "~할 필요가 없다 (불필요)\n과거는 didn't have to"
         ]
        ]
       },
@@ -7383,7 +7383,7 @@ window.GRAMMAR_BANK = {
          "whose",
          "누구의",
          "how",
-         "어떻게, 어떤"
+         "어떻게, 얼마나"
         ]
        ]
       },
@@ -7401,7 +7401,7 @@ window.GRAMMAR_BANK = {
        {
         "wrong": "Who live here?",
         "right": "Who lives here?",
-        "why": "의문사 who가 주어면 단수로 취급해요"
+        "why": "의문사 who가 주어면 보통 단수로 취급해요"
        },
        {
         "wrong": "What did you ate?",
@@ -8154,7 +8154,7 @@ window.GRAMMAR_BANK = {
      {
       "en": "It is fun to learn English.",
       "ko": "영어를 배우는 것은 재미있다.",
-      "mark": "to learn",
+      "mark": "It is fun to learn",
       "tag": "가주어 It"
      },
      {
@@ -8873,8 +8873,8 @@ window.GRAMMAR_BANK = {
        ]
       },
       "points": [
-       "stop -ing(~하던 것을 멈추다) / stop to(~하려고 멈추다)",
-       "remember -ing(~했던 것을 기억하다) / remember to(~할 것을 기억하다)"
+       "stop -ing(~하던 것을 멈추다) / stop to + 동사원형(~하려고 멈추다)",
+       "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)"
       ],
       "mistakes": [
        {
@@ -11124,7 +11124,7 @@ window.GRAMMAR_BANK = {
        ]
       },
       "points": [
-       "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+       "both A and B(A와 B 둘 다)는 복수 동사, either A or B(A나 B 둘 중 하나)는 B에 동사를 맞춰요"
       ]
      },
      {
@@ -11149,7 +11149,7 @@ window.GRAMMAR_BANK = {
        {
         "wrong": "If it will rain tomorrow, I will stay home.",
         "right": "If it rains tomorrow, I will stay home.",
-        "why": "시간·조건의 when, if, before, after 뒤에서는 미래의 일도 현재시제"
+        "why": "시간·조건의 when, while, before, after, until, if 뒤에서는 미래의 일도 현재시제"
        }
       ]
      }
@@ -11855,7 +11855,7 @@ window.GRAMMAR_BANK = {
     "현재완료와 함께 쓰지 않는 말 (yesterday, ago, last, when)"
    ],
    "concept": {
-    "summary": "현재완료(have/has + 과거분사)는 과거에 시작한 일이 지금과 이어져 있을 때 써요. 경험·계속·완료·결과의 뜻이 있어요.",
+    "summary": "현재완료(have/has + 과거분사)는 과거의 일을 지금과 이어서 말할 때 써요. 경험·계속·완료·결과의 뜻이 있어요.",
     "formula": [
      "have / has + 과거분사(p.p.)"
     ],
@@ -12662,8 +12662,8 @@ window.GRAMMAR_BANK = {
      {
       "title": "부정·의문",
       "points": [
-       "부정문: be동사 + not + p.p.",
-       "의문문: be동사 + 주어 + p.p. ~?"
+       "부정문: be동사 + not + p.p. (The door wasn't locked.)",
+       "의문문: be동사 + 주어 + p.p. ~? (Was it made in Korea?)"
       ]
      },
      {
@@ -14209,7 +14209,7 @@ window.GRAMMAR_BANK = {
        {
         "wrong": "I was boring.",
         "right": "I was bored.",
-        "why": "지루함을 느낀 사람은 p.p. (The movie was boring.)"
+        "why": "지루함을 느낀 사람은 p.p., 지루하게 만든 것은 -ing (The movie was boring.)"
        }
       ]
      }
@@ -17155,7 +17155,7 @@ window.GRAMMAR_BANK = {
     "summary": "관계부사(when, where, why, how)는 앞의 명사(시간·장소·이유·방법)를 뒤에서 꾸며 주는 문장을 이어 줘요. 뒤 문장에는 빠진 말이 없어요.",
     "formula": [
      "명사 + 관계부사 + 주어 + 동사 (빠진 말 없음)",
-     "관계부사 = 전치사 + which → where I live = in which I live"
+     "관계부사 = 전치사 + which → the house where I live = the house in which I live"
     ],
     "sections": [
      {
@@ -18692,14 +18692,14 @@ window.GRAMMAR_BANK = {
        ]
       },
       "points": [
-       "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick"
+       "be동사는 Being이 돼요 → Because I was sick → Being sick"
       ]
      },
      {
       "title": "쓰임",
       "points": [
        "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
-       "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard."
+       "주어가 '~되는' 쪽이면 과거분사로 시작해요 (Being은 보통 생략) → Written in English, the book was hard."
       ]
      },
      {
@@ -20208,7 +20208,10 @@ window.GRAMMAR_BANK = {
          "She is old enough to drive.\n= She is so old that\nshe can drive."
         ]
        ]
-      }
+      },
+      "points": [
+       "과거 문장이면 couldn't → He was too tired to walk. = He was so tired that he couldn't walk."
+      ]
      },
      {
       "title": "헷갈리는 것",
@@ -20940,7 +20943,7 @@ window.GRAMMAR_BANK = {
     "want, ask, tell + 목적어 + to부정사와 구별"
    ],
    "concept": {
-    "summary": "사역동사(시키다)와 지각동사(보다·듣다·느끼다) 뒤에는 '목적어 + 동사원형'이 와요. to를 쓰지 않는 것이 핵심이에요.",
+    "summary": "사역동사(make, have, let)와 지각동사(see, hear, feel 등) 뒤에는 '목적어 + 동사원형'이 와요. 단, 지각동사는 -ing도 쓰고, help는 to부정사도 쓰고, get은 to부정사를 써요.",
     "formula": [
      "사역동사 + 목적어 + 동사원형",
      "지각동사 + 목적어 + 동사원형 / -ing"
@@ -21723,7 +21726,7 @@ window.GRAMMAR_BANK = {
          "너무 ~해서 …하다\nIt was so cold that\nwe stayed home."
         ],
         [
-         "such + a(n) + 형용사\n+ 명사 + that",
+         "such (+ a / an) + 형용사\n+ 명사 + that\n(a / an은 셀 수 있는\n단수 명사일 때만)",
          "너무 ~한 (명사)여서 …하다\nIt was such a good movie\nthat I saw it twice."
         ],
         [
@@ -22515,7 +22518,9 @@ window.GRAMMAR_BANK = {
       "title": "쓰임",
       "points": [
        "4형식(give, teach, send, show) 수동태는 사람 주어와 물건 주어 두 가지",
-       "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me."
+       "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me.",
+       "make, buy, cook은 보통 물건만 주어로 써요",
+       "let은 수동태로 쓰지 않고 be allowed to를 써요 → He was allowed to go."
       ]
      },
      {
@@ -22524,7 +22529,7 @@ window.GRAMMAR_BANK = {
        {
         "wrong": "He was made clean the room.",
         "right": "He was made to clean the room.",
-        "why": "사역·지각동사의 수동태에서는 동사원형이 to부정사로"
+        "why": "사역 make와 지각동사의 수동태에서는 동사원형이 to부정사로"
        },
        {
         "wrong": "A cake was made to me.",

@@ -47,7 +47,7 @@
           ]
         },
         "points": [
-          "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+          "both A and B(A와 B 둘 다)는 복수 동사, either A or B(A나 B 둘 중 하나)는 B에 동사를 맞춰요"
         ]
       },
       {
@@ -72,7 +72,7 @@
           {
             "wrong": "If it will rain tomorrow, I will stay home.",
             "right": "If it rains tomorrow, I will stay home.",
-            "why": "시간·조건의 when, if, before, after 뒤에서는 미래의 일도 현재시제"
+            "why": "시간·조건의 when, while, before, after, until, if 뒤에서는 미래의 일도 현재시제"
           }
         ]
       }

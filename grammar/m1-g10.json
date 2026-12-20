@@ -49,7 +49,7 @@
               "whose",
               "누구의",
               "how",
-              "어떻게, 어떤"
+              "어떻게, 얼마나"
             ]
           ]
         },
@@ -67,7 +67,7 @@
           {
             "wrong": "Who live here?",
             "right": "Who lives here?",
-            "why": "의문사 who가 주어면 단수로 취급해요"
+            "why": "의문사 who가 주어면 보통 단수로 취급해요"
           },
           {
             "wrong": "What did you ate?",

@@ -35,7 +35,7 @@
             [
               "can",
               "~할 수 있다(능력)\n~해도 된다(허락)",
-              "능력의 can = be able to"
+              "능력의 can = be able to\n(be동사는 주어에 맞춰 am / are / is)"
             ],
             [
               "may",
@@ -69,7 +69,7 @@
             ],
             [
               "don't have to",
-              "~할 필요가 없다 (불필요)"
+              "~할 필요가 없다 (불필요)\n과거는 didn't have to"
             ]
           ]
         },

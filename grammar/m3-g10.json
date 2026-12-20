@@ -54,7 +54,9 @@
         "title": "쓰임",
         "points": [
           "4형식(give, teach, send, show) 수동태는 사람 주어와 물건 주어 두 가지",
-          "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me."
+          "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me.",
+          "make, buy, cook은 보통 물건만 주어로 써요",
+          "let은 수동태로 쓰지 않고 be allowed to를 써요 → He was allowed to go."
         ]
       },
       {
@@ -63,7 +65,7 @@
           {
             "wrong": "He was made clean the room.",
             "right": "He was made to clean the room.",
-            "why": "사역·지각동사의 수동태에서는 동사원형이 to부정사로"
+            "why": "사역 make와 지각동사의 수동태에서는 동사원형이 to부정사로"
           },
           {
             "wrong": "A cake was made to me.",

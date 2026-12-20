@@ -37,7 +37,10 @@
               "She is old enough to drive.\n= She is so old that\nshe can drive."
             ]
           ]
-        }
+        },
+        "points": [
+          "과거 문장이면 couldn't → He was too tired to walk. = He was so tired that he couldn't walk."
+        ]
       },
       {
         "title": "헷갈리는 것",
