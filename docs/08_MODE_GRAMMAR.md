@@ -276,6 +276,7 @@ AppData.grammar[studentId].advanced = { history: {...}, scores: {...}, wrong: {.
 
 - `grammar/final/m1-g01.json` … `m1-g10.json`: 단원마다 20문제. 모양은 고난이도 파일과 같고(`unitId`, `trap`, `concept` 없음), 머리의 `"level"`이 `"final"`이다. 문제 id는 `m1-g01-fmc01`처럼 `-f`가 붙는다.
 - 묶기 도구가 고난이도처럼 확인해서 `js/grammar-data.js`의 `final`에 넣는다.
+- **검토 (2026-12-20, Gemini·GPT):** 만드는 도구 실수로 객관식 정답 번호 13개가 해설과 어긋나 있어 번호만 고쳤다 (검토에서 3개, Claude가 다시 보아 10개). 그 뒤 부모님이 정한 대로 6문제를 고쳤다: 1단원 fmc04 보기(these is), 2단원 fmc11 보기(___ to the same school), 3단원 fmc12 보기(roof - roofes), 9단원 fmc03 문장(There is no school. 더함), 9단원 fmc08 지시문(must not을 넣어야 알맞은 문장), 10단원 fmc09 보기(___ is your favorite singer, Mina or Jisu?). 5단원 fmc03·fmc10(never is·always is), 8단원 fmc03(she won't), 4단원 fwr04(Her brother)는 학교 시험 기준이거나 힌트와 맞아 그대로 둔다.
 
 **화면 (U8에서 만들며 정한 것)**
 

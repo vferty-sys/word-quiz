@@ -24149,7 +24149,7 @@ window.GRAMMAR_BANK = {
      "text": "A: Are these sneakers new?\nB: Yes, ___.",
      "options": [
       "they're",
-      "these are",
+      "these is",
       "it is",
       "they are"
      ],
@@ -24541,7 +24541,7 @@ window.GRAMMAR_BANK = {
      "options": [
       "Tom and Jerry ___ classmates.",
       "My friends ___ soccer every day.",
-      "Do your brother and sister ___ the same school?",
+      "Do your brother and sister ___ to the same school?",
       "Does your dad ___ to work by bus?"
      ],
      "answer": 0,
@@ -24839,7 +24839,7 @@ window.GRAMMAR_BANK = {
      "instruction": "단수형과 복수형이 둘 다 바르게 짝지어진 것을 고르세요.",
      "text": "",
      "options": [
-      "roof - rooves, box - boxes",
+      "roof - roofes, box - boxes",
       "knife - knifes, bus - buses",
       "city - citys, day - days",
       "leaf - leaves, wolf - wolves"
@@ -26427,7 +26427,7 @@ window.GRAMMAR_BANK = {
      "id": "m1-g09-fmc03",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "It's Saturday tomorrow. You ___ get up early.",
+     "text": "It's Saturday tomorrow. There is no school. You ___ get up early.",
      "options": [
       "must not",
       "have to",
@@ -26501,7 +26501,7 @@ window.GRAMMAR_BANK = {
     {
      "id": "m1-g09-fmc08",
      "type": "mc",
-     "instruction": "빈칸에 must를 넣으면 뜻이 어색한 문장을 고르세요.",
+     "instruction": "빈칸에 must not을 넣어야 알맞은 문장을 고르세요.",
      "text": "",
      "options": [
       "We ___ keep our classroom clean.",
@@ -26813,7 +26813,7 @@ window.GRAMMAR_BANK = {
       "___ old is your dog?",
       "___ do you go to school? - By bike.",
       "___ tall is your father?",
-      "___ is your favorite singer?"
+      "___ is your favorite singer, Mina or Jisu?"
      ],
      "answer": 3,
      "explanation": "마지막은 사람(가수)을 물어서 Who가 들어가요. 나머지는 How예요.",

@@ -38,7 +38,7 @@
       "id": "m1-g09-fmc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "It's Saturday tomorrow. You ___ get up early.",
+      "text": "It's Saturday tomorrow. There is no school. You ___ get up early.",
       "options": [
         "must not",
         "have to",
@@ -112,7 +112,7 @@
     {
       "id": "m1-g09-fmc08",
       "type": "mc",
-      "instruction": "빈칸에 must를 넣으면 뜻이 어색한 문장을 고르세요.",
+      "instruction": "빈칸에 must not을 넣어야 알맞은 문장을 고르세요.",
       "text": "",
       "options": [
         "We ___ keep our classroom clean.",
