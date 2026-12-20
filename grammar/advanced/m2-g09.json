@@ -53,15 +53,15 @@
       "id": "m2-g09-amc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I was ___ at the news.",
+      "text": "We were ___ by the movie's ending.",
       "options": [
-        "surprised",
-        "surprising",
-        "surprise",
-        "to surprise"
+        "shocked",
+        "shocking",
+        "shock",
+        "to shock"
       ],
       "answer": 0,
-      "explanation": "내가 놀람을 느꼈으니 surprised예요.",
+      "explanation": "우리가 충격을 받았으니 shocked예요.",
       "trap": "사람 주어에 -ing 쓰기"
     },
     {
@@ -113,15 +113,15 @@
       "id": "m2-g09-amc08",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The girl ___ a red hat is my sister.",
+      "text": "The boy ___ next to Mina is the new student.",
       "options": [
-        "wearing",
-        "wears",
-        "worn",
-        "wore"
+        "sitting",
+        "sits",
+        "sat",
+        "to sitting"
       ],
       "answer": 0,
-      "explanation": "'모자를 쓰고 있는' 소녀라 현재분사가 뒤에서 꾸며요.",
+      "explanation": "'미나 옆에 앉아 있는' 소년이라 현재분사가 뒤에서 꾸며요.",
       "trap": "문장에 동사를 하나 더 쓰기"
     },
     {
@@ -221,12 +221,12 @@
       "id": "m2-g09-asa04",
       "type": "short",
       "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
-      "text": "I was so ___ that I went to bed early. (tire)",
+      "text": "The kids were ___ with the long speech. (bore)",
       "answers": [
-        "tired"
+        "bored"
       ],
-      "explanation": "내가 피곤함을 느꼈으니 tired예요.",
-      "trap": "tiring 쓰기"
+      "explanation": "아이들이 지루함을 느꼈으니 bored예요.",
+      "trap": "boring 쓰기"
     },
     {
       "id": "m2-g09-awr01",

@@ -23,15 +23,15 @@
       "id": "m2-g03-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Seoul is one of the ___ in the world.",
+      "text": "This is one of the ___ in our town.",
       "options": [
-        "biggest cities",
-        "biggest city",
-        "most biggest cities",
-        "most big city"
+        "oldest buildings",
+        "oldest building",
+        "most oldest buildings",
+        "most old building"
       ],
       "answer": 0,
-      "explanation": "one of the + 최상급 + 복수 명사예요: the biggest cities.",
+      "explanation": "one of the + 최상급 + 복수 명사예요: the oldest buildings.",
       "trap": "one of 뒤에 단수 명사, most + -est 함께 쓰기"
     },
     {
@@ -43,7 +43,7 @@
         "My bag is lighter than yours.",
         "He is more taller than his father.",
         "She runs faster than her brother.",
-        "Today is hotter than yesterday."
+        "This test was easier than the last one."
       ],
       "answer": 1,
       "explanation": "taller가 이미 비교급이라 more를 또 쓰지 않아요.",
@@ -258,15 +258,15 @@
       "id": "m2-g03-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내 방은 네 방만큼 크지 않다.",
-      "hint": "not as, big, yours",
+      "korean": "이 휴대폰은 저 휴대폰만큼 비싸지 않다.",
+      "hint": "this phone, not as, expensive, that one",
       "modelAnswers": [
-        "My room is not as big as yours.",
-        "My room isn't as big as yours.",
-        "My room is not as big as your room."
+        "This phone is not as expensive as that one.",
+        "This phone isn't as expensive as that one.",
+        "This phone is not as expensive as that phone."
       ],
-      "explanation": "not as + 원급 + as예요. big 그대로 써요.",
-      "trap": "as bigger as 쓰기"
+      "explanation": "not as + 원급 + as예요. expensive 그대로 써요.",
+      "trap": "as more expensive as 쓰기"
     },
     {
       "id": "m2-g03-awr04",

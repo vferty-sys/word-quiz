@@ -8,7 +8,7 @@
       "id": "m2-g08-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I have a friend ___ lives in Busan.",
+      "text": "The man ___ fixed our car was very kind.",
       "options": [
         "who",
         "which",
@@ -16,7 +16,7 @@
         "what"
       ],
       "answer": 0,
-      "explanation": "선행사가 사람(a friend)이고 뒤에 동사가 오니 주격 who예요.",
+      "explanation": "선행사가 사람(The man)이고 뒤에 동사가 오니 주격 who예요.",
       "trap": "사람 선행사에 which 쓰기"
     },
     {
@@ -233,14 +233,14 @@
       "id": "m2-g08-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 영어를 잘하는 친구가 있다.",
-      "hint": "a friend, who, speak English well",
+      "korean": "나는 피아노를 잘 치는 사촌이 있다.",
+      "hint": "a cousin, who, play the piano well",
       "modelAnswers": [
-        "I have a friend who speaks English well.",
-        "I have a friend that speaks English well."
+        "I have a cousin who plays the piano well.",
+        "I have a cousin that plays the piano well."
       ],
-      "explanation": "주격 who 뒤 동사는 선행사 a friend에 맞춰 speaks예요.",
-      "trap": "who speak 쓰기"
+      "explanation": "주격 who 뒤 동사는 선행사 a cousin에 맞춰 plays예요.",
+      "trap": "who play 쓰기"
     },
     {
       "id": "m2-g08-awr02",

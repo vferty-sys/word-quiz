@@ -40,9 +40,9 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "I have known him for five years.",
+        "My sister has played the violin since she was six.",
         "I have seen the movie last week.",
-        "Have you ever eaten Thai food?",
+        "Have you ever tried Mexican food?",
         "She hasn't arrived yet."
       ],
       "answer": 1,
@@ -68,15 +68,15 @@
       "id": "m2-g06-amc05",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "My brother ___ to Canada, so he isn't here now.",
+      "text": "My uncle ___ to Australia, so we can't see him these days.",
       "options": [
         "has gone",
         "has been",
         "have gone",
-        "goes"
+        "has went"
       ],
       "answer": 0,
-      "explanation": "가 버려서 지금 여기 없으면 has gone to예요. has been to는 가 본 적이 있다는 뜻이에요.",
+      "explanation": "가 버려서 지금 볼 수 없으면 has gone to예요. has been to는 가 본 적이 있다는 뜻이에요.",
       "trap": "have been to와 have gone to 헷갈리기"
     },
     {

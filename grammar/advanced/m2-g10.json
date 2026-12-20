@@ -8,37 +8,37 @@
       "id": "m2-g10-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I don't know where ___.",
+      "text": "Do you know when ___?",
       "options": [
-        "he lives",
-        "does he live",
-        "he live",
-        "lives he"
+        "the store opens",
+        "does the store open",
+        "the store open",
+        "opens the store"
       ],
       "answer": 0,
-      "explanation": "간접의문문은 의문사 + 주어 + 동사예요. does는 빼고 lives로 써요.",
+      "explanation": "간접의문문은 의문사 + 주어 + 동사예요. does는 빼고 opens로 써요.",
       "trap": "의문문 순서 그대로 쓰기"
     },
     {
       "id": "m2-g10-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Can you tell me what time ___?",
+      "text": "Can you tell me what ___ in your free time?",
       "options": [
-        "it is",
-        "is it",
-        "it does",
-        "does it be"
+        "you do",
+        "do you do",
+        "you does",
+        "do you"
       ],
       "answer": 0,
-      "explanation": "what time 다음에 주어 + 동사(it is) 순서예요.",
-      "trap": "is it처럼 의문문 순서 쓰기"
+      "explanation": "what 다음에 주어 + 동사(you do) 순서예요.",
+      "trap": "do you do처럼 의문문 순서 쓰기"
     },
     {
       "id": "m2-g10-amc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I wonder ___ she will come to the party.",
+      "text": "I wonder ___ the museum is open on Mondays.",
       "options": [
         "if",
         "what",
@@ -46,7 +46,7 @@
         "who"
       ],
       "answer": 0,
-      "explanation": "의문사가 없는 의문문(Will she come?)은 if로 이어요.",
+      "explanation": "의문사가 없는 의문문(Is the museum open?)은 if로 이어요.",
       "trap": "if 대신 that 쓰기"
     },
     {
@@ -55,9 +55,9 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "I know who broke the window.",
+        "I know who ate my cookies.",
         "Tell me what does she want.",
-        "Do you know how old he is?",
+        "Do you know how much this bag is?",
         "I wonder if it will rain."
       ],
       "answer": 1,
@@ -70,13 +70,13 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "Do you know where is the bank?",
-        "Do you know where the bank is?",
-        "Do you know where the bank is it?",
-        "Do you know where does the bank is?"
+        "Do you know where is the nearest subway station?",
+        "Do you know where the nearest subway station is?",
+        "Do you know where the nearest subway station is it?",
+        "Do you know where does the nearest subway station is?"
       ],
       "answer": 1,
-      "explanation": "의문사 + 주어(the bank) + 동사(is) 순서예요.",
+      "explanation": "의문사 + 주어(the nearest subway station) + 동사(is) 순서예요.",
       "trap": "where is the bank 순서 그대로 쓰기"
     },
     {
@@ -113,7 +113,7 @@
       "id": "m2-g10-amc08",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I'm not sure ___ he is at home now.",
+      "text": "I'm not sure ___ the store sells batteries.",
       "options": [
         "whether",
         "what",
@@ -121,7 +121,7 @@
         "which"
       ],
       "answer": 0,
-      "explanation": "의문사가 없는 의문문(Is he at home?)은 whether(if)로 이어요.",
+      "explanation": "의문사가 없는 의문문(Does the store sell batteries?)은 whether(if)로 이어요.",
       "trap": "what 쓰기"
     },
     {
@@ -145,14 +145,14 @@
       "instruction": "빈칸에 알맞은 말을 고르세요.",
       "text": "Do you know how ___?",
       "options": [
-        "old your teacher is",
-        "your teacher is old",
-        "old is your teacher",
-        "is your teacher old"
+        "tall that tower is",
+        "that tower is tall",
+        "tall is that tower",
+        "is that tower tall"
       ],
       "answer": 0,
-      "explanation": "how old를 함께 두고 주어 + 동사(your teacher is) 순서예요.",
-      "trap": "how와 old 떼기"
+      "explanation": "how tall을 함께 두고 주어 + 동사(that tower is) 순서예요.",
+      "trap": "how와 tall 떼기"
     },
     {
       "id": "m2-g10-amc11",
@@ -245,14 +245,14 @@
       "id": "m2-g10-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그녀가 몇 살인지 모른다.",
-      "hint": "know, how old",
+      "korean": "나는 그 박물관이 얼마나 먼지 모른다.",
+      "hint": "know, how far, the museum",
       "modelAnswers": [
-        "I don't know how old she is.",
-        "I do not know how old she is."
+        "I don't know how far the museum is.",
+        "I do not know how far the museum is."
       ],
-      "explanation": "how old를 함께 두고 주어 + 동사(she is) 순서예요.",
-      "trap": "how old is she 쓰기"
+      "explanation": "how far를 함께 두고 주어 + 동사(the museum is) 순서예요.",
+      "trap": "how far is the museum 쓰기"
     },
     {
       "id": "m2-g10-awr03",

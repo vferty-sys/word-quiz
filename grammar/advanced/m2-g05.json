@@ -8,16 +8,16 @@
       "id": "m2-g05-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "If it ___ tomorrow, we will stay home.",
+      "text": "If the bus ___ late again, I will walk to school.",
       "options": [
-        "rains",
-        "will rain",
-        "rain",
-        "rained"
+        "is",
+        "will be",
+        "be",
+        "was"
       ],
       "answer": 0,
-      "explanation": "조건의 if 뒤에서는 미래의 일도 현재시제 rains를 써요.",
-      "trap": "tomorrow를 보고 will rain 쓰기"
+      "explanation": "조건의 if 뒤에서는 앞으로의 일도 현재시제 is를 써요.",
+      "trap": "앞으로의 일이라 will be 쓰기"
     },
     {
       "id": "m2-g05-amc02",
@@ -55,7 +55,7 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "I'll call you when I arrive.",
+        "I'll text you when I get to the station.",
         "I'll call you after I will finish my homework.",
         "Wait here until I come back.",
         "She was cooking while I was reading."
@@ -113,7 +113,7 @@
       "id": "m2-g05-amc08",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "You can have either tea ___ coffee.",
+      "text": "We can go there either by bus ___ by subway.",
       "options": [
         "or",
         "and",
@@ -128,7 +128,7 @@
       "id": "m2-g05-amc09",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I hope ___ you get well soon.",
+      "text": "I hope ___ our team wins the final.",
       "options": [
         "that",
         "what",
@@ -222,7 +222,7 @@
       "id": "m2-g05-asa04",
       "type": "short",
       "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
-      "text": "I think ___ he is honest.",
+      "text": "I believe ___ she will keep her promise.",
       "answers": [
         "that"
       ],
@@ -233,16 +233,16 @@
       "id": "m2-g05-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내일 비가 오면, 나는 집에 있을 것이다.",
-      "hint": "if, rain, tomorrow, stay home",
+      "korean": "네가 서두르면, 그 기차를 탈 것이다.",
+      "hint": "if, hurry, catch the train",
       "modelAnswers": [
-        "If it rains tomorrow, I will stay home.",
-        "I will stay home if it rains tomorrow.",
-        "If it rains tomorrow, I'll stay home.",
-        "I'll stay home if it rains tomorrow."
+        "If you hurry, you will catch the train.",
+        "If you hurry, you'll catch the train.",
+        "You will catch the train if you hurry.",
+        "You'll catch the train if you hurry."
       ],
-      "explanation": "if 뒤에서는 미래도 현재시제 rains, 주절은 will stay예요.",
-      "trap": "If it will rain 쓰기"
+      "explanation": "조건의 if 뒤에서는 현재시제 hurry, 주절은 will catch예요.",
+      "trap": "If you will hurry 쓰기"
     },
     {
       "id": "m2-g05-awr02",
@@ -262,16 +262,14 @@
       "id": "m2-g05-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나의 엄마와 아빠 둘 다 선생님이다.",
-      "hint": "both, teachers",
+      "korean": "내 고양이와 개 둘 다 겨울을 좋아한다.",
+      "hint": "both, like, winter",
       "modelAnswers": [
-        "Both my mom and my dad are teachers.",
-        "Both my mom and dad are teachers.",
-        "Both my mother and my father are teachers.",
-        "Both my mother and father are teachers."
+        "Both my cat and my dog like winter.",
+        "Both my cat and dog like winter."
       ],
-      "explanation": "both A and B는 복수라서 are예요.",
-      "trap": "is 쓰기, teacher 단수로 쓰기"
+      "explanation": "both A and B는 복수라서 likes가 아니라 like예요.",
+      "trap": "likes 쓰기"
     },
     {
       "id": "m2-g05-awr04",

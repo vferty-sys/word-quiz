@@ -232,27 +232,26 @@
       "id": "m2-g04-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 소식은 우리를 기쁘게 했다.",
-      "hint": "the news, make, happy",
+      "korean": "이 담요는 너를 따뜻하게 해 줄 것이다.",
+      "hint": "this blanket, keep, warm",
       "modelAnswers": [
-        "The news made us happy."
+        "This blanket will keep you warm.",
+        "This blanket is going to keep you warm."
       ],
-      "explanation": "make + 목적어 + 형용사예요. 과거라서 made예요.",
-      "trap": "happily, to happy 쓰기"
+      "explanation": "keep + 목적어 + 형용사예요. warmly(부사)가 아니라 warm이에요.",
+      "trap": "warmly 쓰기"
     },
     {
       "id": "m2-g04-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "엄마는 나에게 방을 청소하라고 말씀하셨다.",
-      "hint": "tell, clean, my room",
+      "korean": "의사는 그에게 설탕을 덜 먹으라고 말했다.",
+      "hint": "the doctor, tell, eat less sugar",
       "modelAnswers": [
-        "My mom told me to clean my room.",
-        "Mom told me to clean my room.",
-        "My mother told me to clean my room."
+        "The doctor told him to eat less sugar."
       ],
       "explanation": "tell + 사람 + to부정사예요.",
-      "trap": "told me clean 쓰기"
+      "trap": "told him eat 쓰기"
     },
     {
       "id": "m2-g04-awr03",

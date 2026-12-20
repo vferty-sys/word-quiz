@@ -23,15 +23,15 @@
       "id": "m2-g07-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "English ___ in many countries.",
+      "text": "Soccer ___ all over the world.",
       "options": [
-        "is spoken",
-        "speaks",
-        "is speaking",
-        "spoken"
+        "is played",
+        "plays",
+        "is playing",
+        "played"
       ],
       "answer": 0,
-      "explanation": "영어는 말해지는 것이라 수동태 is spoken이에요.",
+      "explanation": "축구는 스스로 하는 게 아니라 사람들이 하는 것이라 수동태 is played예요.",
       "trap": "사물 주어에 능동태 쓰기"
     },
     {
@@ -41,9 +41,9 @@
       "text": "",
       "options": [
         "The cake was made by my sister.",
-        "The window was broke by Tom.",
+        "The vase was broke by the cat.",
         "The letters were sent yesterday.",
-        "This song is loved by many people."
+        "The bridge was painted last month."
       ],
       "answer": 1,
       "explanation": "수동태는 be + 과거분사라서 was broken이에요. broke는 과거형이에요.",
@@ -146,8 +146,8 @@
       "text": "",
       "options": [
         "The mountain is covered ___ snow.",
-        "The bottle is filled ___ water.",
-        "The singer is known ___ everyone.",
+        "The parking lot is filled ___ cars.",
+        "This story is known ___ every child in Korea.",
         "The room was filled ___ people."
       ],
       "answer": 2,
@@ -233,15 +233,14 @@
       "id": "m2-g07-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 집은 100년 전에 지어졌다.",
-      "hint": "this house, build, 100 years ago",
+      "korean": "이 탑은 500년 전에 세워졌다.",
+      "hint": "this tower, build, 500 years ago",
       "modelAnswers": [
-        "This house was built 100 years ago.",
-        "This house was built a hundred years ago.",
-        "This house was built one hundred years ago."
+        "This tower was built 500 years ago.",
+        "This tower was built five hundred years ago."
       ],
-      "explanation": "집은 지어진 것이라 수동태 was built예요.",
-      "trap": "This house built 쓰기"
+      "explanation": "탑은 지어진 것이라 수동태 was built예요.",
+      "trap": "This tower built 쓰기"
     },
     {
       "id": "m2-g07-awr02",
@@ -260,13 +259,15 @@
       "id": "m2-g07-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 노래는 많은 사람들에게 사랑받는다.",
-      "hint": "this song, love, many people",
+      "korean": "이 게임은 전 세계 아이들에게 사랑받는다.",
+      "hint": "this game, love, children, around the world",
       "modelAnswers": [
-        "This song is loved by many people."
+        "This game is loved by children around the world.",
+        "This game is loved by children all over the world.",
+        "This game is loved by kids around the world."
       ],
-      "explanation": "노래는 사랑받는 것이라 is loved by예요.",
-      "trap": "This song loves 쓰기"
+      "explanation": "게임은 사랑받는 것이라 is loved by예요.",
+      "trap": "This game loves 쓰기"
     },
     {
       "id": "m2-g07-awr04",
