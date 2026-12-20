@@ -54,7 +54,7 @@ word-quiz/
 │   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기)
 │   └── app.js          // 화면 전환, 시작점
 ├── grammar/            // 문법 문제은행 JSON + README (문제 내용은 고치지 않음). advanced/ 고난이도(U6), final/ 종합 시험(U8)
-├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만)
+├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만), 겹치는 문제 찾기 (python3 tools/check_grammar_similar.py m1)
 ├── server/             // AI 채점 중간 서버 (VM에서 실행, 설치 안내 README)
 ├── docs/ (md 문서들)
 └── CLAUDE.md
