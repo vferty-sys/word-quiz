@@ -8,15 +8,15 @@
       "id": "m2-g09-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Look at the ___ baby. Don't wake her up.",
+      "text": "The ___ dog next door kept me awake all night.",
       "options": [
-        "sleeping",
-        "slept",
-        "sleeps",
-        "to sleep"
+        "barking",
+        "barked",
+        "barks",
+        "to bark"
       ],
       "answer": 0,
-      "explanation": "'자고 있는' 아기는 현재분사 sleeping이에요.",
+      "explanation": "'짖고 있는' 개는 현재분사 barking이에요.",
       "trap": "명사 앞에 동사 모양 그대로 쓰기"
     },
     {
@@ -38,7 +38,7 @@
       "id": "m2-g09-amc03",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The movie was very ___, so I fell asleep.",
+      "text": "His speech was long and ___, so people started to leave.",
       "options": [
         "boring",
         "bored",
@@ -46,22 +46,22 @@
         "to bore"
       ],
       "answer": 0,
-      "explanation": "영화가 지루함을 일으키니 boring이에요. 사람이 지루함을 느끼면 bored예요.",
+      "explanation": "연설이 지루함을 일으키니 boring이에요. 사람이 지루함을 느끼면 bored예요.",
       "trap": "감정 분사 -ing와 p.p. 헷갈리기"
     },
     {
       "id": "m2-g09-amc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "We were ___ by the movie's ending.",
+      "text": "We were ___ by the beautiful view.",
       "options": [
-        "shocked",
-        "shocking",
-        "shock",
-        "to shock"
+        "amazed",
+        "amazing",
+        "amaze",
+        "to amaze"
       ],
       "answer": 0,
-      "explanation": "우리가 충격을 받았으니 shocked예요.",
+      "explanation": "우리가 놀라움을 느꼈으니 amazed예요.",
       "trap": "사람 주어에 -ing 쓰기"
     },
     {
@@ -100,13 +100,13 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "I'm interesting in music.",
-        "The game was exciting.",
+        "My sister is interesting in science.",
+        "The news was surprising.",
         "We were exciting about the trip.",
         "She was boring with the class."
       ],
       "answer": 1,
-      "explanation": "경기가 신남을 일으키니 exciting이에요. 사람이 느끼면 interested·excited·bored예요.",
+      "explanation": "소식이 놀라움을 일으키니 surprising이에요. 사람이 느끼면 interested·excited·bored예요.",
       "trap": "사람 주어에 -ing 감정 분사 쓰기"
     },
     {
@@ -158,16 +158,16 @@
       "id": "m2-g09-amc11",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The students were ___ after the long test.",
+      "text": "I was ___ because the map was hard to read.",
       "options": [
-        "tired",
-        "tiring",
-        "tire",
-        "to tire"
+        "confused",
+        "confusing",
+        "confuse",
+        "to confuse"
       ],
       "answer": 0,
-      "explanation": "학생들이 피곤함을 느꼈으니 tired예요.",
-      "trap": "사람 주어에 tiring 쓰기"
+      "explanation": "내가 헷갈림을 느꼈으니 confused예요.",
+      "trap": "사람 주어에 confusing 쓰기"
     },
     {
       "id": "m2-g09-amc12",
@@ -232,12 +232,12 @@
       "id": "m2-g09-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그 이야기에 흥미가 있었다.",
-      "hint": "interested, the story",
+      "korean": "그는 그 실험에 흥미가 있었다.",
+      "hint": "interested, the experiment",
       "modelAnswers": [
-        "I was interested in the story."
+        "He was interested in the experiment."
       ],
-      "explanation": "내가 흥미를 느끼면 interested, '~에'는 in이에요.",
+      "explanation": "그가 흥미를 느끼면 interested, '~에'는 in이에요.",
       "trap": "interesting, interested at 쓰기"
     },
     {
@@ -271,13 +271,14 @@
       "id": "m2-g09-awr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 축구 경기는 매우 신났다.",
-      "hint": "the soccer game, excite",
+      "korean": "그 롤러코스터는 정말 신났다.",
+      "hint": "the roller coaster, excite",
       "modelAnswers": [
-        "The soccer game was very exciting.",
-        "The soccer game was so exciting."
+        "The roller coaster was very exciting.",
+        "The roller coaster was so exciting.",
+        "The roller coaster was really exciting."
       ],
-      "explanation": "경기가 신남을 일으키니 exciting이에요.",
+      "explanation": "롤러코스터가 신남을 일으키니 exciting이에요.",
       "trap": "excited 쓰기"
     }
   ]

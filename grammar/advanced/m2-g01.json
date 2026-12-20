@@ -70,13 +70,13 @@
       "instruction": "to부정사의 쓰임이 나머지 셋과 다른 것을 고르세요.",
       "text": "",
       "options": [
-        "I have a lot of homework to do.",
+        "We had no time to rest yesterday.",
         "She has no friends to help her.",
-        "Give me something to eat.",
-        "He went to the library to borrow a book."
+        "Do you have anything to read on the train?",
+        "Mina turned on the light to find her glasses."
       ],
       "answer": 3,
-      "explanation": "도서관에 '빌리기 위해' 간 것은 부사적 용법(목적)이에요. 나머지는 앞의 명사를 꾸미는 형용사적 용법이에요.",
+      "explanation": "안경을 '찾기 위해' 불을 켠 것은 부사적 용법(목적)이에요. 나머지는 앞의 명사를 꾸미는 형용사적 용법이에요.",
       "trap": "to부정사가 모두 같은 쓰임이라고 생각하기"
     },
     {
@@ -200,12 +200,12 @@
       "id": "m2-g01-asa02",
       "type": "short",
       "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
-      "text": "I don't know ___ this machine. (use, to, how)",
+      "text": "Could you tell me ___ to the bus stop? (get, to, how)",
       "answers": [
-        "how to use"
+        "how to get"
       ],
       "explanation": "'~하는 방법'은 how to + 동사원형이에요.",
-      "trap": "to how use처럼 순서 바꾸기"
+      "trap": "to how get처럼 순서 바꾸기"
     },
     {
       "id": "m2-g01-asa03",
@@ -247,14 +247,14 @@
       "id": "m2-g01-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 그 소식을 듣고 놀랐다.",
-      "hint": "surprised, hear, the news",
+      "korean": "우리는 그 선물을 받고 기뻤다.",
+      "hint": "happy, get, the gift",
       "modelAnswers": [
-        "She was surprised to hear the news.",
-        "She was surprised to hear that news."
+        "We were happy to get the gift.",
+        "We were happy to receive the gift."
       ],
       "explanation": "감정의 원인 '~해서'는 감정 형용사 뒤에 to부정사예요.",
-      "trap": "surprised hearing 쓰기"
+      "trap": "happy getting 쓰기"
     },
     {
       "id": "m2-g01-awr03",
@@ -274,14 +274,14 @@
       "id": "m2-g01-awr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 무엇을 말해야 할지 몰랐다.",
-      "hint": "know, what, say",
+      "korean": "나는 어느 것을 골라야 할지 몰랐다.",
+      "hint": "know, which one, choose",
       "modelAnswers": [
-        "I didn't know what to say.",
-        "I did not know what to say."
+        "I didn't know which one to choose.",
+        "I did not know which one to choose."
       ],
-      "explanation": "'무엇을 ~할지'는 what to + 동사원형이에요. 과거라서 didn't know예요.",
-      "trap": "what say, don't know 쓰기"
+      "explanation": "'어느 것을 ~할지'는 which one to + 동사원형이에요. 과거라서 didn't know예요.",
+      "trap": "which one choose, don't know 쓰기"
     }
   ]
 }

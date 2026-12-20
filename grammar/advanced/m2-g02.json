@@ -23,15 +23,15 @@
       "id": "m2-g02-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Would you mind ___ the window?",
+      "text": "Would you mind ___ your bag from this seat?",
       "options": [
-        "opening",
-        "to open",
-        "open",
-        "opened"
+        "moving",
+        "to move",
+        "move",
+        "moved"
       ],
       "answer": 0,
-      "explanation": "mind 뒤에는 동명사가 와요: mind opening.",
+      "explanation": "mind 뒤에는 동명사가 와요: mind moving.",
       "trap": "mind 뒤에 to부정사 쓰기"
     },
     {
@@ -98,12 +98,12 @@
       "id": "m2-g02-amc07",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Remember ___ the door when you leave.",
+      "text": "Please remember ___ your notebook tomorrow.",
       "options": [
-        "to lock",
-        "locking",
-        "lock",
-        "locked"
+        "to bring",
+        "bringing",
+        "bring",
+        "brought"
       ],
       "answer": 0,
       "explanation": "앞으로 '할 일'을 기억하는 것은 remember to예요. remember -ing는 지난 일을 기억하는 거예요.",
@@ -115,13 +115,13 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "I'm interested in to learn Chinese.",
-        "I'm interested in learning Chinese.",
-        "I'm interested in learn Chinese.",
-        "I'm interesting in learning Chinese."
+        "My brother is interested in to make robots.",
+        "My brother is interested in making robots.",
+        "My brother is interested in make robots.",
+        "My brother is interesting in making robots."
       ],
       "answer": 1,
-      "explanation": "전치사 in 뒤에는 동명사 learning, 내가 흥미를 느끼면 interested예요.",
+      "explanation": "전치사 in 뒤에는 동명사 making, 사람이 흥미를 느끼면 interested예요.",
       "trap": "전치사 뒤 to부정사, interesting 쓰기"
     },
     {
@@ -259,13 +259,15 @@
       "id": "m2-g02-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그들은 지난 주말에 쇼핑하러 갔다.",
-      "hint": "go shopping, last weekend",
+      "korean": "우리 아빠는 일요일마다 등산하러 가신다.",
+      "hint": "go hiking, every Sunday",
       "modelAnswers": [
-        "They went shopping last weekend."
+        "My dad goes hiking every Sunday.",
+        "My father goes hiking every Sunday.",
+        "Every Sunday, my dad goes hiking."
       ],
-      "explanation": "'~하러 가다'는 go + -ing, 과거라서 went shopping이에요.",
-      "trap": "went to shopping 쓰기"
+      "explanation": "'~하러 가다'는 go + -ing, 아빠는 3인칭 단수라 goes hiking이에요.",
+      "trap": "goes to hiking 쓰기"
     },
     {
       "id": "m2-g02-awr04",

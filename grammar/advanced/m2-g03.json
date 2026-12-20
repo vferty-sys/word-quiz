@@ -53,15 +53,15 @@
       "id": "m2-g03-amc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Tom is not as ___ as his brother.",
+      "text": "This year's winter is not as ___ as last year's.",
       "options": [
-        "tall",
-        "taller",
-        "tallest",
-        "more tall"
+        "cold",
+        "colder",
+        "coldest",
+        "more cold"
       ],
       "answer": 0,
-      "explanation": "as와 as 사이에는 원급(tall)이 와요. not이 있어도 같아요.",
+      "explanation": "as와 as 사이에는 원급(cold)이 와요. not이 있어도 같아요.",
       "trap": "not이 있으면 비교급을 쓴다고 생각하기"
     },
     {
@@ -160,10 +160,10 @@
       "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
       "text": "",
       "options": [
-        "My bike is as newer as yours.",
-        "My bike is as new as yours.",
-        "My bike is so new as yours.",
-        "My bike is as new than yours."
+        "Her voice is as softer as her mother's.",
+        "Her voice is as soft as her mother's.",
+        "Her voice is so soft as her mother's.",
+        "Her voice is as soft than her mother's."
       ],
       "answer": 1,
       "explanation": "as + 원급 + as예요. as 사이에 비교급을 쓰거나 than을 쓰지 않아요.",
@@ -173,27 +173,27 @@
       "id": "m2-g03-amc12",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "He is one of the ___ singers in Korea.",
+      "text": "It is one of the ___ places in this city.",
       "options": [
-        "most famous",
-        "famousest",
-        "most famousest",
-        "much famous"
+        "most beautiful",
+        "beautifulest",
+        "most beautifulest",
+        "much beautiful"
       ],
       "answer": 0,
-      "explanation": "famous는 긴 말이라 most famous예요. one of the 뒤에는 최상급이에요.",
-      "trap": "famous에 -est 붙이기"
+      "explanation": "beautiful은 긴 말이라 most beautiful이에요. one of the 뒤에는 최상급이에요.",
+      "trap": "beautiful에 -est 붙이기"
     },
     {
       "id": "m2-g03-asa01",
       "type": "short",
       "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
-      "text": "This puzzle is much ___ than that one. (easy)",
+      "text": "My dad is much ___ this week than last week. (busy)",
       "answers": [
-        "easier"
+        "busier"
       ],
-      "explanation": "자음 + y는 y를 i로 바꿔 easier예요. much가 있어도 비교급이에요.",
-      "trap": "more easy, easyer 쓰기"
+      "explanation": "자음 + y는 y를 i로 바꿔 busier예요. much가 있어도 비교급이에요.",
+      "trap": "more busy, busyer 쓰기"
     },
     {
       "id": "m2-g03-asa02",
@@ -245,13 +245,13 @@
       "id": "m2-g03-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그는 우리 학교에서 가장 빠른 학생 중 한 명이다.",
-      "hint": "one of, fast, student, our school",
+      "korean": "그녀는 우리 반에서 가장 친절한 학생 중 한 명이다.",
+      "hint": "one of, kind, student, our class",
       "modelAnswers": [
-        "He is one of the fastest students in our school.",
-        "He's one of the fastest students in our school."
+        "She is one of the kindest students in our class.",
+        "She's one of the kindest students in our class."
       ],
-      "explanation": "one of the + 최상급 + 복수 명사(students)예요. 장소 앞에는 in이에요.",
+      "explanation": "one of the + 최상급 + 복수 명사(students)예요. 반이나 학교 앞에는 in이에요.",
       "trap": "student를 단수로 쓰기"
     },
     {
@@ -272,14 +272,14 @@
       "id": "m2-g03-awr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그녀는 셋 중에서 가장 키가 크다.",
-      "hint": "tall, of the three",
+      "korean": "이 상자는 넷 중에서 가장 무겁다.",
+      "hint": "heavy, of the four",
       "modelAnswers": [
-        "She is the tallest of the three.",
-        "She's the tallest of the three."
+        "This box is the heaviest of the four.",
+        "This box is the heaviest of the four boxes."
       ],
-      "explanation": "최상급 앞에는 the, '셋 중에서'는 of the three예요.",
-      "trap": "the 빼기, in the three 쓰기"
+      "explanation": "최상급 앞에는 the, '넷 중에서'는 of the four예요.",
+      "trap": "the 빼기, in the four 쓰기"
     }
   ]
 }

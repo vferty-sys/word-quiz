@@ -8,16 +8,16 @@
       "id": "m2-g07-amc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "This bridge ___ in 1990.",
+      "text": "This letter ___ in 1950.",
       "options": [
-        "was built",
-        "built",
-        "is built",
-        "was build"
+        "was written",
+        "wrote",
+        "is written",
+        "was write"
       ],
       "answer": 0,
-      "explanation": "다리는 지어지는 것이라 수동태, 1990년은 과거라서 was built예요.",
-      "trap": "능동태 built나 현재 is built 쓰기"
+      "explanation": "편지는 쓰이는 것이라 수동태, 1950년은 과거라서 was written이에요.",
+      "trap": "능동태 wrote나 현재 is written 쓰기"
     },
     {
       "id": "m2-g07-amc02",
@@ -53,22 +53,22 @@
       "id": "m2-g07-amc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The box is filled ___ old toys.",
+      "text": "This town is known ___ its beautiful beaches.",
       "options": [
-        "with",
+        "for",
         "by",
-        "of",
-        "in"
+        "with",
+        "at"
       ],
       "answer": 0,
-      "explanation": "be filled with(~로 가득 차 있다)예요.",
+      "explanation": "be known for(~로 유명하다)예요.",
       "trap": "수동태에는 늘 by를 쓴다고 생각하기"
     },
     {
       "id": "m2-g07-amc05",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Are you interested ___ science?",
+      "text": "My grandfather has been interested ___ old stamps for years.",
       "options": [
         "in",
         "by",
@@ -127,16 +127,16 @@
     {
       "id": "m2-g07-amc09",
       "type": "mc",
-      "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nShe cleans the kitchen every day.",
+      "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nHe washes the car every Sunday.",
       "text": "",
       "options": [
-        "The kitchen is cleaned by her every day.",
-        "The kitchen is cleaned by she every day.",
-        "The kitchen was cleaned by her every day.",
-        "The kitchen is clean by her every day."
+        "The car is washed by him every Sunday.",
+        "The car is washed by he every Sunday.",
+        "The car was washed by him every Sunday.",
+        "The car is wash by him every Sunday."
       ],
       "answer": 0,
-      "explanation": "현재(cleans)라서 is cleaned, by 뒤에는 목적격 her예요.",
+      "explanation": "현재(washes)라서 is washed, by 뒤에는 목적격 him이에요.",
       "trap": "by 뒤에 주격, 시제 바꾸기"
     },
     {
@@ -158,16 +158,16 @@
       "id": "m2-g07-amc11",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The thief ___ by the police yesterday.",
+      "text": "The lost dog ___ by a kind neighbor last week.",
       "options": [
-        "was caught",
-        "caught",
-        "was catched",
-        "is caught"
+        "was found",
+        "found",
+        "was finded",
+        "is found"
       ],
       "answer": 0,
-      "explanation": "도둑은 잡힌 것이라 수동태, catch의 과거분사는 caught예요.",
-      "trap": "catched처럼 -ed 붙이기"
+      "explanation": "개는 발견된 것이라 수동태, find의 과거분사는 found예요.",
+      "trap": "finded처럼 -ed 붙이기"
     },
     {
       "id": "m2-g07-amc12",
@@ -233,27 +233,26 @@
       "id": "m2-g07-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이 탑은 500년 전에 세워졌다.",
-      "hint": "this tower, build, 500 years ago",
+      "korean": "이 노래는 한 유명한 가수가 불렀다.",
+      "hint": "this song, sing, a famous singer",
       "modelAnswers": [
-        "This tower was built 500 years ago.",
-        "This tower was built five hundred years ago."
+        "This song was sung by a famous singer."
       ],
-      "explanation": "탑은 지어진 것이라 수동태 was built예요.",
-      "trap": "This tower built 쓰기"
+      "explanation": "노래는 불린 것이라 수동태 was sung, sing의 과거분사는 sung이에요.",
+      "trap": "was sang 쓰기"
     },
     {
       "id": "m2-g07-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "그 산은 눈으로 덮여 있다.",
-      "hint": "the mountain, cover, snow",
+      "korean": "그 책상은 먼지로 덮여 있다.",
+      "hint": "the desk, cover, dust",
       "modelAnswers": [
-        "The mountain is covered with snow.",
-        "The mountain is covered in snow."
+        "The desk is covered with dust.",
+        "The desk is covered in dust."
       ],
       "explanation": "be covered with(~로 덮여 있다)예요.",
-      "trap": "covered by snow 쓰기"
+      "trap": "covered by dust 쓰기"
     },
     {
       "id": "m2-g07-awr03",

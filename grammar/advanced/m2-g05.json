@@ -23,7 +23,7 @@
       "id": "m2-g05-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "We stayed inside ___ the heavy rain.",
+      "text": "We couldn't play outside ___ the fine dust.",
       "options": [
         "because of",
         "because",
@@ -31,7 +31,7 @@
         "while"
       ],
       "answer": 0,
-      "explanation": "뒤에 명사(the heavy rain)가 오니 because of예요.",
+      "explanation": "뒤에 명사(the fine dust)가 오니 because of예요.",
       "trap": "명사 앞에 because 쓰기"
     },
     {
@@ -275,16 +275,16 @@
       "id": "m2-g05-awr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 숙제를 끝낸 후에 TV를 볼 것이다.",
-      "hint": "after, finish, my homework, watch TV",
+      "korean": "나는 비가 그친 후에 나갈 것이다.",
+      "hint": "after, the rain, stop, go out",
       "modelAnswers": [
-        "I will watch TV after I finish my homework.",
-        "After I finish my homework, I will watch TV.",
-        "I'll watch TV after I finish my homework.",
-        "After I finish my homework, I'll watch TV."
+        "I will go out after the rain stops.",
+        "After the rain stops, I will go out.",
+        "I'll go out after the rain stops.",
+        "After the rain stops, I'll go out."
       ],
-      "explanation": "시간의 after 뒤에서는 미래도 현재시제 finish예요.",
-      "trap": "after I will finish 쓰기"
+      "explanation": "시간의 after 뒤에서는 미래도 현재시제 stops예요.",
+      "trap": "after the rain will stop 쓰기"
     }
   ]
 }

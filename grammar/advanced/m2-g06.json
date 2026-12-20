@@ -233,16 +233,16 @@
       "id": "m2-g06-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 제주도에 가 본 적이 있다.",
-      "hint": "have been to, Jeju",
+      "korean": "그는 외국에 가 본 적이 한 번도 없다.",
+      "hint": "never, be, abroad",
       "modelAnswers": [
-        "I have been to Jeju.",
-        "I've been to Jeju.",
-        "I have been to Jeju Island.",
-        "I've been to Jeju Island."
+        "He has never been abroad.",
+        "He's never been abroad.",
+        "He has never been to a foreign country.",
+        "He has never been to another country."
       ],
-      "explanation": "가 본 경험은 have been to예요.",
-      "trap": "have gone to 쓰기"
+      "explanation": "가 본 경험은 have been이에요. abroad 앞에는 to를 쓰지 않아요.",
+      "trap": "been to abroad 쓰기"
     },
     {
       "id": "m2-g06-awr02",
@@ -262,13 +262,14 @@
       "id": "m2-g06-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 고래를 본 적이 있니?",
-      "hint": "ever, see, a whale",
+      "korean": "너는 바다에서 수영해 본 적이 있니?",
+      "hint": "ever, swim, in the sea",
       "modelAnswers": [
-        "Have you ever seen a whale?"
+        "Have you ever swum in the sea?",
+        "Have you ever swum in the ocean?"
       ],
-      "explanation": "경험을 묻는 말은 Have you ever + 과거분사예요. see의 과거분사는 seen이에요.",
-      "trap": "Did you ever saw, Have you ever saw 쓰기"
+      "explanation": "경험을 묻는 말은 Have you ever + 과거분사예요. swim의 과거분사는 swum이에요.",
+      "trap": "Did you ever swam, Have you ever swam 쓰기"
     },
     {
       "id": "m2-g06-awr04",

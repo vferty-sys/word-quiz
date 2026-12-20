@@ -24161,13 +24161,13 @@ window.GRAMMAR_BANK = {
      "instruction": "to부정사의 쓰임이 나머지 셋과 다른 것을 고르세요.",
      "text": "",
      "options": [
-      "I have a lot of homework to do.",
+      "We had no time to rest yesterday.",
       "She has no friends to help her.",
-      "Give me something to eat.",
-      "He went to the library to borrow a book."
+      "Do you have anything to read on the train?",
+      "Mina turned on the light to find her glasses."
      ],
      "answer": 3,
-     "explanation": "도서관에 '빌리기 위해' 간 것은 부사적 용법(목적)이에요. 나머지는 앞의 명사를 꾸미는 형용사적 용법이에요.",
+     "explanation": "안경을 '찾기 위해' 불을 켠 것은 부사적 용법(목적)이에요. 나머지는 앞의 명사를 꾸미는 형용사적 용법이에요.",
      "trap": "to부정사가 모두 같은 쓰임이라고 생각하기"
     },
     {
@@ -24291,12 +24291,12 @@ window.GRAMMAR_BANK = {
      "id": "m2-g01-asa02",
      "type": "short",
      "instruction": "괄호 안의 말을 바르게 배열해 빈칸에 쓰세요.",
-     "text": "I don't know ___ this machine. (use, to, how)",
+     "text": "Could you tell me ___ to the bus stop? (get, to, how)",
      "answers": [
-      "how to use"
+      "how to get"
      ],
      "explanation": "'~하는 방법'은 how to + 동사원형이에요.",
-     "trap": "to how use처럼 순서 바꾸기"
+     "trap": "to how get처럼 순서 바꾸기"
     },
     {
      "id": "m2-g01-asa03",
@@ -24338,14 +24338,14 @@ window.GRAMMAR_BANK = {
      "id": "m2-g01-awr02",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그녀는 그 소식을 듣고 놀랐다.",
-     "hint": "surprised, hear, the news",
+     "korean": "우리는 그 선물을 받고 기뻤다.",
+     "hint": "happy, get, the gift",
      "modelAnswers": [
-      "She was surprised to hear the news.",
-      "She was surprised to hear that news."
+      "We were happy to get the gift.",
+      "We were happy to receive the gift."
      ],
      "explanation": "감정의 원인 '~해서'는 감정 형용사 뒤에 to부정사예요.",
-     "trap": "surprised hearing 쓰기"
+     "trap": "happy getting 쓰기"
     },
     {
      "id": "m2-g01-awr03",
@@ -24365,14 +24365,14 @@ window.GRAMMAR_BANK = {
      "id": "m2-g01-awr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 무엇을 말해야 할지 몰랐다.",
-     "hint": "know, what, say",
+     "korean": "나는 어느 것을 골라야 할지 몰랐다.",
+     "hint": "know, which one, choose",
      "modelAnswers": [
-      "I didn't know what to say.",
-      "I did not know what to say."
+      "I didn't know which one to choose.",
+      "I did not know which one to choose."
      ],
-     "explanation": "'무엇을 ~할지'는 what to + 동사원형이에요. 과거라서 didn't know예요.",
-     "trap": "what say, don't know 쓰기"
+     "explanation": "'어느 것을 ~할지'는 which one to + 동사원형이에요. 과거라서 didn't know예요.",
+     "trap": "which one choose, don't know 쓰기"
     }
    ]
   },
@@ -24401,15 +24401,15 @@ window.GRAMMAR_BANK = {
      "id": "m2-g02-amc02",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Would you mind ___ the window?",
+     "text": "Would you mind ___ your bag from this seat?",
      "options": [
-      "opening",
-      "to open",
-      "open",
-      "opened"
+      "moving",
+      "to move",
+      "move",
+      "moved"
      ],
      "answer": 0,
-     "explanation": "mind 뒤에는 동명사가 와요: mind opening.",
+     "explanation": "mind 뒤에는 동명사가 와요: mind moving.",
      "trap": "mind 뒤에 to부정사 쓰기"
     },
     {
@@ -24476,12 +24476,12 @@ window.GRAMMAR_BANK = {
      "id": "m2-g02-amc07",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Remember ___ the door when you leave.",
+     "text": "Please remember ___ your notebook tomorrow.",
      "options": [
-      "to lock",
-      "locking",
-      "lock",
-      "locked"
+      "to bring",
+      "bringing",
+      "bring",
+      "brought"
      ],
      "answer": 0,
      "explanation": "앞으로 '할 일'을 기억하는 것은 remember to예요. remember -ing는 지난 일을 기억하는 거예요.",
@@ -24493,13 +24493,13 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
      "text": "",
      "options": [
-      "I'm interested in to learn Chinese.",
-      "I'm interested in learning Chinese.",
-      "I'm interested in learn Chinese.",
-      "I'm interesting in learning Chinese."
+      "My brother is interested in to make robots.",
+      "My brother is interested in making robots.",
+      "My brother is interested in make robots.",
+      "My brother is interesting in making robots."
      ],
      "answer": 1,
-     "explanation": "전치사 in 뒤에는 동명사 learning, 내가 흥미를 느끼면 interested예요.",
+     "explanation": "전치사 in 뒤에는 동명사 making, 사람이 흥미를 느끼면 interested예요.",
      "trap": "전치사 뒤 to부정사, interesting 쓰기"
     },
     {
@@ -24637,13 +24637,15 @@ window.GRAMMAR_BANK = {
      "id": "m2-g02-awr03",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그들은 지난 주말에 쇼핑하러 갔다.",
-     "hint": "go shopping, last weekend",
+     "korean": "우리 아빠는 일요일마다 등산하러 가신다.",
+     "hint": "go hiking, every Sunday",
      "modelAnswers": [
-      "They went shopping last weekend."
+      "My dad goes hiking every Sunday.",
+      "My father goes hiking every Sunday.",
+      "Every Sunday, my dad goes hiking."
      ],
-     "explanation": "'~하러 가다'는 go + -ing, 과거라서 went shopping이에요.",
-     "trap": "went to shopping 쓰기"
+     "explanation": "'~하러 가다'는 go + -ing, 아빠는 3인칭 단수라 goes hiking이에요.",
+     "trap": "goes to hiking 쓰기"
     },
     {
      "id": "m2-g02-awr04",
@@ -24715,15 +24717,15 @@ window.GRAMMAR_BANK = {
      "id": "m2-g03-amc04",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Tom is not as ___ as his brother.",
+     "text": "This year's winter is not as ___ as last year's.",
      "options": [
-      "tall",
-      "taller",
-      "tallest",
-      "more tall"
+      "cold",
+      "colder",
+      "coldest",
+      "more cold"
      ],
      "answer": 0,
-     "explanation": "as와 as 사이에는 원급(tall)이 와요. not이 있어도 같아요.",
+     "explanation": "as와 as 사이에는 원급(cold)이 와요. not이 있어도 같아요.",
      "trap": "not이 있으면 비교급을 쓴다고 생각하기"
     },
     {
@@ -24822,10 +24824,10 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
      "text": "",
      "options": [
-      "My bike is as newer as yours.",
-      "My bike is as new as yours.",
-      "My bike is so new as yours.",
-      "My bike is as new than yours."
+      "Her voice is as softer as her mother's.",
+      "Her voice is as soft as her mother's.",
+      "Her voice is so soft as her mother's.",
+      "Her voice is as soft than her mother's."
      ],
      "answer": 1,
      "explanation": "as + 원급 + as예요. as 사이에 비교급을 쓰거나 than을 쓰지 않아요.",
@@ -24835,27 +24837,27 @@ window.GRAMMAR_BANK = {
      "id": "m2-g03-amc12",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "He is one of the ___ singers in Korea.",
+     "text": "It is one of the ___ places in this city.",
      "options": [
-      "most famous",
-      "famousest",
-      "most famousest",
-      "much famous"
+      "most beautiful",
+      "beautifulest",
+      "most beautifulest",
+      "much beautiful"
      ],
      "answer": 0,
-     "explanation": "famous는 긴 말이라 most famous예요. one of the 뒤에는 최상급이에요.",
-     "trap": "famous에 -est 붙이기"
+     "explanation": "beautiful은 긴 말이라 most beautiful이에요. one of the 뒤에는 최상급이에요.",
+     "trap": "beautiful에 -est 붙이기"
     },
     {
      "id": "m2-g03-asa01",
      "type": "short",
      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
-     "text": "This puzzle is much ___ than that one. (easy)",
+     "text": "My dad is much ___ this week than last week. (busy)",
      "answers": [
-      "easier"
+      "busier"
      ],
-     "explanation": "자음 + y는 y를 i로 바꿔 easier예요. much가 있어도 비교급이에요.",
-     "trap": "more easy, easyer 쓰기"
+     "explanation": "자음 + y는 y를 i로 바꿔 busier예요. much가 있어도 비교급이에요.",
+     "trap": "more busy, busyer 쓰기"
     },
     {
      "id": "m2-g03-asa02",
@@ -24907,13 +24909,13 @@ window.GRAMMAR_BANK = {
      "id": "m2-g03-awr02",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그는 우리 학교에서 가장 빠른 학생 중 한 명이다.",
-     "hint": "one of, fast, student, our school",
+     "korean": "그녀는 우리 반에서 가장 친절한 학생 중 한 명이다.",
+     "hint": "one of, kind, student, our class",
      "modelAnswers": [
-      "He is one of the fastest students in our school.",
-      "He's one of the fastest students in our school."
+      "She is one of the kindest students in our class.",
+      "She's one of the kindest students in our class."
      ],
-     "explanation": "one of the + 최상급 + 복수 명사(students)예요. 장소 앞에는 in이에요.",
+     "explanation": "one of the + 최상급 + 복수 명사(students)예요. 반이나 학교 앞에는 in이에요.",
      "trap": "student를 단수로 쓰기"
     },
     {
@@ -24934,14 +24936,14 @@ window.GRAMMAR_BANK = {
      "id": "m2-g03-awr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그녀는 셋 중에서 가장 키가 크다.",
-     "hint": "tall, of the three",
+     "korean": "이 상자는 넷 중에서 가장 무겁다.",
+     "hint": "heavy, of the four",
      "modelAnswers": [
-      "She is the tallest of the three.",
-      "She's the tallest of the three."
+      "This box is the heaviest of the four.",
+      "This box is the heaviest of the four boxes."
      ],
-     "explanation": "최상급 앞에는 the, '셋 중에서'는 of the three예요.",
-     "trap": "the 빼기, in the three 쓰기"
+     "explanation": "최상급 앞에는 the, '넷 중에서'는 of the four예요.",
+     "trap": "the 빼기, in the four 쓰기"
     }
    ]
   },
@@ -24970,7 +24972,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g04-amc02",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "That sounds ___ a great idea.",
+     "text": "This candy tastes ___ strawberries.",
      "options": [
       "like",
       "as",
@@ -24978,7 +24980,7 @@ window.GRAMMAR_BANK = {
       "with"
      ],
      "answer": 0,
-     "explanation": "감각동사 뒤에 명사(a great idea)가 오면 sound like예요.",
+     "explanation": "감각동사 뒤에 명사(strawberries)가 오면 taste like예요.",
      "trap": "명사 앞에 like 빼거나 다른 말 쓰기"
     },
     {
@@ -25077,13 +25079,13 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
      "text": "",
      "options": [
-      "He gave to me a present.",
-      "He gave a present to me.",
-      "He gave a present me.",
-      "He gave me to a present."
+      "She sent to her grandma a letter.",
+      "She sent a letter to her grandma.",
+      "She sent a letter her grandma.",
+      "She sent her grandma to a letter."
      ],
      "answer": 1,
-     "explanation": "3형식은 물건(a present)을 먼저 쓰고 사람 앞에 to를 붙여요.",
+     "explanation": "3형식은 물건(a letter)을 먼저 쓰고 사람 앞에 to를 붙여요.",
      "trap": "to를 사람이 아닌 곳에 쓰거나 빼기"
     },
     {
@@ -25093,27 +25095,27 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "She told the story ___ us.",
-      "He showed the picture ___ me.",
+      "He passed the ball ___ me.",
       "Dad cooked pasta ___ us.",
       "I gave the card ___ my teacher."
      ],
      "answer": 2,
-     "explanation": "cook은 for, 나머지 tell·show·give는 to를 써요.",
+     "explanation": "cook은 for, 나머지 tell·pass·give는 to를 써요.",
      "trap": "모든 동사에 to 쓰기"
     },
     {
      "id": "m2-g04-amc11",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Please keep the classroom ___.",
+     "text": "Open the window to keep the air ___.",
      "options": [
-      "clean",
-      "cleanly",
-      "to clean",
-      "cleaning"
+      "fresh",
+      "freshly",
+      "to fresh",
+      "freshing"
      ],
      "answer": 0,
-     "explanation": "keep + 목적어 + 형용사예요: keep the classroom clean.",
+     "explanation": "keep + 목적어 + 형용사예요: keep the air fresh.",
      "trap": "목적어 뒤에 부사 쓰기"
     },
     {
@@ -25252,7 +25254,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g05-amc02",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "We stayed inside ___ the heavy rain.",
+     "text": "We couldn't play outside ___ the fine dust.",
      "options": [
       "because of",
       "because",
@@ -25260,7 +25262,7 @@ window.GRAMMAR_BANK = {
       "while"
      ],
      "answer": 0,
-     "explanation": "뒤에 명사(the heavy rain)가 오니 because of예요.",
+     "explanation": "뒤에 명사(the fine dust)가 오니 because of예요.",
      "trap": "명사 앞에 because 쓰기"
     },
     {
@@ -25504,16 +25506,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g05-awr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 숙제를 끝낸 후에 TV를 볼 것이다.",
-     "hint": "after, finish, my homework, watch TV",
+     "korean": "나는 비가 그친 후에 나갈 것이다.",
+     "hint": "after, the rain, stop, go out",
      "modelAnswers": [
-      "I will watch TV after I finish my homework.",
-      "After I finish my homework, I will watch TV.",
-      "I'll watch TV after I finish my homework.",
-      "After I finish my homework, I'll watch TV."
+      "I will go out after the rain stops.",
+      "After the rain stops, I will go out.",
+      "I'll go out after the rain stops.",
+      "After the rain stops, I'll go out."
      ],
-     "explanation": "시간의 after 뒤에서는 미래도 현재시제 finish예요.",
-     "trap": "after I will finish 쓰기"
+     "explanation": "시간의 after 뒤에서는 미래도 현재시제 stops예요.",
+     "trap": "after the rain will stop 쓰기"
     }
    ]
   },
@@ -25752,16 +25754,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g06-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 제주도에 가 본 적이 있다.",
-     "hint": "have been to, Jeju",
+     "korean": "그는 외국에 가 본 적이 한 번도 없다.",
+     "hint": "never, be, abroad",
      "modelAnswers": [
-      "I have been to Jeju.",
-      "I've been to Jeju.",
-      "I have been to Jeju Island.",
-      "I've been to Jeju Island."
+      "He has never been abroad.",
+      "He's never been abroad.",
+      "He has never been to a foreign country.",
+      "He has never been to another country."
      ],
-     "explanation": "가 본 경험은 have been to예요.",
-     "trap": "have gone to 쓰기"
+     "explanation": "가 본 경험은 have been이에요. abroad 앞에는 to를 쓰지 않아요.",
+     "trap": "been to abroad 쓰기"
     },
     {
      "id": "m2-g06-awr02",
@@ -25781,13 +25783,14 @@ window.GRAMMAR_BANK = {
      "id": "m2-g06-awr03",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "너는 고래를 본 적이 있니?",
-     "hint": "ever, see, a whale",
+     "korean": "너는 바다에서 수영해 본 적이 있니?",
+     "hint": "ever, swim, in the sea",
      "modelAnswers": [
-      "Have you ever seen a whale?"
+      "Have you ever swum in the sea?",
+      "Have you ever swum in the ocean?"
      ],
-     "explanation": "경험을 묻는 말은 Have you ever + 과거분사예요. see의 과거분사는 seen이에요.",
-     "trap": "Did you ever saw, Have you ever saw 쓰기"
+     "explanation": "경험을 묻는 말은 Have you ever + 과거분사예요. swim의 과거분사는 swum이에요.",
+     "trap": "Did you ever swam, Have you ever swam 쓰기"
     },
     {
      "id": "m2-g06-awr04",
@@ -25814,16 +25817,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g07-amc01",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "This bridge ___ in 1990.",
+     "text": "This letter ___ in 1950.",
      "options": [
-      "was built",
-      "built",
-      "is built",
-      "was build"
+      "was written",
+      "wrote",
+      "is written",
+      "was write"
      ],
      "answer": 0,
-     "explanation": "다리는 지어지는 것이라 수동태, 1990년은 과거라서 was built예요.",
-     "trap": "능동태 built나 현재 is built 쓰기"
+     "explanation": "편지는 쓰이는 것이라 수동태, 1950년은 과거라서 was written이에요.",
+     "trap": "능동태 wrote나 현재 is written 쓰기"
     },
     {
      "id": "m2-g07-amc02",
@@ -25859,22 +25862,22 @@ window.GRAMMAR_BANK = {
      "id": "m2-g07-amc04",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "The box is filled ___ old toys.",
+     "text": "This town is known ___ its beautiful beaches.",
      "options": [
-      "with",
+      "for",
       "by",
-      "of",
-      "in"
+      "with",
+      "at"
      ],
      "answer": 0,
-     "explanation": "be filled with(~로 가득 차 있다)예요.",
+     "explanation": "be known for(~로 유명하다)예요.",
      "trap": "수동태에는 늘 by를 쓴다고 생각하기"
     },
     {
      "id": "m2-g07-amc05",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Are you interested ___ science?",
+     "text": "My grandfather has been interested ___ old stamps for years.",
      "options": [
       "in",
       "by",
@@ -25933,16 +25936,16 @@ window.GRAMMAR_BANK = {
     {
      "id": "m2-g07-amc09",
      "type": "mc",
-     "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nShe cleans the kitchen every day.",
+     "instruction": "다음 문장을 수동태로 바르게 바꾼 것을 고르세요.\nHe washes the car every Sunday.",
      "text": "",
      "options": [
-      "The kitchen is cleaned by her every day.",
-      "The kitchen is cleaned by she every day.",
-      "The kitchen was cleaned by her every day.",
-      "The kitchen is clean by her every day."
+      "The car is washed by him every Sunday.",
+      "The car is washed by he every Sunday.",
+      "The car was washed by him every Sunday.",
+      "The car is wash by him every Sunday."
      ],
      "answer": 0,
-     "explanation": "현재(cleans)라서 is cleaned, by 뒤에는 목적격 her예요.",
+     "explanation": "현재(washes)라서 is washed, by 뒤에는 목적격 him이에요.",
      "trap": "by 뒤에 주격, 시제 바꾸기"
     },
     {
@@ -25964,16 +25967,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g07-amc11",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "The thief ___ by the police yesterday.",
+     "text": "The lost dog ___ by a kind neighbor last week.",
      "options": [
-      "was caught",
-      "caught",
-      "was catched",
-      "is caught"
+      "was found",
+      "found",
+      "was finded",
+      "is found"
      ],
      "answer": 0,
-     "explanation": "도둑은 잡힌 것이라 수동태, catch의 과거분사는 caught예요.",
-     "trap": "catched처럼 -ed 붙이기"
+     "explanation": "개는 발견된 것이라 수동태, find의 과거분사는 found예요.",
+     "trap": "finded처럼 -ed 붙이기"
     },
     {
      "id": "m2-g07-amc12",
@@ -26039,27 +26042,26 @@ window.GRAMMAR_BANK = {
      "id": "m2-g07-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "이 탑은 500년 전에 세워졌다.",
-     "hint": "this tower, build, 500 years ago",
+     "korean": "이 노래는 한 유명한 가수가 불렀다.",
+     "hint": "this song, sing, a famous singer",
      "modelAnswers": [
-      "This tower was built 500 years ago.",
-      "This tower was built five hundred years ago."
+      "This song was sung by a famous singer."
      ],
-     "explanation": "탑은 지어진 것이라 수동태 was built예요.",
-     "trap": "This tower built 쓰기"
+     "explanation": "노래는 불린 것이라 수동태 was sung, sing의 과거분사는 sung이에요.",
+     "trap": "was sang 쓰기"
     },
     {
      "id": "m2-g07-awr02",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그 산은 눈으로 덮여 있다.",
-     "hint": "the mountain, cover, snow",
+     "korean": "그 책상은 먼지로 덮여 있다.",
+     "hint": "the desk, cover, dust",
      "modelAnswers": [
-      "The mountain is covered with snow.",
-      "The mountain is covered in snow."
+      "The desk is covered with dust.",
+      "The desk is covered in dust."
      ],
      "explanation": "be covered with(~로 덮여 있다)예요.",
-     "trap": "covered by snow 쓰기"
+     "trap": "covered by dust 쓰기"
     },
     {
      "id": "m2-g07-awr03",
@@ -26114,16 +26116,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g08-amc02",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "The girls who ___ next to me are my classmates.",
+     "text": "The people who ___ in this town are very friendly.",
      "options": [
-      "sit",
-      "sits",
-      "sitting",
-      "is sitting"
+      "live",
+      "lives",
+      "living",
+      "is living"
      ],
      "answer": 0,
-     "explanation": "주격 관계대명사 뒤 동사는 선행사(The girls, 복수)에 맞춰 sit이에요.",
-     "trap": "me에 맞추거나 3인칭 단수 쓰기"
+     "explanation": "주격 관계대명사 뒤 동사는 선행사(The people, 복수)에 맞춰 live예요.",
+     "trap": "town에 맞추거나 3인칭 단수 쓰기"
     },
     {
      "id": "m2-g08-amc03",
@@ -26131,9 +26133,9 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
      "text": "",
      "options": [
-      "This is the dog which I found yesterday.",
-      "This is the book which I read it last week.",
-      "I know a boy whose sister is a singer.",
+      "The cake which she made was delicious.",
+      "The movie which we watched it yesterday was fun.",
+      "I know a woman whose son is a firefighter.",
       "The man who called me is my uncle."
      ],
      "answer": 1,
@@ -26144,7 +26146,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g08-amc04",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "I met a girl ___ father is a pilot.",
+     "text": "This is the tree ___ leaves turn red in fall.",
      "options": [
       "whose",
       "who",
@@ -26152,7 +26154,7 @@ window.GRAMMAR_BANK = {
       "who's"
      ],
      "answer": 0,
-     "explanation": "'그녀의' 아버지라 소유격 whose + 명사예요. who's는 who is예요.",
+     "explanation": "'그 나무의' 잎이라 소유격 whose + 명사예요. who's는 who is예요.",
      "trap": "whose와 who's 헷갈리기"
     },
     {
@@ -26264,7 +26266,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g08-amc12",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Mina is the girl ___ I told you about.",
+     "text": "He is the actor ___ everyone is talking about.",
      "options": [
       "who",
       "which",
@@ -26301,7 +26303,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g08-asa03",
      "type": "short",
      "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
-     "text": "This is the bike ___ my uncle gave me.",
+     "text": "The cookies ___ my grandma baked were sweet.",
      "answers": [
       "which",
       "that"
@@ -26337,27 +26339,29 @@ window.GRAMMAR_BANK = {
      "id": "m2-g08-awr02",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "이것이 내가 어제 산 가방이다.",
-     "hint": "the bag, which, buy, yesterday",
+     "korean": "이것은 내 친구가 나에게 빌려준 책이다.",
+     "hint": "the book, which, lend",
      "modelAnswers": [
-      "This is the bag which I bought yesterday.",
-      "This is the bag that I bought yesterday.",
-      "This is the bag I bought yesterday."
+      "This is the book which my friend lent me.",
+      "This is the book that my friend lent me.",
+      "This is the book my friend lent me.",
+      "This is the book which my friend lent to me.",
+      "This is the book that my friend lent to me."
      ],
-     "explanation": "목적격 which + 주어 + 동사 순서예요. bought 뒤에 it을 쓰지 않아요.",
-     "trap": "bought it yesterday 쓰기"
+     "explanation": "목적격 which + 주어 + 동사 순서예요. lent 뒤에 it을 쓰지 않아요.",
+     "trap": "lent it to me 쓰기"
     },
     {
      "id": "m2-g08-awr03",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 아버지가 의사인 소녀를 안다.",
-     "hint": "a girl, whose, father, doctor",
+     "korean": "나는 다리가 부러진 의자를 고쳤다.",
+     "hint": "fix, the chair, whose, leg, broken",
      "modelAnswers": [
-      "I know a girl whose father is a doctor."
+      "I fixed the chair whose leg was broken."
      ],
-     "explanation": "'그 소녀의' 아버지라 whose + father예요.",
-     "trap": "who father, who's father 쓰기"
+     "explanation": "'그 의자의' 다리라 whose + leg예요.",
+     "trap": "which leg, who's leg 쓰기"
     },
     {
      "id": "m2-g08-awr04",
@@ -26385,15 +26389,15 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-amc01",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "Look at the ___ baby. Don't wake her up.",
+     "text": "The ___ dog next door kept me awake all night.",
      "options": [
-      "sleeping",
-      "slept",
-      "sleeps",
-      "to sleep"
+      "barking",
+      "barked",
+      "barks",
+      "to bark"
      ],
      "answer": 0,
-     "explanation": "'자고 있는' 아기는 현재분사 sleeping이에요.",
+     "explanation": "'짖고 있는' 개는 현재분사 barking이에요.",
      "trap": "명사 앞에 동사 모양 그대로 쓰기"
     },
     {
@@ -26415,7 +26419,7 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-amc03",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "The movie was very ___, so I fell asleep.",
+     "text": "His speech was long and ___, so people started to leave.",
      "options": [
       "boring",
       "bored",
@@ -26423,22 +26427,22 @@ window.GRAMMAR_BANK = {
       "to bore"
      ],
      "answer": 0,
-     "explanation": "영화가 지루함을 일으키니 boring이에요. 사람이 지루함을 느끼면 bored예요.",
+     "explanation": "연설이 지루함을 일으키니 boring이에요. 사람이 지루함을 느끼면 bored예요.",
      "trap": "감정 분사 -ing와 p.p. 헷갈리기"
     },
     {
      "id": "m2-g09-amc04",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "We were ___ by the movie's ending.",
+     "text": "We were ___ by the beautiful view.",
      "options": [
-      "shocked",
-      "shocking",
-      "shock",
-      "to shock"
+      "amazed",
+      "amazing",
+      "amaze",
+      "to amaze"
      ],
      "answer": 0,
-     "explanation": "우리가 충격을 받았으니 shocked예요.",
+     "explanation": "우리가 놀라움을 느꼈으니 amazed예요.",
      "trap": "사람 주어에 -ing 쓰기"
     },
     {
@@ -26477,13 +26481,13 @@ window.GRAMMAR_BANK = {
      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
      "text": "",
      "options": [
-      "I'm interesting in music.",
-      "The game was exciting.",
+      "My sister is interesting in science.",
+      "The news was surprising.",
       "We were exciting about the trip.",
       "She was boring with the class."
      ],
      "answer": 1,
-     "explanation": "경기가 신남을 일으키니 exciting이에요. 사람이 느끼면 interested·excited·bored예요.",
+     "explanation": "소식이 놀라움을 일으키니 surprising이에요. 사람이 느끼면 interested·excited·bored예요.",
      "trap": "사람 주어에 -ing 감정 분사 쓰기"
     },
     {
@@ -26535,16 +26539,16 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-amc11",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "The students were ___ after the long test.",
+     "text": "I was ___ because the map was hard to read.",
      "options": [
-      "tired",
-      "tiring",
-      "tire",
-      "to tire"
+      "confused",
+      "confusing",
+      "confuse",
+      "to confuse"
      ],
      "answer": 0,
-     "explanation": "학생들이 피곤함을 느꼈으니 tired예요.",
-     "trap": "사람 주어에 tiring 쓰기"
+     "explanation": "내가 헷갈림을 느꼈으니 confused예요.",
+     "trap": "사람 주어에 confusing 쓰기"
     },
     {
      "id": "m2-g09-amc12",
@@ -26609,12 +26613,12 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 그 이야기에 흥미가 있었다.",
-     "hint": "interested, the story",
+     "korean": "그는 그 실험에 흥미가 있었다.",
+     "hint": "interested, the experiment",
      "modelAnswers": [
-      "I was interested in the story."
+      "He was interested in the experiment."
      ],
-     "explanation": "내가 흥미를 느끼면 interested, '~에'는 in이에요.",
+     "explanation": "그가 흥미를 느끼면 interested, '~에'는 in이에요.",
      "trap": "interesting, interested at 쓰기"
     },
     {
@@ -26648,13 +26652,14 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-awr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "그 축구 경기는 매우 신났다.",
-     "hint": "the soccer game, excite",
+     "korean": "그 롤러코스터는 정말 신났다.",
+     "hint": "the roller coaster, excite",
      "modelAnswers": [
-      "The soccer game was very exciting.",
-      "The soccer game was so exciting."
+      "The roller coaster was very exciting.",
+      "The roller coaster was so exciting.",
+      "The roller coaster was really exciting."
      ],
-     "explanation": "경기가 신남을 일으키니 exciting이에요.",
+     "explanation": "롤러코스터가 신남을 일으키니 exciting이에요.",
      "trap": "excited 쓰기"
     }
    ]
@@ -26894,13 +26899,13 @@ window.GRAMMAR_BANK = {
      "id": "m2-g10-awr01",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "너는 그가 어디에 사는지 아니?",
-     "hint": "know, where, live",
+     "korean": "나는 그가 어디에서 일하는지 궁금하다.",
+     "hint": "wonder, where, work",
      "modelAnswers": [
-      "Do you know where he lives?"
+      "I wonder where he works."
      ],
-     "explanation": "의문사 + 주어 + 동사 순서, does를 빼고 lives예요.",
-     "trap": "where does he live 쓰기"
+     "explanation": "의문사 + 주어 + 동사 순서, does를 빼고 works예요.",
+     "trap": "where does he work 쓰기"
     },
     {
      "id": "m2-g10-awr02",

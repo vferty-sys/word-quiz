@@ -23,16 +23,16 @@
       "id": "m2-g08-amc02",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "The girls who ___ next to me are my classmates.",
+      "text": "The people who ___ in this town are very friendly.",
       "options": [
-        "sit",
-        "sits",
-        "sitting",
-        "is sitting"
+        "live",
+        "lives",
+        "living",
+        "is living"
       ],
       "answer": 0,
-      "explanation": "주격 관계대명사 뒤 동사는 선행사(The girls, 복수)에 맞춰 sit이에요.",
-      "trap": "me에 맞추거나 3인칭 단수 쓰기"
+      "explanation": "주격 관계대명사 뒤 동사는 선행사(The people, 복수)에 맞춰 live예요.",
+      "trap": "town에 맞추거나 3인칭 단수 쓰기"
     },
     {
       "id": "m2-g08-amc03",
@@ -40,9 +40,9 @@
       "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
       "text": "",
       "options": [
-        "This is the dog which I found yesterday.",
-        "This is the book which I read it last week.",
-        "I know a boy whose sister is a singer.",
+        "The cake which she made was delicious.",
+        "The movie which we watched it yesterday was fun.",
+        "I know a woman whose son is a firefighter.",
         "The man who called me is my uncle."
       ],
       "answer": 1,
@@ -53,7 +53,7 @@
       "id": "m2-g08-amc04",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "I met a girl ___ father is a pilot.",
+      "text": "This is the tree ___ leaves turn red in fall.",
       "options": [
         "whose",
         "who",
@@ -61,7 +61,7 @@
         "who's"
       ],
       "answer": 0,
-      "explanation": "'그녀의' 아버지라 소유격 whose + 명사예요. who's는 who is예요.",
+      "explanation": "'그 나무의' 잎이라 소유격 whose + 명사예요. who's는 who is예요.",
       "trap": "whose와 who's 헷갈리기"
     },
     {
@@ -173,7 +173,7 @@
       "id": "m2-g08-amc12",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "Mina is the girl ___ I told you about.",
+      "text": "He is the actor ___ everyone is talking about.",
       "options": [
         "who",
         "which",
@@ -210,7 +210,7 @@
       "id": "m2-g08-asa03",
       "type": "short",
       "instruction": "빈칸에 알맞은 한 단어를 쓰세요.",
-      "text": "This is the bike ___ my uncle gave me.",
+      "text": "The cookies ___ my grandma baked were sweet.",
       "answers": [
         "which",
         "that"
@@ -246,27 +246,29 @@
       "id": "m2-g08-awr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "이것이 내가 어제 산 가방이다.",
-      "hint": "the bag, which, buy, yesterday",
+      "korean": "이것은 내 친구가 나에게 빌려준 책이다.",
+      "hint": "the book, which, lend",
       "modelAnswers": [
-        "This is the bag which I bought yesterday.",
-        "This is the bag that I bought yesterday.",
-        "This is the bag I bought yesterday."
+        "This is the book which my friend lent me.",
+        "This is the book that my friend lent me.",
+        "This is the book my friend lent me.",
+        "This is the book which my friend lent to me.",
+        "This is the book that my friend lent to me."
       ],
-      "explanation": "목적격 which + 주어 + 동사 순서예요. bought 뒤에 it을 쓰지 않아요.",
-      "trap": "bought it yesterday 쓰기"
+      "explanation": "목적격 which + 주어 + 동사 순서예요. lent 뒤에 it을 쓰지 않아요.",
+      "trap": "lent it to me 쓰기"
     },
     {
       "id": "m2-g08-awr03",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 아버지가 의사인 소녀를 안다.",
-      "hint": "a girl, whose, father, doctor",
+      "korean": "나는 다리가 부러진 의자를 고쳤다.",
+      "hint": "fix, the chair, whose, leg, broken",
       "modelAnswers": [
-        "I know a girl whose father is a doctor."
+        "I fixed the chair whose leg was broken."
       ],
-      "explanation": "'그 소녀의' 아버지라 whose + father예요.",
-      "trap": "who father, who's father 쓰기"
+      "explanation": "'그 의자의' 다리라 whose + leg예요.",
+      "trap": "which leg, who's leg 쓰기"
     },
     {
       "id": "m2-g08-awr04",

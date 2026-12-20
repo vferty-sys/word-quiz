@@ -233,13 +233,13 @@
       "id": "m2-g10-awr01",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "너는 그가 어디에 사는지 아니?",
-      "hint": "know, where, live",
+      "korean": "나는 그가 어디에서 일하는지 궁금하다.",
+      "hint": "wonder, where, work",
       "modelAnswers": [
-        "Do you know where he lives?"
+        "I wonder where he works."
       ],
-      "explanation": "의문사 + 주어 + 동사 순서, does를 빼고 lives예요.",
-      "trap": "where does he live 쓰기"
+      "explanation": "의문사 + 주어 + 동사 순서, does를 빼고 works예요.",
+      "trap": "where does he work 쓰기"
     },
     {
       "id": "m2-g10-awr02",
