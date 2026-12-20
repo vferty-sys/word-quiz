@@ -1,0 +1,291 @@
+{
+  "unitId": "m3-g06",
+  "level": "final",
+  "grade": "중3",
+  "title": "가정법 · 종합",
+  "questions": [
+    {
+      "id": "m3-g06-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If the library ___ open on Sundays, I would study there every weekend.",
+      "options": [
+        "is",
+        "were",
+        "will be",
+        "has been"
+      ],
+      "answer": 1,
+      "explanation": "지금 사실과 반대(일요일에 안 엶)라 가정법 과거예요. be동사는 were를 써요.",
+      "trap": "would를 놓치고 현재형 is 고르기"
+    },
+    {
+      "id": "m3-g06-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If my grandparents lived nearer, we ___ them more often.",
+      "options": [
+        "will visit",
+        "can visit",
+        "visited",
+        "could visit"
+      ],
+      "answer": 3,
+      "explanation": "If절이 가정법 과거(lived)라 뒤에는 could(would) + 동사원형이에요.",
+      "trap": "will, can을 그대로 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If it ___ tomorrow, the sports day will be put off.",
+      "options": [
+        "rained",
+        "rains",
+        "would rain",
+        "will rain"
+      ],
+      "answer": 1,
+      "explanation": "뒤에 will be put off가 있으니 실제로 일어날 수 있는 조건이에요. 조건의 if절은 현재형 rains예요.",
+      "trap": "가정법 rained나 미래 will rain 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "If I am a cat, I would sleep all day.",
+        "I wish my phone had a better camera.",
+        "If you will come early, we would have more time.",
+        "I wish there is a bus stop near my house."
+      ],
+      "answer": 1,
+      "explanation": "I wish + 과거형으로 지금 이룰 수 없는 바람을 말해요: had.",
+      "trap": "가정법에 현재형 am, is 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "If Mina were the class president, things would change.",
+        "If we didn't have homework, we will go camping.",
+        "Jiwoo smiles as if nothing were wrong.",
+        "If you heat ice, it melts."
+      ],
+      "answer": 1,
+      "explanation": "가정법 과거(didn't have) 뒤에는 would go예요. will go는 틀려요.",
+      "trap": "가정법 뒤에 will 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc06",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nBecause the store isn't open late, we can't buy snacks now.",
+      "text": "",
+      "options": [
+        "If the store were open late, we could buy snacks now.",
+        "If the store is open late, we could buy snacks now.",
+        "If the store weren't open late, we could buy snacks now.",
+        "If the store were open late, we can buy snacks now."
+      ],
+      "answer": 0,
+      "explanation": "지금 사실(문을 안 엶)과 반대는 If + were, could + 동사원형이에요. 긍정·부정도 바꿔요.",
+      "trap": "부정을 그대로 두기, can 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc07",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nI'm sorry that my best friend lives so far away.",
+      "text": "",
+      "options": [
+        "I wish my best friend lived so far away.",
+        "I wish my best friend didn't live so far away.",
+        "I wish my best friend doesn't live so far away.",
+        "I wish my best friend won't live so far away."
+      ],
+      "answer": 1,
+      "explanation": "지금 멀리 사는 것이 아쉬우니 반대로 I wish + 과거형 부정 didn't live예요.",
+      "trap": "긍정 그대로 쓰기, 현재형 doesn't 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The puppy follows Minji everywhere as if she ___ its mother.",
+      "options": [
+        "is",
+        "be",
+        "has been",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "민지는 진짜 엄마가 아니니 as if + 가정법 과거예요. be동사는 were예요.",
+      "trap": "follows(현재)에 맞춰 is 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 동사의 과거형이 들어가지 않는 것을 고르세요.",
+      "text": "",
+      "options": [
+        "If I ___ (be) older, I could get a driver's license.",
+        "If he ___ (have) a key, he could open the door.",
+        "If the sky ___ (clear) up tonight, we will see the stars.",
+        "I wish I ___ (know) the answer to this riddle."
+      ],
+      "answer": 2,
+      "explanation": "하늘이 개면 will see라는 조건이라 현재형 clears예요. 나머지는 가정법 과거예요.",
+      "trap": "if만 보면 모두 과거형을 쓴다고 생각하기"
+    },
+    {
+      "id": "m3-g06-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A: Why don't you buy that jacket?\nB: It's too expensive. If it were cheaper, I ___ it.",
+      "options": [
+        "will buy",
+        "buy",
+        "would buy",
+        "bought"
+      ],
+      "answer": 2,
+      "explanation": "If절이 가정법 과거(were)라 뒤에는 would + 동사원형이에요.",
+      "trap": "will buy나 과거형 bought 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "If I ___ enough money to buy a drone, I would fly it in the park.",
+      "options": [
+        "had",
+        "have",
+        "will have",
+        "having"
+      ],
+      "answer": 0,
+      "explanation": "뒤에 would fly가 있으니 가정법 과거라 had예요.",
+      "trap": "현재 사실처럼 have 쓰기"
+    },
+    {
+      "id": "m3-g06-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wish I had a friend ___ could help me with math.",
+      "options": [
+        "which",
+        "whose",
+        "whom",
+        "who"
+      ],
+      "answer": 3,
+      "explanation": "a friend(사람)가 could help의 주어라 주격 who예요.",
+      "trap": "목적격 whom, 사물 which 고르기"
+    },
+    {
+      "id": "m3-g06-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "If there ___ no cars, the air would be much cleaner. (be)",
+      "answers": [
+        "were"
+      ],
+      "explanation": "지금 사실과 반대인 가정이라 There were예요.",
+      "trap": "cars에 맞춰 are 쓰기"
+    },
+    {
+      "id": "m3-g06-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I wish my little brother ___ my things without asking. (not, touch)",
+      "answers": [
+        "didn't touch",
+        "did not touch"
+      ],
+      "explanation": "지금 그러는 것이 싫어서 바라는 말이라 I wish + 과거형 부정 didn't touch예요.",
+      "trap": "doesn't touch, won't touch 쓰기"
+    },
+    {
+      "id": "m3-g06-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mina dances as if nobody ___ her. (watch, 과거진행형)",
+      "answers": [
+        "were watching",
+        "was watching"
+      ],
+      "explanation": "실제로는 사람들이 보고 있으니 as if + 가정법이에요. 과거진행형은 were(was) watching이에요.",
+      "trap": "is watching 쓰기"
+    },
+    {
+      "id": "m3-g06-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "If our team ___ a better goalkeeper, we would win more games. (have)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "뒤에 would win이 있으니 가정법 과거라 had예요.",
+      "trap": "has, will have 쓰기"
+    },
+    {
+      "id": "m3-g06-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "만약 하루가 30시간이라면, 나는 책을 더 많이 읽을 텐데.",
+      "hint": "If, a day, 30 hours, would, read more books",
+      "modelAnswers": [
+        "If a day had 30 hours, I would read more books.",
+        "If there were 30 hours in a day, I would read more books.",
+        "If a day were 30 hours long, I would read more books."
+      ],
+      "explanation": "지금 사실과 반대라 If + 과거형(had·were), would + 동사원형이에요.",
+      "trap": "If a day has, I will read 쓰기"
+    },
+    {
+      "id": "m3-g06-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 우리 학교 급식이 더 맛있으면 좋겠다.",
+      "hint": "I wish, school lunch, delicious",
+      "modelAnswers": [
+        "I wish our school lunch were more delicious.",
+        "I wish our school lunch was more delicious.",
+        "I wish our school lunch tasted better.",
+        "I wish our school lunches were more delicious."
+      ],
+      "explanation": "지금 이룰 수 없는 바람은 I wish + 과거형이에요: were more delicious.",
+      "trap": "I wish ~ is, I wish ~ will be 쓰기"
+    },
+    {
+      "id": "m3-g06-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 아기는 마치 모든 말을 이해하는 것처럼 웃는다.",
+      "hint": "baby, smile, as if, understand, every word",
+      "modelAnswers": [
+        "The baby smiles as if she understood every word.",
+        "The baby smiles as if he understood every word.",
+        "The baby smiles as if it understood every word."
+      ],
+      "explanation": "실제로는 다 이해하지 못하니 as if + 과거형 understood예요. 주어가 3인칭 단수라 smiles예요.",
+      "trap": "as if she understands 쓰기"
+    },
+    {
+      "id": "m3-g06-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "만약 네가 그 문을 열면, 그 강아지가 밖으로 뛰어나갈 것이다.",
+      "hint": "If, open the door, puppy, run outside",
+      "modelAnswers": [
+        "If you open the door, the puppy will run outside.",
+        "If you open the door, the puppy will run out.",
+        "The puppy will run outside if you open the door."
+      ],
+      "explanation": "실제로 일어날 수 있는 조건이라 If + 현재형, will + 동사원형이에요.",
+      "trap": "가정법 opened, would run 쓰기, will open 쓰기"
+    }
+  ]
+}

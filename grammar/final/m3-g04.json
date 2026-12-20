@@ -1,0 +1,290 @@
+{
+  "unitId": "m3-g04",
+  "level": "final",
+  "grade": "중3",
+  "title": "관계사 심화 · 종합",
+  "questions": [
+    {
+      "id": "m3-g04-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My grandfather, ___ had been a sailor for forty years, told us exciting stories.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "콤마 뒤 계속적 용법에는 that을 못 써요. 사람이고 주어 자리라 who예요.",
+      "trap": "콤마를 놓치고 that 고르기"
+    },
+    {
+      "id": "m3-g04-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The team lost the final by one point, ___ disappointed all the fans.",
+      "options": [
+        "that",
+        "what",
+        "it",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "앞 문장 전체(결승에서 진 일)를 받는 말은 , which예요.",
+      "trap": ", that이나 , what 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The scientist ___ the award was given is from Sweden.",
+      "options": [
+        "to who",
+        "whom",
+        "to whom",
+        "to that"
+      ],
+      "answer": 2,
+      "explanation": "'그 과학자에게 상이 주어졌다'라 to whom이에요. 전치사 뒤에는 who·that을 못 써요.",
+      "trap": "전치사를 빼거나 to who, to that 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "My best friend, that moved to Busan, still calls me.",
+        "The novel, which was translated into ten languages, became a movie.",
+        "The tools with I fixed the bike are in the garage.",
+        "That is the bridge under that we took photos."
+      ],
+      "answer": 1,
+      "explanation": "계속적 용법 , which 뒤에 수동태 was translated가 왔어요. 나머지는 who, with which, under which예요.",
+      "trap": "콤마 뒤에 that, 전치사 뒤에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The man who is standing by the door is my coach.",
+        "The cookies Mom baked were gone in minutes.",
+        "We thanked the firefighters, which had saved the children.",
+        "The rain stopped suddenly, which allowed us to finish the game."
+      ],
+      "answer": 2,
+      "explanation": "소방관들(사람)을 받으니 which가 아니라 who예요.",
+      "trap": "콤마 뒤에는 늘 which를 쓴다고 생각하기"
+    },
+    {
+      "id": "m3-g04-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Dad bought a used car, ___ breaks down often.",
+        "I visited the old palace, ___ was crowded with tourists.",
+        "I sent a card to Ms. Lee, ___ had taught me in first grade.",
+        "He made a big mistake, ___ cost the team the game."
+      ],
+      "answer": 2,
+      "explanation": "Ms. Lee는 사람이라 who예요. 나머지는 사물이나 앞 문장이라 which예요.",
+      "trap": "콤마 뒤라서 모두 which라고 생각하기"
+    },
+    {
+      "id": "m3-g04-fmc07",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nWe hiked up Hallasan, and it is the highest mountain in South Korea.",
+      "text": "",
+      "options": [
+        "We hiked up Hallasan, which is the highest mountain in South Korea.",
+        "We hiked up Hallasan, that is the highest mountain in South Korea.",
+        "We hiked up Hallasan, where is the highest mountain in South Korea.",
+        "We hiked up Hallasan, which it is the highest mountain in South Korea."
+      ],
+      "answer": 0,
+      "explanation": "and it은 계속적 용법 , which로 바꿔요. which 뒤에 it을 또 쓰지 않아요.",
+      "trap": "콤마 뒤에 that, 장소라서 where 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc08",
+      "type": "mc",
+      "instruction": "다음 중 관계대명사를 생략할 수 있는 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The jacket that you lent me is very warm.",
+        "The jacket, which I bought last week, is very warm.",
+        "The girl who won the race shook my hand.",
+        "The tent in which we slept was too small."
+      ],
+      "answer": 0,
+      "explanation": "목적격 관계대명사는 생략할 수 있어요. 계속적 용법, 주격, 전치사 바로 뒤는 생략하지 못해요.",
+      "trap": "계속적 용법이나 전치사 뒤 관계대명사도 뺄 수 있다고 생각하기"
+    },
+    {
+      "id": "m3-g04-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The classmate ___ I share a desk is very funny.",
+      "options": [
+        "with whom",
+        "with who",
+        "whom with",
+        "with which"
+      ],
+      "answer": 0,
+      "explanation": "'그 친구와 책상을 같이 쓴다'라 with whom이에요. 사람이라 which는 안 돼요.",
+      "trap": "with who, whom with 순서로 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The pianist practiced in the basement, ___ nobody could hear her.",
+      "options": [
+        "which",
+        "when",
+        "that",
+        "where"
+      ],
+      "answer": 3,
+      "explanation": "장소(the basement)를 받고 뒤가 완전한 문장이라 계속적 용법 , where예요.",
+      "trap": "장소 명사 뒤라도 which 고르기"
+    },
+    {
+      "id": "m3-g04-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Jiho always helps his classmates, ___ is why everyone likes him.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "it"
+      ],
+      "answer": 2,
+      "explanation": "앞 문장 전체를 받아 '그것이 ~한 이유'라 which is why예요.",
+      "trap": ", that is why, , what is why 쓰기"
+    },
+    {
+      "id": "m3-g04-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The author, ___ books have sold millions of copies, lives in a small village.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answer": 3,
+      "explanation": "'그 작가의 책'이라 소유격 whose예요. 뒤에 명사 books가 바로 와요.",
+      "trap": "사람이라서 who 고르기"
+    },
+    {
+      "id": "m3-g04-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The musician ___ we had waited for an hour finally appeared. (전치사 + 관계대명사, 사람)",
+      "answers": [
+        "for whom"
+      ],
+      "explanation": "'그 음악가를 기다렸다'(wait for)라 for whom이에요.",
+      "trap": "for who, whom for 쓰기"
+    },
+    {
+      "id": "m3-g04-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Our flight was delayed for five hours, ___ meant we missed the tour. (앞 문장 전체)",
+      "answers": [
+        "which"
+      ],
+      "explanation": "앞 문장 전체(비행기가 늦어진 일)를 받으니 , which예요.",
+      "trap": "that, it 쓰기"
+    },
+    {
+      "id": "m3-g04-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The old man, ___ I had helped across the street, sent me a thank-you letter. (사람, 목적격, 계속적 용법)",
+      "answers": [
+        "whom",
+        "who"
+      ],
+      "explanation": "사람이고 helped의 목적어 자리라 whom(who)이에요. 콤마 뒤라 that은 못 써요.",
+      "trap": "that 쓰기, 생략하기"
+    },
+    {
+      "id": "m3-g04-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is the knife ___ Grandpa carves wooden toys. (전치사 + 관계대명사)",
+      "answers": [
+        "with which"
+      ],
+      "explanation": "'그 칼로 깎는다'라 with which예요.",
+      "trap": "which만 쓰기, with that 쓰기"
+    },
+    {
+      "id": "m3-g04-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 가수는 작년에 상을 받았는데, 이번 콘서트에서 노래할 것이다.",
+      "hint": "singer, who, win an award, last year, sing, concert",
+      "modelAnswers": [
+        "The singer, who won an award last year, will sing at this concert.",
+        "The singer, who won an award last year, is going to sing at this concert."
+      ],
+      "explanation": "계속적 용법 , who ~ ,를 주어 뒤에 넣어요. 상은 작년 일이라 won이에요.",
+      "trap": "콤마 뒤에 that 쓰기"
+    },
+    {
+      "id": "m3-g04-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 열쇠를 잃어버렸는데, 그것은 내가 문을 열 수 없다는 뜻이었다.",
+      "hint": "lose the key, which, mean, open the door",
+      "modelAnswers": [
+        "I lost the key, which meant I couldn't open the door.",
+        "I lost the key, which meant that I couldn't open the door.",
+        "I lost the key, which meant I could not open the door.",
+        "I lost the key, which meant that I could not open the door."
+      ],
+      "explanation": "앞 문장 전체를 받는 , which를 써요. 지난 일이라 meant, couldn't예요.",
+      "trap": ", that meant 쓰기"
+    },
+    {
+      "id": "m3-g04-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리가 이야기했던 그 선생님은 지금 미국에 계신다.",
+      "hint": "teacher, about whom, talk, in America",
+      "modelAnswers": [
+        "The teacher about whom we talked is in America now.",
+        "The teacher whom we talked about is in America now.",
+        "The teacher we talked about is in America now.",
+        "The teacher about whom we talked is now in America."
+      ],
+      "explanation": "전치사 about은 whom 앞이나 문장 끝에 와요. 주어는 The teacher라서 is예요.",
+      "trap": "about who, about that 쓰기"
+    },
+    {
+      "id": "m3-g04-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "꼬리가 짧은 그 개가 우리 개다.",
+      "hint": "dog, whose, tail, short",
+      "modelAnswers": [
+        "The dog whose tail is short is my dog.",
+        "The dog whose tail is short is ours.",
+        "The dog whose tail is short is our dog."
+      ],
+      "explanation": "'그 개의 꼬리'라 소유격 whose 뒤에 tail이 바로 와요. 주어는 The dog이에요.",
+      "trap": "which tail, whose its tail 쓰기"
+    }
+  ]
+}

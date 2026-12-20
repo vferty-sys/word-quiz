@@ -1,0 +1,291 @@
+{
+  "unitId": "m3-g10",
+  "level": "final",
+  "grade": "중3",
+  "title": "수동태 심화 · 종합",
+  "questions": [
+    {
+      "id": "m3-g10-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "All the windows ___ before you leave the classroom.",
+      "options": [
+        "must close",
+        "must be closed",
+        "must be close",
+        "must closed"
+      ],
+      "answer": 1,
+      "explanation": "창문은 '닫히는' 것이라 조동사 + be + 과거분사예요: must be closed.",
+      "trap": "능동 must close, be 뒤에 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A special lunch ___ for the volunteers by the villagers.",
+      "options": [
+        "prepared",
+        "was preparing",
+        "was prepared",
+        "were prepared"
+      ],
+      "answer": 2,
+      "explanation": "점심은 '준비된' 것이고 주어 A special lunch는 단수라 was prepared예요.",
+      "trap": "volunteers(복수)를 보고 were 고르기"
+    },
+    {
+      "id": "m3-g10-fmc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The secret was told ___ only a few people.",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "tell은 물건(the secret)을 주어로 한 수동태에서 사람 앞에 to를 써요.",
+      "trap": "make·buy처럼 for 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "A wooden chair was built ___ my little brother by Dad.",
+      "options": [
+        "to",
+        "of",
+        "at",
+        "for"
+      ],
+      "answer": 3,
+      "explanation": "build·make·buy는 물건 주어 수동태에서 사람 앞에 for를 써요.",
+      "trap": "give·tell처럼 to 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The windows were kept ___ all night because of the heat.",
+      "options": [
+        "open",
+        "opened",
+        "opening",
+        "to open"
+      ],
+      "answer": 0,
+      "explanation": "keep + 목적어 + open의 수동태라 목적격보어 open은 그대로 남아요.",
+      "trap": "be동사 뒤라서 과거분사 opened 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The kids were made ___ their toys before dinner.",
+      "options": [
+        "put away",
+        "to put away",
+        "putting away",
+        "put away by"
+      ],
+      "answer": 1,
+      "explanation": "사역동사 make의 수동태는 동사원형이 to부정사로 바뀌어요: were made to put away.",
+      "trap": "능동처럼 동사원형 put away 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Someone was heard ___ for help in the forest.",
+      "options": [
+        "shout",
+        "shouted",
+        "to shout",
+        "shouts"
+      ],
+      "answer": 2,
+      "explanation": "지각동사 hear의 수동태에서 동사원형은 to부정사가 돼요: was heard to shout.",
+      "trap": "능동처럼 동사원형 shout 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc08",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "The concert tickets must sold online.",
+        "A gift was bought to my teacher by our class.",
+        "The thief was seen run away.",
+        "The old castle can be visited only on weekends."
+      ],
+      "answer": 3,
+      "explanation": "조동사 수동태는 can be + 과거분사예요. 나머지는 must be sold, for my teacher, to run이에요.",
+      "trap": "be 빼기, buy에 to 쓰기, 지각동사 수동태에 동사원형 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc09",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Our team was given a second chance.",
+        "This medicine should be keep in a cool place.",
+        "The guests were asked to take off their shoes.",
+        "The map was shown to the tourists by the guide."
+      ],
+      "answer": 1,
+      "explanation": "조동사 + be 뒤에는 과거분사가 와요: should be kept.",
+      "trap": "be 뒤에 동사원형 keep 쓰기"
+    },
+    {
+      "id": "m3-g10-fmc10",
+      "type": "mc",
+      "instruction": "다음 문장을 물건을 주어로 해서 수동태로 바르게 바꾼 것을 고르세요.\nThe teacher showed us some old photos.",
+      "text": "",
+      "options": [
+        "Some old photos were shown to us by the teacher.",
+        "Some old photos were shown for us by the teacher.",
+        "Some old photos was shown to us by the teacher.",
+        "Some old photos showed to us by the teacher."
+      ],
+      "answer": 0,
+      "explanation": "show는 사람 앞에 to를 써요. 주어 photos가 복수라 were, 수동태라 be + 과거분사예요.",
+      "trap": "for 쓰기, was 쓰기, be 빼기"
+    },
+    {
+      "id": "m3-g10-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The bridge ___ was built 100 years ago is still used today.",
+      "options": [
+        "who",
+        "where",
+        "what",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "선행사가 사물(The bridge)이고 was built의 주어라 which(that)예요.",
+      "trap": "장소라서 where 고르기"
+    },
+    {
+      "id": "m3-g10-fmc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "All students are expected ___ on time.",
+      "options": [
+        "to arrive",
+        "arrive",
+        "arriving",
+        "arrived"
+      ],
+      "answer": 0,
+      "explanation": "expect + 목적어 + to부정사의 수동태라 be expected to arrive예요.",
+      "trap": "be동사 뒤라서 과거분사 arrived 쓰기"
+    },
+    {
+      "id": "m3-g10-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The results of the contest ___ on the school website tomorrow. (will, post)",
+      "answers": [
+        "will be posted"
+      ],
+      "explanation": "결과는 '게시되는' 것이라 will be + 과거분사예요.",
+      "trap": "will post, will be post 쓰기"
+    },
+    {
+      "id": "m3-g10-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Many questions were asked ___ the speaker after the talk. (알맞은 전치사)",
+      "answers": [
+        "of"
+      ],
+      "explanation": "ask는 물건(questions)을 주어로 한 수동태에서 사람 앞에 of를 써요.",
+      "trap": "to, for 쓰기"
+    },
+    {
+      "id": "m3-g10-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The kids were made ___ in a line by the guide. (stand)",
+      "answers": [
+        "to stand"
+      ],
+      "explanation": "사역동사 make의 수동태라 동사원형 stand가 to stand가 돼요.",
+      "trap": "stand, standing 쓰기"
+    },
+    {
+      "id": "m3-g10-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The cat was found ___ under the car. (sleep, 하고 있는 중인 모양으로)",
+      "answers": [
+        "sleeping"
+      ],
+      "explanation": "find + 목적어 + -ing의 수동태라 목적격보어 sleeping이 그대로 남아요.",
+      "trap": "slept, to sleep 쓰기"
+    },
+    {
+      "id": "m3-g10-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 고장 난 엘리베이터는 즉시 수리되어야 한다.",
+      "hint": "broken elevator, must, repair, right away",
+      "modelAnswers": [
+        "The broken elevator must be repaired right away.",
+        "The broken elevator must be fixed right away.",
+        "The broken elevator should be repaired right away.",
+        "The broken elevator should be fixed right away.",
+        "The broken elevator has to be repaired right away."
+      ],
+      "explanation": "엘리베이터는 '수리되는' 것이라 must be + 과거분사예요.",
+      "trap": "must repair, must be repair 쓰기"
+    },
+    {
+      "id": "m3-g10-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "냉장고 안의 음식은 신선하게 유지된다.",
+      "hint": "food, in the fridge, keep, fresh (수동태로)",
+      "modelAnswers": [
+        "The food in the fridge is kept fresh.",
+        "The food in the refrigerator is kept fresh.",
+        "Food in the fridge is kept fresh."
+      ],
+      "explanation": "keep + 목적어 + fresh의 수동태라 fresh는 그대로 남아요: is kept fresh.",
+      "trap": "is kept freshly, keeps fresh 쓰기"
+    },
+    {
+      "id": "m3-g10-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 아이들은 한 원어민 선생님에게 노래를 배웠다.",
+      "hint": "children, teach, a song, a native speaker (수동태로)",
+      "modelAnswers": [
+        "The children were taught a song by a native speaker.",
+        "A song was taught to the children by a native speaker.",
+        "The children were taught a song by a native English teacher."
+      ],
+      "explanation": "teach는 사람 주어 수동태(were taught a song)와 물건 주어 수동태(was taught to)가 모두 돼요.",
+      "trap": "were teached, was taught for 쓰기"
+    },
+    {
+      "id": "m3-g10-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "방문객들은 사진을 찍는 것이 허락되지 않는다.",
+      "hint": "Visitors, allow, take pictures (수동태로)",
+      "modelAnswers": [
+        "Visitors are not allowed to take pictures.",
+        "Visitors aren't allowed to take pictures.",
+        "Visitors are not allowed to take photos.",
+        "Visitors aren't allowed to take photos."
+      ],
+      "explanation": "allow + 목적어 + to부정사의 수동태라 be not allowed to + 동사원형이에요.",
+      "trap": "are not allowed taking, don't allowed 쓰기"
+    }
+  ]
+}

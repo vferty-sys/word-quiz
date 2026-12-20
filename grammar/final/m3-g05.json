@@ -1,0 +1,286 @@
+{
+  "unitId": "m3-g05",
+  "level": "final",
+  "grade": "중3",
+  "title": "분사구문 · 종합",
+  "questions": [
+    {
+      "id": "m3-g05-fmc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the last train, we had to take a taxi home.",
+      "options": [
+        "Missed",
+        "To miss",
+        "Missing",
+        "We missing"
+      ],
+      "answer": 2,
+      "explanation": "'마지막 기차를 놓쳐서'라 같은 주어 we와 접속사를 빼고 Missing으로 시작해요.",
+      "trap": "과거라서 Missed 쓰기, 주어를 남기기"
+    },
+    {
+      "id": "m3-g05-fmc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ in a dark room for days, the plants turned yellow.",
+      "options": [
+        "Keeping",
+        "Kept",
+        "Keep",
+        "Being keep"
+      ],
+      "answer": 1,
+      "explanation": "식물이 어두운 방에 '두어진' 것(수동)이라 (Being) Kept예요.",
+      "trap": "능동 Keeping 고르기"
+    },
+    {
+      "id": "m3-g05-fmc03",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nBecause Minsu didn't understand the question, he asked the teacher to repeat it.",
+      "text": "",
+      "options": [
+        "Not understanding the question, Minsu asked the teacher to repeat it.",
+        "Understanding not the question, Minsu asked the teacher to repeat it.",
+        "Didn't understanding the question, Minsu asked the teacher to repeat it.",
+        "Not understood the question, Minsu asked the teacher to repeat it."
+      ],
+      "answer": 0,
+      "explanation": "부정 분사구문은 Not을 분사 앞에 두어요: Not understanding.",
+      "trap": "not을 뒤에 두거나 Didn't를 남기기"
+    },
+    {
+      "id": "m3-g05-fmc04",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Shocked by the price, Mina put the bag back.",
+        "Cleaning his room, Jun found his old diary.",
+        "Opening the gift box, a puppy jumped out.",
+        "Holding her breath, Jisu dived into the water."
+      ],
+      "answer": 2,
+      "explanation": "상자를 연 사람과 뛰어나온 강아지는 주어가 달라요. 주어가 다르면 그대로 빼지 못해요.",
+      "trap": "앞뒤 주어가 같은지 확인하지 않기"
+    },
+    {
+      "id": "m3-g05-fmc05",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Finished the race, he lay on the grass.",
+        "Surrounded by fans, the actor smiled and waved.",
+        "Wear a helmet, you will be safer.",
+        "Brushing her teeth, the phone rang."
+      ],
+      "answer": 1,
+      "explanation": "배우가 팬들에게 '둘러싸인' 것(수동)이라 Surrounded예요.",
+      "trap": "능동인데 과거분사 쓰기, 주어가 다른데 분사구문 쓰기"
+    },
+    {
+      "id": "m3-g05-fmc06",
+      "type": "mc",
+      "instruction": "다음 문장의 뜻으로 알맞은 것을 고르세요.\nPracticing every day, you will become a great dancer.",
+      "text": "",
+      "options": [
+        "매일 연습하면, 너는 훌륭한 댄서가 될 것이다.",
+        "매일 연습했지만, 너는 훌륭한 댄서가 될 것이다.",
+        "매일 연습하기 위해, 너는 훌륭한 댄서가 될 것이다.",
+        "매일 연습한 후에, 너는 훌륭한 댄서였다."
+      ],
+      "answer": 0,
+      "explanation": "뒤에 will become이 있어 '~하면'(조건)의 뜻이에요.",
+      "trap": "분사구문을 늘 '~해서'나 '~하기 위해'로 해석하기"
+    },
+    {
+      "id": "m3-g05-fmc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Grandpa sat by the fire, ___ stories about his childhood.",
+      "options": [
+        "told",
+        "to tell",
+        "tells",
+        "telling"
+      ],
+      "answer": 3,
+      "explanation": "'이야기를 하면서'(동시동작)라 telling이에요. 할아버지가 직접 하는 것이라 능동이에요.",
+      "trap": "앞의 sat에 맞춰 과거형 told 쓰기"
+    },
+    {
+      "id": "m3-g05-fmc08",
+      "type": "mc",
+      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
+      "text": "",
+      "options": [
+        "___ by the loud thunder, the baby woke up. (frighten)",
+        "___ the letter, she began to cry. (read)",
+        "___ in 1950, the school has a long history. (open)",
+        "___ with care, this vase can last for years. (handle)"
+      ],
+      "answer": 1,
+      "explanation": "그녀가 편지를 '읽는' 것이라 Reading이에요. 나머지는 '~된'이라 과거분사예요.",
+      "trap": "모두 과거분사라고 생각하기"
+    },
+    {
+      "id": "m3-g05-fmc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ closer to the window, I noticed that someone had broken the lock.",
+      "options": [
+        "Got",
+        "Gotten",
+        "Getting",
+        "To got"
+      ],
+      "answer": 2,
+      "explanation": "'창문에 가까이 가서'라 내가 하는 일이니 Getting이에요.",
+      "trap": "과거 문장이라 Got으로 시작하기"
+    },
+    {
+      "id": "m3-g05-fmc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ by the strange sound, the cat hid under the bed.",
+      "options": [
+        "Scaring",
+        "Scared",
+        "Scare",
+        "Being scaring"
+      ],
+      "answer": 1,
+      "explanation": "고양이가 소리에 '겁먹은' 것(수동)이라 (Being) Scared예요.",
+      "trap": "능동 Scaring 고르기"
+    },
+    {
+      "id": "m3-g05-fmc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ too much at lunch, Junho felt sleepy in class.",
+      "options": [
+        "Eaten",
+        "Eat",
+        "Ate",
+        "Eating"
+      ],
+      "answer": 3,
+      "explanation": "준호가 '많이 먹어서'라 능동 Eating이에요. 지난 일이라도 분사는 -ing예요.",
+      "trap": "지난 일이라 Ate, 과거분사 Eaten 쓰기"
+    },
+    {
+      "id": "m3-g05-fmc12",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nAs the cake was decorated with strawberries, it looked delicious.",
+      "text": "",
+      "options": [
+        "Decorating with strawberries, the cake looked delicious.",
+        "Decorated with strawberries, the cake looked delicious.",
+        "Being decorating with strawberries, the cake looked delicious.",
+        "Decorated with strawberries, it the cake looked delicious."
+      ],
+      "answer": 1,
+      "explanation": "케이크가 '장식된' 것이라 Being을 빼고 Decorated로 시작해요.",
+      "trap": "능동 Decorating 쓰기, 주어를 두 번 쓰기"
+    },
+    {
+      "id": "m3-g05-fsa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ by the bad news, Jina couldn't say a word. (shock)",
+      "answers": [
+        "Shocked",
+        "Being shocked"
+      ],
+      "explanation": "지나가 나쁜 소식에 '충격받은' 것(수동)이라 (Being) Shocked예요.",
+      "trap": "Shocking 쓰기"
+    },
+    {
+      "id": "m3-g05-fsa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ a deep breath, the diver jumped into the sea. (take)",
+      "answers": [
+        "Taking"
+      ],
+      "explanation": "'숨을 깊이 쉬고'라 잠수부가 하는 일이라 Taking이에요.",
+      "trap": "Took, Taken 쓰기"
+    },
+    {
+      "id": "m3-g05-fsa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ his glasses, Grandpa couldn't read the menu. (wear, 부정으로)",
+      "answers": [
+        "Not wearing"
+      ],
+      "explanation": "부정 분사구문은 Not + -ing예요: Not wearing.",
+      "trap": "Wearing not, Didn't wearing 쓰기"
+    },
+    {
+      "id": "m3-g05-fsa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Mom stood at the door, ___ for my answer. (wait)",
+      "answers": [
+        "waiting"
+      ],
+      "explanation": "'기다리면서'(동시동작)라 waiting이에요.",
+      "trap": "waited, to wait 쓰기"
+    },
+    {
+      "id": "m3-g05-fwr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "할머니께 받은 것이라서, 이 반지는 나에게 특별하다.",
+      "hint": "Given, grandmother, ring, special",
+      "modelAnswers": [
+        "Given to me by my grandmother, this ring is special to me.",
+        "Given by my grandmother, this ring is special to me.",
+        "Given to me by my grandma, this ring is special to me."
+      ],
+      "explanation": "반지가 '주어진' 것이라 Being을 빼고 Given으로 시작해요.",
+      "trap": "Giving으로 시작하기"
+    },
+    {
+      "id": "m3-g05-fwr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "박수를 치면서, 팬들은 그 팀을 응원했다.",
+      "hint": "clap their hands, fans, cheer for",
+      "modelAnswers": [
+        "Clapping their hands, the fans cheered for the team.",
+        "The fans cheered for the team, clapping their hands."
+      ],
+      "explanation": "'박수를 치면서'(동시동작)는 Clapping their hands예요.",
+      "trap": "Clapped their hands로 시작하기"
+    },
+    {
+      "id": "m3-g05-fwr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "조심스럽게 운전하면, 너는 사고를 피할 수 있다.",
+      "hint": "Drive, carefully, avoid, accidents (분사구문으로)",
+      "modelAnswers": [
+        "Driving carefully, you can avoid accidents.",
+        "Driving carefully, you can avoid an accident."
+      ],
+      "explanation": "'~하면'(조건)도 분사구문으로 써요: Driving carefully.",
+      "trap": "Drive carefully, you can ~처럼 쓰기"
+    },
+    {
+      "id": "m3-g05-fwr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "배가 고프지 않아서, 그는 저녁을 걸렀다.",
+      "hint": "Not, hungry, skip dinner (분사구문으로)",
+      "modelAnswers": [
+        "Not being hungry, he skipped dinner.",
+        "Not feeling hungry, he skipped dinner."
+      ],
+      "explanation": "부정 분사구문은 Not을 맨 앞에 두어요: Not being hungry.",
+      "trap": "Being not hungry, Not hungry being 쓰기"
+    }
+  ]
+}
