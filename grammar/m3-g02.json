@@ -1,0 +1,690 @@
+{
+  "id": "m3-g02",
+  "grade": "중3",
+  "order": 2,
+  "title": "관계대명사 what",
+  "topics": [
+    "what = the thing(s) which (~하는 것)",
+    "what이 이끄는 말의 자리 (주어·목적어·보어)",
+    "what과 that·which 구별",
+    "what을 쓴 표현"
+  ],
+  "concept": {
+    "summary": "관계대명사 what은 선행사를 품고 있어서 '~하는 것'이라는 뜻이에요. what = the thing(s) which(that)로 바꿀 수 있어요.",
+    "points": [
+      "what = the thing(s) which → What I want is a new bike. (= The thing which I want)",
+      "what 앞에는 선행사(명사)가 없어요. 선행사가 있으면 which나 that을 써요 → the book which I read / what I read",
+      "what이 이끄는 말은 문장에서 주어·목적어·보어가 돼요 → What he said is true. / I believe what he said. / This is what I need.",
+      "what이 주어로 쓰이면 동사는 보통 단수 → What I need is your help.",
+      "that은 '~라는 것'(접속사)으로 뒤에 빠진 것 없는 문장, what은 뒤 문장에 목적어나 주어가 빠져 있어요 → I know that he is kind. / I know what he wants.",
+      "의문사 what(무엇)과 모양이 같아요. '~하는 것'으로 풀리면 관계대명사예요"
+    ],
+    "examples": [
+      {
+        "en": "What I want is a cup of hot chocolate.",
+        "ko": "내가 원하는 것은 뜨거운 코코아 한 잔이다."
+      },
+      {
+        "en": "Don't believe what he says.",
+        "ko": "그가 말하는 것을 믿지 마라."
+      },
+      {
+        "en": "This is what I bought yesterday.",
+        "ko": "이것이 내가 어제 산 것이다."
+      },
+      {
+        "en": "Show me what you have in your hand.",
+        "ko": "네가 손에 가진 것을 나에게 보여 줘."
+      },
+      {
+        "en": "What she told me was surprising.",
+        "ko": "그녀가 나에게 말한 것은 놀라웠다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m3-g02-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ I want is a new bike.",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "Who"
+      ],
+      "answer": 0,
+      "explanation": "'내가 원하는 것'이라 선행사를 품은 what이에요."
+    },
+    {
+      "id": "m3-g02-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is ___ I bought at the market.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "앞에 선행사가 없고 '내가 산 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is the bag ___ I bought at the market.",
+      "options": [
+        "what",
+        "who",
+        "which",
+        "whose"
+      ],
+      "answer": 2,
+      "explanation": "선행사 the bag이 있으니 what이 아니라 which예요."
+    },
+    {
+      "id": "m3-g02-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Don't believe ___ he says.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 3,
+      "explanation": "believe의 목적어 '그가 말하는 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ she said was true.",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "Whose"
+      ],
+      "answer": 0,
+      "explanation": "'그녀가 말한 것'이 주어라 What이에요. said의 목적어가 빠져 있어요."
+    },
+    {
+      "id": "m3-g02-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I can't understand ___ you mean.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "mean의 목적어가 빠져 있고 '네가 뜻하는 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I know ___ he is honest.",
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "뒤 문장에 빠진 것이 없으니 '~라는 것'의 접속사 that이에요."
+    },
+    {
+      "id": "m3-g02-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "What I need ___ a good rest.",
+      "options": [
+        "are",
+        "be",
+        "am",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "what이 이끄는 주어는 단수로 받아서 is예요."
+    },
+    {
+      "id": "m3-g02-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Tell me ___ you saw last night.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "saw의 목적어가 빠져 있고 '네가 본 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The thing ___ I like most is music.",
+      "options": [
+        "what",
+        "that",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "선행사 The thing이 있으니 what이 아니라 that이에요."
+    },
+    {
+      "id": "m3-g02-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Thank you for ___ you did for me.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "전치사 for 뒤의 '네가 해 준 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ made me happy was her smile.",
+      "options": [
+        "That",
+        "Who",
+        "Whose",
+        "What"
+      ],
+      "answer": 3,
+      "explanation": "'나를 행복하게 한 것'이라 What이에요. what이 made의 주어 역할을 해요."
+    },
+    {
+      "id": "m3-g02-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He gave me ___ I wanted.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "gave의 직접목적어 '내가 원한 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I believe ___ you are right.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "뒤 문장(you are right)에 빠진 것이 없으니 that이에요."
+    },
+    {
+      "id": "m3-g02-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Did you hear ___ the teacher said?",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "whom"
+      ],
+      "answer": 2,
+      "explanation": "said의 목적어가 빠져 있고 '선생님이 말씀하신 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Is this the movie ___ you told me about?",
+      "options": [
+        "what",
+        "who",
+        "whose",
+        "that"
+      ],
+      "answer": 3,
+      "explanation": "선행사 the movie가 있으니 that이에요."
+    },
+    {
+      "id": "m3-g02-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you need is more sleep.",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "Who"
+      ],
+      "answer": 0,
+      "explanation": "'네가 필요한 것'이 주어라 What이에요."
+    },
+    {
+      "id": "m3-g02-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She showed me ___ was in the box.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "선행사가 없고 '상자 안에 있던 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Everything ___ he said was true.",
+      "options": [
+        "what",
+        "whose",
+        "that",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "선행사 Everything이 있으니 that이에요."
+    },
+    {
+      "id": "m3-g02-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "This is not ___ I ordered.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 3,
+      "explanation": "'내가 주문한 것'이라 보어 자리에 what이에요."
+    },
+    {
+      "id": "m3-g02-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'm sorry for ___ I said yesterday.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "전치사 for 뒤의 '내가 어제 말한 것'이라 what이에요."
+    },
+    {
+      "id": "m3-g02-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "What they want ___ a bigger house.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "what이 이끄는 주어는 단수로 받아서 is예요."
+    },
+    {
+      "id": "m3-g02-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What I want is a new phone.",
+        "I don't understand what you said.",
+        "This is the thing what I wanted.",
+        "Tell me what you need."
+      ],
+      "answer": 2,
+      "explanation": "선행사 the thing이 있으니 what이 아니라 that(which)이에요."
+    },
+    {
+      "id": "m3-g02-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What he said was funny.",
+        "This is what I made.",
+        "She gave me what I needed.",
+        "I know what he is a doctor."
+      ],
+      "answer": 3,
+      "explanation": "뒤 문장(he is a doctor)에 빠진 것이 없으니 what이 아니라 that이에요."
+    },
+    {
+      "id": "m3-g02-mc25",
+      "type": "mc",
+      "instruction": "'내가 필요한 것은 너의 도움이다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "What I need is your help.",
+        "What I need are your help.",
+        "That I need is your help.",
+        "Which I need is your help."
+      ],
+      "answer": 0,
+      "explanation": "'내가 필요한 것'은 What I need이고 단수로 받아 is예요."
+    },
+    {
+      "id": "m3-g02-mc26",
+      "type": "mc",
+      "instruction": "'네가 가진 것을 나에게 보여 줘.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Show me that you have.",
+        "Show me what you have.",
+        "Show me which you have.",
+        "Show me what do you have."
+      ],
+      "answer": 1,
+      "explanation": "'네가 가진 것'은 what + 주어 + 동사예요."
+    },
+    {
+      "id": "m3-g02-mc27",
+      "type": "mc",
+      "instruction": "관계대명사 what과 바꿔 쓸 수 있는 말을 고르세요.",
+      "text": "",
+      "options": [
+        "the person who",
+        "the reason why",
+        "the thing which",
+        "the place where"
+      ],
+      "answer": 2,
+      "explanation": "what = the thing(s) which(that)예요."
+    },
+    {
+      "id": "m3-g02-mc28",
+      "type": "mc",
+      "instruction": "what이 '~하는 것'이라는 뜻(관계대명사)으로 쓰인 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "What is your name?",
+        "What time is it now?",
+        "What do you want for lunch?",
+        "What you said made me sad."
+      ],
+      "answer": 3,
+      "explanation": "첫 문장의 What은 '네가 말한 것'이라 관계대명사예요. 나머지는 '무엇'이라는 의문사예요."
+    },
+    {
+      "id": "m3-g02-mc29",
+      "type": "mc",
+      "instruction": "선행사 없이 관계대명사 what을 쓴 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She bought what she wanted.",
+        "She bought the dress which she wanted.",
+        "She bought the dress that she wanted.",
+        "She bought the dress she wanted."
+      ],
+      "answer": 0,
+      "explanation": "선행사 없이 what만으로 '그녀가 원한 것'을 나타내요. 나머지는 선행사 the dress가 있어요."
+    },
+    {
+      "id": "m3-g02-mc30",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nWhat I lost was my wallet.",
+      "text": "",
+      "options": [
+        "The thing what I lost was my wallet.",
+        "The thing that I lost was my wallet.",
+        "What I lost were my wallet.",
+        "That I lost was my wallet."
+      ],
+      "answer": 1,
+      "explanation": "What I lost = The thing that I lost예요."
+    },
+    {
+      "id": "m3-g02-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ I want for my birthday is a camera. (~하는 것)",
+      "answers": [
+        "What"
+      ],
+      "explanation": "'내가 원하는 것'은 What이에요."
+    },
+    {
+      "id": "m3-g02-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I don't remember ___ she said. (~하는 것)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "'그녀가 말한 것'은 what이에요."
+    },
+    {
+      "id": "m3-g02-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "This is ___ I made for you. (~하는 것)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "'내가 만든 것'은 what이에요."
+    },
+    {
+      "id": "m3-g02-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "What he needs ___ some water. (be를 알맞은 형태로, 현재)",
+      "answers": [
+        "is"
+      ],
+      "explanation": "what이 이끄는 주어는 단수라 is예요."
+    },
+    {
+      "id": "m3-g02-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The thing ___ I like most is reading. (관계대명사, what 말고)",
+      "answers": [
+        "that",
+        "which"
+      ],
+      "explanation": "선행사 The thing이 있으니 that(which)이에요."
+    },
+    {
+      "id": "m3-g02-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I think ___ she is very kind. (~라는 것)",
+      "answers": [
+        "that"
+      ],
+      "explanation": "뒤 문장에 빠진 것이 없으니 접속사 that이에요."
+    },
+    {
+      "id": "m3-g02-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Thank you for ___ you have done for us. (~하는 것)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "'네가 우리에게 해 준 것'은 what이에요."
+    },
+    {
+      "id": "m3-g02-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Tell me ___ happened yesterday. (~하는 것)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "'어제 일어난 일'은 what이에요. what이 주어 역할을 해요."
+    },
+    {
+      "id": "m3-g02-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "What you said ___ me angry yesterday. (make를 알맞은 형태로)",
+      "answers": [
+        "made"
+      ],
+      "explanation": "어제 일이라 과거형 made예요."
+    },
+    {
+      "id": "m3-g02-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I'll do ___ I can. (~하는 것)",
+      "answers": [
+        "what"
+      ],
+      "explanation": "'내가 할 수 있는 것'은 what이에요."
+    },
+    {
+      "id": "m3-g02-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 원하는 것은 새 노트북이다.",
+      "hint": "what, want, a new laptop",
+      "modelAnswers": [
+        "What I want is a new laptop."
+      ],
+      "explanation": "'내가 원하는 것'은 What I want이고 단수로 받아 is예요."
+    },
+    {
+      "id": "m3-g02-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그가 말한 것은 사실이었다.",
+      "hint": "what, say, true",
+      "modelAnswers": [
+        "What he said was true."
+      ],
+      "explanation": "'그가 말한 것'은 What he said예요."
+    },
+    {
+      "id": "m3-g02-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 네가 뜻하는 것을 이해하지 못하겠다.",
+      "hint": "understand, what, mean",
+      "modelAnswers": [
+        "I don't understand what you mean.",
+        "I do not understand what you mean.",
+        "I can't understand what you mean.",
+        "I cannot understand what you mean."
+      ],
+      "explanation": "'네가 뜻하는 것'은 what you mean이에요."
+    },
+    {
+      "id": "m3-g02-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "이것이 내가 어제 산 것이다.",
+      "hint": "this, what, buy, yesterday",
+      "modelAnswers": [
+        "This is what I bought yesterday."
+      ],
+      "explanation": "'내가 산 것'은 what I bought예요."
+    },
+    {
+      "id": "m3-g02-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "네가 손에 가진 것을 나에게 보여 줘.",
+      "hint": "show, what, have, in your hand",
+      "modelAnswers": [
+        "Show me what you have in your hand.",
+        "Please show me what you have in your hand."
+      ],
+      "explanation": "'네가 가진 것'은 what you have예요."
+    },
+    {
+      "id": "m3-g02-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나를 놀라게 한 것은 그의 목소리였다.",
+      "hint": "what, surprise, his voice",
+      "modelAnswers": [
+        "What surprised me was his voice."
+      ],
+      "explanation": "what이 surprised의 주어 역할을 해요."
+    },
+    {
+      "id": "m3-g02-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "네가 해 준 것에 대해 고마워.",
+      "hint": "thank, for, what, do for me",
+      "modelAnswers": [
+        "Thank you for what you did for me.",
+        "Thank you for what you have done for me.",
+        "Thanks for what you did for me."
+      ],
+      "explanation": "전치사 for 뒤에 what + 주어 + 동사예요."
+    },
+    {
+      "id": "m3-g02-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "네가 필요한 것은 휴식이다.",
+      "hint": "what, need, rest",
+      "modelAnswers": [
+        "What you need is rest.",
+        "What you need is a rest.",
+        "What you need is some rest."
+      ],
+      "explanation": "'네가 필요한 것'은 What you need예요."
+    },
+    {
+      "id": "m3-g02-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 내가 그녀에게 준 것을 좋아했다.",
+      "hint": "like, what, give her",
+      "modelAnswers": [
+        "She liked what I gave her.",
+        "She liked what I had given her."
+      ],
+      "explanation": "'내가 그녀에게 준 것'은 what I gave her예요."
+    },
+    {
+      "id": "m3-g02-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "오늘 할 수 있는 일을 내일로 미루지 마라.",
+      "hint": "put off, what, can do today, until tomorrow",
+      "modelAnswers": [
+        "Don't put off until tomorrow what you can do today.",
+        "Do not put off until tomorrow what you can do today.",
+        "Don't put off what you can do today until tomorrow.",
+        "Do not put off what you can do today until tomorrow."
+      ],
+      "explanation": "'오늘 할 수 있는 것'은 what you can do today예요."
+    }
+  ]
+}

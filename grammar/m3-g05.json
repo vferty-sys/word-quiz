@@ -1,0 +1,690 @@
+{
+  "id": "m3-g05",
+  "grade": "중3",
+  "order": 5,
+  "title": "분사구문",
+  "topics": [
+    "분사구문 만드는 법 (접속사·같은 주어 빼고 -ing)",
+    "분사구문의 뜻 (때, 이유, 동시동작, 조건)",
+    "부정 분사구문 (Not + -ing)",
+    "수동의 분사구문 ((Being) + 과거분사)"
+  ],
+  "concept": {
+    "summary": "분사구문은 '접속사 + 주어 + 동사'를 분사(-ing)로 짧게 줄인 말이에요. 때, 이유, 동시동작(~하면서), 조건의 뜻으로 써요.",
+    "points": [
+      "만드는 법: ① 접속사를 지우고 ② 뒤 문장과 같은 주어를 지우고 ③ 동사를 -ing로 → When I walked home, I met Tom. → Walking home, I met Tom.",
+      "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick",
+      "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
+      "부정은 분사 앞에 Not → Not knowing the answer, I kept quiet. (Don't knowing ✗)",
+      "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard.",
+      "분사구문의 주어는 뒤 문장의 주어와 같아요 → Seen from the sky, the island looks like a heart. (섬이 '보이는' 것)"
+    ],
+    "examples": [
+      {
+        "en": "Walking home, I met an old friend.",
+        "ko": "집에 걸어가다가 나는 옛 친구를 만났다."
+      },
+      {
+        "en": "Feeling tired, she went to bed early.",
+        "ko": "피곤해서 그녀는 일찍 잤다."
+      },
+      {
+        "en": "Listening to music, he did his homework.",
+        "ko": "음악을 들으면서 그는 숙제를 했다."
+      },
+      {
+        "en": "Not knowing what to say, I just smiled.",
+        "ko": "무슨 말을 할지 몰라서 나는 그냥 웃었다."
+      },
+      {
+        "en": "Written in easy English, the book is easy to read.",
+        "ko": "쉬운 영어로 쓰여 있어서 그 책은 읽기 쉽다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m3-g05-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ home, I met an old friend.",
+      "options": [
+        "Walking",
+        "Walked",
+        "Walk",
+        "To walking"
+      ],
+      "answer": 0,
+      "explanation": "'내가 걸어가다가'라 능동이고 -ing로 시작해요."
+    },
+    {
+      "id": "m3-g05-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ tired, I went to bed early.",
+      "options": [
+        "Felt",
+        "Feeling",
+        "Feel",
+        "Feels"
+      ],
+      "answer": 1,
+      "explanation": "'내가 피곤함을 느껴서'라 능동이고 -ing로 시작해요."
+    },
+    {
+      "id": "m3-g05-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ in easy English, the book is easy to read.",
+      "options": [
+        "Writing",
+        "Write",
+        "Written",
+        "Wrote"
+      ],
+      "answer": 2,
+      "explanation": "책이 '쓰인' 것이라 과거분사 Written이에요."
+    },
+    {
+      "id": "m3-g05-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the answer, I kept quiet.",
+      "options": [
+        "Knowing not",
+        "Don't knowing",
+        "Not known",
+        "Not knowing"
+      ],
+      "answer": 3,
+      "explanation": "부정 분사구문은 Not + -ing예요."
+    },
+    {
+      "id": "m3-g05-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She sat on the sofa, ___ a book.",
+      "options": [
+        "reading",
+        "read",
+        "reads",
+        "to reading"
+      ],
+      "answer": 0,
+      "explanation": "'책을 읽으면서'라 동시동작의 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the window, he saw a rainbow.",
+      "options": [
+        "Opened",
+        "Opening",
+        "Open",
+        "Opens"
+      ],
+      "answer": 1,
+      "explanation": "'그가 창문을 열었을 때'라 능동이고 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ from the mountain, the city looks beautiful.",
+      "options": [
+        "Seeing",
+        "See",
+        "Seen",
+        "Saw"
+      ],
+      "answer": 2,
+      "explanation": "도시가 '보이는' 것이라 과거분사 Seen이에요."
+    },
+    {
+      "id": "m3-g05-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ sick, he didn't go to school.",
+      "options": [
+        "Been",
+        "Be",
+        "Is",
+        "Being"
+      ],
+      "answer": 3,
+      "explanation": "Because he was sick에서 was가 Being이 돼요."
+    },
+    {
+      "id": "m3-g05-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the bus, I called my mom.",
+      "options": [
+        "Getting off",
+        "Got off",
+        "Get off",
+        "Gets off"
+      ],
+      "answer": 0,
+      "explanation": "'버스에서 내리면서(내린 뒤)'라 능동이고 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ to music, she cleaned her room.",
+      "options": [
+        "Listened",
+        "Listening",
+        "Listen",
+        "Listens"
+      ],
+      "answer": 1,
+      "explanation": "'음악을 들으면서'라 동시동작의 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ by many people, the singer is very famous.",
+      "options": [
+        "Loving",
+        "Love",
+        "Loved",
+        "Loves"
+      ],
+      "answer": 2,
+      "explanation": "가수가 '사랑받는' 것이라 과거분사 Loved예요."
+    },
+    {
+      "id": "m3-g05-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He walked into the room, ___ a song.",
+      "options": [
+        "sang",
+        "sung",
+        "sings",
+        "singing"
+      ],
+      "answer": 3,
+      "explanation": "'노래를 부르면서'라 동시동작의 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ hard, you will pass the test.",
+      "options": [
+        "Studying",
+        "Studied",
+        "Study",
+        "Studies"
+      ],
+      "answer": 0,
+      "explanation": "'열심히 공부하면'이라 조건의 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ what to say, I just smiled.",
+      "options": [
+        "Knowing not",
+        "Not knowing",
+        "Not knew",
+        "Don't know"
+      ],
+      "answer": 1,
+      "explanation": "부정 분사구문은 Not + -ing예요."
+    },
+    {
+      "id": "m3-g05-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ the news, she started to cry.",
+      "options": [
+        "Heard",
+        "Hear",
+        "Hearing",
+        "Hears"
+      ],
+      "answer": 2,
+      "explanation": "'그녀가 소식을 듣고'라 능동이고 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ in 1990, the building is very old.",
+      "options": [
+        "Building",
+        "Build",
+        "Builds",
+        "Built"
+      ],
+      "answer": 3,
+      "explanation": "건물이 '지어진' 것이라 과거분사 Built예요."
+    },
+    {
+      "id": "m3-g05-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ home, I found the door open.",
+      "options": [
+        "Arriving",
+        "Arrived",
+        "Arrive",
+        "To arriving"
+      ],
+      "answer": 0,
+      "explanation": "When I arrived home을 줄이면 Arriving home이에요."
+    },
+    {
+      "id": "m3-g05-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ hungry, he ate two sandwiches.",
+      "options": [
+        "Been",
+        "Being",
+        "Be",
+        "Was"
+      ],
+      "answer": 1,
+      "explanation": "Because he was hungry에서 was가 Being이 돼요."
+    },
+    {
+      "id": "m3-g05-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ right, you will see the post office.",
+      "options": [
+        "Turned",
+        "Turn to",
+        "Turning",
+        "Turns"
+      ],
+      "answer": 2,
+      "explanation": "If you turn right를 줄이면 Turning right예요."
+    },
+    {
+      "id": "m3-g05-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Smiling brightly, she ___ hello.",
+      "options": [
+        "saying",
+        "to say",
+        "said to",
+        "said"
+      ],
+      "answer": 3,
+      "explanation": "분사구문 뒤에는 주어 + 동사(said)가 와요."
+    },
+    {
+      "id": "m3-g05-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ in a hurry, the letter had many mistakes.",
+      "options": [
+        "Written",
+        "Writing",
+        "Write",
+        "Wrote"
+      ],
+      "answer": 0,
+      "explanation": "편지가 '쓰인' 것이라 과거분사 Written이에요."
+    },
+    {
+      "id": "m3-g05-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ dinner, we talked about the trip.",
+      "options": [
+        "Had",
+        "Having",
+        "Have",
+        "Has"
+      ],
+      "answer": 1,
+      "explanation": "'저녁을 먹으면서'라 동시동작의 -ing예요."
+    },
+    {
+      "id": "m3-g05-mc23",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nWhen I opened the box, I found a letter.",
+      "text": "",
+      "options": [
+        "Opened the box, I found a letter.",
+        "I opening the box, I found a letter.",
+        "Opening the box, I found a letter.",
+        "Open the box, I found a letter."
+      ],
+      "answer": 2,
+      "explanation": "접속사 When과 같은 주어 I를 지우고 opened를 Opening으로 바꿔요."
+    },
+    {
+      "id": "m3-g05-mc24",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nBecause I didn't have money, I couldn't buy it.",
+      "text": "",
+      "options": [
+        "Having not money, I couldn't buy it.",
+        "Didn't having money, I couldn't buy it.",
+        "Not had money, I couldn't buy it.",
+        "Not having money, I couldn't buy it."
+      ],
+      "answer": 3,
+      "explanation": "부정 분사구문은 Not을 분사 앞에 써요."
+    },
+    {
+      "id": "m3-g05-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Felt sick, I stayed home.",
+        "Watching TV, he fell asleep.",
+        "Written in French, the book was hard to read.",
+        "Smiling, she waved her hand."
+      ],
+      "answer": 0,
+      "explanation": "능동이라 Feeling sick이 맞아요."
+    },
+    {
+      "id": "m3-g05-mc26",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Walking along the beach, I found a shell.",
+        "Seeing from the sky, the island looks like a heart.",
+        "Not feeling well, she left early.",
+        "Born in Busan, he loves the sea."
+      ],
+      "answer": 1,
+      "explanation": "섬이 '보이는' 것이라 Seen from the sky가 맞아요."
+    },
+    {
+      "id": "m3-g05-mc27",
+      "type": "mc",
+      "instruction": "다음 문장의 뜻으로 알맞은 것을 고르세요.\nListening to music, he did his homework.",
+      "text": "",
+      "options": [
+        "그는 음악을 들은 후에 숙제를 하지 않았다.",
+        "그는 숙제를 하기 위해 음악을 들었다.",
+        "그는 음악을 들으면서 숙제를 했다.",
+        "그는 음악을 듣고 싶어서 숙제를 했다."
+      ],
+      "answer": 2,
+      "explanation": "-ing 분사구문이 동시동작(~하면서)을 나타내요."
+    },
+    {
+      "id": "m3-g05-mc28",
+      "type": "mc",
+      "instruction": "다음 문장의 뜻으로 알맞은 것을 고르세요.\nBeing tired, I went to bed early.",
+      "text": "",
+      "options": [
+        "나는 피곤했지만 늦게 잤다.",
+        "나는 일찍 자서 피곤하지 않았다.",
+        "나는 피곤하면 일찍 잘 것이다.",
+        "나는 피곤해서 일찍 잤다."
+      ],
+      "answer": 3,
+      "explanation": "Being tired는 이유(~해서)를 나타내요."
+    },
+    {
+      "id": "m3-g05-mc29",
+      "type": "mc",
+      "instruction": "'그 소식을 듣고, 그녀는 울기 시작했다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Hearing the news, she began to cry.",
+        "Heard the news, she began to cry.",
+        "Hear the news, she began to cry.",
+        "She hearing the news, began to cry."
+      ],
+      "answer": 0,
+      "explanation": "'그녀가 소식을 듣고'라 능동이고 Hearing으로 시작해요."
+    },
+    {
+      "id": "m3-g05-mc30",
+      "type": "mc",
+      "instruction": "'영어로 쓰여 있어서, 그 책은 읽기 어려웠다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Writing in English, the book was hard to read.",
+        "Written in English, the book was hard to read.",
+        "Wrote in English, the book was hard to read.",
+        "Write in English, the book was hard to read."
+      ],
+      "answer": 1,
+      "explanation": "책이 '쓰인' 것이라 과거분사 Written으로 시작해요."
+    },
+    {
+      "id": "m3-g05-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ down the street, I met my teacher. (walk)",
+      "answers": [
+        "Walking"
+      ],
+      "explanation": "'길을 걸어가다가'라 능동이고 Walking이에요."
+    },
+    {
+      "id": "m3-g05-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ by the noise, the dog started barking. (surprise)",
+      "answers": [
+        "Surprised"
+      ],
+      "explanation": "개가 '놀란' 것이라 과거분사 Surprised예요."
+    },
+    {
+      "id": "m3-g05-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ the answer, he raised his hand. (know)",
+      "answers": [
+        "Knowing"
+      ],
+      "explanation": "'답을 알아서'라 능동이고 Knowing이에요."
+    },
+    {
+      "id": "m3-g05-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ what to do, I asked my mom for help. (know, 부정으로)",
+      "answers": [
+        "Not knowing"
+      ],
+      "explanation": "부정 분사구문은 Not + -ing예요."
+    },
+    {
+      "id": "m3-g05-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She came into the room, ___ a song. (sing)",
+      "answers": [
+        "singing"
+      ],
+      "explanation": "'노래를 부르면서'라 singing이에요."
+    },
+    {
+      "id": "m3-g05-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ in 1950, this bridge is very old. (build)",
+      "answers": [
+        "Built"
+      ],
+      "explanation": "다리가 '지어진' 것이라 Built예요."
+    },
+    {
+      "id": "m3-g05-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ sick, I stayed in bed all day. (be)",
+      "answers": [
+        "Being"
+      ],
+      "explanation": "Because I was sick에서 was가 Being이 돼요."
+    },
+    {
+      "id": "m3-g05-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ the door, I saw a cat. (open)",
+      "answers": [
+        "Opening"
+      ],
+      "explanation": "'내가 문을 열었을 때'라 Opening이에요."
+    },
+    {
+      "id": "m3-g05-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ from here, the tower looks small. (see)",
+      "answers": [
+        "Seen"
+      ],
+      "explanation": "탑이 '보이는' 것이라 Seen이에요."
+    },
+    {
+      "id": "m3-g05-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ his homework, he went out to play. (finish)",
+      "answers": [
+        "Finishing",
+        "Having finished"
+      ],
+      "explanation": "'숙제를 끝내고'라 능동이고 Finishing이에요."
+    },
+    {
+      "id": "m3-g05-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "집에 걸어가다가, 나는 옛 친구를 만났다.",
+      "hint": "walk home, meet, an old friend",
+      "modelAnswers": [
+        "Walking home, I met an old friend."
+      ],
+      "explanation": "When I walked home을 Walking home으로 줄여요."
+    },
+    {
+      "id": "m3-g05-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "피곤해서, 나는 일찍 잤다.",
+      "hint": "feel tired, go to bed early",
+      "modelAnswers": [
+        "Feeling tired, I went to bed early.",
+        "Being tired, I went to bed early."
+      ],
+      "explanation": "이유를 나타내는 분사구문 Feeling tired예요."
+    },
+    {
+      "id": "m3-g05-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "무엇을 말해야 할지 몰라서, 나는 그냥 웃었다.",
+      "hint": "not know, what to say, just smile",
+      "modelAnswers": [
+        "Not knowing what to say, I just smiled."
+      ],
+      "explanation": "부정 분사구문은 Not + -ing예요."
+    },
+    {
+      "id": "m3-g05-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 음악을 들으면서 방을 청소했다.",
+      "hint": "listen to music, clean her room",
+      "modelAnswers": [
+        "Listening to music, she cleaned her room.",
+        "She cleaned her room, listening to music.",
+        "She cleaned her room listening to music.",
+        "She cleaned her room while listening to music."
+      ],
+      "explanation": "동시동작(~하면서)은 -ing 분사구문이에요."
+    },
+    {
+      "id": "m3-g05-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "쉬운 영어로 쓰여 있어서, 그 책은 읽기 쉽다.",
+      "hint": "write, in easy English, easy to read",
+      "modelAnswers": [
+        "Written in easy English, the book is easy to read.",
+        "Written in easy English, this book is easy to read."
+      ],
+      "explanation": "책이 '쓰인' 것이라 Written으로 시작해요."
+    },
+    {
+      "id": "m3-g05-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "창문을 열었을 때, 그는 무지개를 보았다.",
+      "hint": "open the window, see a rainbow",
+      "modelAnswers": [
+        "Opening the window, he saw a rainbow."
+      ],
+      "explanation": "When he opened the window를 Opening the window로 줄여요."
+    },
+    {
+      "id": "m3-g05-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 소식을 듣고, 그는 매우 기뻐했다.",
+      "hint": "hear the news, very happy",
+      "modelAnswers": [
+        "Hearing the news, he was very happy.",
+        "Hearing the news, he became very happy.",
+        "Hearing the news, he felt very happy."
+      ],
+      "explanation": "'그가 소식을 듣고'라 Hearing으로 시작해요."
+    },
+    {
+      "id": "m3-g05-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "하늘에서 보면, 그 섬은 하트처럼 보인다.",
+      "hint": "see from the sky, the island, look like, a heart",
+      "modelAnswers": [
+        "Seen from the sky, the island looks like a heart."
+      ],
+      "explanation": "섬이 '보이는' 것이라 Seen으로 시작해요."
+    },
+    {
+      "id": "m3-g05-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "아파서, 그는 학교에 가지 않았다.",
+      "hint": "be sick, go to school",
+      "modelAnswers": [
+        "Being sick, he didn't go to school.",
+        "Being sick, he did not go to school.",
+        "Feeling sick, he didn't go to school.",
+        "Feeling sick, he did not go to school."
+      ],
+      "explanation": "Because he was sick를 Being sick로 줄여요."
+    },
+    {
+      "id": "m3-g05-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 손을 흔들면서 방에서 나갔다.",
+      "hint": "leave the room, wave his hand",
+      "modelAnswers": [
+        "He left the room, waving his hand.",
+        "Waving his hand, he left the room.",
+        "He left the room waving his hand."
+      ],
+      "explanation": "동시동작(~하면서)은 -ing 분사구문이에요."
+    }
+  ]
+}

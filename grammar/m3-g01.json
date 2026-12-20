@@ -1,0 +1,698 @@
+{
+  "id": "m3-g01",
+  "grade": "중3",
+  "order": 1,
+  "title": "과거완료",
+  "topics": [
+    "had + 과거분사",
+    "과거보다 더 먼저 일어난 일 (대과거)",
+    "과거의 한 때까지의 경험·계속·완료·결과",
+    "과거완료의 부정문과 의문문",
+    "현재완료와 과거완료 구별"
+  ],
+  "concept": {
+    "summary": "과거완료(had + 과거분사)는 과거의 어느 한 때보다 더 먼저 일어난 일이나, 그때까지 이어진 일을 말할 때 써요.",
+    "points": [
+      "모양: had + 과거분사 (주어가 무엇이든 had) → She had left.",
+      "대과거: 과거의 일보다 더 먼저 일어난 일 → When I got to the station, the train had left. (기차가 먼저 떠났다)",
+      "과거의 한 때까지의 경험·계속·완료·결과 → I had never seen snow before I went to Canada.",
+      "부정: had not(hadn't) + 과거분사 / 의문: Had + 주어 + 과거분사 ~?",
+      "by the time, before, after, when, already, never와 자주 함께 써요",
+      "현재완료(have + p.p.)는 지금과 이어지고, 과거완료(had + p.p.)는 과거의 한 때와 이어져요"
+    ],
+    "examples": [
+      {
+        "en": "When I arrived, the movie had already started.",
+        "ko": "내가 도착했을 때 영화는 이미 시작했었다."
+      },
+      {
+        "en": "I lost the pen that my dad had given me.",
+        "ko": "나는 아빠가 주셨던 펜을 잃어버렸다."
+      },
+      {
+        "en": "She had never eaten sushi before she went to Japan.",
+        "ko": "그녀는 일본에 가기 전에 초밥을 먹어 본 적이 없었다."
+      },
+      {
+        "en": "They had lived in Seoul for ten years before they moved.",
+        "ko": "그들은 이사하기 전에 10년 동안 서울에 살았었다."
+      },
+      {
+        "en": "Had you finished your homework before you went out?",
+        "ko": "너는 나가기 전에 숙제를 끝냈었니?"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m3-g01-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "When I arrived at the station, the train ___ already left.",
+      "options": [
+        "had",
+        "has",
+        "have",
+        "was"
+      ],
+      "answer": 0,
+      "explanation": "과거(도착했을 때)보다 먼저 일어난 일이라 과거완료 had + 과거분사예요."
+    },
+    {
+      "id": "m3-g01-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ never seen the sea before she visited Busan last year.",
+      "options": [
+        "has",
+        "had",
+        "have",
+        "was"
+      ],
+      "answer": 1,
+      "explanation": "작년에 부산에 가기 전까지의 경험이라 had never seen이에요."
+    },
+    {
+      "id": "m3-g01-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I lost the pen that my dad ___ me.",
+      "options": [
+        "has given",
+        "gives",
+        "had given",
+        "give"
+      ],
+      "answer": 2,
+      "explanation": "펜을 잃어버린 것(과거)보다 아빠가 주신 것이 먼저라 had given이에요."
+    },
+    {
+      "id": "m3-g01-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "By the time we got there, the movie ___.",
+      "options": [
+        "has started",
+        "starts",
+        "is starting",
+        "had started"
+      ],
+      "answer": 3,
+      "explanation": "도착한 때(과거)까지 이미 시작한 일이라 had started예요."
+    },
+    {
+      "id": "m3-g01-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Mina was sad because she ___ her bag on the bus.",
+      "options": [
+        "had left",
+        "has left",
+        "leaves",
+        "is leaving"
+      ],
+      "answer": 0,
+      "explanation": "슬펐던 것(과거)보다 가방을 두고 내린 것이 먼저라 had left예요."
+    },
+    {
+      "id": "m3-g01-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "They ___ in Seoul for five years before they moved to Jeju.",
+      "options": [
+        "have lived",
+        "had lived",
+        "live",
+        "are living"
+      ],
+      "answer": 1,
+      "explanation": "이사한 때(과거)까지 계속 산 것이라 had lived예요."
+    },
+    {
+      "id": "m3-g01-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I wasn't hungry because I ___ lunch.",
+      "options": [
+        "have eaten",
+        "eat",
+        "had eaten",
+        "am eating"
+      ],
+      "answer": 2,
+      "explanation": "배가 안 고팠던 것(과거)보다 먼저 먹었으니 had eaten이에요."
+    },
+    {
+      "id": "m3-g01-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ you ever ridden a horse before you went to the farm?",
+      "options": [
+        "Have",
+        "Did",
+        "Were",
+        "Had"
+      ],
+      "answer": 3,
+      "explanation": "농장에 가기 전까지의 경험을 묻는 과거완료 의문문이라 Had예요."
+    },
+    {
+      "id": "m3-g01-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The thief ___ before the police arrived.",
+      "options": [
+        "had run away",
+        "has run away",
+        "runs away",
+        "run away"
+      ],
+      "answer": 0,
+      "explanation": "경찰이 오기 전에 이미 도망친 것이라 had run away예요."
+    },
+    {
+      "id": "m3-g01-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I couldn't open the door because I ___ my key.",
+      "options": [
+        "have lost",
+        "had lost",
+        "lose",
+        "am losing"
+      ],
+      "answer": 1,
+      "explanation": "문을 못 연 것(과거)보다 열쇠를 잃어버린 것이 먼저라 had lost예요."
+    },
+    {
+      "id": "m3-g01-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She ___ not finished her report when the meeting started.",
+      "options": [
+        "has",
+        "did",
+        "had",
+        "was"
+      ],
+      "answer": 2,
+      "explanation": "회의가 시작된 때(과거)까지 끝내지 못한 것이라 had not finished예요."
+    },
+    {
+      "id": "m3-g01-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Jiho knew the answer because he ___ the book before.",
+      "options": [
+        "has read",
+        "reads",
+        "is reading",
+        "had read"
+      ],
+      "answer": 3,
+      "explanation": "답을 안 것(과거)보다 책을 읽은 것이 먼저라 had read예요."
+    },
+    {
+      "id": "m3-g01-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "When I woke up, my brother ___ to school.",
+      "options": [
+        "had gone",
+        "has gone",
+        "goes",
+        "is going"
+      ],
+      "answer": 0,
+      "explanation": "내가 깼을 때 이미 학교에 가 버린 것이라 had gone이에요."
+    },
+    {
+      "id": "m3-g01-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I recognized him because I ___ him at the party.",
+      "options": [
+        "have met",
+        "had met",
+        "meet",
+        "am meeting"
+      ],
+      "answer": 1,
+      "explanation": "알아본 것(과거)보다 파티에서 만난 것이 먼저라 had met이에요."
+    },
+    {
+      "id": "m3-g01-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Had she ___ the letter before you called her?",
+      "options": [
+        "reads",
+        "reading",
+        "read",
+        "to read"
+      ],
+      "answer": 2,
+      "explanation": "Had + 주어 + 과거분사라서 read(과거분사)예요."
+    },
+    {
+      "id": "m3-g01-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "We arrived late. The game ___ by then.",
+      "options": [
+        "has ended",
+        "ends",
+        "is ending",
+        "had ended"
+      ],
+      "answer": 3,
+      "explanation": "도착한 그때(by then)까지 이미 끝난 것이라 had ended예요."
+    },
+    {
+      "id": "m3-g01-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Before he came to Korea, he ___ kimchi.",
+      "options": [
+        "had never tried",
+        "has never tried",
+        "never tries",
+        "is never trying"
+      ],
+      "answer": 0,
+      "explanation": "한국에 오기 전까지의 경험이라 had never tried예요."
+    },
+    {
+      "id": "m3-g01-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I found the book that I ___.",
+      "options": [
+        "have lost",
+        "had lost",
+        "lose",
+        "am losing"
+      ],
+      "answer": 1,
+      "explanation": "찾은 것(과거)보다 잃어버린 것이 먼저라 had lost예요."
+    },
+    {
+      "id": "m3-g01-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "My parents ___ married for ten years when I was born.",
+      "options": [
+        "have been",
+        "are",
+        "had been",
+        "were being"
+      ],
+      "answer": 2,
+      "explanation": "내가 태어난 때(과거)까지 이어진 일이라 had been이에요."
+    },
+    {
+      "id": "m3-g01-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The shop ___ when I got there, so I couldn't buy anything.",
+      "options": [
+        "has closed",
+        "closes",
+        "is closing",
+        "had closed"
+      ],
+      "answer": 3,
+      "explanation": "내가 도착하기 전에 이미 닫은 것이라 had closed예요."
+    },
+    {
+      "id": "m3-g01-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The ground was wet because it ___ all night.",
+      "options": [
+        "had rained",
+        "has rained",
+        "rains",
+        "is raining"
+      ],
+      "answer": 0,
+      "explanation": "땅이 젖어 있던 것(과거)보다 비가 온 것이 먼저라 had rained예요."
+    },
+    {
+      "id": "m3-g01-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She showed me the picture she ___.",
+      "options": [
+        "has drawn",
+        "had drawn",
+        "draws",
+        "drawing"
+      ],
+      "answer": 1,
+      "explanation": "보여 준 것(과거)보다 그린 것이 먼저라 had drawn이에요."
+    },
+    {
+      "id": "m3-g01-mc23",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "When I got home, my sister had already eaten dinner.",
+        "I had never seen snow before I moved to Canada.",
+        "When I arrived, the bus has already left.",
+        "The movie had started when we arrived."
+      ],
+      "answer": 2,
+      "explanation": "도착한 때(과거)보다 먼저 떠난 것이라 had already left가 맞아요."
+    },
+    {
+      "id": "m3-g01-mc24",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "She had finished her homework before dinner.",
+        "We had lived there for three years before we moved.",
+        "Had you ever been abroad before you went to Japan?",
+        "He had not finish his work."
+      ],
+      "answer": 3,
+      "explanation": "had 뒤에는 과거분사가 와서 had not finished가 맞아요."
+    },
+    {
+      "id": "m3-g01-mc25",
+      "type": "mc",
+      "instruction": "다음 중 어법상 바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "When I called her, she had already gone to bed.",
+        "By the time I got there, the party has ended.",
+        "I had saw the movie before.",
+        "I had went there before."
+      ],
+      "answer": 0,
+      "explanation": "전화한 때(과거)보다 먼저 잠자리에 든 것이라 had gone이 맞아요."
+    },
+    {
+      "id": "m3-g01-mc26",
+      "type": "mc",
+      "instruction": "다음 문장에서 먼저 일어난 일을 고르세요.\nWhen I got to school, the class had already started.",
+      "text": "",
+      "options": [
+        "내가 학교에 도착했다",
+        "수업이 시작되었다",
+        "두 일이 동시에 일어났다",
+        "알 수 없다"
+      ],
+      "answer": 1,
+      "explanation": "had started(과거완료)가 arrived(과거)보다 먼저 일어난 일이에요."
+    },
+    {
+      "id": "m3-g01-mc27",
+      "type": "mc",
+      "instruction": "'내가 도착했을 때 그 버스는 이미 떠났었다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "When I arrived, the bus has already left.",
+        "When I had arrived, the bus already leaves.",
+        "When I arrived, the bus had already left.",
+        "When I arrive, the bus had already left."
+      ],
+      "answer": 2,
+      "explanation": "도착한 것은 과거(arrived), 그보다 먼저 떠난 것은 had left예요."
+    },
+    {
+      "id": "m3-g01-mc28",
+      "type": "mc",
+      "instruction": "두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI finished my homework. Then I watched TV.",
+      "text": "",
+      "options": [
+        "I had watched TV after I finished my homework.",
+        "I watched TV after I have finished my homework.",
+        "I have watched TV after I had finished my homework.",
+        "I watched TV after I had finished my homework."
+      ],
+      "answer": 3,
+      "explanation": "먼저 한 일(숙제)을 had finished, 나중 일(TV)을 watched로 써요."
+    },
+    {
+      "id": "m3-g01-mc29",
+      "type": "mc",
+      "instruction": "'그는 그때 전까지 비행기를 타 본 적이 없었다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "He had never taken a plane before then.",
+        "He has never taken a plane before then.",
+        "He never takes a plane before then.",
+        "He had never took a plane before then."
+      ],
+      "answer": 0,
+      "explanation": "'그때 전까지' 과거의 한 때까지의 경험이라 had never taken이에요."
+    },
+    {
+      "id": "m3-g01-mc30",
+      "type": "mc",
+      "instruction": "과거완료의 쓰임이 '계속'인 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I had never eaten sushi before then.",
+        "She had lived in London for five years before she came to Korea.",
+        "When I got there, he had already left.",
+        "I lost the watch my dad had bought me."
+      ],
+      "answer": 1,
+      "explanation": "for five years는 한국에 오기 전까지 이어진 '계속'이에요."
+    },
+    {
+      "id": "m3-g01-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "When we arrived, the concert had already ___. (start)",
+      "answers": [
+        "started"
+      ],
+      "explanation": "had 뒤에는 과거분사 started예요."
+    },
+    {
+      "id": "m3-g01-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ never seen a kangaroo before I went to Australia. (have를 알맞은 형태로)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "호주에 가기 전까지의 경험이라 had예요."
+    },
+    {
+      "id": "m3-g01-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She was tired because she ___ all day. (work, 과거완료)",
+      "answers": [
+        "had worked"
+      ],
+      "explanation": "피곤했던 것보다 먼저 일한 것이라 had worked예요."
+    },
+    {
+      "id": "m3-g01-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He couldn't find the book that he ___. (buy, 과거완료)",
+      "answers": [
+        "had bought"
+      ],
+      "explanation": "못 찾은 것보다 산 것이 먼저라 had bought예요."
+    },
+    {
+      "id": "m3-g01-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ you finished your homework before you went out? (have를 알맞은 형태로)",
+      "answers": [
+        "Had"
+      ],
+      "explanation": "과거완료 의문문은 Had + 주어 + 과거분사예요."
+    },
+    {
+      "id": "m3-g01-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I ___ not met him before the party. (have를 알맞은 형태로)",
+      "answers": [
+        "had"
+      ],
+      "explanation": "파티 전까지의 경험이라 had not met이에요."
+    },
+    {
+      "id": "m3-g01-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "By the time I got up, my dad ___ to work. (go, 과거완료)",
+      "answers": [
+        "had gone"
+      ],
+      "explanation": "내가 일어나기 전에 가 버린 것이라 had gone이에요."
+    },
+    {
+      "id": "m3-g01-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The house was clean because Mom ___ it. (clean, 과거완료)",
+      "answers": [
+        "had cleaned"
+      ],
+      "explanation": "깨끗했던 것보다 청소한 것이 먼저라 had cleaned예요."
+    },
+    {
+      "id": "m3-g01-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "They had lived in Busan ___ ten years before they moved. (for, since 중 하나)",
+      "answers": [
+        "for"
+      ],
+      "explanation": "기간(ten years) 앞에는 for예요."
+    },
+    {
+      "id": "m3-g01-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I realized that I ___ my phone at home. (leave, 과거완료)",
+      "answers": [
+        "had left"
+      ],
+      "explanation": "깨달은 것보다 두고 온 것이 먼저라 had left예요."
+    },
+    {
+      "id": "m3-g01-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 역에 도착했을 때 기차는 이미 떠났었다.",
+      "hint": "when, arrive at the station, already, leave",
+      "modelAnswers": [
+        "When I arrived at the station, the train had already left.",
+        "The train had already left when I arrived at the station.",
+        "When I got to the station, the train had already left.",
+        "The train had already left when I got to the station."
+      ],
+      "explanation": "먼저 떠난 일을 had already left로 써요."
+    },
+    {
+      "id": "m3-g01-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 전에 눈을 본 적이 없었다.",
+      "hint": "never, see, snow, before",
+      "modelAnswers": [
+        "I had never seen snow before."
+      ],
+      "explanation": "과거의 한 때까지의 경험이라 had never seen이에요."
+    },
+    {
+      "id": "m3-g01-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 점심을 먹었기 때문에 배가 고프지 않았다.",
+      "hint": "because, eat lunch, hungry",
+      "modelAnswers": [
+        "She wasn't hungry because she had eaten lunch.",
+        "She was not hungry because she had eaten lunch.",
+        "Because she had eaten lunch, she wasn't hungry.",
+        "Because she had eaten lunch, she was not hungry."
+      ],
+      "explanation": "배가 안 고팠던 것보다 먼저 먹은 것이라 had eaten이에요."
+    },
+    {
+      "id": "m3-g01-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 엄마가 사 주셨던 시계를 잃어버렸다.",
+      "hint": "lose, the watch, my mom, buy",
+      "modelAnswers": [
+        "I lost the watch my mom had bought me.",
+        "I lost the watch that my mom had bought me.",
+        "I lost the watch which my mom had bought me.",
+        "I lost the watch my mom had bought for me.",
+        "I lost the watch that my mom had bought for me."
+      ],
+      "explanation": "잃어버린 것보다 사 주신 것이 먼저라 had bought예요."
+    },
+    {
+      "id": "m3-g01-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "우리가 도착했을 때 영화는 이미 시작했었다.",
+      "hint": "when, arrive, the movie, already, start",
+      "modelAnswers": [
+        "When we arrived, the movie had already started.",
+        "The movie had already started when we arrived."
+      ],
+      "explanation": "먼저 시작한 일을 had already started로 써요."
+    },
+    {
+      "id": "m3-g01-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 한국에 오기 전에 김치를 먹어 본 적이 없었다.",
+      "hint": "never, eat kimchi, before, come to Korea",
+      "modelAnswers": [
+        "He had never eaten kimchi before he came to Korea.",
+        "Before he came to Korea, he had never eaten kimchi."
+      ],
+      "explanation": "한국에 오기 전까지의 경험이라 had never eaten이에요."
+    },
+    {
+      "id": "m3-g01-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그들은 이사하기 전에 10년 동안 거기에서 살았었다.",
+      "hint": "live there, for ten years, before, move",
+      "modelAnswers": [
+        "They had lived there for ten years before they moved.",
+        "They had lived there for 10 years before they moved.",
+        "Before they moved, they had lived there for ten years."
+      ],
+      "explanation": "이사할 때까지 이어진 일이라 had lived예요."
+    },
+    {
+      "id": "m3-g01-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너는 그 전에 그를 만난 적이 있었니?",
+      "hint": "ever, meet, him, before",
+      "modelAnswers": [
+        "Had you ever met him before?"
+      ],
+      "explanation": "과거완료 의문문은 Had + 주어 + 과거분사 ~?예요."
+    },
+    {
+      "id": "m3-g01-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내가 일어났을 때 아빠는 이미 출근하셨었다.",
+      "hint": "when, get up, already, go to work",
+      "modelAnswers": [
+        "When I got up, my dad had already gone to work.",
+        "When I got up, Dad had already gone to work.",
+        "My dad had already gone to work when I got up.",
+        "When I got up, my father had already gone to work."
+      ],
+      "explanation": "내가 일어나기 전에 가 버린 일이라 had already gone이에요."
+    },
+    {
+      "id": "m3-g01-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 그 책을 읽었었기 때문에 그 이야기를 알고 있었다.",
+      "hint": "know the story, because, read the book",
+      "modelAnswers": [
+        "I knew the story because I had read the book.",
+        "Because I had read the book, I knew the story.",
+        "I knew the story because I had read the book before.",
+        "Because I had read the book before, I knew the story."
+      ],
+      "explanation": "알고 있던 것보다 읽은 것이 먼저라 had read예요."
+    }
+  ]
+}

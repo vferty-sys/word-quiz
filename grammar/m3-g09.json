@@ -1,0 +1,695 @@
+{
+  "id": "m3-g09",
+  "grade": "중3",
+  "order": 9,
+  "title": "접속사 심화",
+  "topics": [
+    "so ~ that / such ~ that (너무 ~해서 …하다)",
+    "so that (~하기 위해서, ~하도록)",
+    "though / although (비록 ~이지만)",
+    "not only A but also B, neither A nor B와 동사의 수"
+  ],
+  "concept": {
+    "summary": "결과(너무 ~해서), 목적(~하도록), 양보(비록 ~이지만)를 나타내는 접속사와 두 말을 짝지어 잇는 상관접속사를 배워요.",
+    "points": [
+      "so + 형용사/부사 + that: 너무 ~해서 …하다 → It was so cold that we stayed home.",
+      "such + a(n) + 형용사 + 명사 + that → It was such a good movie that I saw it twice. (so a good movie ✗)",
+      "so that + 주어 + can/could: ~하기 위해서, ~하도록 → I got up early so that I could catch the bus.",
+      "though / although + 주어 + 동사: 비록 ~이지만. but과 함께 쓰지 않아요 → Though it rained, we went out. (Though ~, but ✗)",
+      "not only A but also B: A뿐만 아니라 B도. 동사는 B에 맞춰요 → Not only Mina but also her friends are coming.",
+      "neither A nor B: A도 B도 아닌. 동사는 B에 맞춰요 → Neither my sister nor my brothers are at home.",
+      "too ~ to = so ~ that … can't → He is too weak to run. = He is so weak that he can't run."
+    ],
+    "examples": [
+      {
+        "en": "The test was so easy that everyone passed.",
+        "ko": "시험이 너무 쉬워서 모두가 통과했다."
+      },
+      {
+        "en": "It was such a hot day that we went swimming.",
+        "ko": "너무 더운 날이어서 우리는 수영하러 갔다."
+      },
+      {
+        "en": "I wrote it down so that I wouldn't forget it.",
+        "ko": "나는 잊지 않도록 그것을 적어 두었다."
+      },
+      {
+        "en": "Although he is young, he is very wise.",
+        "ko": "그는 어리지만 매우 현명하다."
+      },
+      {
+        "en": "She is not only smart but also kind.",
+        "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m3-g09-mc01",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was ___ cold that we stayed home.",
+      "options": [
+        "so",
+        "too",
+        "very",
+        "such"
+      ],
+      "answer": 0,
+      "explanation": "so + 형용사 + that(너무 ~해서 …하다)이에요."
+    },
+    {
+      "id": "m3-g09-mc02",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was ___ a good movie that I watched it twice.",
+      "options": [
+        "so",
+        "such",
+        "too",
+        "very"
+      ],
+      "answer": 1,
+      "explanation": "a + 형용사 + 명사 앞에는 such예요."
+    },
+    {
+      "id": "m3-g09-mc03",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I got up early ___ I could catch the first bus.",
+      "options": [
+        "because",
+        "though",
+        "so that",
+        "if"
+      ],
+      "answer": 2,
+      "explanation": "'첫 버스를 타기 위해서'라 목적의 so that이에요."
+    },
+    {
+      "id": "m3-g09-mc04",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ it rained a lot, we went hiking.",
+      "options": [
+        "Because",
+        "So",
+        "That",
+        "Though"
+      ],
+      "answer": 3,
+      "explanation": "비가 많이 왔지만 등산을 갔으니 though(비록 ~이지만)예요."
+    },
+    {
+      "id": "m3-g09-mc05",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Not only Mina but also her friends ___ coming to the party.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "not only A but also B는 B(her friends)에 맞춰 are예요."
+    },
+    {
+      "id": "m3-g09-mc06",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Neither my sister nor my brothers ___ at home now.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "neither A nor B는 B(my brothers)에 맞춰 are예요."
+    },
+    {
+      "id": "m3-g09-mc07",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He is not only smart ___ kind.",
+      "options": [
+        "and also",
+        "or",
+        "but also",
+        "nor"
+      ],
+      "answer": 2,
+      "explanation": "not only A but also B예요."
+    },
+    {
+      "id": "m3-g09-mc08",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She spoke ___ quietly that I couldn't hear her.",
+      "options": [
+        "such",
+        "too",
+        "very",
+        "so"
+      ],
+      "answer": 3,
+      "explanation": "so + 부사 + that이에요."
+    },
+    {
+      "id": "m3-g09-mc09",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Take an umbrella ___ you don't get wet.",
+      "options": [
+        "so that",
+        "though",
+        "because",
+        "unless"
+      ],
+      "answer": 0,
+      "explanation": "'젖지 않도록'이라 목적의 so that이에요."
+    },
+    {
+      "id": "m3-g09-mc10",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ he is young, he is very wise.",
+      "options": [
+        "Because",
+        "Although",
+        "So",
+        "That"
+      ],
+      "answer": 1,
+      "explanation": "어리지만 현명하니 although(비록 ~이지만)예요."
+    },
+    {
+      "id": "m3-g09-mc11",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I like neither coffee ___ tea.",
+      "options": [
+        "or",
+        "and",
+        "nor",
+        "but"
+      ],
+      "answer": 2,
+      "explanation": "neither A nor B예요."
+    },
+    {
+      "id": "m3-g09-mc12",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The box was so heavy that I ___ lift it.",
+      "options": [
+        "could",
+        "can",
+        "didn't can",
+        "couldn't"
+      ],
+      "answer": 3,
+      "explanation": "너무 무거워서 들 수 없었으니 couldn't예요."
+    },
+    {
+      "id": "m3-g09-mc13",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "It was such ___ that everyone went to the beach.",
+      "options": [
+        "a hot day",
+        "hot day",
+        "a day hot",
+        "so hot day"
+      ],
+      "answer": 0,
+      "explanation": "such + a + 형용사 + 명사 순서예요."
+    },
+    {
+      "id": "m3-g09-mc14",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Speak louder ___ everyone can hear you.",
+      "options": [
+        "though",
+        "so that",
+        "unless",
+        "because of"
+      ],
+      "answer": 1,
+      "explanation": "'모두가 들을 수 있도록'이라 so that이에요."
+    },
+    {
+      "id": "m3-g09-mc15",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ I was tired, I finished my homework.",
+      "options": [
+        "So",
+        "That",
+        "Although",
+        "Or"
+      ],
+      "answer": 2,
+      "explanation": "피곤했지만 숙제를 끝냈으니 although예요."
+    },
+    {
+      "id": "m3-g09-mc16",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "She can speak not only English but also ___.",
+      "options": [
+        "to speak Chinese",
+        "speaking Chinese",
+        "speaks Chinese",
+        "Chinese"
+      ],
+      "answer": 3,
+      "explanation": "not only A but also B에서 A와 B는 같은 모양이라 Chinese예요."
+    },
+    {
+      "id": "m3-g09-mc17",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Either you or he ___ to clean the room.",
+      "options": [
+        "has",
+        "have",
+        "are",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "either A or B는 B(he)에 맞춰 has예요."
+    },
+    {
+      "id": "m3-g09-mc18",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "The test was ___ easy that everyone passed.",
+      "options": [
+        "such",
+        "so",
+        "too",
+        "enough"
+      ],
+      "answer": 1,
+      "explanation": "so + 형용사 + that이에요."
+    },
+    {
+      "id": "m3-g09-mc19",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "I'll write it down ___ I won't forget it.",
+      "options": [
+        "though",
+        "because",
+        "so that",
+        "unless"
+      ],
+      "answer": 2,
+      "explanation": "'잊지 않도록'이라 so that이에요."
+    },
+    {
+      "id": "m3-g09-mc20",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "___ it was late, the children were still playing outside.",
+      "options": [
+        "Because of",
+        "So",
+        "Despite",
+        "Although"
+      ],
+      "answer": 3,
+      "explanation": "뒤에 주어 + 동사가 오고 '늦었지만'이라 Although예요."
+    },
+    {
+      "id": "m3-g09-mc21",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "He was ___ tired to walk any more.",
+      "options": [
+        "too",
+        "so",
+        "such",
+        "enough"
+      ],
+      "answer": 0,
+      "explanation": "too + 형용사 + to부정사(너무 ~해서 …할 수 없다)예요."
+    },
+    {
+      "id": "m3-g09-mc22",
+      "type": "mc",
+      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "text": "Neither Jisu nor her parents ___ meat.",
+      "options": [
+        "eats",
+        "eat",
+        "eating",
+        "to eat"
+      ],
+      "answer": 1,
+      "explanation": "neither A nor B는 B(her parents)에 맞춰 eat이에요."
+    },
+    {
+      "id": "m3-g09-mc23",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nHe is too weak to carry the box.",
+      "text": "",
+      "options": [
+        "He is so weak that he can carry the box.",
+        "He is such weak that he can't carry the box.",
+        "He is so weak that he can't carry the box.",
+        "He is weak so that he can't carry the box."
+      ],
+      "answer": 2,
+      "explanation": "too ~ to = so ~ that + can't예요."
+    },
+    {
+      "id": "m3-g09-mc24",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nI studied hard to pass the test.",
+      "text": "",
+      "options": [
+        "I studied hard though I could pass the test.",
+        "I studied so hard that I couldn't pass the test.",
+        "I studied hard because of I could pass the test.",
+        "I studied hard so that I could pass the test."
+      ],
+      "answer": 3,
+      "explanation": "목적의 to부정사는 so that + 주어 + could로 바꿀 수 있어요."
+    },
+    {
+      "id": "m3-g09-mc25",
+      "type": "mc",
+      "instruction": "다음 문장과 뜻이 같은 것을 고르세요.\nTom doesn't like math, and Jane doesn't like math either.",
+      "text": "",
+      "options": [
+        "Neither Tom nor Jane likes math.",
+        "Either Tom or Jane likes math.",
+        "Both Tom and Jane like math.",
+        "Not only Tom but also Jane likes math."
+      ],
+      "answer": 0,
+      "explanation": "둘 다 좋아하지 않으니 neither A nor B예요."
+    },
+    {
+      "id": "m3-g09-mc26",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "It was such a nice day that we went on a picnic.",
+        "It was so a nice day that we went on a picnic.",
+        "It was so nice that we went on a picnic.",
+        "The day was so nice that we went on a picnic."
+      ],
+      "answer": 1,
+      "explanation": "a + 형용사 + 명사 앞에는 such를 써서 such a nice day예요."
+    },
+    {
+      "id": "m3-g09-mc27",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Although it was cold, we swam in the sea.",
+        "It was cold, but we swam in the sea.",
+        "Although it was cold, but we swam in the sea.",
+        "Though it was cold, we swam in the sea."
+      ],
+      "answer": 2,
+      "explanation": "although와 but은 함께 쓰지 않아요."
+    },
+    {
+      "id": "m3-g09-mc28",
+      "type": "mc",
+      "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Not only you but also he is wrong.",
+        "She is not only kind but also funny.",
+        "I like neither apples nor bananas.",
+        "Not only you but also he are wrong."
+      ],
+      "answer": 3,
+      "explanation": "not only A but also B는 B(he)에 맞춰 is예요."
+    },
+    {
+      "id": "m3-g09-mc29",
+      "type": "mc",
+      "instruction": "'나는 너무 피곤해서 일찍 잤다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "I was so tired that I went to bed early.",
+        "I was such tired that I went to bed early.",
+        "I was too tired that I went to bed early.",
+        "I was so tired so that I went to bed early."
+      ],
+      "answer": 0,
+      "explanation": "so + 형용사 + that이에요."
+    },
+    {
+      "id": "m3-g09-mc30",
+      "type": "mc",
+      "instruction": "'그는 가난했지만 행복했다.'를 바르게 영작한 것을 고르세요.",
+      "text": "",
+      "options": [
+        "Because he was poor, he was happy.",
+        "Though he was poor, he was happy.",
+        "Though he was poor, but he was happy.",
+        "He was poor so that he was happy."
+      ],
+      "answer": 1,
+      "explanation": "'가난했지만'은 though + 주어 + 동사예요. but은 함께 쓰지 않아요."
+    },
+    {
+      "id": "m3-g09-sa01",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "The movie was ___ boring that I fell asleep. (so, such 중 하나)",
+      "answers": [
+        "so"
+      ],
+      "explanation": "형용사 앞에는 so예요."
+    },
+    {
+      "id": "m3-g09-sa02",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "It was ___ a hot day that we went swimming. (so, such 중 하나)",
+      "answers": [
+        "such"
+      ],
+      "explanation": "a + 형용사 + 명사 앞에는 such예요."
+    },
+    {
+      "id": "m3-g09-sa03",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I saved money ___ that I could buy a new bike. (~하기 위해서)",
+      "answers": [
+        "so"
+      ],
+      "explanation": "목적은 so that이에요."
+    },
+    {
+      "id": "m3-g09-sa04",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "___ it was raining, we played soccer. (비록 ~이지만)",
+      "answers": [
+        "Though",
+        "Although",
+        "Even though"
+      ],
+      "explanation": "'비가 오고 있었지만'이라 though(although)예요."
+    },
+    {
+      "id": "m3-g09-sa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Not only my mom but also my dad ___ cooking. (like를 알맞은 형태로, 현재)",
+      "answers": [
+        "likes"
+      ],
+      "explanation": "B(my dad)에 맞춰 likes예요."
+    },
+    {
+      "id": "m3-g09-sa06",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "She can play not only the piano ___ the violin. (두 단어)",
+      "answers": [
+        "but also"
+      ],
+      "explanation": "not only A but also B예요."
+    },
+    {
+      "id": "m3-g09-sa07",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "I have neither a cat ___ a dog.",
+      "answers": [
+        "nor"
+      ],
+      "explanation": "neither A nor B예요."
+    },
+    {
+      "id": "m3-g09-sa08",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "He ran ___ fast that nobody could catch him. (so, such 중 하나)",
+      "answers": [
+        "so"
+      ],
+      "explanation": "부사 앞에는 so예요."
+    },
+    {
+      "id": "m3-g09-sa09",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Neither my brother nor my sisters ___ tall. (be를 알맞은 형태로, 현재)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "B(my sisters)에 맞춰 are예요."
+    },
+    {
+      "id": "m3-g09-sa10",
+      "type": "short",
+      "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+      "text": "Wear a coat so that you ___ catch a cold. (will not을 줄인 형태로)",
+      "answers": [
+        "won't"
+      ],
+      "explanation": "so that + 주어 + won't(will not)예요."
+    },
+    {
+      "id": "m3-g09-wr01",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "너무 추워서 우리는 집에 있었다.",
+      "hint": "so cold, that, stay home",
+      "modelAnswers": [
+        "It was so cold that we stayed home.",
+        "It was so cold that we stayed at home."
+      ],
+      "explanation": "so + 형용사 + that이에요."
+    },
+    {
+      "id": "m3-g09-wr02",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그것은 정말 좋은 영화여서 나는 두 번 봤다.",
+      "hint": "such, a good movie, that, watch it twice",
+      "modelAnswers": [
+        "It was such a good movie that I watched it twice.",
+        "It was such a good movie that I saw it twice."
+      ],
+      "explanation": "such + a + 형용사 + 명사 + that이에요."
+    },
+    {
+      "id": "m3-g09-wr03",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 첫 버스를 타기 위해 일찍 일어났다.",
+      "hint": "get up early, so that, could, catch the first bus",
+      "modelAnswers": [
+        "I got up early so that I could catch the first bus.",
+        "I got up early so I could catch the first bus."
+      ],
+      "explanation": "목적은 so that + 주어 + could예요."
+    },
+    {
+      "id": "m3-g09-wr04",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "비가 왔지만 우리는 밖에 나갔다.",
+      "hint": "though, rain, go out",
+      "modelAnswers": [
+        "Though it rained, we went out.",
+        "Although it rained, we went out.",
+        "Though it was raining, we went out.",
+        "We went out though it rained.",
+        "Although it was raining, we went out."
+      ],
+      "explanation": "though(although) + 주어 + 동사예요."
+    },
+    {
+      "id": "m3-g09-wr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그녀는 똑똑할 뿐만 아니라 친절하다.",
+      "hint": "not only, but also, smart, kind",
+      "modelAnswers": [
+        "She is not only smart but also kind.",
+        "She's not only smart but also kind."
+      ],
+      "explanation": "not only A but also B예요."
+    },
+    {
+      "id": "m3-g09-wr06",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "나는 커피도 차도 좋아하지 않는다.",
+      "hint": "neither, nor, coffee, tea",
+      "modelAnswers": [
+        "I like neither coffee nor tea."
+      ],
+      "explanation": "neither A nor B예요."
+    },
+    {
+      "id": "m3-g09-wr07",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그 상자는 너무 무거워서 나는 그것을 들 수 없었다.",
+      "hint": "so heavy, that, couldn't, lift",
+      "modelAnswers": [
+        "The box was so heavy that I couldn't lift it.",
+        "The box was so heavy that I could not lift it."
+      ],
+      "explanation": "so + 형용사 + that + 주어 + couldn't예요."
+    },
+    {
+      "id": "m3-g09-wr08",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "모두가 들을 수 있도록 크게 말해 주세요.",
+      "hint": "speak loudly, so that, everyone, can hear",
+      "modelAnswers": [
+        "Please speak loudly so that everyone can hear you.",
+        "Speak loudly so that everyone can hear you.",
+        "Please speak loudly so that everyone can hear.",
+        "Speak loudly so that everyone can hear."
+      ],
+      "explanation": "목적은 so that + 주어 + can이에요."
+    },
+    {
+      "id": "m3-g09-wr09",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "내 남동생뿐만 아니라 내 부모님도 축구를 좋아하신다.",
+      "hint": "not only, but also, my brother, my parents, like soccer",
+      "modelAnswers": [
+        "Not only my brother but also my parents like soccer."
+      ],
+      "explanation": "B(my parents)에 맞춰 like예요."
+    },
+    {
+      "id": "m3-g09-wr10",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "그는 어렸지만 매우 현명했다.",
+      "hint": "although, young, wise",
+      "modelAnswers": [
+        "Although he was young, he was very wise.",
+        "Though he was young, he was very wise.",
+        "He was very wise although he was young.",
+        "He was very wise though he was young."
+      ],
+      "explanation": "although + 주어 + 동사예요."
+    }
+  ]
+}

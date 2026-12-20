@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "grade": "중3",
+  "testPlan": {
+    "mc": 6,
+    "short": 2,
+    "writing": 2
+  },
+  "units": [
+    {
+      "id": "m3-g01",
+      "order": 1,
+      "title": "과거완료",
+      "topics": [
+        "had + 과거분사",
+        "과거보다 더 먼저 일어난 일 (대과거)",
+        "과거의 한 때까지의 경험·계속·완료·결과",
+        "과거완료의 부정문과 의문문",
+        "현재완료와 과거완료 구별"
+      ],
+      "file": "m3-g01.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g02",
+      "order": 2,
+      "title": "관계대명사 what",
+      "topics": [
+        "what = the thing(s) which (~하는 것)",
+        "what이 이끄는 말의 자리 (주어·목적어·보어)",
+        "what과 that·which 구별",
+        "what을 쓴 표현"
+      ],
+      "file": "m3-g02.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g03",
+      "order": 3,
+      "title": "관계부사",
+      "topics": [
+        "시간 when, 장소 where, 이유 why, 방법 how",
+        "관계부사 = 전치사 + which",
+        "관계부사와 관계대명사 구별",
+        "the way와 how는 함께 쓰지 않기"
+      ],
+      "file": "m3-g03.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g04",
+      "order": 4,
+      "title": "관계사 심화",
+      "topics": [
+        "계속적 용법 (, who / , which / , where / , when)",
+        "앞 문장 전체를 받는 , which",
+        "전치사 + 관계대명사 (in which, with whom)",
+        "생략할 수 있는 관계대명사와 없는 관계대명사"
+      ],
+      "file": "m3-g04.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g05",
+      "order": 5,
+      "title": "분사구문",
+      "topics": [
+        "분사구문 만드는 법 (접속사·같은 주어 빼고 -ing)",
+        "분사구문의 뜻 (때, 이유, 동시동작, 조건)",
+        "부정 분사구문 (Not + -ing)",
+        "수동의 분사구문 ((Being) + 과거분사)"
+      ],
+      "file": "m3-g05.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g06",
+      "order": 6,
+      "title": "가정법",
+      "topics": [
+        "가정법 과거 (If + 과거형, would/could + 동사원형)",
+        "가정법의 be동사 were",
+        "I wish + 과거형",
+        "as if + 과거형",
+        "가정법과 조건문(현재형) 구별"
+      ],
+      "file": "m3-g06.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g07",
+      "order": 7,
+      "title": "to부정사 심화",
+      "topics": [
+        "to부정사의 의미상 주어 (for + 목적격)",
+        "사람의 성격을 나타내는 형용사 + of + 목적격",
+        "too + 형용사 + to부정사",
+        "형용사 + enough + to부정사, enough + 명사",
+        "so ~ that 문장으로 바꾸기"
+      ],
+      "file": "m3-g07.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g08",
+      "order": 8,
+      "title": "지각동사·사역동사",
+      "topics": [
+        "사역동사 make, have, let + 목적어 + 동사원형",
+        "help + 목적어 + 동사원형 / to부정사, get + 목적어 + to부정사",
+        "지각동사 see, watch, hear, feel + 목적어 + 동사원형 / -ing",
+        "목적어가 '~되는' 쪽이면 과거분사",
+        "want, ask, tell + 목적어 + to부정사와 구별"
+      ],
+      "file": "m3-g08.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g09",
+      "order": 9,
+      "title": "접속사 심화",
+      "topics": [
+        "so ~ that / such ~ that (너무 ~해서 …하다)",
+        "so that (~하기 위해서, ~하도록)",
+        "though / although (비록 ~이지만)",
+        "not only A but also B, neither A nor B와 동사의 수"
+      ],
+      "file": "m3-g09.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    },
+    {
+      "id": "m3-g10",
+      "order": 10,
+      "title": "수동태 심화",
+      "topics": [
+        "조동사 + be + 과거분사",
+        "4형식 수동태 (사람 주어, 물건 주어 + to/for)",
+        "5형식 수동태 (목적격보어는 그대로)",
+        "사역·지각동사의 수동태 (동사원형 → to부정사)"
+      ],
+      "file": "m3-g10.json",
+      "counts": {
+        "mc": 30,
+        "short": 10,
+        "writing": 10
+      }
+    }
+  ]
+}
