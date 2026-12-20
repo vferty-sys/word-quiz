@@ -35335,16 +35335,15 @@ window.GRAMMAR_BANK = {
      "id": "m2-g09-fwr04",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "나는 그 지루한 영화를 보다가 잠이 들었다.",
-     "hint": "fall asleep, while, watch, boring movie",
+     "korean": "그 창피한 실수 때문에 내 얼굴이 빨개졌다.",
+     "hint": "face, turn red, because of, embarrass, mistake",
      "modelAnswers": [
-      "I fell asleep while I was watching the boring movie.",
-      "I fell asleep while watching the boring movie.",
-      "I fell asleep during the boring movie.",
-      "While I was watching the boring movie, I fell asleep."
+      "My face turned red because of the embarrassing mistake.",
+      "My face went red because of the embarrassing mistake.",
+      "My face became red because of the embarrassing mistake."
      ],
-     "explanation": "영화가 지루함을 주니 boring이에요. '보는 동안'은 while I was watching이에요.",
-     "trap": "the bored movie, while the movie 쓰기"
+     "explanation": "실수가 창피함을 주니 embarrassing이에요. because of 뒤에는 명사(구)가 와요.",
+     "trap": "the embarrassed mistake, because the mistake 쓰기"
     }
    ]
   },
@@ -35706,17 +35705,17 @@ window.GRAMMAR_BANK = {
     {
      "id": "m3-g01-fmc05",
      "type": "mc",
-     "instruction": "다음 두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI ate the cake. Then my brother came home and looked for it.",
+     "instruction": "다음 두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nSora joined a dance club. She told us about it at lunch.",
      "text": "",
      "options": [
-      "When my brother came home, I had already eaten the cake.",
-      "When my brother had come home, I ate the cake.",
-      "When my brother came home, I have already eaten the cake.",
-      "When my brother comes home, I had already eaten the cake."
+      "Sora told us at lunch that she had joined a dance club.",
+      "Sora had told us at lunch that she joined a dance club.",
+      "Sora told us at lunch that she had join a dance club.",
+      "Sora tells us at lunch that she had joined a dance club."
      ],
      "answer": 0,
-     "explanation": "먼저 일어난 일(케이크를 먹음)이 had eaten, 나중 일(동생이 옴)이 과거형 came이에요.",
-     "trap": "먼저 일과 나중 일의 시제 바꿔 쓰기"
+     "explanation": "먼저 일어난 일(동아리 가입)이 had joined, 나중 일(우리에게 말함)이 과거형 told예요.",
+     "trap": "먼저 일과 나중 일의 시제 바꿔 쓰기, had 뒤에 동사원형 쓰기"
     },
     {
      "id": "m3-g01-fmc06",
@@ -35887,14 +35886,15 @@ window.GRAMMAR_BANK = {
      "id": "m3-g01-fwr02",
      "type": "writing",
      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-     "korean": "내가 집에 왔을 때, 저녁 식사는 이미 준비되어 있었다.",
-     "hint": "dinner, already, prepare, when, come home",
+     "korean": "그 사진들은 내가 보기도 전에 이미 지워져 있었다.",
+     "hint": "photos, already, delete, before, see",
      "modelAnswers": [
-      "When I came home, dinner had already been prepared.",
-      "Dinner had already been prepared when I came home."
+      "The photos had already been deleted before I saw them.",
+      "Before I saw them, the photos had already been deleted.",
+      "The photos had already been deleted before I could see them."
      ],
-     "explanation": "저녁은 준비되는 것(수동)이고 내가 오기 전 일이라 had already been prepared예요.",
-     "trap": "had already prepared(능동) 쓰기"
+     "explanation": "사진은 지워지는 것(수동)이고 내가 보기 전 일이라 had already been deleted예요.",
+     "trap": "had already deleted(능동) 쓰기"
     },
     {
      "id": "m3-g01-fwr03",
@@ -35935,7 +35935,7 @@ window.GRAMMAR_BANK = {
      "id": "m3-g02-fmc01",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "___ the coach told us before the match helped us win.",
+     "text": "___ the coach said before the match gave us courage.",
      "options": [
       "What",
       "That",
@@ -35943,7 +35943,7 @@ window.GRAMMAR_BANK = {
       "Who"
      ],
      "answer": 0,
-     "explanation": "앞에 꾸밀 명사가 없고 '코치가 말해 준 것'이라 What이에요. told의 목적어가 빠져 있어 That은 안 돼요.",
+     "explanation": "앞에 꾸밀 명사가 없고 '코치가 한 말'이라 What이에요. said의 목적어가 빠져 있어 That은 안 돼요.",
      "trap": "주어 자리라서 접속사 That 고르기"
     },
     {
@@ -35997,10 +35997,10 @@ window.GRAMMAR_BANK = {
      "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
      "text": "",
      "options": [
-      "___ he wrote in the letter made me cry.",
-      "Please tell me ___ you think about my idea.",
+      "___ he put in the letter made me cry.",
+      "Show me ___ you made in art class.",
       "The bike ___ I sold last month was my first one.",
-      "I can't forget ___ my grandma told me."
+      "I still keep ___ my grandma knitted for me."
      ],
      "answer": 2,
      "explanation": "The bike(선행사) 뒤에는 which나 that이 와요. 나머지는 선행사가 없어 what이에요.",
@@ -36085,7 +36085,7 @@ window.GRAMMAR_BANK = {
      "id": "m3-g02-fmc11",
      "type": "mc",
      "instruction": "빈칸에 알맞은 말을 고르세요.",
-     "text": "It is surprising ___ Jun hasn't told anyone about the prize.",
+     "text": "It is surprising ___ Jun hasn't said a word about the prize.",
      "options": [
       "what",
       "that",
@@ -37765,7 +37765,7 @@ window.GRAMMAR_BANK = {
      "text": "",
      "options": [
       "I heard the door slam behind me.",
-      "We watched the fireworks lighting up the sky.",
+      "We noticed a stranger standing at the gate.",
       "Mom had the cake deliver to our house.",
       "My aunt let me try on her wedding dress."
      ],
@@ -38027,11 +38027,11 @@ window.GRAMMAR_BANK = {
       "The cake was such delicious that I had two pieces.",
       "Although the hill was steep, the old man climbed it without a rest.",
       "Not only Minji but also her sisters plays the flute.",
-      "Jun trained every morning so that he can join the team."
+      "Jun trained every morning so that he could to join the team."
      ],
      "answer": 1,
-     "explanation": "although(비록 ~이지만) 뒤에 but을 또 쓰지 않았어요. 나머지는 so, play, could가 맞아요.",
-     "trap": "such + 형용사, A에 맞춘 동사, 시제가 다른 can 쓰기"
+     "explanation": "although(비록 ~이지만) 뒤에 but을 또 쓰지 않았어요. 나머지는 so, play, could join이 맞아요.",
+     "trap": "such + 형용사, A에 맞춘 동사, 조동사 뒤에 to 쓰기"
     },
     {
      "id": "m3-g09-fmc07",
@@ -38071,12 +38071,12 @@ window.GRAMMAR_BANK = {
      "options": [
       "We left home early so we couldn't get good seats.",
       "We left home early because we got good seats.",
-      "We left home early so that we can get good seats.",
+      "We left home early not to get good seats.",
       "We left home early so that we could get good seats."
      ],
      "answer": 3,
      "explanation": "in order to(~하기 위해)는 so that + 주어 + could로 바꿔요. 과거 문장이라 could예요.",
-     "trap": "시제를 놓치고 can 쓰기"
+     "trap": "not to(~하지 않기 위해) 고르기, so(그래서)와 so that 헷갈리기"
     },
     {
      "id": "m3-g09-fmc10",

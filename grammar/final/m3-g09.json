@@ -88,11 +88,11 @@
         "The cake was such delicious that I had two pieces.",
         "Although the hill was steep, the old man climbed it without a rest.",
         "Not only Minji but also her sisters plays the flute.",
-        "Jun trained every morning so that he can join the team."
+        "Jun trained every morning so that he could to join the team."
       ],
       "answer": 1,
-      "explanation": "although(비록 ~이지만) 뒤에 but을 또 쓰지 않았어요. 나머지는 so, play, could가 맞아요.",
-      "trap": "such + 형용사, A에 맞춘 동사, 시제가 다른 can 쓰기"
+      "explanation": "although(비록 ~이지만) 뒤에 but을 또 쓰지 않았어요. 나머지는 so, play, could join이 맞아요.",
+      "trap": "such + 형용사, A에 맞춘 동사, 조동사 뒤에 to 쓰기"
     },
     {
       "id": "m3-g09-fmc07",
@@ -132,12 +132,12 @@
       "options": [
         "We left home early so we couldn't get good seats.",
         "We left home early because we got good seats.",
-        "We left home early so that we can get good seats.",
+        "We left home early not to get good seats.",
         "We left home early so that we could get good seats."
       ],
       "answer": 3,
       "explanation": "in order to(~하기 위해)는 so that + 주어 + could로 바꿔요. 과거 문장이라 could예요.",
-      "trap": "시제를 놓치고 can 쓰기"
+      "trap": "not to(~하지 않기 위해) 고르기, so(그래서)와 so that 헷갈리기"
     },
     {
       "id": "m3-g09-fmc10",

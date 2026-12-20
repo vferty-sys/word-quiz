@@ -8,7 +8,7 @@
       "id": "m3-g02-fmc01",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "___ the coach told us before the match helped us win.",
+      "text": "___ the coach said before the match gave us courage.",
       "options": [
         "What",
         "That",
@@ -16,7 +16,7 @@
         "Who"
       ],
       "answer": 0,
-      "explanation": "앞에 꾸밀 명사가 없고 '코치가 말해 준 것'이라 What이에요. told의 목적어가 빠져 있어 That은 안 돼요.",
+      "explanation": "앞에 꾸밀 명사가 없고 '코치가 한 말'이라 What이에요. said의 목적어가 빠져 있어 That은 안 돼요.",
       "trap": "주어 자리라서 접속사 That 고르기"
     },
     {
@@ -70,10 +70,10 @@
       "instruction": "빈칸에 들어갈 말이 나머지 셋과 다른 것을 고르세요.",
       "text": "",
       "options": [
-        "___ he wrote in the letter made me cry.",
-        "Please tell me ___ you think about my idea.",
+        "___ he put in the letter made me cry.",
+        "Show me ___ you made in art class.",
         "The bike ___ I sold last month was my first one.",
-        "I can't forget ___ my grandma told me."
+        "I still keep ___ my grandma knitted for me."
       ],
       "answer": 2,
       "explanation": "The bike(선행사) 뒤에는 which나 that이 와요. 나머지는 선행사가 없어 what이에요.",
@@ -158,7 +158,7 @@
       "id": "m3-g02-fmc11",
       "type": "mc",
       "instruction": "빈칸에 알맞은 말을 고르세요.",
-      "text": "It is surprising ___ Jun hasn't told anyone about the prize.",
+      "text": "It is surprising ___ Jun hasn't said a word about the prize.",
       "options": [
         "what",
         "that",

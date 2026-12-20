@@ -273,16 +273,15 @@
       "id": "m2-g09-fwr04",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "나는 그 지루한 영화를 보다가 잠이 들었다.",
-      "hint": "fall asleep, while, watch, boring movie",
+      "korean": "그 창피한 실수 때문에 내 얼굴이 빨개졌다.",
+      "hint": "face, turn red, because of, embarrass, mistake",
       "modelAnswers": [
-        "I fell asleep while I was watching the boring movie.",
-        "I fell asleep while watching the boring movie.",
-        "I fell asleep during the boring movie.",
-        "While I was watching the boring movie, I fell asleep."
+        "My face turned red because of the embarrassing mistake.",
+        "My face went red because of the embarrassing mistake.",
+        "My face became red because of the embarrassing mistake."
       ],
-      "explanation": "영화가 지루함을 주니 boring이에요. '보는 동안'은 while I was watching이에요.",
-      "trap": "the bored movie, while the movie 쓰기"
+      "explanation": "실수가 창피함을 주니 embarrassing이에요. because of 뒤에는 명사(구)가 와요.",
+      "trap": "the embarrassed mistake, because the mistake 쓰기"
     }
   ]
 }

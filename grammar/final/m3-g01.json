@@ -67,17 +67,17 @@
     {
       "id": "m3-g01-fmc05",
       "type": "mc",
-      "instruction": "다음 두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nI ate the cake. Then my brother came home and looked for it.",
+      "instruction": "다음 두 문장을 한 문장으로 바르게 바꾼 것을 고르세요.\nSora joined a dance club. She told us about it at lunch.",
       "text": "",
       "options": [
-        "When my brother came home, I had already eaten the cake.",
-        "When my brother had come home, I ate the cake.",
-        "When my brother came home, I have already eaten the cake.",
-        "When my brother comes home, I had already eaten the cake."
+        "Sora told us at lunch that she had joined a dance club.",
+        "Sora had told us at lunch that she joined a dance club.",
+        "Sora told us at lunch that she had join a dance club.",
+        "Sora tells us at lunch that she had joined a dance club."
       ],
       "answer": 0,
-      "explanation": "먼저 일어난 일(케이크를 먹음)이 had eaten, 나중 일(동생이 옴)이 과거형 came이에요.",
-      "trap": "먼저 일과 나중 일의 시제 바꿔 쓰기"
+      "explanation": "먼저 일어난 일(동아리 가입)이 had joined, 나중 일(우리에게 말함)이 과거형 told예요.",
+      "trap": "먼저 일과 나중 일의 시제 바꿔 쓰기, had 뒤에 동사원형 쓰기"
     },
     {
       "id": "m3-g01-fmc06",
@@ -248,14 +248,15 @@
       "id": "m3-g01-fwr02",
       "type": "writing",
       "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
-      "korean": "내가 집에 왔을 때, 저녁 식사는 이미 준비되어 있었다.",
-      "hint": "dinner, already, prepare, when, come home",
+      "korean": "그 사진들은 내가 보기도 전에 이미 지워져 있었다.",
+      "hint": "photos, already, delete, before, see",
       "modelAnswers": [
-        "When I came home, dinner had already been prepared.",
-        "Dinner had already been prepared when I came home."
+        "The photos had already been deleted before I saw them.",
+        "Before I saw them, the photos had already been deleted.",
+        "The photos had already been deleted before I could see them."
       ],
-      "explanation": "저녁은 준비되는 것(수동)이고 내가 오기 전 일이라 had already been prepared예요.",
-      "trap": "had already prepared(능동) 쓰기"
+      "explanation": "사진은 지워지는 것(수동)이고 내가 보기 전 일이라 had already been deleted예요.",
+      "trap": "had already deleted(능동) 쓰기"
     },
     {
       "id": "m3-g01-fwr03",
