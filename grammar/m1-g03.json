@@ -10,31 +10,123 @@
   ],
   "concept": {
     "summary": "명사는 셀 수 있는 명사와 셀 수 없는 명사로 나뉘고, 명사 앞에 a/an이나 the를 써요.",
-    "points": [
-      "복수형: 대부분 +s, -s·-sh·-ch·-x·-o로 끝나면 +es, 자음+y는 -ies, -f(e)는 -ves (knife → knives)",
-      "불규칙 복수형: child → children, man → men, woman → women, foot → feet, tooth → teeth, mouse → mice, sheep → sheep, fish → fish",
-      "셀 수 없는 명사(water, milk, money, bread, information)는 a/an을 붙이지 않고 복수형도 없어요",
-      "셀 수 없는 명사는 단위로 세요: a glass of water, two cups of tea, a piece of cake",
-      "a/an은 철자가 아니라 첫 발음으로 정해요: an apple, an hour, a university",
-      "the: 앞에서 말한 것, 하나뿐인 것(the sun, the moon), 악기(play the piano)",
-      "관사를 쓰지 않는 경우: 운동(play soccer), 식사(have lunch), by + 교통수단(by bus), 나라·사람 이름"
+    "formula": [
+      "a / an + 셀 수 있는 명사 하나",
+      "숫자 + 단위 + of + 셀 수 없는 명사 (two cups of tea)"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "명사 끝",
+            "복수형",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "+s",
+              "book → books"
+            ],
+            [
+              "-s, -sh, -ch, -x, -o",
+              "+es",
+              "box → boxes"
+            ],
+            [
+              "자음 + y",
+              "-ies",
+              "baby → babies"
+            ],
+            [
+              "-f, -fe",
+              "-ves",
+              "knife → knives"
+            ],
+            [
+              "불규칙",
+              "모양이 바뀜",
+              "child → children, man → men\nwoman → women, foot → feet\ntooth → teeth, mouse → mice"
+            ],
+            [
+              "단수·복수 같음",
+              "그대로",
+              "sheep → sheep, fish → fish"
+            ]
+          ]
+        },
+        "points": [
+          "셀 수 없는 명사(water, milk, money, bread, information)는 a/an을 붙이지 않고 복수형도 없어요",
+          "셀 수 없는 명사는 단위로 세요: a glass of water, two cups of tea, a piece of cake"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "관사",
+            "언제 쓰나"
+          ],
+          "rows": [
+            [
+              "a / an",
+              "철자가 아니라 첫 발음으로 정해요\nan apple, an hour, a university"
+            ],
+            [
+              "the",
+              "앞에서 말한 것, 하나뿐인 것(the sun, the moon)\n악기(play the piano)"
+            ],
+            [
+              "쓰지 않음",
+              "운동(play soccer), 식사(have lunch)\nby + 교통수단(by bus), 나라·사람 이름"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "헷갈리는 것",
+        "points": [
+          "예외: piano → pianos, photo → photos (-o인데 +s), roof → roofs (-f인데 +s)"
+        ],
+        "mistakes": [
+          {
+            "wrong": "a hour",
+            "right": "an hour",
+            "why": "h 소리가 나지 않아 첫 발음이 모음이면 an"
+          },
+          {
+            "wrong": "two cup of tea",
+            "right": "two cups of tea",
+            "why": "여럿을 셀 때는 단위에 -s"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I have two brothers.",
-        "ko": "나는 남자 형제가 두 명 있다."
+        "ko": "나는 남자 형제가 두 명 있다.",
+        "mark": "brothers",
+        "tag": "복수형"
       },
       {
         "en": "She drinks a glass of milk.",
-        "ko": "그녀는 우유 한 잔을 마신다."
+        "ko": "그녀는 우유 한 잔을 마신다.",
+        "mark": "a glass of",
+        "tag": "세는 단위"
       },
       {
         "en": "It takes an hour.",
-        "ko": "한 시간이 걸린다."
+        "ko": "한 시간이 걸린다.",
+        "mark": "an hour",
+        "tag": "an + 모음 발음"
       },
       {
         "en": "He plays the piano.",
-        "ko": "그는 피아노를 친다."
+        "ko": "그는 피아노를 친다.",
+        "mark": "the piano",
+        "tag": "the + 악기"
       }
     ]
   },

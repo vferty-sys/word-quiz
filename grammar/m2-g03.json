@@ -11,36 +11,109 @@
   ],
   "concept": {
     "summary": "둘을 비교할 때는 비교급(-er, more), 셋 이상에서 가장 ~할 때는 최상급(-est, most), 같을 때는 as ~ as를 써요.",
-    "points": [
-      "대부분 -er / -est: tall - taller - tallest, -e로 끝나면 -r / -st: large - larger - largest",
-      "단모음 + 단자음은 자음을 한 번 더: big - bigger - biggest, hot - hotter - hottest",
-      "자음 + y는 y를 i로: easy - easier - easiest, heavy - heavier - heaviest",
-      "긴 말(3음절 이상과 -ful, -ous 등)은 more / most: more beautiful, the most famous",
-      "불규칙: good/well - better - best, bad - worse - worst, many/much - more - most, little - less - least",
-      "비교급 + than(~보다 더): He is taller than me. 비교급을 강조할 때는 much(훨씬)를 써요 (very는 안 돼요)",
-      "the + 최상급 + in(장소·집단) / of(복수): the tallest in my class, the tallest of the three",
-      "one of the + 최상급 + 복수 명사: one of the best players / as + 원급 + as(~만큼 …한), not as ~ as(~만큼 …하지 않은)"
+    "formula": [
+      "비교급 + than → taller than",
+      "the + 최상급 → the tallest",
+      "as + 원급 + as → as tall as"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "원급",
+            "비교급 · 최상급",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "-er / -est",
+              "tall - taller - tallest"
+            ],
+            [
+              "-e",
+              "-r / -st",
+              "large - larger - largest"
+            ],
+            [
+              "단모음 + 단자음",
+              "자음을 한 번 더",
+              "big - bigger - biggest\nhot - hotter - hottest"
+            ],
+            [
+              "자음 + y",
+              "y를 i로",
+              "easy - easier - easiest\nheavy - heavier - heaviest"
+            ],
+            [
+              "긴 말\n(3음절 이상,\n-ful, -ous 등)",
+              "more / most",
+              "more beautiful\nthe most famous"
+            ],
+            [
+              "불규칙",
+              "모양이 바뀜",
+              "good/well - better - best\nbad - worse - worst\nmany/much - more - most\nlittle - less - least"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "비교급 + than(~보다 더): He is taller than me.",
+          "the + 최상급 + in(장소·집단) / of(복수): the tallest in my class, the tallest of the three",
+          "one of the + 최상급 + 복수 명사: one of the best players",
+          "as + 원급 + as(~만큼 …한), not as ~ as(~만큼 …하지 않은)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "very taller",
+            "right": "much taller",
+            "why": "비교급을 강조할 때는 much(훨씬), very는 안 돼요"
+          },
+          {
+            "wrong": "one of the best player",
+            "right": "one of the best players",
+            "why": "one of the + 최상급 뒤에는 복수 명사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "My brother is taller than me.",
-        "ko": "우리 형은 나보다 키가 크다."
+        "ko": "우리 형은 나보다 키가 크다.",
+        "mark": "taller than",
+        "tag": "비교급"
       },
       {
         "en": "This bag is much heavier than that one.",
-        "ko": "이 가방은 저것보다 훨씬 더 무겁다."
+        "ko": "이 가방은 저것보다 훨씬 더 무겁다.",
+        "mark": "much heavier",
+        "tag": "비교급 강조"
       },
       {
         "en": "She is the smartest student in our class.",
-        "ko": "그녀는 우리 반에서 가장 똑똑한 학생이다."
+        "ko": "그녀는 우리 반에서 가장 똑똑한 학생이다.",
+        "mark": "the smartest",
+        "tag": "최상급"
       },
       {
         "en": "Soccer is one of the most popular sports.",
-        "ko": "축구는 가장 인기 있는 스포츠 중 하나이다."
+        "ko": "축구는 가장 인기 있는 스포츠 중 하나이다.",
+        "mark": "one of the most popular sports",
+        "tag": "one of the"
       },
       {
         "en": "Today is not as cold as yesterday.",
-        "ko": "오늘은 어제만큼 춥지 않다."
+        "ko": "오늘은 어제만큼 춥지 않다.",
+        "mark": "not as cold as",
+        "tag": "not as ~ as"
       }
     ]
   },

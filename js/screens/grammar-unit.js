@@ -1,5 +1,5 @@
 // 문법 단원 화면 (S15, U4) — docs/08_MODE_GRAMMAR.md 6장, grammar/README.md 4장
-// 단원을 누르면 개념 카드(concept의 summary, points, examples)를 먼저 보여 주고 [시험 시작]
+// 단원을 누르면 개념 카드(concept: 핵심 한 줄 · 핵심 공식 · 소제목 묶음 · 예문, U10)를 먼저 보여 주고 [시험 시작]
 // 예문 옆 🔊는 지금 발음(🔊) 설정을 따른다 (발음이 꺼져 있거나 영어 목소리가 없으면 버튼이 없다)
 // 틀린 문제가 있으면 [오답 다시 풀기 (N문제)] (08 문서 8장)
 // 왼쪽은 개념 카드, 오른쪽은 안내 친구와 점수·[시험 시작] (개념 카드를 내려 읽어도 오른쪽이 따라와서 버튼이 늘 보인다)
@@ -47,37 +47,130 @@ Screens.grammarUnit = (function () {
     return Grammar.TYPES.reduce(function (sum, t) { return sum + plan[t]; }, 0);
   }
 
-  // 개념 카드: 요약 · 핵심 · 예문 (예문마다 🔊)
+  // ===== 개념 카드 (U10, 08 문서 15장) =====
+  // 위에서부터: 핵심 한 줄(summary) → 핵심 공식 상자(formula) → 소제목 묶음(sections: 표 · 핵심 · 자주 하는 실수 ○/×) → 예문
+  // 예문은 개념보다 작고 연한 회색으로 (부모님 결정, 2026-12-20): 한 줄에 꼬리표 · 영어(밑줄) · 우리말 · 🔊
+  // sections가 없는 옛 카드는 points 목록을 그대로 그린다
+
+  // 핵심 공식 한 줄: " + "의 +만 강조 색으로. 예: "주어 + am / are / is" → [주어] [+] [am / are / is]
+  function formulaLine(text) {
+    var line = el("p", "formula-line");
+    String(text).split(" + ").forEach(function (part, i) {
+      if (i > 0) line.appendChild(el("span", "formula-plus", " + "));
+      line.appendChild(document.createTextNode(part));
+    });
+    return line;
+  }
+
+  function formulaBox(formula) {
+    var box = el("div", "concept-formula");
+    box.id = "concept-formula";
+    box.appendChild(el("p", "formula-label", "핵심 공식"));
+    formula.forEach(function (f) { box.appendChild(formulaLine(f)); });
+    return box;
+  }
+
+  function pointList(points) {
+    var list = el("ul", "concept-points");
+    points.forEach(function (p) { list.appendChild(el("li", "", p)); });
+    return list;
+  }
+
+  function tableBox(table) {
+    var wrap = el("div", "concept-table-wrap");
+    var t = el("table", "concept-table");
+    if (table.head.length > 0) {
+      var thead = el("thead");
+      var hr = el("tr");
+      table.head.forEach(function (h) { hr.appendChild(el("th", "", h)); });
+      thead.appendChild(hr);
+      t.appendChild(thead);
+    }
+    var tbody = el("tbody");
+    table.rows.forEach(function (row) {
+      var tr = el("tr");
+      row.forEach(function (cell) { tr.appendChild(el("td", "", cell)); });
+      tbody.appendChild(tr);
+    });
+    t.appendChild(tbody);
+    wrap.appendChild(t);
+    return wrap;
+  }
+
+  // 자주 하는 실수: × 틀린 말 → ○ 맞는 말, 아래에 짧은 이유
+  function mistakeList(mistakes) {
+    var list = el("ul", "concept-mistakes");
+    mistakes.forEach(function (m) {
+      var li = el("li", "concept-mistake");
+      var pair = el("div", "mistake-pair");
+      var wrong = el("span", "mistake-wrong");
+      wrong.appendChild(el("span", "mistake-mark", "×"));
+      wrong.appendChild(document.createTextNode(m.wrong));
+      var right = el("span", "mistake-right");
+      right.appendChild(el("span", "mistake-mark", "○"));
+      right.appendChild(document.createTextNode(m.right));
+      pair.appendChild(wrong);
+      pair.appendChild(el("span", "mistake-arrow", "→"));
+      pair.appendChild(right);
+      li.appendChild(pair);
+      if (m.why) li.appendChild(el("p", "mistake-why", m.why));
+      list.appendChild(li);
+    });
+    return list;
+  }
+
+  function sectionBox(sec) {
+    var box = el("div", "concept-section");
+    if (sec.title) box.appendChild(el("h3", "concept-sub", sec.title));
+    if (sec.table) box.appendChild(tableBox(sec.table));
+    if (sec.points.length > 0) box.appendChild(pointList(sec.points));
+    if (sec.mistakes.length > 0) box.appendChild(mistakeList(sec.mistakes));
+    return box;
+  }
+
+  // 예문 한 줄: [꼬리표] 영어(밑줄 칠 말에 밑줄) 우리말 🔊
+  function exampleRow(ex, canSpeak) {
+    var li = el("li", "concept-example");
+    if (ex.tag) li.appendChild(el("span", "example-tag", ex.tag));
+    var en = el("span", "example-en");
+    var parts = Grammar.markParts(ex.en, ex.mark);
+    en.appendChild(document.createTextNode(parts[0]));
+    if (parts[1]) en.appendChild(el("span", "example-mark", parts[1]));
+    if (parts[2]) en.appendChild(document.createTextNode(parts[2]));
+    li.appendChild(en);
+    if (ex.ko) li.appendChild(el("span", "example-ko", ex.ko));
+    if (canSpeak) {
+      var speakBtn = el("button", "btn btn-speak btn-speak-small", "🔊");
+      speakBtn.setAttribute("aria-label", "예문 읽어 주기: " + ex.en);
+      speakBtn.addEventListener("click", function () { Sound.speak(ex.en); });
+      li.appendChild(speakBtn);
+    }
+    return li;
+  }
+
+  function exampleBox(examples) {
+    var box = el("div", "concept-examples-box");
+    box.appendChild(el("p", "examples-label", "예문"));
+    var list = el("ul", "concept-examples");
+    var canSpeak = Sound.enabled() && Sound.status() !== "none";
+    examples.forEach(function (ex) { list.appendChild(exampleRow(ex, canSpeak)); });
+    box.appendChild(list);
+    return box;
+  }
+
   function conceptCard(u) {
+    var c = u.concept;
     var card = el("section", "concept-card");
     card.id = "concept-card";
     card.appendChild(el("h2", "", "개념 카드"));
-    if (u.concept.summary) card.appendChild(el("p", "concept-summary", u.concept.summary));
-    if (u.concept.points.length > 0) {
-      var points = el("ul", "concept-points");
-      u.concept.points.forEach(function (p) { points.appendChild(el("li", "", p)); });
-      card.appendChild(points);
+    if (c.summary) card.appendChild(el("p", "concept-summary", c.summary));
+    if (c.formula.length > 0) card.appendChild(formulaBox(c.formula));
+    if (c.sections.length > 0) {
+      c.sections.forEach(function (sec) { card.appendChild(sectionBox(sec)); });
+    } else if (c.points.length > 0) {
+      card.appendChild(pointList(c.points));
     }
-    if (u.concept.examples.length > 0) {
-      card.appendChild(el("h3", "", "예문"));
-      var list = el("ul", "concept-examples");
-      var canSpeak = Sound.enabled() && Sound.status() !== "none";
-      u.concept.examples.forEach(function (ex) {
-        var li = el("li", "concept-example");
-        var line = el("div", "example-en-line");
-        line.appendChild(el("span", "example-en", ex.en));
-        if (canSpeak) {
-          var speakBtn = el("button", "btn btn-speak btn-speak-small", "🔊");
-          speakBtn.setAttribute("aria-label", "예문 읽어 주기: " + ex.en);
-          speakBtn.addEventListener("click", function () { Sound.speak(ex.en); });
-          line.appendChild(speakBtn);
-        }
-        li.appendChild(line);
-        if (ex.ko) li.appendChild(el("div", "example-ko", ex.ko));
-        list.appendChild(li);
-      });
-      card.appendChild(list);
-    }
+    if (c.examples.length > 0) card.appendChild(exampleBox(c.examples));
     return card;
   }
 

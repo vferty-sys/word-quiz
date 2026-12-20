@@ -11,35 +11,106 @@
   ],
   "concept": {
     "summary": "결과(너무 ~해서), 목적(~하도록), 양보(비록 ~이지만)를 나타내는 접속사와 두 말을 짝지어 잇는 상관접속사를 배워요.",
-    "points": [
-      "so + 형용사/부사 + that: 너무 ~해서 …하다 → It was so cold that we stayed home.",
-      "such + a(n) + 형용사 + 명사 + that → It was such a good movie that I saw it twice. (so a good movie ✗)",
-      "so that + 주어 + can/could: ~하기 위해서, ~하도록 → I got up early so that I could catch the bus.",
-      "though / although + 주어 + 동사: 비록 ~이지만. but과 함께 쓰지 않아요 → Though it rained, we went out. (Though ~, but ✗)",
-      "not only A but also B: A뿐만 아니라 B도. 동사는 B에 맞춰요 → Not only Mina but also her friends are coming.",
-      "neither A nor B: A도 B도 아닌. 동사는 B에 맞춰요 → Neither my sister nor my brothers are at home.",
-      "too ~ to = so ~ that … can't → He is too weak to run. = He is so weak that he can't run."
+    "formula": [
+      "so / such ~ that … (너무 ~해서 …하다)",
+      "so that + 주어 + can / could (~하도록)"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "표현",
+            "뜻"
+          ],
+          "rows": [
+            [
+              "so + 형용사/부사 + that",
+              "너무 ~해서 …하다\nIt was so cold that\nwe stayed home."
+            ],
+            [
+              "such + a(n) + 형용사\n+ 명사 + that",
+              "너무 ~한 (명사)여서 …하다\nIt was such a good movie\nthat I saw it twice."
+            ],
+            [
+              "so that + 주어 + can/could",
+              "~하기 위해서, ~하도록\nI got up early so that\nI could catch the bus."
+            ],
+            [
+              "though / although\n+ 주어 + 동사",
+              "비록 ~이지만"
+            ]
+          ]
+        },
+        "points": [
+          "too ~ to = so ~ that … can't → He is too weak to run. = He is so weak that he can't run."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "상관접속사",
+            "뜻",
+            "동사는"
+          ],
+          "rows": [
+            [
+              "not only A but also B",
+              "A뿐만 아니라 B도",
+              "B에 맞춰요\nNot only Mina but also\nher friends are coming."
+            ],
+            [
+              "neither A nor B",
+              "A도 B도 아닌",
+              "B에 맞춰요\nNeither my sister nor\nmy brothers are at home."
+            ]
+          ]
+        },
+        "mistakes": [
+          {
+            "wrong": "so a good movie",
+            "right": "such a good movie",
+            "why": "a(n) + 형용사 + 명사 앞에는 such"
+          },
+          {
+            "wrong": "Though it rained, but we went out.",
+            "right": "Though it rained, we went out.",
+            "why": "though / although는 but과 함께 쓰지 않아요"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "The test was so easy that everyone passed.",
-        "ko": "시험이 너무 쉬워서 모두가 통과했다."
+        "ko": "시험이 너무 쉬워서 모두가 통과했다.",
+        "mark": "so easy that",
+        "tag": "so ~ that"
       },
       {
         "en": "It was such a hot day that we went swimming.",
-        "ko": "너무 더운 날이어서 우리는 수영하러 갔다."
+        "ko": "너무 더운 날이어서 우리는 수영하러 갔다.",
+        "mark": "such a hot day that",
+        "tag": "such ~ that"
       },
       {
         "en": "I wrote it down so that I wouldn't forget it.",
-        "ko": "나는 잊지 않도록 그것을 적어 두었다."
+        "ko": "나는 잊지 않도록 그것을 적어 두었다.",
+        "mark": "so that",
+        "tag": "목적 so that"
       },
       {
         "en": "Although he is young, he is very wise.",
-        "ko": "그는 어리지만 매우 현명하다."
+        "ko": "그는 어리지만 매우 현명하다.",
+        "mark": "Although",
+        "tag": "양보"
       },
       {
         "en": "She is not only smart but also kind.",
-        "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+        "ko": "그녀는 똑똑할 뿐만 아니라 친절하다.",
+        "mark": "not only smart but also kind",
+        "tag": "상관접속사"
       }
     ]
   },

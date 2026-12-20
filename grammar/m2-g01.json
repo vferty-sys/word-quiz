@@ -11,36 +11,95 @@
   ],
   "concept": {
     "summary": "to부정사(to + 동사원형)는 문장에서 명사·형용사·부사처럼 쓰여요.",
-    "points": [
-      "모양: to + 동사원형 (to go, to be). 부정은 to 앞에 not을 써요 (not to go)",
-      "명사적 용법(~하는 것): 주어·목적어·보어 자리에 와요. To swim is fun. / I want to swim. / My hobby is to swim.",
-      "주어 자리의 to부정사가 길면 가주어 It을 앞에 두고 to부정사는 뒤로 보내요: It is fun to swim.",
-      "want, hope, plan, decide, need, promise, learn 뒤에는 to부정사가 와요",
-      "형용사적 용법(~할, ~하는): 명사 뒤에서 명사를 꾸며요. a book to read, something to eat",
-      "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤: something cold to drink",
-      "부사적 용법: 목적(~하기 위해) I went there to see her. / 감정의 원인(~해서) I'm glad to see you.",
-      "의문사 + to부정사: how to(~하는 방법), what to(무엇을 ~할지), where to(어디로 ~할지)"
+    "formula": [
+      "to + 동사원형 (to go, to be)",
+      "It is + 형용사 + to부정사 (가주어 It)"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "points": [
+          "부정은 to 앞에 not을 써요 (not to go)"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "용법",
+            "뜻",
+            "예"
+          ],
+          "rows": [
+            [
+              "명사적",
+              "~하는 것\n(주어·목적어·보어)",
+              "To swim is fun.\nI want to swim.\nMy hobby is to swim."
+            ],
+            [
+              "형용사적",
+              "~할, ~하는\n(명사 뒤에서 꾸밈)",
+              "a book to read\nsomething to eat"
+            ],
+            [
+              "부사적",
+              "목적(~하기 위해)\n감정의 원인(~해서)",
+              "I went there to see her.\nI'm glad to see you."
+            ]
+          ]
+        },
+        "points": [
+          "주어 자리의 to부정사가 길면 가주어 It을 앞에 두고 to부정사는 뒤로: It is fun to swim.",
+          "want, hope, plan, decide, need, promise, learn 뒤에는 to부정사",
+          "의문사 + to부정사: how to(~하는 방법), what to(무엇을 ~할지), where to(어디로 ~할지)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "something to drink cold",
+            "right": "something cold to drink",
+            "why": "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤"
+          },
+          {
+            "wrong": "I want swimming.",
+            "right": "I want to swim.",
+            "why": "want 뒤에는 to부정사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I want to visit London.",
-        "ko": "나는 런던을 방문하고 싶다."
+        "ko": "나는 런던을 방문하고 싶다.",
+        "mark": "to visit",
+        "tag": "명사적 (목적어)"
       },
       {
         "en": "It is fun to learn English.",
-        "ko": "영어를 배우는 것은 재미있다."
+        "ko": "영어를 배우는 것은 재미있다.",
+        "mark": "to learn",
+        "tag": "가주어 It"
       },
       {
         "en": "I have a lot of homework to do.",
-        "ko": "나는 해야 할 숙제가 많다."
+        "ko": "나는 해야 할 숙제가 많다.",
+        "mark": "to do",
+        "tag": "형용사적"
       },
       {
         "en": "She went to the library to study.",
-        "ko": "그녀는 공부하기 위해 도서관에 갔다."
+        "ko": "그녀는 공부하기 위해 도서관에 갔다.",
+        "mark": "to study",
+        "tag": "부사적 (목적)"
       },
       {
         "en": "Do you know how to make kimchi?",
-        "ko": "너는 김치 만드는 법을 아니?"
+        "ko": "너는 김치 만드는 법을 아니?",
+        "mark": "how to make",
+        "tag": "의문사 + to"
       }
     ]
   },

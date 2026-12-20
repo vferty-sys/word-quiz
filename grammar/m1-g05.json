@@ -11,32 +11,118 @@
   ],
   "concept": {
     "summary": "형용사는 명사를 꾸미거나 설명하고, 부사는 동사·형용사·다른 부사를 꾸며요.",
-    "points": [
-      "형용사: a kind girl (명사 꾸밈), She is kind. (주어 설명)",
-      "부사 만들기: 대부분 +ly (quick → quickly), 자음+y → -ily (happy → happily), -le → -ly (gentle → gently)",
-      "형용사와 모양이 같은 부사: fast, hard(열심히), early, late, high / good의 부사는 well",
-      "빈도부사: always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(결코 ~않다)",
-      "빈도부사 위치: be동사·조동사 뒤, 일반동사 앞 (She is always busy. / He often plays soccer.)",
-      "many + 셀 수 있는 명사 복수, much + 셀 수 없는 명사, a lot of는 둘 다 가능",
-      "a few(몇 개의) + 셀 수 있는 명사, a little(약간의) + 셀 수 없는 명사",
-      "some은 주로 긍정문, any는 부정문·의문문에 써요"
+    "formula": [
+      "형용사 + 명사 → a kind girl",
+      "be동사 + 형용사 → She is kind.",
+      "동사 + 부사 → She sings well."
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "형용사",
+            "부사 만들기",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "+ly",
+              "quick → quickly"
+            ],
+            [
+              "자음 + y",
+              "-ily",
+              "happy → happily"
+            ],
+            [
+              "-le",
+              "-ly",
+              "gentle → gently"
+            ],
+            [
+              "모양이 같음",
+              "그대로",
+              "fast, hard(열심히), early, late, high"
+            ],
+            [
+              "good",
+              "모양이 바뀜",
+              "good → well"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "빈도부사: always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(결코 ~않다)",
+          "빈도부사 자리: be동사·조동사 뒤, 일반동사 앞 (She is always busy. / He often plays soccer.)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "뜻",
+            "셀 수 있는 명사",
+            "셀 수 없는 명사"
+          ],
+          "rows": [
+            [
+              "많은",
+              "many + 복수",
+              "much"
+            ],
+            [
+              "몇 개의 / 약간의",
+              "a few",
+              "a little"
+            ],
+            [
+              "많은 (둘 다)",
+              "a lot of",
+              "a lot of"
+            ]
+          ]
+        },
+        "points": [
+          "some은 주로 긍정문, any는 부정문·의문문에 써요"
+        ],
+        "mistakes": [
+          {
+            "wrong": "She sings good.",
+            "right": "She sings well.",
+            "why": "동사를 꾸밀 때는 부사 well"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "She is a good singer. She sings well.",
-        "ko": "그녀는 노래를 잘하는 가수다. 그녀는 노래를 잘한다."
+        "ko": "그녀는 노래를 잘하는 가수다. 그녀는 노래를 잘한다.",
+        "mark": "well",
+        "tag": "good → well"
       },
       {
         "en": "He drives carefully.",
-        "ko": "그는 조심스럽게 운전한다."
+        "ko": "그는 조심스럽게 운전한다.",
+        "mark": "carefully",
+        "tag": "부사 -ly"
       },
       {
         "en": "I usually get up at seven.",
-        "ko": "나는 보통 7시에 일어난다."
+        "ko": "나는 보통 7시에 일어난다.",
+        "mark": "usually",
+        "tag": "빈도부사"
       },
       {
         "en": "I don't have much time.",
-        "ko": "나는 시간이 많지 않다."
+        "ko": "나는 시간이 많지 않다.",
+        "mark": "much",
+        "tag": "much + 셀 수 없는"
       }
     ]
   },

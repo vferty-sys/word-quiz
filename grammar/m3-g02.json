@@ -11,34 +11,88 @@
   ],
   "concept": {
     "summary": "관계대명사 what은 선행사를 품고 있어서 '~하는 것'이라는 뜻이에요. what = the thing(s) which(that)로 바꿀 수 있어요.",
-    "points": [
-      "what = the thing(s) which → What I want is a new bike. (= The thing which I want)",
-      "what 앞에는 선행사(명사)가 없어요. 선행사가 있으면 which나 that을 써요 → the book which I read / what I read",
-      "what이 이끄는 말은 문장에서 주어·목적어·보어가 돼요 → What he said is true. / I believe what he said. / This is what I need.",
-      "what이 주어로 쓰이면 동사는 보통 단수 → What I need is your help.",
-      "that은 '~라는 것'(접속사)으로 뒤에 빠진 것 없는 문장, what은 뒤 문장에 목적어나 주어가 빠져 있어요 → I know that he is kind. / I know what he wants.",
-      "의문사 what(무엇)과 모양이 같아요. '~하는 것'으로 풀리면 관계대명사예요"
+    "formula": [
+      "what = the thing(s) which (~하는 것)",
+      "what + 주어 + 동사 (what 앞에 선행사 없음)"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "points": [
+          "What I want is a new bike. (= The thing which I want)",
+          "what이 이끄는 말은 문장에서 주어·목적어·보어가 돼요",
+          "주어: What he said is true. / 목적어: I believe what he said. / 보어: This is what I need.",
+          "what이 주어로 쓰이면 동사는 보통 단수 → What I need is your help."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "말",
+            "앞에 선행사",
+            "뒤 문장"
+          ],
+          "rows": [
+            [
+              "what\n(관계대명사)",
+              "없어요",
+              "주어나 목적어가 빠져 있어요\nI know what he wants."
+            ],
+            [
+              "which / that\n(관계대명사)",
+              "있어요",
+              "주어나 목적어가 빠져 있어요\nthe book which I read"
+            ],
+            [
+              "that\n(접속사, ~라는 것)",
+              "없어요",
+              "빠진 것 없는 문장\nI know that he is kind."
+            ]
+          ]
+        },
+        "points": [
+          "의문사 what(무엇)과 모양이 같아요. '~하는 것'으로 풀리면 관계대명사예요"
+        ],
+        "mistakes": [
+          {
+            "wrong": "the book what I read",
+            "right": "the book which I read",
+            "why": "선행사가 있으면 which나 that"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "What I want is a cup of hot chocolate.",
-        "ko": "내가 원하는 것은 뜨거운 코코아 한 잔이다."
+        "ko": "내가 원하는 것은 뜨거운 코코아 한 잔이다.",
+        "mark": "What I want",
+        "tag": "주어"
       },
       {
         "en": "Don't believe what he says.",
-        "ko": "그가 말하는 것을 믿지 마라."
+        "ko": "그가 말하는 것을 믿지 마라.",
+        "mark": "what he says",
+        "tag": "목적어"
       },
       {
         "en": "This is what I bought yesterday.",
-        "ko": "이것이 내가 어제 산 것이다."
+        "ko": "이것이 내가 어제 산 것이다.",
+        "mark": "what I bought",
+        "tag": "보어"
       },
       {
         "en": "Show me what you have in your hand.",
-        "ko": "네가 손에 가진 것을 나에게 보여 줘."
+        "ko": "네가 손에 가진 것을 나에게 보여 줘.",
+        "mark": "what you have",
+        "tag": "목적어"
       },
       {
         "en": "What she told me was surprising.",
-        "ko": "그녀가 나에게 말한 것은 놀라웠다."
+        "ko": "그녀가 나에게 말한 것은 놀라웠다.",
+        "mark": "What she told me",
+        "tag": "주어 + 단수 동사"
       }
     ]
   },

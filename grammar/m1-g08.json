@@ -11,31 +11,83 @@
   ],
   "concept": {
     "summary": "앞으로 일어날 일은 will이나 be going to 뒤에 동사원형을 써서 나타내요.",
-    "points": [
-      "will + 동사원형: 주어가 무엇이든 will 모양은 그대로예요 (He will go. ○ / He wills go. ×)",
-      "부정: will not = won't + 동사원형",
-      "의문: Will + 주어 + 동사원형 ~? → Yes, I will. / No, I won't.",
-      "be going to + 동사원형: 이미 정해 둔 계획이나 예정 (I'm going to visit my uncle.)",
-      "be going to의 부정: be동사 + not + going to / 의문: Be동사 + 주어 + going to ~?",
-      "미래를 나타내는 말: tomorrow, next week, next year, soon, someday",
-      "Yes 대답에서는 I'll처럼 줄이지 않아요 (Yes, I will. ○)"
+    "formula": [
+      "will + 동사원형",
+      "am / are / is + going to + 동사원형"
+    ],
+    "sections": [
+      {
+        "title": "부정·의문",
+        "table": {
+          "head": [
+            "모양",
+            "will",
+            "be going to"
+          ],
+          "rows": [
+            [
+              "부정",
+              "will not = won't + 동사원형",
+              "be동사 + not + going to"
+            ],
+            [
+              "의문",
+              "Will + 주어 + 동사원형 ~?",
+              "Be동사 + 주어 + going to ~?"
+            ]
+          ]
+        },
+        "points": [
+          "Will ~? 대답: Yes, I will. / No, I won't."
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "be going to는 이미 정해 둔 계획이나 예정 (I'm going to visit my uncle.)",
+          "미래를 나타내는 말: tomorrow, next week, next year, soon, someday"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "He wills go.",
+            "right": "He will go.",
+            "why": "주어가 무엇이든 will 모양은 그대로"
+          },
+          {
+            "wrong": "Yes, I'll.",
+            "right": "Yes, I will.",
+            "why": "Yes 대답에서는 줄이지 않아요"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I will call you tomorrow.",
-        "ko": "내일 너에게 전화할게."
+        "ko": "내일 너에게 전화할게.",
+        "mark": "will call",
+        "tag": "will"
       },
       {
         "en": "It won't rain this weekend.",
-        "ko": "이번 주말에는 비가 오지 않을 것이다."
+        "ko": "이번 주말에는 비가 오지 않을 것이다.",
+        "mark": "won't rain",
+        "tag": "부정문"
       },
       {
         "en": "We are going to have a picnic.",
-        "ko": "우리는 소풍을 갈 예정이다."
+        "ko": "우리는 소풍을 갈 예정이다.",
+        "mark": "are going to have",
+        "tag": "be going to"
       },
       {
         "en": "Are you going to join the club?",
-        "ko": "너는 그 동아리에 들어갈 거니?"
+        "ko": "너는 그 동아리에 들어갈 거니?",
+        "mark": "Are",
+        "tag": "의문문"
       }
     ]
   },

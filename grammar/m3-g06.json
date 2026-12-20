@@ -12,34 +12,101 @@
   ],
   "concept": {
     "summary": "가정법 과거는 지금 사실과 반대되거나 일어나기 힘든 일을 상상할 때 써요. 지금 이야기지만 동사는 과거형을 써요.",
-    "points": [
-      "가정법 과거: If + 주어 + 과거형, 주어 + would/could + 동사원형 → If I had wings, I could fly.",
-      "be동사는 주어와 상관없이 were를 써요 → If I were you, I would study harder.",
-      "실제 뜻은 반대 → If I had money, I could buy it. = As I don't have money, I can't buy it.",
-      "I wish + 과거형(~라면 좋을 텐데) → I wish I had a dog. = I'm sorry I don't have a dog.",
-      "as if + 과거형(마치 ~인 것처럼) → He talks as if he knew everything. (사실은 다 알지 못함)",
-      "일어날 수 있는 일의 조건은 현재형 → If it rains tomorrow, I will stay home. (가정법 아님)"
+    "formula": [
+      "If + 주어 + 과거형, 주어 + would / could + 동사원형",
+      "I wish + 과거형 / as if + 과거형"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "표현",
+            "뜻",
+            "예"
+          ],
+          "rows": [
+            [
+              "If + 과거형,\nwould / could\n+ 동사원형",
+              "지금 사실과\n반대되는 상상",
+              "If I had wings, I could fly."
+            ],
+            [
+              "I wish + 과거형",
+              "~라면 좋을 텐데",
+              "I wish I had a dog.\n= I'm sorry I don't have a dog."
+            ],
+            [
+              "as if + 과거형",
+              "마치 ~인 것처럼",
+              "He talks as if he knew\neverything.\n(사실은 다 알지 못함)"
+            ]
+          ]
+        },
+        "points": [
+          "실제 뜻은 반대 → If I had money, I could buy it. = As I don't have money, I can't buy it."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "문장",
+            "모양",
+            "언제"
+          ],
+          "rows": [
+            [
+              "가정법 과거",
+              "If + 과거형,\nwould + 동사원형",
+              "일어나기 힘든 일\n지금 사실과 반대"
+            ],
+            [
+              "조건문",
+              "If + 현재형,\nwill + 동사원형",
+              "일어날 수 있는 일\nIf it rains tomorrow,\nI will stay home."
+            ]
+          ]
+        },
+        "mistakes": [
+          {
+            "wrong": "If I was you, I would study harder.",
+            "right": "If I were you, I would study harder.",
+            "why": "가정법의 be동사는 주어와 상관없이 were"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "If I were rich, I would travel around the world.",
-        "ko": "내가 부자라면 세계 여행을 할 텐데."
+        "ko": "내가 부자라면 세계 여행을 할 텐데.",
+        "mark": "If I were rich",
+        "tag": "be동사 were"
       },
       {
         "en": "If I had more time, I could help you.",
-        "ko": "시간이 더 있다면 너를 도울 수 있을 텐데."
+        "ko": "시간이 더 있다면 너를 도울 수 있을 텐데.",
+        "mark": "If I had",
+        "tag": "가정법 과거"
       },
       {
         "en": "I wish I could speak French.",
-        "ko": "내가 프랑스어를 할 수 있으면 좋을 텐데."
+        "ko": "내가 프랑스어를 할 수 있으면 좋을 텐데.",
+        "mark": "I wish I could",
+        "tag": "I wish"
       },
       {
         "en": "She acts as if she were a queen.",
-        "ko": "그녀는 마치 여왕인 것처럼 행동한다."
+        "ko": "그녀는 마치 여왕인 것처럼 행동한다.",
+        "mark": "as if she were",
+        "tag": "as if"
       },
       {
         "en": "If it snows tomorrow, we will make a snowman.",
-        "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다."
+        "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다.",
+        "mark": "If it snows",
+        "tag": "조건문"
       }
     ]
   },

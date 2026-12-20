@@ -11,35 +11,97 @@
   ],
   "concept": {
     "summary": "동사에 따라 뒤에 오는 말의 모양이 달라요. 감각동사 뒤에는 형용사, 수여동사 뒤에는 '사람 + 물건', 5형식 동사 뒤에는 '목적어 + 보어'가 와요.",
-    "points": [
-      "감각동사(look, sound, smell, taste, feel) 뒤에는 형용사: You look happy. (happily ✗)",
-      "감각동사 + like + 명사: It looks like a cat. / That sounds like a good idea.",
-      "4형식: 동사 + 사람(~에게) + 물건(~을) → He gave me a book.",
-      "3형식으로 바꾸기: 물건을 먼저 쓰고 사람 앞에 전치사 → He gave a book to me.",
-      "to를 쓰는 동사: give, send, show, tell, teach, write, lend / for를 쓰는 동사: buy, make, cook, get",
-      "5형식(목적어 + 명사·형용사): We call him Max. / The news made me sad. / Keep your room clean.",
-      "5형식(목적어 + to부정사): want, ask, tell, advise + 사람 + to + 동사원형 → Mom wants me to study."
+    "formula": [
+      "감각동사 + 형용사 → You look happy.",
+      "수여동사 + 사람(~에게) + 물건(~을) → He gave me a book.",
+      "5형식 동사 + 목적어 + 보어 → The news made me sad."
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "points": [
+          "감각동사: look, sound, smell, taste, feel",
+          "감각동사 + like + 명사: It looks like a cat. / That sounds like a good idea.",
+          "5형식 보어: 명사·형용사 (We call him Max. / Keep your room clean.)",
+          "5형식 + to부정사: want, ask, tell, advise + 사람 + to + 동사원형 (Mom wants me to study.)"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "4형식 → 3형식",
+            "사람 앞",
+            "이렇게 쓰는 동사"
+          ],
+          "rows": [
+            [
+              "He gave me a book.\n→ He gave a book to me.",
+              "to",
+              "give, send, show, tell\nteach, write, lend"
+            ],
+            [
+              "She made me a cake.\n→ She made a cake for me.",
+              "for",
+              "buy, make, cook, get"
+            ]
+          ]
+        },
+        "points": [
+          "3형식으로 바꿀 때는 물건을 먼저 쓰고 사람 앞에 전치사"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "You look happily.",
+            "right": "You look happy.",
+            "why": "감각동사 뒤에는 부사가 아니라 형용사"
+          },
+          {
+            "wrong": "He bought a bag to me.",
+            "right": "He bought a bag for me.",
+            "why": "buy는 사람 앞에 for"
+          },
+          {
+            "wrong": "Mom wants me study.",
+            "right": "Mom wants me to study.",
+            "why": "want + 사람 뒤에는 to부정사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "This soup tastes good.",
-        "ko": "이 수프는 맛이 좋다."
+        "ko": "이 수프는 맛이 좋다.",
+        "mark": "tastes good",
+        "tag": "감각동사"
       },
       {
         "en": "My uncle sent me a letter.",
-        "ko": "삼촌이 나에게 편지를 보내 주셨다."
+        "ko": "삼촌이 나에게 편지를 보내 주셨다.",
+        "mark": "sent me a letter",
+        "tag": "4형식"
       },
       {
         "en": "She made a cake for her mom.",
-        "ko": "그녀는 엄마를 위해 케이크를 만들었다."
+        "ko": "그녀는 엄마를 위해 케이크를 만들었다.",
+        "mark": "for her mom",
+        "tag": "3형식 for"
       },
       {
         "en": "The movie made me happy.",
-        "ko": "그 영화는 나를 행복하게 했다."
+        "ko": "그 영화는 나를 행복하게 했다.",
+        "mark": "made me happy",
+        "tag": "5형식"
       },
       {
         "en": "My teacher told us to be quiet.",
-        "ko": "선생님께서 우리에게 조용히 하라고 말씀하셨다."
+        "ko": "선생님께서 우리에게 조용히 하라고 말씀하셨다.",
+        "mark": "told us to be quiet",
+        "tag": "5형식 + to"
       }
     ]
   },

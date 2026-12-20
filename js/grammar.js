@@ -74,10 +74,99 @@ var Grammar = (function () {
     return out;
   }
 
+  // ===== 개념 카드 (U10, docs/08_MODE_GRAMMAR.md 15장) =====
+  // 옛 모양(summary · points · examples)과 새 모양(formula · sections · 예문 mark · tag)을 함께 읽는다.
+  // 새 모양이 있으면 sections로 그리고, 없으면 옛 points를 그대로 그린다 (화면 js/screens/grammar-unit.js)
+  // 예: conceptOf({ summary: "s", formula: ["주어 + am"], sections: [{ title: "모양", points: ["a"] }],
+  //                 examples: [{ en: "I am a student.", ko: "나는 학생이다.", mark: "am", tag: "be동사" }] })
+  //   → { summary: "s", formula: ["주어 + am"], points: [],
+  //       sections: [{ title: "모양", points: ["a"], table: null, mistakes: [] }],
+  //       examples: [{ en: "I am a student.", ko: "나는 학생이다.", mark: "am", tag: "be동사" }] }
+  //   conceptOf(null) → { summary: "", formula: [], points: [], sections: [], examples: [] }
+  function textList(x) {
+    return (Array.isArray(x) ? x : []).filter(isText);
+  }
+
+  // 표: { head: ["주어", "be동사"], rows: [["I", "am"], ...] } → 그대로 (칸은 글로). 줄이 없으면 null
+  // 예: tableOf({ head: ["a"], rows: [["b"], "x"] }) → { head: ["a"], rows: [["b"]] } / tableOf({ rows: [] }) → null
+  function tableOf(t) {
+    if (!isObject(t)) return null;
+    var rows = (Array.isArray(t.rows) ? t.rows : []).filter(Array.isArray).map(function (row) {
+      return row.map(function (cell) { return typeof cell === "string" ? cell : String(cell); });
+    }).filter(function (row) { return row.length > 0; });
+    if (rows.length === 0) return null;
+    return { head: textList(t.head), rows: rows };
+  }
+
+  // 자주 하는 실수 ○/× 짝: { wrong: "He wills go.", right: "He will go.", why: "will은 모양이 그대로" }
+  // 예: mistakesOf([{ wrong: "a", right: "b" }, { wrong: "c" }]) → [{ wrong: "a", right: "b", why: "" }]
+  function mistakesOf(list) {
+    return (Array.isArray(list) ? list : []).filter(function (m) {
+      return isObject(m) && isText(m.wrong) && isText(m.right);
+    }).map(function (m) {
+      return { wrong: m.wrong, right: m.right, why: isText(m.why) ? m.why : "" };
+    });
+  }
+
+  function sectionOf(sec) {
+    return {
+      title: isText(sec.title) ? sec.title : "",
+      points: textList(sec.points),
+      table: tableOf(sec.table),
+      mistakes: mistakesOf(sec.mistakes)
+    };
+  }
+
+  // 예문: mark(밑줄 칠 말)는 예문 안에 그대로 있을 때만, tag(꼬리표)는 짧은 글
+  // 예: exampleOf({ en: "I am a student.", mark: "is" }) → { en: "I am a student.", ko: "", mark: "", tag: "" }
+  function exampleOf(e) {
+    return {
+      en: e.en,
+      ko: isText(e.ko) ? e.ko : "",
+      mark: isText(e.mark) && e.en.indexOf(e.mark) !== -1 ? e.mark : "",
+      tag: isText(e.tag) ? e.tag : ""
+    };
+  }
+
+  // 예문에서 밑줄 칠 곳 나누기: [앞, 밑줄 칠 말, 뒤]. 단어 가운데(This의 is)보다 따로 떨어진 말을 먼저 찾는다
+  // 예: markParts("This is my bag.", "is") → ["This ", "is", " my bag."]
+  //     markParts("I am a student.", "") → ["I am a student.", "", ""]
+  function markParts(en, mark) {
+    if (!mark) return [en, "", ""];
+    var letter = /[A-Za-z]/;
+    var at = -1;
+    var from = en.indexOf(mark);
+    var first = from;
+    while (from !== -1) {
+      var before = from > 0 ? en.charAt(from - 1) : "";
+      var after = en.charAt(from + mark.length);
+      if (!letter.test(before) && !letter.test(after)) { at = from; break; }
+      from = en.indexOf(mark, from + 1);
+    }
+    if (at === -1) at = first;
+    if (at === -1) return [en, "", ""];
+    return [en.slice(0, at), mark, en.slice(at + mark.length)];
+  }
+
+  function conceptOf(c) {
+    c = isObject(c) ? c : {};
+    return {
+      summary: typeof c.summary === "string" ? c.summary : "",
+      formula: textList(c.formula),
+      points: textList(c.points),
+      sections: (Array.isArray(c.sections) ? c.sections : []).filter(isObject).map(sectionOf).filter(function (sec) {
+        return sec.title || sec.points.length > 0 || sec.table || sec.mistakes.length > 0;
+      }),
+      examples: (Array.isArray(c.examples) ? c.examples : []).filter(function (e) {
+        return isObject(e) && isText(e.en);
+      }).map(exampleOf)
+    };
+  }
+
   var cache = { bank: undefined, units: [] };
 
   // 문제은행의 모든 단원 (학년 순서 → 단원 순서). 같은 문제은행이면 한 번만 만든다
-  // unit = { id, grade(학년 id), order, title, topics, testPlan, concept: { summary, points, examples }, questions,
+  // unit = { id, grade(학년 id), order, title, topics, testPlan, concept(conceptOf 모양), questions,
   //          advanced(고난이도 문제 목록, 없으면 빈 목록 — 문제은행의 advanced[단원 id].questions, U6),
   //          final(종합 시험 문제 목록, 없으면 빈 목록 — 문제은행의 final[단원 id].questions, U8) }
   function allUnits() {
@@ -93,7 +182,6 @@ var Grammar = (function () {
         index.units.forEach(function (entry) {
           var file = isObject(entry) ? b.units[entry.id] : null;
           if (!isObject(file) || !Array.isArray(file.questions)) return;
-          var concept = isObject(file.concept) ? file.concept : {};
           var adv = isObject(b.advanced) && isObject(b.advanced[entry.id]) ? b.advanced[entry.id] : null;
           var fin = isObject(b.final) && isObject(b.final[entry.id]) ? b.final[entry.id] : null;
           out.push({
@@ -103,11 +191,7 @@ var Grammar = (function () {
             title: String(entry.title || file.title || ""),
             topics: (Array.isArray(entry.topics) ? entry.topics : Array.isArray(file.topics) ? file.topics : []).filter(isText),
             testPlan: plan,
-            concept: {
-              summary: typeof concept.summary === "string" ? concept.summary : "",
-              points: (Array.isArray(concept.points) ? concept.points : []).filter(isText),
-              examples: (Array.isArray(concept.examples) ? concept.examples : []).filter(function (e) { return isObject(e) && isText(e.en); })
-            },
+            concept: conceptOf(file.concept),
             questions: file.questions.filter(usable),
             advanced: adv && Array.isArray(adv.questions) ? adv.questions.filter(usable) : [],
             final: fin && Array.isArray(fin.questions) ? fin.questions.filter(usable) : []
@@ -774,6 +858,8 @@ var Grammar = (function () {
     TYPE_LABEL: TYPE_LABEL,
     source: null, // 테스트에서 문제은행을 바꿔 끼운다 (없으면 window.GRAMMAR_BANK)
     usable: usable,
+    conceptOf: conceptOf,
+    markParts: markParts,
     allUnits: allUnits,
     units: units,
     unit: unit,

@@ -11,34 +11,90 @@
   ],
   "concept": {
     "summary": "분사는 동사를 형용사처럼 써서 명사를 꾸며요. 현재분사(-ing)는 '~하는, ~하고 있는', 과거분사(p.p.)는 '~된, ~당한'이라는 뜻이에요.",
-    "points": [
-      "현재분사(-ing): 능동·진행 → a sleeping baby(자고 있는 아기)",
-      "과거분사(p.p.): 수동·완료 → a broken window(깨진 창문)",
-      "분사 혼자 꾸미면 명사 앞, 뒤에 다른 말이 붙으면 명사 뒤 → the boy playing soccer / a car made in Korea",
-      "감정 분사: 감정을 일으키는 쪽은 -ing, 감정을 느끼는 사람은 p.p. → The movie was boring. / I was bored.",
-      "exciting/excited, interesting/interested, surprising/surprised, boring/bored, tiring/tired",
-      "현재분사(~하는, ~하고 있는) vs 동명사(~하기, ~용): a sleeping baby(자고 있는 아기) / a sleeping bag(잠자기용 침낭)"
+    "formula": [
+      "현재분사(-ing): 능동·진행 → a sleeping baby",
+      "과거분사(p.p.): 수동·완료 → a broken window"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "points": [
+          "분사 혼자 꾸미면 명사 앞: a sleeping baby(자고 있는 아기)",
+          "뒤에 다른 말이 붙으면 명사 뒤: the boy playing soccer / a car made in Korea"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "감정을 일으키는 쪽 (-ing)",
+            "감정을 느끼는 사람 (p.p.)"
+          ],
+          "rows": [
+            [
+              "exciting",
+              "excited"
+            ],
+            [
+              "interesting",
+              "interested"
+            ],
+            [
+              "surprising",
+              "surprised"
+            ],
+            [
+              "boring",
+              "bored"
+            ],
+            [
+              "tiring",
+              "tired"
+            ]
+          ]
+        },
+        "points": [
+          "현재분사(~하는, ~하고 있는) vs 동명사(~하기, ~용): a sleeping baby(자고 있는 아기) / a sleeping bag(잠자기용 침낭)"
+        ],
+        "mistakes": [
+          {
+            "wrong": "I was boring.",
+            "right": "I was bored.",
+            "why": "지루함을 느낀 사람은 p.p. (The movie was boring.)"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "Look at the smiling girl.",
-        "ko": "웃고 있는 저 여자아이를 봐."
+        "ko": "웃고 있는 저 여자아이를 봐.",
+        "mark": "smiling",
+        "tag": "명사 앞 -ing"
       },
       {
         "en": "I found a broken cup.",
-        "ko": "나는 깨진 컵을 발견했다."
+        "ko": "나는 깨진 컵을 발견했다.",
+        "mark": "broken",
+        "tag": "명사 앞 p.p."
       },
       {
         "en": "The boy playing the piano is my brother.",
-        "ko": "피아노를 치고 있는 남자아이는 내 남동생이다."
+        "ko": "피아노를 치고 있는 남자아이는 내 남동생이다.",
+        "mark": "playing the piano",
+        "tag": "명사 뒤 -ing"
       },
       {
         "en": "This is a car made in Germany.",
-        "ko": "이것은 독일에서 만들어진 차다."
+        "ko": "이것은 독일에서 만들어진 차다.",
+        "mark": "made in Germany",
+        "tag": "명사 뒤 p.p."
       },
       {
         "en": "The game was exciting, so we were excited.",
-        "ko": "경기가 신나서 우리는 신이 났다."
+        "ko": "경기가 신나서 우리는 신이 났다.",
+        "mark": "exciting",
+        "tag": "감정 분사"
       }
     ]
   },

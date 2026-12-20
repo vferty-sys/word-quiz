@@ -12,34 +12,120 @@
   ],
   "concept": {
     "summary": "수동태(be동사 + 과거분사)는 '~되다, ~받다'라는 뜻으로, 행동을 하는 쪽보다 행동을 받는 쪽이 중요할 때 써요.",
-    "points": [
-      "모양: be동사 + 과거분사 (+ by 행위자) → The window was broken by Tom.",
-      "능동태 → 수동태: 목적어를 주어로, 동사를 be + p.p.로, 원래 주어는 by + 목적격으로",
-      "be동사는 새 주어와 시제에 맞춰요: is/are(현재), was/were(과거), will be(미래)",
-      "부정문: be동사 + not + p.p. / 의문문: be동사 + 주어 + p.p. ~?",
-      "행위자가 누구인지 모르거나 중요하지 않으면 by ~를 빼요 → English is spoken in Canada.",
-      "by 말고 다른 전치사: be interested in, be covered with, be filled with, be made of(재료가 그대로), be made from(재료가 바뀜), be known to"
+    "formula": [
+      "be동사 + 과거분사 (+ by 행위자)"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "시제",
+            "모양",
+            "예"
+          ],
+          "rows": [
+            [
+              "현재",
+              "am / is / are + p.p.",
+              "The song is loved by many people."
+            ],
+            [
+              "과거",
+              "was / were + p.p.",
+              "The window was broken by Tom."
+            ],
+            [
+              "미래",
+              "will be + p.p.",
+              "The letter will be sent tomorrow."
+            ]
+          ]
+        },
+        "points": [
+          "능동태 → 수동태: 목적어를 주어로, 동사를 be + p.p.로, 원래 주어는 by + 목적격으로",
+          "be동사는 새 주어와 시제에 맞춰요"
+        ]
+      },
+      {
+        "title": "부정·의문",
+        "points": [
+          "부정문: be동사 + not + p.p.",
+          "의문문: be동사 + 주어 + p.p. ~?"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "행위자가 누구인지 모르거나 중요하지 않으면 by ~를 빼요 → English is spoken in Canada."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "by 말고 다른 전치사",
+            "뜻"
+          ],
+          "rows": [
+            [
+              "be interested in",
+              "~에 관심이 있다"
+            ],
+            [
+              "be covered with",
+              "~로 덮여 있다"
+            ],
+            [
+              "be filled with",
+              "~로 가득 차 있다"
+            ],
+            [
+              "be made of",
+              "~로 만들어지다 (재료가 그대로)"
+            ],
+            [
+              "be made from",
+              "~로 만들어지다 (재료가 바뀜)"
+            ],
+            [
+              "be known to",
+              "~에게 알려져 있다"
+            ]
+          ]
+        }
+      }
     ],
     "examples": [
       {
         "en": "This house was built in 1990.",
-        "ko": "이 집은 1990년에 지어졌다."
+        "ko": "이 집은 1990년에 지어졌다.",
+        "mark": "was built",
+        "tag": "과거 수동태"
       },
       {
         "en": "The song is loved by many people.",
-        "ko": "그 노래는 많은 사람에게 사랑받는다."
+        "ko": "그 노래는 많은 사람에게 사랑받는다.",
+        "mark": "is loved by",
+        "tag": "현재 + by"
       },
       {
         "en": "The letter will be sent tomorrow.",
-        "ko": "그 편지는 내일 보내질 것이다."
+        "ko": "그 편지는 내일 보내질 것이다.",
+        "mark": "will be sent",
+        "tag": "미래 수동태"
       },
       {
         "en": "Was the cake made by your mom?",
-        "ko": "그 케이크는 너희 엄마가 만드셨니?"
+        "ko": "그 케이크는 너희 엄마가 만드셨니?",
+        "mark": "Was the cake made",
+        "tag": "의문문"
       },
       {
         "en": "The mountain is covered with snow.",
-        "ko": "그 산은 눈으로 덮여 있다."
+        "ko": "그 산은 눈으로 덮여 있다.",
+        "mark": "is covered with",
+        "tag": "by 말고 with"
       }
     ]
   },

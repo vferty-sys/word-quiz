@@ -11,34 +11,97 @@
   ],
   "concept": {
     "summary": "분사구문은 '접속사 + 주어 + 동사'를 분사(-ing)로 짧게 줄인 말이에요. 때, 이유, 동시동작(~하면서), 조건의 뜻으로 써요.",
-    "points": [
-      "만드는 법: ① 접속사를 지우고 ② 뒤 문장과 같은 주어를 지우고 ③ 동사를 -ing로 → When I walked home, I met Tom. → Walking home, I met Tom.",
-      "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick",
-      "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
-      "부정은 분사 앞에 Not → Not knowing the answer, I kept quiet. (Don't knowing ✗)",
-      "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard.",
-      "분사구문의 주어는 뒤 문장의 주어와 같아요 → Seen from the sky, the island looks like a heart. (섬이 '보이는' 것)"
+    "formula": [
+      "동사-ing ~, 주어 + 동사 (접속사와 같은 주어를 뺀 모양)",
+      "Not + 동사-ing (부정) / (Being) + 과거분사 (수동)"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "순서",
+            "할 일",
+            "예"
+          ],
+          "rows": [
+            [
+              "①",
+              "접속사를 지워요",
+              "When I walked home, I met Tom."
+            ],
+            [
+              "②",
+              "뒤 문장과 같은\n주어를 지워요",
+              "walked home, I met Tom."
+            ],
+            [
+              "③",
+              "동사를 -ing로",
+              "Walking home, I met Tom."
+            ]
+          ]
+        },
+        "points": [
+          "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
+          "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "points": [
+          "분사구문의 주어는 뒤 문장의 주어와 같아요"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Don't knowing the answer, I kept quiet.",
+            "right": "Not knowing the answer, I kept quiet.",
+            "why": "부정은 분사 앞에 Not"
+          },
+          {
+            "wrong": "Seeing from the sky, the island looks like a heart.",
+            "right": "Seen from the sky, the island looks like a heart.",
+            "why": "섬이 '보이는' 것이라 과거분사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "Walking home, I met an old friend.",
-        "ko": "집에 걸어가다가 나는 옛 친구를 만났다."
+        "ko": "집에 걸어가다가 나는 옛 친구를 만났다.",
+        "mark": "Walking home",
+        "tag": "때"
       },
       {
         "en": "Feeling tired, she went to bed early.",
-        "ko": "피곤해서 그녀는 일찍 잤다."
+        "ko": "피곤해서 그녀는 일찍 잤다.",
+        "mark": "Feeling tired",
+        "tag": "이유"
       },
       {
         "en": "Listening to music, he did his homework.",
-        "ko": "음악을 들으면서 그는 숙제를 했다."
+        "ko": "음악을 들으면서 그는 숙제를 했다.",
+        "mark": "Listening to music",
+        "tag": "동시동작"
       },
       {
         "en": "Not knowing what to say, I just smiled.",
-        "ko": "무슨 말을 할지 몰라서 나는 그냥 웃었다."
+        "ko": "무슨 말을 할지 몰라서 나는 그냥 웃었다.",
+        "mark": "Not knowing",
+        "tag": "부정 Not + -ing"
       },
       {
         "en": "Written in easy English, the book is easy to read.",
-        "ko": "쉬운 영어로 쓰여 있어서 그 책은 읽기 쉽다."
+        "ko": "쉬운 영어로 쓰여 있어서 그 책은 읽기 쉽다.",
+        "mark": "Written",
+        "tag": "수동 (p.p.)"
       }
     ]
   },

@@ -12,34 +12,98 @@
   ],
   "concept": {
     "summary": "to부정사의 행동을 누가 하는지 밝힐 때는 to 앞에 for(또는 of) + 목적격을 써요. too ~ to와 ~ enough to로 정도를 나타낼 수 있어요.",
-    "points": [
-      "의미상 주어: It is + 형용사 + for + 목적격 + to부정사 → It is easy for me to swim.",
-      "사람의 성격·태도를 말하는 형용사(kind, nice, wise, careless, rude, foolish, polite) 뒤에는 of → It is kind of you to help me.",
-      "too + 형용사 + to부정사: 너무 ~해서 …할 수 없다 → He is too young to drive. = He is so young that he can't drive.",
-      "형용사 + enough + to부정사: …할 만큼 충분히 ~하다 → She is old enough to drive. = She is so old that she can drive.",
-      "enough는 형용사·부사 뒤(tall enough), 명사 앞(enough money)에 와요",
-      "문장의 주어가 to부정사의 목적어이면 다시 쓰지 않아요 → The box is too heavy for me to carry. (carry it ✗)"
+    "formula": [
+      "It is + 형용사 + for + 목적격 + to부정사",
+      "too + 형용사 + to부정사 / 형용사 + enough + to부정사"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "표현",
+            "뜻",
+            "so ~ that으로 바꾸면"
+          ],
+          "rows": [
+            [
+              "too + 형용사\n+ to부정사",
+              "너무 ~해서\n…할 수 없다",
+              "He is too young to drive.\n= He is so young that\nhe can't drive."
+            ],
+            [
+              "형용사 + enough\n+ to부정사",
+              "…할 만큼\n충분히 ~하다",
+              "She is old enough to drive.\n= She is so old that\nshe can drive."
+            ]
+          ]
+        }
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "형용사",
+            "의미상 주어",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분\n(easy, hard …)",
+              "for + 목적격",
+              "It is easy for me to swim."
+            ],
+            [
+              "성격·태도\n(kind, nice, wise,\ncareless, rude,\nfoolish, polite)",
+              "of + 목적격",
+              "It is kind of you\nto help me."
+            ]
+          ]
+        },
+        "mistakes": [
+          {
+            "wrong": "enough tall",
+            "right": "tall enough",
+            "why": "enough는 형용사·부사 뒤, 명사 앞(enough money)"
+          },
+          {
+            "wrong": "The box is too heavy for me to carry it.",
+            "right": "The box is too heavy for me to carry.",
+            "why": "문장의 주어가 to부정사의 목적어이면 다시 쓰지 않아요"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "It is hard for me to get up early.",
-        "ko": "내가 일찍 일어나는 것은 어렵다."
+        "ko": "내가 일찍 일어나는 것은 어렵다.",
+        "mark": "for me",
+        "tag": "for + 목적격"
       },
       {
         "en": "It was nice of you to call me.",
-        "ko": "나에게 전화해 주다니 너는 친절했다."
+        "ko": "나에게 전화해 주다니 너는 친절했다.",
+        "mark": "of you",
+        "tag": "성격 형용사 + of"
       },
       {
         "en": "The coffee is too hot to drink.",
-        "ko": "그 커피는 너무 뜨거워서 마실 수 없다."
+        "ko": "그 커피는 너무 뜨거워서 마실 수 없다.",
+        "mark": "too hot to drink",
+        "tag": "too ~ to"
       },
       {
         "en": "He is tall enough to touch the ceiling.",
-        "ko": "그는 천장에 닿을 만큼 충분히 키가 크다."
+        "ko": "그는 천장에 닿을 만큼 충분히 키가 크다.",
+        "mark": "tall enough to touch",
+        "tag": "enough to"
       },
       {
         "en": "I don't have enough time to rest.",
-        "ko": "나는 쉴 충분한 시간이 없다."
+        "ko": "나는 쉴 충분한 시간이 없다.",
+        "mark": "enough time",
+        "tag": "enough + 명사"
       }
     ]
   },

@@ -10,30 +10,95 @@
   ],
   "concept": {
     "summary": "주어가 3인칭 단수(he, she, it, Tom 등)이면 현재형 동사 끝에 -s나 -es를 붙여요.",
-    "points": [
-      "대부분 +s: play → plays, like → likes",
-      "-s, -sh, -ch, -x, -o로 끝나면 +es: watch → watches, go → goes",
-      "자음 + y로 끝나면 y를 i로 바꾸고 +es: study → studies (모음 + y는 +s: play → plays)",
-      "have는 has로 바뀌어요",
-      "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
-      "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
+    "formula": [
+      "he / she / it / Tom + 동사-s / -es",
+      "I / you / we / they + 동사원형"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "동사 끝",
+            "붙이는 법",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "+s",
+              "play → plays, like → likes"
+            ],
+            [
+              "-s, -sh, -ch, -x, -o",
+              "+es",
+              "watch → watches, go → goes"
+            ],
+            [
+              "자음 + y",
+              "y를 i로 + es",
+              "study → studies"
+            ],
+            [
+              "모음 + y",
+              "+s",
+              "play → plays"
+            ],
+            [
+              "have",
+              "모양이 바뀜",
+              "have → has"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "부정·의문",
+        "points": [
+          "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
+          "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "He doesn't likes it.",
+            "right": "He doesn't like it.",
+            "why": "doesn't 뒤에는 동사원형"
+          },
+          {
+            "wrong": "Does she plays tennis?",
+            "right": "Does she play tennis?",
+            "why": "Does 뒤에는 동사원형"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "She watches TV every evening.",
-        "ko": "그녀는 매일 저녁 TV를 본다."
+        "ko": "그녀는 매일 저녁 TV를 본다.",
+        "mark": "watches",
+        "tag": "+es"
       },
       {
         "en": "My dad has a car.",
-        "ko": "우리 아빠는 차를 가지고 계신다."
+        "ko": "우리 아빠는 차를 가지고 계신다.",
+        "mark": "has",
+        "tag": "have → has"
       },
       {
         "en": "He doesn't eat meat.",
-        "ko": "그는 고기를 먹지 않는다."
+        "ko": "그는 고기를 먹지 않는다.",
+        "mark": "doesn't eat",
+        "tag": "부정문"
       },
       {
         "en": "Do you like music?",
-        "ko": "너는 음악을 좋아하니?"
+        "ko": "너는 음악을 좋아하니?",
+        "mark": "Do",
+        "tag": "의문문"
       }
     ]
   },

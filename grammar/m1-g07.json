@@ -11,32 +11,101 @@
   ],
   "concept": {
     "summary": "이미 지난 일은 과거형으로 써요. yesterday, last ~, ~ ago 같은 말이 함께 자주 나와요.",
-    "points": [
-      "be동사 과거: am, is → was / are → were",
-      "be동사 과거 부정·의문: wasn't, weren't / Was he ~? Were you ~?",
-      "규칙 동사: +ed (play → played), -e로 끝나면 +d (live → lived)",
-      "자음+y → -ied (study → studied), 단모음+단자음 → 자음 한 번 더 +ed (stop → stopped)",
-      "불규칙 동사: go → went, come → came, eat → ate, see → saw, have → had, make → made, buy → bought, write → wrote, meet → met",
-      "모양이 같은 동사: read → read [레드], cut → cut, put → put",
-      "일반동사 과거 부정: didn't + 동사원형 (I didn't go.)",
-      "일반동사 과거 의문: Did + 주어 + 동사원형 ~? (Did you see it?)"
+    "formula": [
+      "be동사: am, is → was / are → were",
+      "일반동사: 동사-ed 또는 불규칙 과거형"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "동사",
+            "과거형 만들기",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "+ed",
+              "play → played"
+            ],
+            [
+              "-e",
+              "+d",
+              "live → lived"
+            ],
+            [
+              "자음 + y",
+              "-ied",
+              "study → studied"
+            ],
+            [
+              "단모음 + 단자음",
+              "자음을 한 번 더\n+ ed",
+              "stop → stopped"
+            ],
+            [
+              "불규칙",
+              "모양이 바뀜",
+              "go → went, come → came\neat → ate, see → saw\nhave → had, make → made\nbuy → bought, write → wrote\nmeet → met"
+            ],
+            [
+              "모양이 같음",
+              "그대로",
+              "read → read [레드]\ncut → cut, put → put"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "부정·의문",
+        "points": [
+          "be동사: wasn't, weren't / Was he ~? Were you ~?",
+          "일반동사 부정: didn't + 동사원형 (I didn't go.)",
+          "일반동사 의문: Did + 주어 + 동사원형 ~? (Did you see it?)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "I didn't went.",
+            "right": "I didn't go.",
+            "why": "didn't 뒤에는 동사원형"
+          },
+          {
+            "wrong": "Did you saw it?",
+            "right": "Did you see it?",
+            "why": "Did 뒤에도 동사원형"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I was sick yesterday.",
-        "ko": "나는 어제 아팠다."
+        "ko": "나는 어제 아팠다.",
+        "mark": "was",
+        "tag": "be동사 과거"
       },
       {
         "en": "We went to the beach last summer.",
-        "ko": "우리는 지난여름에 해변에 갔다."
+        "ko": "우리는 지난여름에 해변에 갔다.",
+        "mark": "went",
+        "tag": "불규칙"
       },
       {
         "en": "She didn't eat breakfast.",
-        "ko": "그녀는 아침을 먹지 않았다."
+        "ko": "그녀는 아침을 먹지 않았다.",
+        "mark": "didn't eat",
+        "tag": "부정문"
       },
       {
         "en": "Did you call me?",
-        "ko": "너 나한테 전화했니?"
+        "ko": "너 나한테 전화했니?",
+        "mark": "Did",
+        "tag": "의문문"
       }
     ]
   },

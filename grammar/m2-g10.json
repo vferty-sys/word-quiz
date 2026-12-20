@@ -11,34 +11,96 @@
   ],
   "concept": {
     "summary": "간접의문문은 의문문이 다른 문장 속에 들어간 거예요. 순서가 '의문사 + 주어 + 동사'로 바뀌어요.",
-    "points": [
-      "직접의문문: Where is he? → 간접의문문: I don't know where he is. (where is he ✗)",
-      "do/does/did는 빼고 동사에 시제·수를 넣어요 → What does she like? → I know what she likes.",
-      "의문사가 주어이면 순서 그대로 → Who broke the window? → Tell me who broke the window.",
-      "의문사가 없는 의문문은 if나 whether를 써요 → Is he busy? → I wonder if he is busy.",
-      "간접의문문이 들어간 문장이 의문문이면 끝에 물음표 → Do you know where she lives?",
-      "how old, what time, how many처럼 의문사에 붙은 말은 함께 앞에 와요 → I don't know how old he is."
+    "formula": [
+      "의문사 + 주어 + 동사",
+      "if / whether + 주어 + 동사 (의문사가 없을 때)"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "직접의문문",
+            "간접의문문"
+          ],
+          "rows": [
+            [
+              "Where is he?",
+              "I don't know where he is."
+            ],
+            [
+              "What does she like?",
+              "I know what she likes."
+            ],
+            [
+              "Who broke the window?",
+              "Tell me who broke the window."
+            ],
+            [
+              "Is he busy?",
+              "I wonder if he is busy."
+            ]
+          ]
+        },
+        "points": [
+          "do / does / did는 빼고 동사에 시제·수를 넣어요 (does like → likes)",
+          "의문사가 주어이면 순서 그대로",
+          "의문사가 없는 의문문은 if나 whether를 써요"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "간접의문문이 들어간 문장이 의문문이면 끝에 물음표 → Do you know where she lives?",
+          "how old, what time, how many처럼 의문사에 붙은 말은 함께 앞에 와요 → I don't know how old he is."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "I don't know where is he.",
+            "right": "I don't know where he is.",
+            "why": "간접의문문은 '의문사 + 주어 + 동사'"
+          },
+          {
+            "wrong": "I know what does she like.",
+            "right": "I know what she likes.",
+            "why": "does는 빼고 동사에 -s"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I don't know where he lives.",
-        "ko": "나는 그가 어디 사는지 모른다."
+        "ko": "나는 그가 어디 사는지 모른다.",
+        "mark": "where he lives",
+        "tag": "의문사 + 주어 + 동사"
       },
       {
         "en": "Can you tell me what time it is?",
-        "ko": "지금 몇 시인지 말해 줄 수 있니?"
+        "ko": "지금 몇 시인지 말해 줄 수 있니?",
+        "mark": "what time it is",
+        "tag": "what time"
       },
       {
         "en": "Do you know who made this cake?",
-        "ko": "너는 누가 이 케이크를 만들었는지 아니?"
+        "ko": "너는 누가 이 케이크를 만들었는지 아니?",
+        "mark": "who made",
+        "tag": "의문사가 주어"
       },
       {
         "en": "I wonder if she likes flowers.",
-        "ko": "나는 그녀가 꽃을 좋아하는지 궁금하다."
+        "ko": "나는 그녀가 꽃을 좋아하는지 궁금하다.",
+        "mark": "if she likes",
+        "tag": "if"
       },
       {
         "en": "Tell me why you were late.",
-        "ko": "네가 왜 늦었는지 나에게 말해 줘."
+        "ko": "네가 왜 늦었는지 나에게 말해 줘.",
+        "mark": "why you were late",
+        "tag": "why"
       }
     ]
   },

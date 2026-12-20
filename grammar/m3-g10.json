@@ -11,33 +11,98 @@
   ],
   "concept": {
     "summary": "조동사가 있는 문장, 목적어가 둘인 문장(4형식), 목적격보어가 있는 문장(5형식)도 수동태로 바꿀 수 있어요.",
-    "points": [
-      "조동사 수동태: 조동사 + be + 과거분사 → The work must be finished today. / Stars can be seen at night.",
-      "4형식(give, teach, send, show) 수동태는 두 가지: 사람 주어 → I was given a book by him. / 물건 주어 → A book was given to me by him.",
-      "물건이 주어일 때 사람 앞에는 to(give, send, teach, show) 또는 for(make, buy, cook)를 써요 → A cake was made for me.",
-      "5형식 수동태: 목적격보어는 be + 과거분사 뒤에 그대로 → He was called a hero. / She was told to wait.",
-      "사역동사 make·지각동사 see, hear의 수동태에서는 동사원형이 to부정사가 돼요 → He was made to clean the room. / She was seen to enter the building."
+    "formula": [
+      "조동사 + be + 과거분사 → The work must be finished today."
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "문장",
+            "수동태 모양",
+            "예"
+          ],
+          "rows": [
+            [
+              "4형식\n(사람 주어)",
+              "사람 + be + p.p.\n+ 물건",
+              "I was given a book by him."
+            ],
+            [
+              "4형식\n(물건 주어)",
+              "물건 + be + p.p.\n+ to / for + 사람",
+              "A book was given to me by him."
+            ],
+            [
+              "5형식",
+              "be + p.p. 뒤에\n목적격보어 그대로",
+              "He was called a hero.\nShe was told to wait."
+            ],
+            [
+              "사역 make,\n지각 see, hear",
+              "동사원형\n→ to부정사",
+              "He was made to clean the room.\nShe was seen to enter\nthe building."
+            ]
+          ]
+        },
+        "points": [
+          "조동사 수동태: Stars can be seen at night."
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "4형식(give, teach, send, show) 수동태는 사람 주어와 물건 주어 두 가지",
+          "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "He was made clean the room.",
+            "right": "He was made to clean the room.",
+            "why": "사역·지각동사의 수동태에서는 동사원형이 to부정사로"
+          },
+          {
+            "wrong": "A cake was made to me.",
+            "right": "A cake was made for me.",
+            "why": "make, buy, cook은 사람 앞에 for"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "This rule should be followed by everyone.",
-        "ko": "이 규칙은 모두에게 지켜져야 한다."
+        "ko": "이 규칙은 모두에게 지켜져야 한다.",
+        "mark": "should be followed",
+        "tag": "조동사 수동태"
       },
       {
         "en": "I was given a watch by my uncle.",
-        "ko": "나는 삼촌에게서 시계를 받았다."
+        "ko": "나는 삼촌에게서 시계를 받았다.",
+        "mark": "was given",
+        "tag": "4형식 (사람 주어)"
       },
       {
         "en": "A letter was sent to me by Tom.",
-        "ko": "편지 한 통이 Tom에 의해 나에게 보내졌다."
+        "ko": "편지 한 통이 Tom에 의해 나에게 보내졌다.",
+        "mark": "was sent to me",
+        "tag": "4형식 (물건 주어)"
       },
       {
         "en": "The baby was named Hana.",
-        "ko": "그 아기는 하나라고 이름 지어졌다."
+        "ko": "그 아기는 하나라고 이름 지어졌다.",
+        "mark": "was named Hana",
+        "tag": "5형식"
       },
       {
         "en": "He was made to wait for an hour.",
-        "ko": "그는 한 시간 동안 기다려야 했다."
+        "ko": "그는 한 시간 동안 기다려야 했다.",
+        "mark": "was made to wait",
+        "tag": "사역 → to부정사"
       }
     ]
   },

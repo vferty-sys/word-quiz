@@ -70,12 +70,32 @@ grammar/
   "topics": ["..."],
   "concept": {
     "summary": "한 줄 핵심 설명",
-    "points": ["규칙 1", "규칙 2"],
-    "examples": [ { "en": "She watches TV every evening.", "ko": "그녀는 매일 저녁 TV를 본다." } ]
+    "formula": ["he / she / it / Tom + 동사-s / -es", "I / you / we / they + 동사원형"],
+    "sections": [
+      { "title": "모양",
+        "table": { "head": ["동사 끝", "붙이는 법", "예"],
+                   "rows": [["대부분", "+s", "play → plays, like → likes"],
+                            ["자음 + y", "y를 i로 + es", "study → studies"]] } },
+      { "title": "부정·의문",
+        "points": ["부정문: don't / doesn't + 동사원형 (He doesn't like it.)"] },
+      { "title": "헷갈리는 것",
+        "mistakes": [ { "wrong": "He doesn't likes it.", "right": "He doesn't like it.", "why": "doesn't 뒤에는 동사원형" } ] }
+    ],
+    "examples": [ { "en": "She watches TV every evening.", "ko": "그녀는 매일 저녁 TV를 본다.", "mark": "watches", "tag": "+es" } ]
   },
   "questions": [ ... ]
 }
 ```
+
+**개념 카드 `concept` (U10에서 다시 씀, 2026-12-20, `docs/08_MODE_GRAMMAR.md` 15장)**
+- `summary`: 한 줄 핵심 설명. 카드 맨 위 분홍 상자에 굵게 나옵니다.
+- `formula`: 핵심 공식 1~3줄. ` + `로 이어진 말은 `+`만 색을 달리해서 보여 줍니다. `→ 예`를 붙여도 됩니다.
+- `sections`: 소제목 묶음. `title`은 **모양 · 부정·의문 · 쓰임 · 헷갈리는 것** 중에서 이 순서대로 씁니다(필요 없는 것은 뺍니다). 한 묶음 안에는 `table`(표) → `points`(규칙 줄) → `mistakes`(자주 하는 실수) 순서로 나옵니다.
+  - `table`: `head`(머리 칸 글자 목록)와 `rows`(줄마다 칸 글자 목록). 줄마다 칸 수가 `head`와 같아야 합니다. 칸 안의 `\n`은 그 자리에서 줄을 바꿉니다.
+  - `mistakes`: `wrong`(× 틀린 문장) · `right`(○ 바른 문장) · `why`(짧은 이유).
+- `examples`: 예문. `en`·`ko`는 예전 그대로이고 **예문 수도 그대로**입니다(중1 4개, 중2·중3 5개). `mark`는 밑줄 칠 말로, `en` 안에 그대로 들어 있어야 합니다. `tag`는 예문 앞에 붙는 작은 꼬리표입니다.
+- 예전 형식(`points`만 있는 카드)도 앱이 그대로 보여 줍니다. `sections`가 있으면 `points`는 쓰지 않습니다.
+- U10에서 카드를 다시 쓰는 것은 부모님이 허락했습니다(중1 포함). 카드를 고칠 때도 `questions`(문제·정답·해설)는 그대로 둡니다. 카드를 고치면 `python3 tools/build_grammar_data.py`로 다시 묶고, 묶기 도구가 위 규칙(밑줄 말이 예문 안에 있는지, 표 칸 수 등)을 검사합니다.
 
 문제 `id`는 전체에서 겹치지 않습니다(예: `m1-g02-mc01`, `m1-g02-sa03`, `m1-g02-wr10`). 출제 기록과 오답 기록은 이 `id`로 저장하세요.
 
@@ -125,7 +145,7 @@ grammar/
 ## 4. 화면 흐름
 
 1. **문법 메뉴** → 학년(지금은 중1) → 단원 목록(제목, topics, 지난 점수 표시).
-2. **개념 카드**: 단원을 고르면 `concept`(summary, points, examples)를 먼저 보여 주고 "시험 시작" 버튼.
+2. **개념 카드**: 단원을 고르면 `concept`(summary, formula, sections, examples)를 먼저 보여 주고 "시험 시작" 버튼.
 3. **시험**: 10문제를 한 문제씩. 객관식은 보기 버튼, 주관식·영작은 입력칸.
 4. **결과**: 점수, 문제별 정답/오답, 내 답, 정답(영작은 대표 모범답안), `explanation`, 영작은 AI 피드백 한 줄.
 5. **오답 다시 풀기**: 틀린 문제만 모아 다시 풀기(6장).

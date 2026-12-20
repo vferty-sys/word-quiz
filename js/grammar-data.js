@@ -565,29 +565,88 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "be동사는 '~이다, ~에 있다'라는 뜻이고, 주어에 따라 am, are, is로 모양이 바뀌어요.",
-    "points": [
-     "I → am / you, we, they, 복수 주어 → are / he, she, it, 단수 주어 → is",
-     "부정문: be동사 뒤에 not (am not, isn't, aren't)",
-     "의문문: be동사를 주어 앞으로 (Are you ~? Is he ~?)",
-     "대답할 때 Yes 뒤에는 줄임말을 쓰지 않아요 (Yes, it is. ○ / Yes, it's. ×)",
-     "There is + 단수 명사·셀 수 없는 명사 / There are + 복수 명사 (~이 있다)"
+    "formula": [
+     "주어 + am / are / is",
+     "There is / There are + 명사 (~이 있다)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "주어",
+        "be동사"
+       ],
+       "rows": [
+        [
+         "I",
+         "am"
+        ],
+        [
+         "you, we, they, 복수 주어",
+         "are"
+        ],
+        [
+         "he, she, it, 단수 주어",
+         "is"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정문: be동사 뒤에 not (am not, isn't, aren't)",
+       "의문문: be동사를 주어 앞으로 (Are you ~? Is he ~?)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "There is + 단수 명사·셀 수 없는 명사",
+       "There are + 복수 명사"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "Yes, it's.",
+        "right": "Yes, it is.",
+        "why": "Yes로 대답할 때는 줄임말을 쓰지 않아요"
+       },
+       {
+        "wrong": "There is two cats.",
+        "right": "There are two cats.",
+        "why": "뒤에 오는 명사가 복수면 There are"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I am a student.",
-      "ko": "나는 학생이다."
+      "ko": "나는 학생이다.",
+      "mark": "am",
+      "tag": "I → am"
      },
      {
       "en": "They aren't at home.",
-      "ko": "그들은 집에 없다."
+      "ko": "그들은 집에 없다.",
+      "mark": "aren't",
+      "tag": "부정문"
      },
      {
       "en": "Is she your sister?",
-      "ko": "그녀는 너의 언니(누나)니?"
+      "ko": "그녀는 너의 언니(누나)니?",
+      "mark": "Is",
+      "tag": "의문문"
      },
      {
       "en": "There are two cats on the sofa.",
-      "ko": "소파 위에 고양이 두 마리가 있다."
+      "ko": "소파 위에 고양이 두 마리가 있다.",
+      "mark": "There are",
+      "tag": "There are"
      }
     ]
    },
@@ -1245,30 +1304,95 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "주어가 3인칭 단수(he, she, it, Tom 등)이면 현재형 동사 끝에 -s나 -es를 붙여요.",
-    "points": [
-     "대부분 +s: play → plays, like → likes",
-     "-s, -sh, -ch, -x, -o로 끝나면 +es: watch → watches, go → goes",
-     "자음 + y로 끝나면 y를 i로 바꾸고 +es: study → studies (모음 + y는 +s: play → plays)",
-     "have는 has로 바뀌어요",
-     "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
-     "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
+    "formula": [
+     "he / she / it / Tom + 동사-s / -es",
+     "I / you / we / they + 동사원형"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "동사 끝",
+        "붙이는 법",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "+s",
+         "play → plays, like → likes"
+        ],
+        [
+         "-s, -sh, -ch, -x, -o",
+         "+es",
+         "watch → watches, go → goes"
+        ],
+        [
+         "자음 + y",
+         "y를 i로 + es",
+         "study → studies"
+        ],
+        [
+         "모음 + y",
+         "+s",
+         "play → plays"
+        ],
+        [
+         "have",
+         "모양이 바뀜",
+         "have → has"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정문: don't / doesn't + 동사원형 (He doesn't like it.)",
+       "의문문: Do / Does + 주어 + 동사원형 ~? (Does she play tennis?)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "He doesn't likes it.",
+        "right": "He doesn't like it.",
+        "why": "doesn't 뒤에는 동사원형"
+       },
+       {
+        "wrong": "Does she plays tennis?",
+        "right": "Does she play tennis?",
+        "why": "Does 뒤에는 동사원형"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "She watches TV every evening.",
-      "ko": "그녀는 매일 저녁 TV를 본다."
+      "ko": "그녀는 매일 저녁 TV를 본다.",
+      "mark": "watches",
+      "tag": "+es"
      },
      {
       "en": "My dad has a car.",
-      "ko": "우리 아빠는 차를 가지고 계신다."
+      "ko": "우리 아빠는 차를 가지고 계신다.",
+      "mark": "has",
+      "tag": "have → has"
      },
      {
       "en": "He doesn't eat meat.",
-      "ko": "그는 고기를 먹지 않는다."
+      "ko": "그는 고기를 먹지 않는다.",
+      "mark": "doesn't eat",
+      "tag": "부정문"
      },
      {
       "en": "Do you like music?",
-      "ko": "너는 음악을 좋아하니?"
+      "ko": "너는 음악을 좋아하니?",
+      "mark": "Do",
+      "tag": "의문문"
      }
     ]
    },
@@ -1930,31 +2054,123 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "명사는 셀 수 있는 명사와 셀 수 없는 명사로 나뉘고, 명사 앞에 a/an이나 the를 써요.",
-    "points": [
-     "복수형: 대부분 +s, -s·-sh·-ch·-x·-o로 끝나면 +es, 자음+y는 -ies, -f(e)는 -ves (knife → knives)",
-     "불규칙 복수형: child → children, man → men, woman → women, foot → feet, tooth → teeth, mouse → mice, sheep → sheep, fish → fish",
-     "셀 수 없는 명사(water, milk, money, bread, information)는 a/an을 붙이지 않고 복수형도 없어요",
-     "셀 수 없는 명사는 단위로 세요: a glass of water, two cups of tea, a piece of cake",
-     "a/an은 철자가 아니라 첫 발음으로 정해요: an apple, an hour, a university",
-     "the: 앞에서 말한 것, 하나뿐인 것(the sun, the moon), 악기(play the piano)",
-     "관사를 쓰지 않는 경우: 운동(play soccer), 식사(have lunch), by + 교통수단(by bus), 나라·사람 이름"
+    "formula": [
+     "a / an + 셀 수 있는 명사 하나",
+     "숫자 + 단위 + of + 셀 수 없는 명사 (two cups of tea)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "명사 끝",
+        "복수형",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "+s",
+         "book → books"
+        ],
+        [
+         "-s, -sh, -ch, -x, -o",
+         "+es",
+         "box → boxes"
+        ],
+        [
+         "자음 + y",
+         "-ies",
+         "baby → babies"
+        ],
+        [
+         "-f, -fe",
+         "-ves",
+         "knife → knives"
+        ],
+        [
+         "불규칙",
+         "모양이 바뀜",
+         "child → children, man → men\nwoman → women, foot → feet\ntooth → teeth, mouse → mice"
+        ],
+        [
+         "단수·복수 같음",
+         "그대로",
+         "sheep → sheep, fish → fish"
+        ]
+       ]
+      },
+      "points": [
+       "셀 수 없는 명사(water, milk, money, bread, information)는 a/an을 붙이지 않고 복수형도 없어요",
+       "셀 수 없는 명사는 단위로 세요: a glass of water, two cups of tea, a piece of cake"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "관사",
+        "언제 쓰나"
+       ],
+       "rows": [
+        [
+         "a / an",
+         "철자가 아니라 첫 발음으로 정해요\nan apple, an hour, a university"
+        ],
+        [
+         "the",
+         "앞에서 말한 것, 하나뿐인 것(the sun, the moon)\n악기(play the piano)"
+        ],
+        [
+         "쓰지 않음",
+         "운동(play soccer), 식사(have lunch)\nby + 교통수단(by bus), 나라·사람 이름"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "예외: piano → pianos, photo → photos (-o인데 +s), roof → roofs (-f인데 +s)"
+      ],
+      "mistakes": [
+       {
+        "wrong": "a hour",
+        "right": "an hour",
+        "why": "h 소리가 나지 않아 첫 발음이 모음이면 an"
+       },
+       {
+        "wrong": "two cup of tea",
+        "right": "two cups of tea",
+        "why": "여럿을 셀 때는 단위에 -s"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I have two brothers.",
-      "ko": "나는 남자 형제가 두 명 있다."
+      "ko": "나는 남자 형제가 두 명 있다.",
+      "mark": "brothers",
+      "tag": "복수형"
      },
      {
       "en": "She drinks a glass of milk.",
-      "ko": "그녀는 우유 한 잔을 마신다."
+      "ko": "그녀는 우유 한 잔을 마신다.",
+      "mark": "a glass of",
+      "tag": "세는 단위"
      },
      {
       "en": "It takes an hour.",
-      "ko": "한 시간이 걸린다."
+      "ko": "한 시간이 걸린다.",
+      "mark": "an hour",
+      "tag": "an + 모음 발음"
      },
      {
       "en": "He plays the piano.",
-      "ko": "그는 피아노를 친다."
+      "ko": "그는 피아노를 친다.",
+      "mark": "the piano",
+      "tag": "the + 악기"
      }
     ]
    },
@@ -2608,32 +2824,116 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "대명사는 명사를 대신하는 말이고, 문장에서 하는 역할에 따라 모양이 바뀌어요.",
-    "points": [
-     "주격(~은/는): I, you, he, she, it, we, they",
-     "소유격(~의): my, your, his, her, its, our, their",
-     "목적격(~을/를, ~에게): me, you, him, her, it, us, them",
-     "소유대명사(~의 것): mine, yours, his, hers, ours, theirs",
-     "사람 이름의 소유격은 's: Mina's bag",
-     "this/these는 가까운 것, that/those는 먼 것 (these, those는 복수)",
-     "시간·날씨·요일·날짜·거리를 말할 때는 뜻이 없는 주어 it을 써요 (It is sunny.)",
-     "its(그것의)와 it's(it is의 줄임말)를 헷갈리지 마세요"
+    "formula": [
+     "소유격 + 명사 → my bag",
+     "소유대명사 = 소유격 + 명사 → mine = my bag"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "주격\n~은/는",
+        "소유격\n~의",
+        "목적격\n~을/를, ~에게",
+        "소유대명사\n~의 것"
+       ],
+       "rows": [
+        [
+         "I",
+         "my",
+         "me",
+         "mine"
+        ],
+        [
+         "you",
+         "your",
+         "you",
+         "yours"
+        ],
+        [
+         "he",
+         "his",
+         "him",
+         "his"
+        ],
+        [
+         "she",
+         "her",
+         "her",
+         "hers"
+        ],
+        [
+         "it",
+         "its",
+         "it",
+         "—"
+        ],
+        [
+         "we",
+         "our",
+         "us",
+         "ours"
+        ],
+        [
+         "they",
+         "their",
+         "them",
+         "theirs"
+        ]
+       ]
+      },
+      "points": [
+       "사람 이름의 소유격은 's: Mina's bag (미나의 가방)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "this / these는 가까운 것, that / those는 먼 것 (these, those는 복수)",
+       "시간·날씨·요일·날짜·거리를 말할 때는 뜻이 없는 주어 it (It is sunny.)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "I like it's color.",
+        "right": "I like its color.",
+        "why": "its는 '그것의', it's는 it is의 줄임말"
+       },
+       {
+        "wrong": "I like she.",
+        "right": "I like her.",
+        "why": "동사 뒤 '~을/를' 자리에는 목적격"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "This is my friend. His name is Jiho.",
-      "ko": "이 아이는 내 친구야. 그의 이름은 지호야."
+      "ko": "이 아이는 내 친구야. 그의 이름은 지호야.",
+      "mark": "His",
+      "tag": "소유격"
      },
      {
       "en": "I like her very much.",
-      "ko": "나는 그녀를 아주 좋아한다."
+      "ko": "나는 그녀를 아주 좋아한다.",
+      "mark": "her",
+      "tag": "목적격"
      },
      {
       "en": "That pen is mine.",
-      "ko": "저 펜은 내 것이다."
+      "ko": "저 펜은 내 것이다.",
+      "mark": "mine",
+      "tag": "소유대명사"
      },
      {
       "en": "It is rainy today.",
-      "ko": "오늘은 비가 온다."
+      "ko": "오늘은 비가 온다.",
+      "mark": "It",
+      "tag": "비인칭 주어 it"
      }
     ]
    },
@@ -3290,32 +3590,118 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "형용사는 명사를 꾸미거나 설명하고, 부사는 동사·형용사·다른 부사를 꾸며요.",
-    "points": [
-     "형용사: a kind girl (명사 꾸밈), She is kind. (주어 설명)",
-     "부사 만들기: 대부분 +ly (quick → quickly), 자음+y → -ily (happy → happily), -le → -ly (gentle → gently)",
-     "형용사와 모양이 같은 부사: fast, hard(열심히), early, late, high / good의 부사는 well",
-     "빈도부사: always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(결코 ~않다)",
-     "빈도부사 위치: be동사·조동사 뒤, 일반동사 앞 (She is always busy. / He often plays soccer.)",
-     "many + 셀 수 있는 명사 복수, much + 셀 수 없는 명사, a lot of는 둘 다 가능",
-     "a few(몇 개의) + 셀 수 있는 명사, a little(약간의) + 셀 수 없는 명사",
-     "some은 주로 긍정문, any는 부정문·의문문에 써요"
+    "formula": [
+     "형용사 + 명사 → a kind girl",
+     "be동사 + 형용사 → She is kind.",
+     "동사 + 부사 → She sings well."
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "형용사",
+        "부사 만들기",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "+ly",
+         "quick → quickly"
+        ],
+        [
+         "자음 + y",
+         "-ily",
+         "happy → happily"
+        ],
+        [
+         "-le",
+         "-ly",
+         "gentle → gently"
+        ],
+        [
+         "모양이 같음",
+         "그대로",
+         "fast, hard(열심히), early, late, high"
+        ],
+        [
+         "good",
+         "모양이 바뀜",
+         "good → well"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "빈도부사: always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(결코 ~않다)",
+       "빈도부사 자리: be동사·조동사 뒤, 일반동사 앞 (She is always busy. / He often plays soccer.)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "뜻",
+        "셀 수 있는 명사",
+        "셀 수 없는 명사"
+       ],
+       "rows": [
+        [
+         "많은",
+         "many + 복수",
+         "much"
+        ],
+        [
+         "몇 개의 / 약간의",
+         "a few",
+         "a little"
+        ],
+        [
+         "많은 (둘 다)",
+         "a lot of",
+         "a lot of"
+        ]
+       ]
+      },
+      "points": [
+       "some은 주로 긍정문, any는 부정문·의문문에 써요"
+      ],
+      "mistakes": [
+       {
+        "wrong": "She sings good.",
+        "right": "She sings well.",
+        "why": "동사를 꾸밀 때는 부사 well"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "She is a good singer. She sings well.",
-      "ko": "그녀는 노래를 잘하는 가수다. 그녀는 노래를 잘한다."
+      "ko": "그녀는 노래를 잘하는 가수다. 그녀는 노래를 잘한다.",
+      "mark": "well",
+      "tag": "good → well"
      },
      {
       "en": "He drives carefully.",
-      "ko": "그는 조심스럽게 운전한다."
+      "ko": "그는 조심스럽게 운전한다.",
+      "mark": "carefully",
+      "tag": "부사 -ly"
      },
      {
       "en": "I usually get up at seven.",
-      "ko": "나는 보통 7시에 일어난다."
+      "ko": "나는 보통 7시에 일어난다.",
+      "mark": "usually",
+      "tag": "빈도부사"
      },
      {
       "en": "I don't have much time.",
-      "ko": "나는 시간이 많지 않다."
+      "ko": "나는 시간이 많지 않다.",
+      "mark": "much",
+      "tag": "much + 셀 수 없는"
      }
     ]
    },
@@ -3970,32 +4356,93 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "지금 하고 있는 일은 'be동사(am/are/is) + 동사-ing'로 나타내요. '~하고 있다'라는 뜻이에요.",
-    "points": [
-     "대부분 +ing: read → reading, play → playing",
-     "-e로 끝나면 e를 빼고 +ing: make → making, come → coming",
-     "-ie로 끝나면 ie를 y로 바꾸고 +ing: lie → lying, die → dying",
-     "단모음 + 단자음으로 끝나면 자음을 한 번 더 쓰고 +ing: run → running, swim → swimming, sit → sitting",
-     "부정문: be동사 + not + -ing (He isn't sleeping.)",
-     "의문문: Be동사 + 주어 + -ing ~? (Are you listening?)",
-     "Look!, Listen!, now가 있으면 진행형을 떠올려요",
-     "소유·감정·생각을 나타내는 have(가지다), like, love, want, know는 진행형으로 쓰지 않아요 (have가 '먹다'일 때는 가능)"
+    "formula": [
+     "주어 + am / are / is + 동사-ing"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "동사 끝",
+        "-ing 붙이기",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "+ing",
+         "read → reading, play → playing"
+        ],
+        [
+         "-e",
+         "e를 빼고 + ing",
+         "make → making, come → coming"
+        ],
+        [
+         "-ie",
+         "ie를 y로 + ing",
+         "lie → lying, die → dying"
+        ],
+        [
+         "단모음 + 단자음",
+         "자음을 한 번 더\n+ ing",
+         "run → running, swim → swimming\nsit → sitting"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정문: be동사 + not + -ing (He isn't sleeping.)",
+       "의문문: Be동사 + 주어 + -ing ~? (Are you listening?)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "Look!, Listen!, now가 있으면 진행형을 떠올려요"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "소유·감정·생각을 나타내는 have(가지다), like, love, want, know는 진행형으로 쓰지 않아요 (have가 '먹다'일 때는 가능)"
+      ],
+      "mistakes": [
+       {
+        "wrong": "I am knowing the answer.",
+        "right": "I know the answer.",
+        "why": "know는 진행형으로 쓰지 않아요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "She is cooking dinner now.",
-      "ko": "그녀는 지금 저녁을 요리하고 있다."
+      "ko": "그녀는 지금 저녁을 요리하고 있다.",
+      "mark": "is cooking",
+      "tag": "현재진행형"
      },
      {
       "en": "They are swimming in the pool.",
-      "ko": "그들은 수영장에서 수영하고 있다."
+      "ko": "그들은 수영장에서 수영하고 있다.",
+      "mark": "swimming",
+      "tag": "자음 한 번 더"
      },
      {
       "en": "He isn't watching TV.",
-      "ko": "그는 TV를 보고 있지 않다."
+      "ko": "그는 TV를 보고 있지 않다.",
+      "mark": "isn't watching",
+      "tag": "부정문"
      },
      {
       "en": "Is it raining outside?",
-      "ko": "밖에 비가 오고 있니?"
+      "ko": "밖에 비가 오고 있니?",
+      "mark": "Is",
+      "tag": "의문문"
      }
     ]
    },
@@ -4656,32 +5103,101 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "이미 지난 일은 과거형으로 써요. yesterday, last ~, ~ ago 같은 말이 함께 자주 나와요.",
-    "points": [
-     "be동사 과거: am, is → was / are → were",
-     "be동사 과거 부정·의문: wasn't, weren't / Was he ~? Were you ~?",
-     "규칙 동사: +ed (play → played), -e로 끝나면 +d (live → lived)",
-     "자음+y → -ied (study → studied), 단모음+단자음 → 자음 한 번 더 +ed (stop → stopped)",
-     "불규칙 동사: go → went, come → came, eat → ate, see → saw, have → had, make → made, buy → bought, write → wrote, meet → met",
-     "모양이 같은 동사: read → read [레드], cut → cut, put → put",
-     "일반동사 과거 부정: didn't + 동사원형 (I didn't go.)",
-     "일반동사 과거 의문: Did + 주어 + 동사원형 ~? (Did you see it?)"
+    "formula": [
+     "be동사: am, is → was / are → were",
+     "일반동사: 동사-ed 또는 불규칙 과거형"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "동사",
+        "과거형 만들기",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "+ed",
+         "play → played"
+        ],
+        [
+         "-e",
+         "+d",
+         "live → lived"
+        ],
+        [
+         "자음 + y",
+         "-ied",
+         "study → studied"
+        ],
+        [
+         "단모음 + 단자음",
+         "자음을 한 번 더\n+ ed",
+         "stop → stopped"
+        ],
+        [
+         "불규칙",
+         "모양이 바뀜",
+         "go → went, come → came\neat → ate, see → saw\nhave → had, make → made\nbuy → bought, write → wrote\nmeet → met"
+        ],
+        [
+         "모양이 같음",
+         "그대로",
+         "read → read [레드]\ncut → cut, put → put"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "be동사: wasn't, weren't / Was he ~? Were you ~?",
+       "일반동사 부정: didn't + 동사원형 (I didn't go.)",
+       "일반동사 의문: Did + 주어 + 동사원형 ~? (Did you see it?)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "I didn't went.",
+        "right": "I didn't go.",
+        "why": "didn't 뒤에는 동사원형"
+       },
+       {
+        "wrong": "Did you saw it?",
+        "right": "Did you see it?",
+        "why": "Did 뒤에도 동사원형"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I was sick yesterday.",
-      "ko": "나는 어제 아팠다."
+      "ko": "나는 어제 아팠다.",
+      "mark": "was",
+      "tag": "be동사 과거"
      },
      {
       "en": "We went to the beach last summer.",
-      "ko": "우리는 지난여름에 해변에 갔다."
+      "ko": "우리는 지난여름에 해변에 갔다.",
+      "mark": "went",
+      "tag": "불규칙"
      },
      {
       "en": "She didn't eat breakfast.",
-      "ko": "그녀는 아침을 먹지 않았다."
+      "ko": "그녀는 아침을 먹지 않았다.",
+      "mark": "didn't eat",
+      "tag": "부정문"
      },
      {
       "en": "Did you call me?",
-      "ko": "너 나한테 전화했니?"
+      "ko": "너 나한테 전화했니?",
+      "mark": "Did",
+      "tag": "의문문"
      }
     ]
    },
@@ -5338,31 +5854,83 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "앞으로 일어날 일은 will이나 be going to 뒤에 동사원형을 써서 나타내요.",
-    "points": [
-     "will + 동사원형: 주어가 무엇이든 will 모양은 그대로예요 (He will go. ○ / He wills go. ×)",
-     "부정: will not = won't + 동사원형",
-     "의문: Will + 주어 + 동사원형 ~? → Yes, I will. / No, I won't.",
-     "be going to + 동사원형: 이미 정해 둔 계획이나 예정 (I'm going to visit my uncle.)",
-     "be going to의 부정: be동사 + not + going to / 의문: Be동사 + 주어 + going to ~?",
-     "미래를 나타내는 말: tomorrow, next week, next year, soon, someday",
-     "Yes 대답에서는 I'll처럼 줄이지 않아요 (Yes, I will. ○)"
+    "formula": [
+     "will + 동사원형",
+     "am / are / is + going to + 동사원형"
+    ],
+    "sections": [
+     {
+      "title": "부정·의문",
+      "table": {
+       "head": [
+        "모양",
+        "will",
+        "be going to"
+       ],
+       "rows": [
+        [
+         "부정",
+         "will not = won't + 동사원형",
+         "be동사 + not + going to"
+        ],
+        [
+         "의문",
+         "Will + 주어 + 동사원형 ~?",
+         "Be동사 + 주어 + going to ~?"
+        ]
+       ]
+      },
+      "points": [
+       "Will ~? 대답: Yes, I will. / No, I won't."
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "be going to는 이미 정해 둔 계획이나 예정 (I'm going to visit my uncle.)",
+       "미래를 나타내는 말: tomorrow, next week, next year, soon, someday"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "He wills go.",
+        "right": "He will go.",
+        "why": "주어가 무엇이든 will 모양은 그대로"
+       },
+       {
+        "wrong": "Yes, I'll.",
+        "right": "Yes, I will.",
+        "why": "Yes 대답에서는 줄이지 않아요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I will call you tomorrow.",
-      "ko": "내일 너에게 전화할게."
+      "ko": "내일 너에게 전화할게.",
+      "mark": "will call",
+      "tag": "will"
      },
      {
       "en": "It won't rain this weekend.",
-      "ko": "이번 주말에는 비가 오지 않을 것이다."
+      "ko": "이번 주말에는 비가 오지 않을 것이다.",
+      "mark": "won't rain",
+      "tag": "부정문"
      },
      {
       "en": "We are going to have a picnic.",
-      "ko": "우리는 소풍을 갈 예정이다."
+      "ko": "우리는 소풍을 갈 예정이다.",
+      "mark": "are going to have",
+      "tag": "be going to"
      },
      {
       "en": "Are you going to join the club?",
-      "ko": "너는 그 동아리에 들어갈 거니?"
+      "ko": "너는 그 동아리에 들어갈 거니?",
+      "mark": "Are",
+      "tag": "의문문"
      }
     ]
    },
@@ -6024,31 +6592,100 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "조동사는 동사 앞에서 '~할 수 있다, ~해야 한다' 같은 뜻을 더해 주고, 뒤에는 항상 동사원형이 와요.",
-    "points": [
-     "조동사 + 동사원형, 주어가 3인칭 단수여도 모양이 바뀌지 않아요 (He can swim. ○ / He cans swim. ×)",
-     "can: ~할 수 있다(능력) = be able to / ~해도 된다(허락) / 부정 can't(cannot)",
-     "may: ~해도 된다(허락) / ~일지도 모른다(추측)",
-     "must: ~해야 한다(의무) = have to (3인칭 단수는 has to, 과거는 had to)",
-     "must not: ~하면 안 된다(금지) / don't have to: ~할 필요가 없다(불필요)",
-     "should: ~하는 게 좋겠다(충고) / 부정 shouldn't",
-     "의문문: 조동사 + 주어 + 동사원형 ~? (Can you swim? May I come in?)"
+    "formula": [
+     "주어 + 조동사 + 동사원형"
+    ],
+    "sections": [
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정: can't(cannot), must not, shouldn't",
+       "의문: 조동사 + 주어 + 동사원형 ~? (Can you swim? May I come in?)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "조동사",
+        "뜻",
+        "함께 알기"
+       ],
+       "rows": [
+        [
+         "can",
+         "~할 수 있다(능력)\n~해도 된다(허락)",
+         "능력의 can = be able to"
+        ],
+        [
+         "may",
+         "~해도 된다(허락)\n~일지도 모른다(추측)",
+         "May I ~? (해도 될까요?)"
+        ],
+        [
+         "must",
+         "~해야 한다(의무)",
+         "= have to\n(3인칭 단수 has to, 과거 had to)"
+        ],
+        [
+         "should",
+         "~하는 게 좋겠다(충고)",
+         "부정 shouldn't"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "말",
+        "뜻"
+       ],
+       "rows": [
+        [
+         "must not",
+         "~하면 안 된다 (금지)"
+        ],
+        [
+         "don't have to",
+         "~할 필요가 없다 (불필요)"
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "He cans swim.",
+        "right": "He can swim.",
+        "why": "주어가 3인칭 단수여도 조동사 모양은 그대로"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "She can speak three languages.",
-      "ko": "그녀는 3개 국어를 할 수 있다."
+      "ko": "그녀는 3개 국어를 할 수 있다.",
+      "mark": "can speak",
+      "tag": "능력"
      },
      {
       "en": "May I sit here?",
-      "ko": "여기 앉아도 될까요?"
+      "ko": "여기 앉아도 될까요?",
+      "mark": "May I",
+      "tag": "허락"
      },
      {
       "en": "You must not run in the hallway.",
-      "ko": "복도에서 뛰면 안 된다."
+      "ko": "복도에서 뛰면 안 된다.",
+      "mark": "must not",
+      "tag": "금지"
      },
      {
       "en": "You don't have to hurry.",
-      "ko": "서두를 필요 없다."
+      "ko": "서두를 필요 없다.",
+      "mark": "don't have to",
+      "tag": "불필요"
      }
     ]
    },
@@ -6708,32 +7345,96 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "의문사는 '누가, 무엇을, 언제, 어디서, 왜, 어떻게'를 묻는 말이고, 문장 맨 앞에 와요.",
-    "points": [
-     "who 누구 / what 무엇 / which 어느 것 / whose 누구의",
-     "when 언제 / where 어디서 / why 왜(대답은 Because ~) / how 어떻게, 어떤",
-     "how many + 셀 수 있는 명사 복수(개수) / how much(양, 가격)",
-     "how old 몇 살 / how tall 키가 얼마 / how often 얼마나 자주 / how long 얼마나 오래",
-     "be동사: 의문사 + be동사 + 주어 ~? (Where is the bathroom?)",
-     "일반동사: 의문사 + do/does/did + 주어 + 동사원형 ~? (What did you eat?)",
-     "의문사가 주어일 때: 의문사 + 동사 ~? (Who lives here?) — who는 단수로 취급해요",
-     "의문사 의문문은 Yes나 No로 대답하지 않아요"
+    "formula": [
+     "의문사 + be동사 + 주어 ~? → Where is the bathroom?",
+     "의문사 + do / does / did + 주어 + 동사원형 ~? → What did you eat?",
+     "의문사(주어) + 동사 ~? → Who lives here?"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "의문사",
+        "뜻",
+        "의문사",
+        "뜻"
+       ],
+       "rows": [
+        [
+         "who",
+         "누구",
+         "when",
+         "언제"
+        ],
+        [
+         "what",
+         "무엇",
+         "where",
+         "어디서"
+        ],
+        [
+         "which",
+         "어느 것",
+         "why",
+         "왜 (대답은 Because ~)"
+        ],
+        [
+         "whose",
+         "누구의",
+         "how",
+         "어떻게, 어떤"
+        ]
+       ]
+      },
+      "points": [
+       "how many + 셀 수 있는 명사 복수(개수) / how much(양, 가격)",
+       "how old 몇 살 / how tall 키가 얼마 / how often 얼마나 자주 / how long 얼마나 오래"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "의문사 의문문은 Yes나 No로 대답하지 않아요"
+      ],
+      "mistakes": [
+       {
+        "wrong": "Who live here?",
+        "right": "Who lives here?",
+        "why": "의문사 who가 주어면 단수로 취급해요"
+       },
+       {
+        "wrong": "What did you ate?",
+        "right": "What did you eat?",
+        "why": "did 뒤에는 동사원형"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "Where do you live?",
-      "ko": "너는 어디에 사니?"
+      "ko": "너는 어디에 사니?",
+      "mark": "Where do",
+      "tag": "일반동사 현재"
      },
      {
       "en": "What did you do yesterday?",
-      "ko": "너는 어제 무엇을 했니?"
+      "ko": "너는 어제 무엇을 했니?",
+      "mark": "What did",
+      "tag": "일반동사 과거"
      },
      {
       "en": "How many brothers do you have?",
-      "ko": "너는 남자 형제가 몇 명이니?"
+      "ko": "너는 남자 형제가 몇 명이니?",
+      "mark": "How many",
+      "tag": "how many"
      },
      {
       "en": "Who broke the window?",
-      "ko": "누가 창문을 깼니?"
+      "ko": "누가 창문을 깼니?",
+      "mark": "Who broke",
+      "tag": "의문사 = 주어"
      }
     ]
    },
@@ -7384,36 +8085,95 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "to부정사(to + 동사원형)는 문장에서 명사·형용사·부사처럼 쓰여요.",
-    "points": [
-     "모양: to + 동사원형 (to go, to be). 부정은 to 앞에 not을 써요 (not to go)",
-     "명사적 용법(~하는 것): 주어·목적어·보어 자리에 와요. To swim is fun. / I want to swim. / My hobby is to swim.",
-     "주어 자리의 to부정사가 길면 가주어 It을 앞에 두고 to부정사는 뒤로 보내요: It is fun to swim.",
-     "want, hope, plan, decide, need, promise, learn 뒤에는 to부정사가 와요",
-     "형용사적 용법(~할, ~하는): 명사 뒤에서 명사를 꾸며요. a book to read, something to eat",
-     "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤: something cold to drink",
-     "부사적 용법: 목적(~하기 위해) I went there to see her. / 감정의 원인(~해서) I'm glad to see you.",
-     "의문사 + to부정사: how to(~하는 방법), what to(무엇을 ~할지), where to(어디로 ~할지)"
+    "formula": [
+     "to + 동사원형 (to go, to be)",
+     "It is + 형용사 + to부정사 (가주어 It)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "points": [
+       "부정은 to 앞에 not을 써요 (not to go)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "용법",
+        "뜻",
+        "예"
+       ],
+       "rows": [
+        [
+         "명사적",
+         "~하는 것\n(주어·목적어·보어)",
+         "To swim is fun.\nI want to swim.\nMy hobby is to swim."
+        ],
+        [
+         "형용사적",
+         "~할, ~하는\n(명사 뒤에서 꾸밈)",
+         "a book to read\nsomething to eat"
+        ],
+        [
+         "부사적",
+         "목적(~하기 위해)\n감정의 원인(~해서)",
+         "I went there to see her.\nI'm glad to see you."
+        ]
+       ]
+      },
+      "points": [
+       "주어 자리의 to부정사가 길면 가주어 It을 앞에 두고 to부정사는 뒤로: It is fun to swim.",
+       "want, hope, plan, decide, need, promise, learn 뒤에는 to부정사",
+       "의문사 + to부정사: how to(~하는 방법), what to(무엇을 ~할지), where to(어디로 ~할지)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "something to drink cold",
+        "right": "something cold to drink",
+        "why": "-thing으로 끝나는 말은 형용사가 먼저, to부정사가 뒤"
+       },
+       {
+        "wrong": "I want swimming.",
+        "right": "I want to swim.",
+        "why": "want 뒤에는 to부정사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I want to visit London.",
-      "ko": "나는 런던을 방문하고 싶다."
+      "ko": "나는 런던을 방문하고 싶다.",
+      "mark": "to visit",
+      "tag": "명사적 (목적어)"
      },
      {
       "en": "It is fun to learn English.",
-      "ko": "영어를 배우는 것은 재미있다."
+      "ko": "영어를 배우는 것은 재미있다.",
+      "mark": "to learn",
+      "tag": "가주어 It"
      },
      {
       "en": "I have a lot of homework to do.",
-      "ko": "나는 해야 할 숙제가 많다."
+      "ko": "나는 해야 할 숙제가 많다.",
+      "mark": "to do",
+      "tag": "형용사적"
      },
      {
       "en": "She went to the library to study.",
-      "ko": "그녀는 공부하기 위해 도서관에 갔다."
+      "ko": "그녀는 공부하기 위해 도서관에 갔다.",
+      "mark": "to study",
+      "tag": "부사적 (목적)"
      },
      {
       "en": "Do you know how to make kimchi?",
-      "ko": "너는 김치 만드는 법을 아니?"
+      "ko": "너는 김치 만드는 법을 아니?",
+      "mark": "how to make",
+      "tag": "의문사 + to"
      }
     ]
    },
@@ -8073,36 +8833,88 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "동명사(동사원형 + -ing)는 '~하는 것'이라는 뜻으로 명사처럼 쓰여요.",
-    "points": [
-     "주어: Swimming is fun. (동명사 주어는 하나로 보아서 is를 써요)",
-     "목적어: I enjoy swimming. / 보어: My hobby is swimming.",
-     "동명사만 목적어로 쓰는 동사: enjoy, finish, mind, give up, keep, avoid, practice",
-     "to부정사만 목적어로 쓰는 동사: want, hope, plan, decide, promise",
-     "둘 다 쓰는 동사: like, love, hate, start, begin (I like to swim. = I like swimming.)",
-     "전치사 뒤에는 동명사: be good at -ing, be interested in -ing, Thank you for -ing, How about -ing?",
-     "go + -ing(~하러 가다): go swimming, go shopping, go camping",
-     "뜻이 달라져요: stop -ing(~하던 것을 멈추다) / stop to(~하려고 멈추다), remember -ing(~했던 것을 기억하다) / remember to(~할 것을 기억하다)"
+    "formula": [
+     "동사원형 + -ing = ~하는 것 (명사처럼)"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "points": [
+       "주어: Swimming is fun. (동명사 주어는 하나로 보아서 is를 써요)",
+       "목적어: I enjoy swimming. / 보어: My hobby is swimming.",
+       "전치사 뒤에는 동명사: be good at -ing, be interested in -ing, Thank you for -ing, How about -ing?",
+       "go + -ing(~하러 가다): go swimming, go shopping, go camping"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "목적어로 쓰는 말",
+        "동사"
+       ],
+       "rows": [
+        [
+         "동명사만",
+         "enjoy, finish, mind, give up\nkeep, avoid, practice"
+        ],
+        [
+         "to부정사만",
+         "want, hope, plan, decide, promise"
+        ],
+        [
+         "둘 다 (뜻이 같음)",
+         "like, love, hate, start, begin\n(I like to swim. = I like swimming.)"
+        ],
+        [
+         "둘 다 (뜻이 달라짐)",
+         "stop, remember"
+        ]
+       ]
+      },
+      "points": [
+       "stop -ing(~하던 것을 멈추다) / stop to(~하려고 멈추다)",
+       "remember -ing(~했던 것을 기억하다) / remember to(~할 것을 기억하다)"
+      ],
+      "mistakes": [
+       {
+        "wrong": "I enjoy to swim.",
+        "right": "I enjoy swimming.",
+        "why": "enjoy 뒤에는 동명사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I enjoy reading comic books.",
-      "ko": "나는 만화책 읽는 것을 즐긴다."
+      "ko": "나는 만화책 읽는 것을 즐긴다.",
+      "mark": "reading",
+      "tag": "목적어"
      },
      {
       "en": "Eating breakfast is important.",
-      "ko": "아침을 먹는 것은 중요하다."
+      "ko": "아침을 먹는 것은 중요하다.",
+      "mark": "Eating",
+      "tag": "주어"
      },
      {
       "en": "She is good at drawing.",
-      "ko": "그녀는 그림을 잘 그린다."
+      "ko": "그녀는 그림을 잘 그린다.",
+      "mark": "at drawing",
+      "tag": "전치사 + -ing"
      },
      {
       "en": "Thank you for inviting me.",
-      "ko": "초대해 줘서 고마워."
+      "ko": "초대해 줘서 고마워.",
+      "mark": "for inviting",
+      "tag": "전치사 + -ing"
      },
      {
       "en": "He stopped playing games.",
-      "ko": "그는 게임하던 것을 멈췄다."
+      "ko": "그는 게임하던 것을 멈췄다.",
+      "mark": "stopped playing",
+      "tag": "stop -ing"
      }
     ]
    },
@@ -8761,36 +9573,109 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "둘을 비교할 때는 비교급(-er, more), 셋 이상에서 가장 ~할 때는 최상급(-est, most), 같을 때는 as ~ as를 써요.",
-    "points": [
-     "대부분 -er / -est: tall - taller - tallest, -e로 끝나면 -r / -st: large - larger - largest",
-     "단모음 + 단자음은 자음을 한 번 더: big - bigger - biggest, hot - hotter - hottest",
-     "자음 + y는 y를 i로: easy - easier - easiest, heavy - heavier - heaviest",
-     "긴 말(3음절 이상과 -ful, -ous 등)은 more / most: more beautiful, the most famous",
-     "불규칙: good/well - better - best, bad - worse - worst, many/much - more - most, little - less - least",
-     "비교급 + than(~보다 더): He is taller than me. 비교급을 강조할 때는 much(훨씬)를 써요 (very는 안 돼요)",
-     "the + 최상급 + in(장소·집단) / of(복수): the tallest in my class, the tallest of the three",
-     "one of the + 최상급 + 복수 명사: one of the best players / as + 원급 + as(~만큼 …한), not as ~ as(~만큼 …하지 않은)"
+    "formula": [
+     "비교급 + than → taller than",
+     "the + 최상급 → the tallest",
+     "as + 원급 + as → as tall as"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "원급",
+        "비교급 · 최상급",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분",
+         "-er / -est",
+         "tall - taller - tallest"
+        ],
+        [
+         "-e",
+         "-r / -st",
+         "large - larger - largest"
+        ],
+        [
+         "단모음 + 단자음",
+         "자음을 한 번 더",
+         "big - bigger - biggest\nhot - hotter - hottest"
+        ],
+        [
+         "자음 + y",
+         "y를 i로",
+         "easy - easier - easiest\nheavy - heavier - heaviest"
+        ],
+        [
+         "긴 말\n(3음절 이상,\n-ful, -ous 등)",
+         "more / most",
+         "more beautiful\nthe most famous"
+        ],
+        [
+         "불규칙",
+         "모양이 바뀜",
+         "good/well - better - best\nbad - worse - worst\nmany/much - more - most\nlittle - less - least"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "비교급 + than(~보다 더): He is taller than me.",
+       "the + 최상급 + in(장소·집단) / of(복수): the tallest in my class, the tallest of the three",
+       "one of the + 최상급 + 복수 명사: one of the best players",
+       "as + 원급 + as(~만큼 …한), not as ~ as(~만큼 …하지 않은)"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "very taller",
+        "right": "much taller",
+        "why": "비교급을 강조할 때는 much(훨씬), very는 안 돼요"
+       },
+       {
+        "wrong": "one of the best player",
+        "right": "one of the best players",
+        "why": "one of the + 최상급 뒤에는 복수 명사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "My brother is taller than me.",
-      "ko": "우리 형은 나보다 키가 크다."
+      "ko": "우리 형은 나보다 키가 크다.",
+      "mark": "taller than",
+      "tag": "비교급"
      },
      {
       "en": "This bag is much heavier than that one.",
-      "ko": "이 가방은 저것보다 훨씬 더 무겁다."
+      "ko": "이 가방은 저것보다 훨씬 더 무겁다.",
+      "mark": "much heavier",
+      "tag": "비교급 강조"
      },
      {
       "en": "She is the smartest student in our class.",
-      "ko": "그녀는 우리 반에서 가장 똑똑한 학생이다."
+      "ko": "그녀는 우리 반에서 가장 똑똑한 학생이다.",
+      "mark": "the smartest",
+      "tag": "최상급"
      },
      {
       "en": "Soccer is one of the most popular sports.",
-      "ko": "축구는 가장 인기 있는 스포츠 중 하나이다."
+      "ko": "축구는 가장 인기 있는 스포츠 중 하나이다.",
+      "mark": "one of the most popular sports",
+      "tag": "one of the"
      },
      {
       "en": "Today is not as cold as yesterday.",
-      "ko": "오늘은 어제만큼 춥지 않다."
+      "ko": "오늘은 어제만큼 춥지 않다.",
+      "mark": "not as cold as",
+      "tag": "not as ~ as"
      }
     ]
    },
@@ -9450,35 +10335,97 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "동사에 따라 뒤에 오는 말의 모양이 달라요. 감각동사 뒤에는 형용사, 수여동사 뒤에는 '사람 + 물건', 5형식 동사 뒤에는 '목적어 + 보어'가 와요.",
-    "points": [
-     "감각동사(look, sound, smell, taste, feel) 뒤에는 형용사: You look happy. (happily ✗)",
-     "감각동사 + like + 명사: It looks like a cat. / That sounds like a good idea.",
-     "4형식: 동사 + 사람(~에게) + 물건(~을) → He gave me a book.",
-     "3형식으로 바꾸기: 물건을 먼저 쓰고 사람 앞에 전치사 → He gave a book to me.",
-     "to를 쓰는 동사: give, send, show, tell, teach, write, lend / for를 쓰는 동사: buy, make, cook, get",
-     "5형식(목적어 + 명사·형용사): We call him Max. / The news made me sad. / Keep your room clean.",
-     "5형식(목적어 + to부정사): want, ask, tell, advise + 사람 + to + 동사원형 → Mom wants me to study."
+    "formula": [
+     "감각동사 + 형용사 → You look happy.",
+     "수여동사 + 사람(~에게) + 물건(~을) → He gave me a book.",
+     "5형식 동사 + 목적어 + 보어 → The news made me sad."
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "points": [
+       "감각동사: look, sound, smell, taste, feel",
+       "감각동사 + like + 명사: It looks like a cat. / That sounds like a good idea.",
+       "5형식 보어: 명사·형용사 (We call him Max. / Keep your room clean.)",
+       "5형식 + to부정사: want, ask, tell, advise + 사람 + to + 동사원형 (Mom wants me to study.)"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "4형식 → 3형식",
+        "사람 앞",
+        "이렇게 쓰는 동사"
+       ],
+       "rows": [
+        [
+         "He gave me a book.\n→ He gave a book to me.",
+         "to",
+         "give, send, show, tell\nteach, write, lend"
+        ],
+        [
+         "She made me a cake.\n→ She made a cake for me.",
+         "for",
+         "buy, make, cook, get"
+        ]
+       ]
+      },
+      "points": [
+       "3형식으로 바꿀 때는 물건을 먼저 쓰고 사람 앞에 전치사"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "You look happily.",
+        "right": "You look happy.",
+        "why": "감각동사 뒤에는 부사가 아니라 형용사"
+       },
+       {
+        "wrong": "He bought a bag to me.",
+        "right": "He bought a bag for me.",
+        "why": "buy는 사람 앞에 for"
+       },
+       {
+        "wrong": "Mom wants me study.",
+        "right": "Mom wants me to study.",
+        "why": "want + 사람 뒤에는 to부정사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "This soup tastes good.",
-      "ko": "이 수프는 맛이 좋다."
+      "ko": "이 수프는 맛이 좋다.",
+      "mark": "tastes good",
+      "tag": "감각동사"
      },
      {
       "en": "My uncle sent me a letter.",
-      "ko": "삼촌이 나에게 편지를 보내 주셨다."
+      "ko": "삼촌이 나에게 편지를 보내 주셨다.",
+      "mark": "sent me a letter",
+      "tag": "4형식"
      },
      {
       "en": "She made a cake for her mom.",
-      "ko": "그녀는 엄마를 위해 케이크를 만들었다."
+      "ko": "그녀는 엄마를 위해 케이크를 만들었다.",
+      "mark": "for her mom",
+      "tag": "3형식 for"
      },
      {
       "en": "The movie made me happy.",
-      "ko": "그 영화는 나를 행복하게 했다."
+      "ko": "그 영화는 나를 행복하게 했다.",
+      "mark": "made me happy",
+      "tag": "5형식"
      },
      {
       "en": "My teacher told us to be quiet.",
-      "ko": "선생님께서 우리에게 조용히 하라고 말씀하셨다."
+      "ko": "선생님께서 우리에게 조용히 하라고 말씀하셨다.",
+      "mark": "told us to be quiet",
+      "tag": "5형식 + to"
      }
     ]
    },
@@ -10141,36 +11088,102 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "접속사는 두 문장을 이어 줘요. 시간·이유·조건·결과를 나타내는 접속사와 '~라는 것'을 나타내는 that이 있어요.",
-    "points": [
-     "시간: when(~할 때), while(~하는 동안), before(~하기 전에), after(~한 후에), until(~할 때까지)",
-     "이유: because + 주어 + 동사 / because of + 명사 → because it rained / because of the rain",
-     "결과: so(그래서) → It rained, so I stayed home.",
-     "조건: if(만약 ~하면) → If you hurry, you can catch the bus.",
-     "시간·조건을 나타내는 when, if, before, after 뒤에서는 미래의 일도 현재시제: If it rains tomorrow, I will stay home. (will rain ✗)",
-     "that + 주어 + 동사(~라는 것): I think that he is kind. 이때 that은 생략할 수 있어요",
-     "while(접속사) + 주어 + 동사 / during(전치사) + 명사 → while I was sleeping / during the night",
-     "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+    "formula": [
+     "접속사 + 주어 + 동사 (문장과 문장을 이어요)",
+     "If / When + 현재시제 ~, 주어 + will + 동사원형"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "뜻",
+        "접속사"
+       ],
+       "rows": [
+        [
+         "시간",
+         "when(~할 때), while(~하는 동안), before(~하기 전에),\nafter(~한 후에), until(~할 때까지)"
+        ],
+        [
+         "이유",
+         "because + 주어 + 동사"
+        ],
+        [
+         "결과",
+         "so(그래서) → It rained, so I stayed home."
+        ],
+        [
+         "조건",
+         "if(만약 ~하면) → If you hurry, you can catch the bus."
+        ],
+        [
+         "~라는 것",
+         "that + 주어 + 동사 → I think that he is kind.\n(이때 that은 생략할 수 있어요)"
+        ]
+       ]
+      },
+      "points": [
+       "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "접속사 + 주어 + 동사",
+        "전치사 + 명사"
+       ],
+       "rows": [
+        [
+         "because it rained",
+         "because of the rain"
+        ],
+        [
+         "while I was sleeping",
+         "during the night"
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "If it will rain tomorrow, I will stay home.",
+        "right": "If it rains tomorrow, I will stay home.",
+        "why": "시간·조건의 when, if, before, after 뒤에서는 미래의 일도 현재시제"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "When I was young, I lived in Busan.",
-      "ko": "나는 어렸을 때 부산에 살았다."
+      "ko": "나는 어렸을 때 부산에 살았다.",
+      "mark": "When",
+      "tag": "시간"
      },
      {
       "en": "I stayed home because I was sick.",
-      "ko": "나는 아파서 집에 있었다."
+      "ko": "나는 아파서 집에 있었다.",
+      "mark": "because I was sick",
+      "tag": "이유"
      },
      {
       "en": "If it snows tomorrow, we will make a snowman.",
-      "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다."
+      "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다.",
+      "mark": "If it snows",
+      "tag": "조건 + 현재시제"
      },
      {
       "en": "I think that she is right.",
-      "ko": "나는 그녀가 옳다고 생각한다."
+      "ko": "나는 그녀가 옳다고 생각한다.",
+      "mark": "that she is right",
+      "tag": "명사절 that"
      },
      {
       "en": "Both Tom and Jerry are my friends.",
-      "ko": "Tom과 Jerry 둘 다 내 친구다."
+      "ko": "Tom과 Jerry 둘 다 내 친구다.",
+      "mark": "Both Tom and Jerry are",
+      "tag": "both A and B"
      }
     ]
    },
@@ -10843,35 +11856,107 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "현재완료(have/has + 과거분사)는 과거에 시작한 일이 지금과 이어져 있을 때 써요. 경험·계속·완료·결과의 뜻이 있어요.",
-    "points": [
-     "모양: have/has + 과거분사(p.p.) → I have finished. / She has lived here.",
-     "부정: have/has + not + p.p. (haven't, hasn't) / 의문: Have/Has + 주어 + p.p. ~?",
-     "경험(~해 본 적 있다): ever, never, before, once, twice → Have you ever been to Jeju?",
-     "계속(~해 왔다): for + 기간(for three years), since + 시작 시점(since 2020)",
-     "완료(막 ~했다): just, already(긍정문), yet(부정문·의문문)",
-     "have been to(~에 가 본 적 있다) / have gone to(~에 가 버리고 지금 여기 없다)",
-     "yesterday, ago, last ~, when처럼 지난 때를 딱 집는 말은 현재완료와 쓰지 않고 과거형과 써요"
+    "formula": [
+     "have / has + 과거분사(p.p.)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "points": [
+       "I have finished. / She has lived here. (3인칭 단수 주어는 has)"
+      ]
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정: have / has + not + p.p. (haven't, hasn't)",
+       "의문: Have / Has + 주어 + p.p. ~?"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "뜻",
+        "함께 쓰는 말"
+       ],
+       "rows": [
+        [
+         "경험\n~해 본 적 있다",
+         "ever, never, before, once, twice\nHave you ever been to Jeju?"
+        ],
+        [
+         "계속\n~해 왔다",
+         "for + 기간 (for three years)\nsince + 시작 시점 (since 2020)"
+        ],
+        [
+         "완료\n막 ~했다",
+         "just, already(긍정문), yet(부정문·의문문)"
+        ],
+        [
+         "결과\n~해 버렸다",
+         "그 결과가 지금까지 남아 있어요\nHe has gone to London. (지금 여기 없다)"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "말",
+        "뜻"
+       ],
+       "rows": [
+        [
+         "have been to",
+         "~에 가 본 적 있다 (경험)"
+        ],
+        [
+         "have gone to",
+         "~에 가 버리고 지금 여기 없다 (결과)"
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "I have seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "why": "yesterday, ago, last ~, when처럼 지난 때를 딱 집는 말은 과거형과 써요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I have lived in Seoul for five years.",
-      "ko": "나는 5년 동안 서울에 살아 왔다."
+      "ko": "나는 5년 동안 서울에 살아 왔다.",
+      "mark": "have lived",
+      "tag": "계속"
      },
      {
       "en": "Have you ever seen a panda?",
-      "ko": "너는 판다를 본 적이 있니?"
+      "ko": "너는 판다를 본 적이 있니?",
+      "mark": "Have you ever seen",
+      "tag": "경험"
      },
      {
       "en": "She has just finished her homework.",
-      "ko": "그녀는 막 숙제를 끝냈다."
+      "ko": "그녀는 막 숙제를 끝냈다.",
+      "mark": "has just finished",
+      "tag": "완료"
      },
      {
       "en": "He has gone to London.",
-      "ko": "그는 런던에 가 버렸다. (지금 여기 없다)"
+      "ko": "그는 런던에 가 버렸다. (지금 여기 없다)",
+      "mark": "has gone to",
+      "tag": "결과"
      },
      {
       "en": "I haven't eaten lunch yet.",
-      "ko": "나는 아직 점심을 먹지 않았다."
+      "ko": "나는 아직 점심을 먹지 않았다.",
+      "mark": "haven't eaten",
+      "tag": "부정문 + yet"
      }
     ]
    },
@@ -11539,34 +12624,120 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "수동태(be동사 + 과거분사)는 '~되다, ~받다'라는 뜻으로, 행동을 하는 쪽보다 행동을 받는 쪽이 중요할 때 써요.",
-    "points": [
-     "모양: be동사 + 과거분사 (+ by 행위자) → The window was broken by Tom.",
-     "능동태 → 수동태: 목적어를 주어로, 동사를 be + p.p.로, 원래 주어는 by + 목적격으로",
-     "be동사는 새 주어와 시제에 맞춰요: is/are(현재), was/were(과거), will be(미래)",
-     "부정문: be동사 + not + p.p. / 의문문: be동사 + 주어 + p.p. ~?",
-     "행위자가 누구인지 모르거나 중요하지 않으면 by ~를 빼요 → English is spoken in Canada.",
-     "by 말고 다른 전치사: be interested in, be covered with, be filled with, be made of(재료가 그대로), be made from(재료가 바뀜), be known to"
+    "formula": [
+     "be동사 + 과거분사 (+ by 행위자)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "시제",
+        "모양",
+        "예"
+       ],
+       "rows": [
+        [
+         "현재",
+         "am / is / are + p.p.",
+         "The song is loved by many people."
+        ],
+        [
+         "과거",
+         "was / were + p.p.",
+         "The window was broken by Tom."
+        ],
+        [
+         "미래",
+         "will be + p.p.",
+         "The letter will be sent tomorrow."
+        ]
+       ]
+      },
+      "points": [
+       "능동태 → 수동태: 목적어를 주어로, 동사를 be + p.p.로, 원래 주어는 by + 목적격으로",
+       "be동사는 새 주어와 시제에 맞춰요"
+      ]
+     },
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정문: be동사 + not + p.p.",
+       "의문문: be동사 + 주어 + p.p. ~?"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "행위자가 누구인지 모르거나 중요하지 않으면 by ~를 빼요 → English is spoken in Canada."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "by 말고 다른 전치사",
+        "뜻"
+       ],
+       "rows": [
+        [
+         "be interested in",
+         "~에 관심이 있다"
+        ],
+        [
+         "be covered with",
+         "~로 덮여 있다"
+        ],
+        [
+         "be filled with",
+         "~로 가득 차 있다"
+        ],
+        [
+         "be made of",
+         "~로 만들어지다 (재료가 그대로)"
+        ],
+        [
+         "be made from",
+         "~로 만들어지다 (재료가 바뀜)"
+        ],
+        [
+         "be known to",
+         "~에게 알려져 있다"
+        ]
+       ]
+      }
+     }
     ],
     "examples": [
      {
       "en": "This house was built in 1990.",
-      "ko": "이 집은 1990년에 지어졌다."
+      "ko": "이 집은 1990년에 지어졌다.",
+      "mark": "was built",
+      "tag": "과거 수동태"
      },
      {
       "en": "The song is loved by many people.",
-      "ko": "그 노래는 많은 사람에게 사랑받는다."
+      "ko": "그 노래는 많은 사람에게 사랑받는다.",
+      "mark": "is loved by",
+      "tag": "현재 + by"
      },
      {
       "en": "The letter will be sent tomorrow.",
-      "ko": "그 편지는 내일 보내질 것이다."
+      "ko": "그 편지는 내일 보내질 것이다.",
+      "mark": "will be sent",
+      "tag": "미래 수동태"
      },
      {
       "en": "Was the cake made by your mom?",
-      "ko": "그 케이크는 너희 엄마가 만드셨니?"
+      "ko": "그 케이크는 너희 엄마가 만드셨니?",
+      "mark": "Was the cake made",
+      "tag": "의문문"
      },
      {
       "en": "The mountain is covered with snow.",
-      "ko": "그 산은 눈으로 덮여 있다."
+      "ko": "그 산은 눈으로 덮여 있다.",
+      "mark": "is covered with",
+      "tag": "by 말고 with"
      }
     ]
    },
@@ -12224,34 +13395,97 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "관계대명사는 앞의 명사(선행사)를 뒤에서 꾸며 주는 문장을 이어 줘요. 선행사가 사람인지 사물인지, 뒤 문장에서 어떤 자리인지에 따라 골라요.",
-    "points": [
-     "사람 선행사: who (주격), who(m) (목적격) / 사물·동물 선행사: which / that은 사람·사물 모두 가능",
-     "주격: 관계대명사 + 동사 → I have a friend who lives in Jeju.",
-     "주격 관계대명사 뒤의 동사는 선행사에 수를 맞춰요 → the boy who plays / the boys who play",
-     "목적격: 관계대명사 + 주어 + 동사 → This is the bag which I bought. 목적격은 생략할 수 있어요",
-     "소유격 whose + 명사(~의) → I know a girl whose father is a pilot.",
-     "관계대명사 뒤 문장에는 선행사를 가리키는 말을 다시 쓰지 않아요 → the book which I read (it ✗)"
+    "formula": [
+     "주격: 선행사 + 관계대명사 + 동사",
+     "목적격: 선행사 + 관계대명사 + 주어 + 동사",
+     "소유격: 선행사 + whose + 명사"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "선행사",
+        "주격",
+        "목적격",
+        "소유격"
+       ],
+       "rows": [
+        [
+         "사람",
+         "who",
+         "who(m)",
+         "whose"
+        ],
+        [
+         "사물·동물",
+         "which",
+         "which",
+         "whose"
+        ],
+        [
+         "둘 다",
+         "that",
+         "that",
+         "—"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "주격: I have a friend who lives in Jeju.",
+       "목적격: This is the bag which I bought. (목적격은 생략할 수 있어요)",
+       "소유격 whose + 명사(~의): I know a girl whose father is a pilot."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "the boys who plays",
+        "right": "the boys who play",
+        "why": "주격 관계대명사 뒤의 동사는 선행사에 수를 맞춰요"
+       },
+       {
+        "wrong": "the book which I read it",
+        "right": "the book which I read",
+        "why": "관계대명사 뒤 문장에는 선행사를 가리키는 말을 다시 쓰지 않아요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I have a friend who lives in Jeju.",
-      "ko": "나에게는 제주에 사는 친구가 있다."
+      "ko": "나에게는 제주에 사는 친구가 있다.",
+      "mark": "who lives",
+      "tag": "주격 who"
      },
      {
       "en": "This is the cake which my mom made.",
-      "ko": "이것은 엄마가 만드신 케이크다."
+      "ko": "이것은 엄마가 만드신 케이크다.",
+      "mark": "which my mom made",
+      "tag": "목적격 which"
      },
      {
       "en": "The man that I met yesterday was kind.",
-      "ko": "내가 어제 만난 그 남자는 친절했다."
+      "ko": "내가 어제 만난 그 남자는 친절했다.",
+      "mark": "that I met",
+      "tag": "목적격 that"
      },
      {
       "en": "I know a girl whose brother is a singer.",
-      "ko": "나는 오빠가 가수인 여자아이를 안다."
+      "ko": "나는 오빠가 가수인 여자아이를 안다.",
+      "mark": "whose brother",
+      "tag": "소유격 whose"
      },
      {
       "en": "The dog that is running is mine.",
-      "ko": "달리고 있는 그 개는 내 개다."
+      "ko": "달리고 있는 그 개는 내 개다.",
+      "mark": "that is running",
+      "tag": "주격 that"
      }
     ]
    },
@@ -12926,34 +14160,90 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "분사는 동사를 형용사처럼 써서 명사를 꾸며요. 현재분사(-ing)는 '~하는, ~하고 있는', 과거분사(p.p.)는 '~된, ~당한'이라는 뜻이에요.",
-    "points": [
-     "현재분사(-ing): 능동·진행 → a sleeping baby(자고 있는 아기)",
-     "과거분사(p.p.): 수동·완료 → a broken window(깨진 창문)",
-     "분사 혼자 꾸미면 명사 앞, 뒤에 다른 말이 붙으면 명사 뒤 → the boy playing soccer / a car made in Korea",
-     "감정 분사: 감정을 일으키는 쪽은 -ing, 감정을 느끼는 사람은 p.p. → The movie was boring. / I was bored.",
-     "exciting/excited, interesting/interested, surprising/surprised, boring/bored, tiring/tired",
-     "현재분사(~하는, ~하고 있는) vs 동명사(~하기, ~용): a sleeping baby(자고 있는 아기) / a sleeping bag(잠자기용 침낭)"
+    "formula": [
+     "현재분사(-ing): 능동·진행 → a sleeping baby",
+     "과거분사(p.p.): 수동·완료 → a broken window"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "points": [
+       "분사 혼자 꾸미면 명사 앞: a sleeping baby(자고 있는 아기)",
+       "뒤에 다른 말이 붙으면 명사 뒤: the boy playing soccer / a car made in Korea"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "감정을 일으키는 쪽 (-ing)",
+        "감정을 느끼는 사람 (p.p.)"
+       ],
+       "rows": [
+        [
+         "exciting",
+         "excited"
+        ],
+        [
+         "interesting",
+         "interested"
+        ],
+        [
+         "surprising",
+         "surprised"
+        ],
+        [
+         "boring",
+         "bored"
+        ],
+        [
+         "tiring",
+         "tired"
+        ]
+       ]
+      },
+      "points": [
+       "현재분사(~하는, ~하고 있는) vs 동명사(~하기, ~용): a sleeping baby(자고 있는 아기) / a sleeping bag(잠자기용 침낭)"
+      ],
+      "mistakes": [
+       {
+        "wrong": "I was boring.",
+        "right": "I was bored.",
+        "why": "지루함을 느낀 사람은 p.p. (The movie was boring.)"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "Look at the smiling girl.",
-      "ko": "웃고 있는 저 여자아이를 봐."
+      "ko": "웃고 있는 저 여자아이를 봐.",
+      "mark": "smiling",
+      "tag": "명사 앞 -ing"
      },
      {
       "en": "I found a broken cup.",
-      "ko": "나는 깨진 컵을 발견했다."
+      "ko": "나는 깨진 컵을 발견했다.",
+      "mark": "broken",
+      "tag": "명사 앞 p.p."
      },
      {
       "en": "The boy playing the piano is my brother.",
-      "ko": "피아노를 치고 있는 남자아이는 내 남동생이다."
+      "ko": "피아노를 치고 있는 남자아이는 내 남동생이다.",
+      "mark": "playing the piano",
+      "tag": "명사 뒤 -ing"
      },
      {
       "en": "This is a car made in Germany.",
-      "ko": "이것은 독일에서 만들어진 차다."
+      "ko": "이것은 독일에서 만들어진 차다.",
+      "mark": "made in Germany",
+      "tag": "명사 뒤 p.p."
      },
      {
       "en": "The game was exciting, so we were excited.",
-      "ko": "경기가 신나서 우리는 신이 났다."
+      "ko": "경기가 신나서 우리는 신이 났다.",
+      "mark": "exciting",
+      "tag": "감정 분사"
      }
     ]
    },
@@ -13612,34 +14902,96 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "간접의문문은 의문문이 다른 문장 속에 들어간 거예요. 순서가 '의문사 + 주어 + 동사'로 바뀌어요.",
-    "points": [
-     "직접의문문: Where is he? → 간접의문문: I don't know where he is. (where is he ✗)",
-     "do/does/did는 빼고 동사에 시제·수를 넣어요 → What does she like? → I know what she likes.",
-     "의문사가 주어이면 순서 그대로 → Who broke the window? → Tell me who broke the window.",
-     "의문사가 없는 의문문은 if나 whether를 써요 → Is he busy? → I wonder if he is busy.",
-     "간접의문문이 들어간 문장이 의문문이면 끝에 물음표 → Do you know where she lives?",
-     "how old, what time, how many처럼 의문사에 붙은 말은 함께 앞에 와요 → I don't know how old he is."
+    "formula": [
+     "의문사 + 주어 + 동사",
+     "if / whether + 주어 + 동사 (의문사가 없을 때)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "직접의문문",
+        "간접의문문"
+       ],
+       "rows": [
+        [
+         "Where is he?",
+         "I don't know where he is."
+        ],
+        [
+         "What does she like?",
+         "I know what she likes."
+        ],
+        [
+         "Who broke the window?",
+         "Tell me who broke the window."
+        ],
+        [
+         "Is he busy?",
+         "I wonder if he is busy."
+        ]
+       ]
+      },
+      "points": [
+       "do / does / did는 빼고 동사에 시제·수를 넣어요 (does like → likes)",
+       "의문사가 주어이면 순서 그대로",
+       "의문사가 없는 의문문은 if나 whether를 써요"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "간접의문문이 들어간 문장이 의문문이면 끝에 물음표 → Do you know where she lives?",
+       "how old, what time, how many처럼 의문사에 붙은 말은 함께 앞에 와요 → I don't know how old he is."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "I don't know where is he.",
+        "right": "I don't know where he is.",
+        "why": "간접의문문은 '의문사 + 주어 + 동사'"
+       },
+       {
+        "wrong": "I know what does she like.",
+        "right": "I know what she likes.",
+        "why": "does는 빼고 동사에 -s"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I don't know where he lives.",
-      "ko": "나는 그가 어디 사는지 모른다."
+      "ko": "나는 그가 어디 사는지 모른다.",
+      "mark": "where he lives",
+      "tag": "의문사 + 주어 + 동사"
      },
      {
       "en": "Can you tell me what time it is?",
-      "ko": "지금 몇 시인지 말해 줄 수 있니?"
+      "ko": "지금 몇 시인지 말해 줄 수 있니?",
+      "mark": "what time it is",
+      "tag": "what time"
      },
      {
       "en": "Do you know who made this cake?",
-      "ko": "너는 누가 이 케이크를 만들었는지 아니?"
+      "ko": "너는 누가 이 케이크를 만들었는지 아니?",
+      "mark": "who made",
+      "tag": "의문사가 주어"
      },
      {
       "en": "I wonder if she likes flowers.",
-      "ko": "나는 그녀가 꽃을 좋아하는지 궁금하다."
+      "ko": "나는 그녀가 꽃을 좋아하는지 궁금하다.",
+      "mark": "if she likes",
+      "tag": "if"
      },
      {
       "en": "Tell me why you were late.",
-      "ko": "네가 왜 늦었는지 나에게 말해 줘."
+      "ko": "네가 왜 늦었는지 나에게 말해 줘.",
+      "mark": "why you were late",
+      "tag": "why"
      }
     ]
    },
@@ -14305,34 +15657,85 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "과거완료(had + 과거분사)는 과거의 어느 한 때보다 더 먼저 일어난 일이나, 그때까지 이어진 일을 말할 때 써요.",
-    "points": [
-     "모양: had + 과거분사 (주어가 무엇이든 had) → She had left.",
-     "대과거: 과거의 일보다 더 먼저 일어난 일 → When I got to the station, the train had left. (기차가 먼저 떠났다)",
-     "과거의 한 때까지의 경험·계속·완료·결과 → I had never seen snow before I went to Canada.",
-     "부정: had not(hadn't) + 과거분사 / 의문: Had + 주어 + 과거분사 ~?",
-     "by the time, before, after, when, already, never와 자주 함께 써요",
-     "현재완료(have + p.p.)는 지금과 이어지고, 과거완료(had + p.p.)는 과거의 한 때와 이어져요"
+    "formula": [
+     "had + 과거분사 → She had left. (주어가 무엇이든 had)"
+    ],
+    "sections": [
+     {
+      "title": "부정·의문",
+      "points": [
+       "부정: had not(hadn't) + 과거분사",
+       "의문: Had + 주어 + 과거분사 ~?"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "대과거: 과거의 일보다 더 먼저 일어난 일 → When I got to the station, the train had left. (기차가 먼저 떠났다)",
+       "과거의 한 때까지의 경험·계속·완료·결과 → I had never seen snow before I went to Canada.",
+       "by the time, before, after, when, already, never와 자주 함께 써요"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "시제",
+        "모양",
+        "이어지는 때"
+       ],
+       "rows": [
+        [
+         "현재완료",
+         "have / has + p.p.",
+         "지금과 이어져요"
+        ],
+        [
+         "과거완료",
+         "had + p.p.",
+         "과거의 한 때와 이어져요"
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "I have finished my homework before Mom came home.",
+        "right": "I had finished my homework before Mom came home.",
+        "why": "과거(came)보다 먼저 일어난 일은 had + p.p."
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "When I arrived, the movie had already started.",
-      "ko": "내가 도착했을 때 영화는 이미 시작했었다."
+      "ko": "내가 도착했을 때 영화는 이미 시작했었다.",
+      "mark": "had already started",
+      "tag": "완료 (already)"
      },
      {
       "en": "I lost the pen that my dad had given me.",
-      "ko": "나는 아빠가 주셨던 펜을 잃어버렸다."
+      "ko": "나는 아빠가 주셨던 펜을 잃어버렸다.",
+      "mark": "had given",
+      "tag": "대과거"
      },
      {
       "en": "She had never eaten sushi before she went to Japan.",
-      "ko": "그녀는 일본에 가기 전에 초밥을 먹어 본 적이 없었다."
+      "ko": "그녀는 일본에 가기 전에 초밥을 먹어 본 적이 없었다.",
+      "mark": "had never eaten",
+      "tag": "경험"
      },
      {
       "en": "They had lived in Seoul for ten years before they moved.",
-      "ko": "그들은 이사하기 전에 10년 동안 서울에 살았었다."
+      "ko": "그들은 이사하기 전에 10년 동안 서울에 살았었다.",
+      "mark": "had lived",
+      "tag": "계속"
      },
      {
       "en": "Had you finished your homework before you went out?",
-      "ko": "너는 나가기 전에 숙제를 끝냈었니?"
+      "ko": "너는 나가기 전에 숙제를 끝냈었니?",
+      "mark": "Had you finished",
+      "tag": "의문문"
      }
     ]
    },
@@ -15003,34 +16406,88 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "관계대명사 what은 선행사를 품고 있어서 '~하는 것'이라는 뜻이에요. what = the thing(s) which(that)로 바꿀 수 있어요.",
-    "points": [
-     "what = the thing(s) which → What I want is a new bike. (= The thing which I want)",
-     "what 앞에는 선행사(명사)가 없어요. 선행사가 있으면 which나 that을 써요 → the book which I read / what I read",
-     "what이 이끄는 말은 문장에서 주어·목적어·보어가 돼요 → What he said is true. / I believe what he said. / This is what I need.",
-     "what이 주어로 쓰이면 동사는 보통 단수 → What I need is your help.",
-     "that은 '~라는 것'(접속사)으로 뒤에 빠진 것 없는 문장, what은 뒤 문장에 목적어나 주어가 빠져 있어요 → I know that he is kind. / I know what he wants.",
-     "의문사 what(무엇)과 모양이 같아요. '~하는 것'으로 풀리면 관계대명사예요"
+    "formula": [
+     "what = the thing(s) which (~하는 것)",
+     "what + 주어 + 동사 (what 앞에 선행사 없음)"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "points": [
+       "What I want is a new bike. (= The thing which I want)",
+       "what이 이끄는 말은 문장에서 주어·목적어·보어가 돼요",
+       "주어: What he said is true. / 목적어: I believe what he said. / 보어: This is what I need.",
+       "what이 주어로 쓰이면 동사는 보통 단수 → What I need is your help."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "말",
+        "앞에 선행사",
+        "뒤 문장"
+       ],
+       "rows": [
+        [
+         "what\n(관계대명사)",
+         "없어요",
+         "주어나 목적어가 빠져 있어요\nI know what he wants."
+        ],
+        [
+         "which / that\n(관계대명사)",
+         "있어요",
+         "주어나 목적어가 빠져 있어요\nthe book which I read"
+        ],
+        [
+         "that\n(접속사, ~라는 것)",
+         "없어요",
+         "빠진 것 없는 문장\nI know that he is kind."
+        ]
+       ]
+      },
+      "points": [
+       "의문사 what(무엇)과 모양이 같아요. '~하는 것'으로 풀리면 관계대명사예요"
+      ],
+      "mistakes": [
+       {
+        "wrong": "the book what I read",
+        "right": "the book which I read",
+        "why": "선행사가 있으면 which나 that"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "What I want is a cup of hot chocolate.",
-      "ko": "내가 원하는 것은 뜨거운 코코아 한 잔이다."
+      "ko": "내가 원하는 것은 뜨거운 코코아 한 잔이다.",
+      "mark": "What I want",
+      "tag": "주어"
      },
      {
       "en": "Don't believe what he says.",
-      "ko": "그가 말하는 것을 믿지 마라."
+      "ko": "그가 말하는 것을 믿지 마라.",
+      "mark": "what he says",
+      "tag": "목적어"
      },
      {
       "en": "This is what I bought yesterday.",
-      "ko": "이것이 내가 어제 산 것이다."
+      "ko": "이것이 내가 어제 산 것이다.",
+      "mark": "what I bought",
+      "tag": "보어"
      },
      {
       "en": "Show me what you have in your hand.",
-      "ko": "네가 손에 가진 것을 나에게 보여 줘."
+      "ko": "네가 손에 가진 것을 나에게 보여 줘.",
+      "mark": "what you have",
+      "tag": "목적어"
      },
      {
       "en": "What she told me was surprising.",
-      "ko": "그녀가 나에게 말한 것은 놀라웠다."
+      "ko": "그녀가 나에게 말한 것은 놀라웠다.",
+      "mark": "What she told me",
+      "tag": "주어 + 단수 동사"
      }
     ]
    },
@@ -15696,34 +17153,95 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "관계부사(when, where, why, how)는 앞의 명사(시간·장소·이유·방법)를 뒤에서 꾸며 주는 문장을 이어 줘요. 뒤 문장에는 빠진 말이 없어요.",
-    "points": [
-     "시간(the day, the time, the year …) + when → I remember the day when we first met.",
-     "장소(the place, the house, the city …) + where → This is the house where I was born.",
-     "이유(the reason) + why → Tell me the reason why you were late.",
-     "방법: the way 또는 how 중 하나만 써요 → This is how I solved it. / This is the way I solved it. (the way how ✗)",
-     "관계부사 = 전치사 + which → the house where I live = the house in which I live",
-     "관계부사 뒤 문장은 빠진 것이 없어요. 뒤 문장에 주어·목적어가 빠져 있으면 관계대명사(which, that)를 써요 → the house which I bought (bought의 목적어가 빠짐)"
+    "formula": [
+     "명사 + 관계부사 + 주어 + 동사 (빠진 말 없음)",
+     "관계부사 = 전치사 + which → where I live = in which I live"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "앞의 명사",
+        "관계부사",
+        "예"
+       ],
+       "rows": [
+        [
+         "시간\n(the day, the time,\nthe year …)",
+         "when",
+         "the day when we first met"
+        ],
+        [
+         "장소\n(the place, the house,\nthe city …)",
+         "where",
+         "the house where I was born"
+        ],
+        [
+         "이유\n(the reason)",
+         "why",
+         "the reason why you were late"
+        ],
+        [
+         "방법\n(the way)",
+         "how",
+         "how I solved it"
+        ]
+       ]
+      },
+      "points": [
+       "방법은 the way 또는 how 중 하나만 써요 → This is how I solved it. / This is the way I solved it."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "뒤 문장에 주어·목적어가 빠져 있으면 관계대명사(which, that) → the house which I bought (bought의 목적어가 빠짐)"
+      ],
+      "mistakes": [
+       {
+        "wrong": "This is the way how I solved it.",
+        "right": "This is how I solved it.",
+        "why": "the way와 how는 함께 쓰지 않아요"
+       },
+       {
+        "wrong": "This is the house where I bought.",
+        "right": "This is the house which I bought.",
+        "why": "뒤 문장에 목적어가 빠져 있으면 관계대명사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I remember the day when we first met.",
-      "ko": "나는 우리가 처음 만난 날을 기억한다."
+      "ko": "나는 우리가 처음 만난 날을 기억한다.",
+      "mark": "when",
+      "tag": "시간 when"
      },
      {
       "en": "This is the park where I play soccer.",
-      "ko": "이곳은 내가 축구를 하는 공원이다."
+      "ko": "이곳은 내가 축구를 하는 공원이다.",
+      "mark": "where",
+      "tag": "장소 where"
      },
      {
       "en": "I don't know the reason why she left.",
-      "ko": "나는 그녀가 떠난 이유를 모른다."
+      "ko": "나는 그녀가 떠난 이유를 모른다.",
+      "mark": "why",
+      "tag": "이유 why"
      },
      {
       "en": "Show me how you made this cake.",
-      "ko": "네가 이 케이크를 만든 방법을 보여 줘."
+      "ko": "네가 이 케이크를 만든 방법을 보여 줘.",
+      "mark": "how",
+      "tag": "방법 how"
      },
      {
       "en": "Seoul is the city in which I grew up.",
-      "ko": "서울은 내가 자란 도시다."
+      "ko": "서울은 내가 자란 도시다.",
+      "mark": "in which",
+      "tag": "전치사 + which"
      }
     ]
    },
@@ -16393,35 +17911,86 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "관계사 앞에 쉼표(,)를 쓰면 앞의 말에 대해 덧붙여 설명하는 계속적 용법이 돼요. 관계대명사 앞에 전치사를 둘 수도 있어요.",
-    "points": [
-     "계속적 용법: 명사 + , who/which → I have an uncle, who lives in Canada. (삼촌이 있는데, 그는 캐나다에 산다)",
-     "계속적 용법에는 that을 쓰지 않아요 → I have a cat, which is cute. (, that ✗)",
-     ", which는 앞 문장 전체를 받을 수 있어요 → He passed the test, which surprised everyone.",
-     "관계부사도 계속적 용법이 있어요 → We visited Gyeongju, where we saw old temples.",
-     "전치사 + 관계대명사: 사람은 whom, 사물은 which → the girl with whom I talked / the house in which I live (in that ✗, with who ✗)",
-     "전치사를 문장 끝에 두면 관계대명사를 생략할 수 있어요 → the girl (whom) I talked with",
-     "계속적 용법의 관계대명사와 전치사 바로 뒤의 관계대명사는 생략할 수 없어요"
+    "formula": [
+     "명사 + , who / , which ~ (계속적 용법: 덧붙여 설명)",
+     "전치사 + whom / which (the girl with whom I talked)"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "points": [
+       "계속적 용법: I have an uncle, who lives in Canada. (삼촌이 있는데, 그는 캐나다에 산다)",
+       ", which는 앞 문장 전체를 받을 수 있어요 → He passed the test, which surprised everyone.",
+       "관계부사도 계속적 용법이 있어요 → We visited Gyeongju, where we saw old temples.",
+       "전치사 + 관계대명사: 사람은 whom, 사물은 which → the girl with whom I talked / the house in which I live"
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "관계대명사",
+        "생략"
+       ],
+       "rows": [
+        [
+         "목적격, 전치사를 문장 끝에 둘 때\nthe girl (whom) I talked with",
+         "할 수 있어요"
+        ],
+        [
+         "계속적 용법 (, who / , which)",
+         "할 수 없어요"
+        ],
+        [
+         "전치사 바로 뒤 (with whom, in which)",
+         "할 수 없어요"
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "I have a cat, that is cute.",
+        "right": "I have a cat, which is cute.",
+        "why": "계속적 용법에는 that을 쓰지 않아요"
+       },
+       {
+        "wrong": "the house in that I live",
+        "right": "the house in which I live",
+        "why": "전치사 뒤에는 that을 쓸 수 없어요 (with who도 ×, with whom)"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "I have a sister, who is a nurse.",
-      "ko": "나에게는 누나가 있는데, 그녀는 간호사다."
+      "ko": "나에게는 누나가 있는데, 그녀는 간호사다.",
+      "mark": ", who",
+      "tag": "계속적 용법"
      },
      {
       "en": "She lent me her umbrella, which was kind of her.",
-      "ko": "그녀는 나에게 우산을 빌려주었는데, 그것은 친절한 일이었다."
+      "ko": "그녀는 나에게 우산을 빌려주었는데, 그것은 친절한 일이었다.",
+      "mark": ", which",
+      "tag": "앞 문장 전체"
      },
      {
       "en": "This is the house in which I was born.",
-      "ko": "이곳은 내가 태어난 집이다."
+      "ko": "이곳은 내가 태어난 집이다.",
+      "mark": "in which",
+      "tag": "전치사 + which"
      },
      {
       "en": "The boy with whom I play soccer is Jiho.",
-      "ko": "나와 함께 축구를 하는 남자아이는 지호다."
+      "ko": "나와 함께 축구를 하는 남자아이는 지호다.",
+      "mark": "with whom",
+      "tag": "전치사 + whom"
      },
      {
       "en": "We went to Jeju, where we rode horses.",
-      "ko": "우리는 제주에 갔는데, 거기에서 말을 탔다."
+      "ko": "우리는 제주에 갔는데, 거기에서 말을 탔다.",
+      "mark": ", where",
+      "tag": "계속적 where"
      }
     ]
    },
@@ -17091,34 +18660,97 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "분사구문은 '접속사 + 주어 + 동사'를 분사(-ing)로 짧게 줄인 말이에요. 때, 이유, 동시동작(~하면서), 조건의 뜻으로 써요.",
-    "points": [
-     "만드는 법: ① 접속사를 지우고 ② 뒤 문장과 같은 주어를 지우고 ③ 동사를 -ing로 → When I walked home, I met Tom. → Walking home, I met Tom.",
-     "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick",
-     "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
-     "부정은 분사 앞에 Not → Not knowing the answer, I kept quiet. (Don't knowing ✗)",
-     "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard.",
-     "분사구문의 주어는 뒤 문장의 주어와 같아요 → Seen from the sky, the island looks like a heart. (섬이 '보이는' 것)"
+    "formula": [
+     "동사-ing ~, 주어 + 동사 (접속사와 같은 주어를 뺀 모양)",
+     "Not + 동사-ing (부정) / (Being) + 과거분사 (수동)"
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "순서",
+        "할 일",
+        "예"
+       ],
+       "rows": [
+        [
+         "①",
+         "접속사를 지워요",
+         "When I walked home, I met Tom."
+        ],
+        [
+         "②",
+         "뒤 문장과 같은\n주어를 지워요",
+         "walked home, I met Tom."
+        ],
+        [
+         "③",
+         "동사를 -ing로",
+         "Walking home, I met Tom."
+        ]
+       ]
+      },
+      "points": [
+       "be동사는 Being이 되고, Being은 자주 생략해요 → Because I was sick → Being sick"
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "뜻: 때(~할 때), 이유(~해서), 동시동작(~하면서), 조건(~하면) → 앞뒤 뜻을 보고 풀어요",
+       "주어가 '~되는' 쪽이면 과거분사로 시작해요 → (Being) Written in English, the book was hard."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "분사구문의 주어는 뒤 문장의 주어와 같아요"
+      ],
+      "mistakes": [
+       {
+        "wrong": "Don't knowing the answer, I kept quiet.",
+        "right": "Not knowing the answer, I kept quiet.",
+        "why": "부정은 분사 앞에 Not"
+       },
+       {
+        "wrong": "Seeing from the sky, the island looks like a heart.",
+        "right": "Seen from the sky, the island looks like a heart.",
+        "why": "섬이 '보이는' 것이라 과거분사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "Walking home, I met an old friend.",
-      "ko": "집에 걸어가다가 나는 옛 친구를 만났다."
+      "ko": "집에 걸어가다가 나는 옛 친구를 만났다.",
+      "mark": "Walking home",
+      "tag": "때"
      },
      {
       "en": "Feeling tired, she went to bed early.",
-      "ko": "피곤해서 그녀는 일찍 잤다."
+      "ko": "피곤해서 그녀는 일찍 잤다.",
+      "mark": "Feeling tired",
+      "tag": "이유"
      },
      {
       "en": "Listening to music, he did his homework.",
-      "ko": "음악을 들으면서 그는 숙제를 했다."
+      "ko": "음악을 들으면서 그는 숙제를 했다.",
+      "mark": "Listening to music",
+      "tag": "동시동작"
      },
      {
       "en": "Not knowing what to say, I just smiled.",
-      "ko": "무슨 말을 할지 몰라서 나는 그냥 웃었다."
+      "ko": "무슨 말을 할지 몰라서 나는 그냥 웃었다.",
+      "mark": "Not knowing",
+      "tag": "부정 Not + -ing"
      },
      {
       "en": "Written in easy English, the book is easy to read.",
-      "ko": "쉬운 영어로 쓰여 있어서 그 책은 읽기 쉽다."
+      "ko": "쉬운 영어로 쓰여 있어서 그 책은 읽기 쉽다.",
+      "mark": "Written",
+      "tag": "수동 (p.p.)"
      }
     ]
    },
@@ -17788,34 +19420,101 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "가정법 과거는 지금 사실과 반대되거나 일어나기 힘든 일을 상상할 때 써요. 지금 이야기지만 동사는 과거형을 써요.",
-    "points": [
-     "가정법 과거: If + 주어 + 과거형, 주어 + would/could + 동사원형 → If I had wings, I could fly.",
-     "be동사는 주어와 상관없이 were를 써요 → If I were you, I would study harder.",
-     "실제 뜻은 반대 → If I had money, I could buy it. = As I don't have money, I can't buy it.",
-     "I wish + 과거형(~라면 좋을 텐데) → I wish I had a dog. = I'm sorry I don't have a dog.",
-     "as if + 과거형(마치 ~인 것처럼) → He talks as if he knew everything. (사실은 다 알지 못함)",
-     "일어날 수 있는 일의 조건은 현재형 → If it rains tomorrow, I will stay home. (가정법 아님)"
+    "formula": [
+     "If + 주어 + 과거형, 주어 + would / could + 동사원형",
+     "I wish + 과거형 / as if + 과거형"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "표현",
+        "뜻",
+        "예"
+       ],
+       "rows": [
+        [
+         "If + 과거형,\nwould / could\n+ 동사원형",
+         "지금 사실과\n반대되는 상상",
+         "If I had wings, I could fly."
+        ],
+        [
+         "I wish + 과거형",
+         "~라면 좋을 텐데",
+         "I wish I had a dog.\n= I'm sorry I don't have a dog."
+        ],
+        [
+         "as if + 과거형",
+         "마치 ~인 것처럼",
+         "He talks as if he knew\neverything.\n(사실은 다 알지 못함)"
+        ]
+       ]
+      },
+      "points": [
+       "실제 뜻은 반대 → If I had money, I could buy it. = As I don't have money, I can't buy it."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "문장",
+        "모양",
+        "언제"
+       ],
+       "rows": [
+        [
+         "가정법 과거",
+         "If + 과거형,\nwould + 동사원형",
+         "일어나기 힘든 일\n지금 사실과 반대"
+        ],
+        [
+         "조건문",
+         "If + 현재형,\nwill + 동사원형",
+         "일어날 수 있는 일\nIf it rains tomorrow,\nI will stay home."
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "If I was you, I would study harder.",
+        "right": "If I were you, I would study harder.",
+        "why": "가정법의 be동사는 주어와 상관없이 were"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "If I were rich, I would travel around the world.",
-      "ko": "내가 부자라면 세계 여행을 할 텐데."
+      "ko": "내가 부자라면 세계 여행을 할 텐데.",
+      "mark": "If I were rich",
+      "tag": "be동사 were"
      },
      {
       "en": "If I had more time, I could help you.",
-      "ko": "시간이 더 있다면 너를 도울 수 있을 텐데."
+      "ko": "시간이 더 있다면 너를 도울 수 있을 텐데.",
+      "mark": "If I had",
+      "tag": "가정법 과거"
      },
      {
       "en": "I wish I could speak French.",
-      "ko": "내가 프랑스어를 할 수 있으면 좋을 텐데."
+      "ko": "내가 프랑스어를 할 수 있으면 좋을 텐데.",
+      "mark": "I wish I could",
+      "tag": "I wish"
      },
      {
       "en": "She acts as if she were a queen.",
-      "ko": "그녀는 마치 여왕인 것처럼 행동한다."
+      "ko": "그녀는 마치 여왕인 것처럼 행동한다.",
+      "mark": "as if she were",
+      "tag": "as if"
      },
      {
       "en": "If it snows tomorrow, we will make a snowman.",
-      "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다."
+      "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다.",
+      "mark": "If it snows",
+      "tag": "조건문"
      }
     ]
    },
@@ -18484,34 +20183,98 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "to부정사의 행동을 누가 하는지 밝힐 때는 to 앞에 for(또는 of) + 목적격을 써요. too ~ to와 ~ enough to로 정도를 나타낼 수 있어요.",
-    "points": [
-     "의미상 주어: It is + 형용사 + for + 목적격 + to부정사 → It is easy for me to swim.",
-     "사람의 성격·태도를 말하는 형용사(kind, nice, wise, careless, rude, foolish, polite) 뒤에는 of → It is kind of you to help me.",
-     "too + 형용사 + to부정사: 너무 ~해서 …할 수 없다 → He is too young to drive. = He is so young that he can't drive.",
-     "형용사 + enough + to부정사: …할 만큼 충분히 ~하다 → She is old enough to drive. = She is so old that she can drive.",
-     "enough는 형용사·부사 뒤(tall enough), 명사 앞(enough money)에 와요",
-     "문장의 주어가 to부정사의 목적어이면 다시 쓰지 않아요 → The box is too heavy for me to carry. (carry it ✗)"
+    "formula": [
+     "It is + 형용사 + for + 목적격 + to부정사",
+     "too + 형용사 + to부정사 / 형용사 + enough + to부정사"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "표현",
+        "뜻",
+        "so ~ that으로 바꾸면"
+       ],
+       "rows": [
+        [
+         "too + 형용사\n+ to부정사",
+         "너무 ~해서\n…할 수 없다",
+         "He is too young to drive.\n= He is so young that\nhe can't drive."
+        ],
+        [
+         "형용사 + enough\n+ to부정사",
+         "…할 만큼\n충분히 ~하다",
+         "She is old enough to drive.\n= She is so old that\nshe can drive."
+        ]
+       ]
+      }
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "형용사",
+        "의미상 주어",
+        "예"
+       ],
+       "rows": [
+        [
+         "대부분\n(easy, hard …)",
+         "for + 목적격",
+         "It is easy for me to swim."
+        ],
+        [
+         "성격·태도\n(kind, nice, wise,\ncareless, rude,\nfoolish, polite)",
+         "of + 목적격",
+         "It is kind of you\nto help me."
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "enough tall",
+        "right": "tall enough",
+        "why": "enough는 형용사·부사 뒤, 명사 앞(enough money)"
+       },
+       {
+        "wrong": "The box is too heavy for me to carry it.",
+        "right": "The box is too heavy for me to carry.",
+        "why": "문장의 주어가 to부정사의 목적어이면 다시 쓰지 않아요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "It is hard for me to get up early.",
-      "ko": "내가 일찍 일어나는 것은 어렵다."
+      "ko": "내가 일찍 일어나는 것은 어렵다.",
+      "mark": "for me",
+      "tag": "for + 목적격"
      },
      {
       "en": "It was nice of you to call me.",
-      "ko": "나에게 전화해 주다니 너는 친절했다."
+      "ko": "나에게 전화해 주다니 너는 친절했다.",
+      "mark": "of you",
+      "tag": "성격 형용사 + of"
      },
      {
       "en": "The coffee is too hot to drink.",
-      "ko": "그 커피는 너무 뜨거워서 마실 수 없다."
+      "ko": "그 커피는 너무 뜨거워서 마실 수 없다.",
+      "mark": "too hot to drink",
+      "tag": "too ~ to"
      },
      {
       "en": "He is tall enough to touch the ceiling.",
-      "ko": "그는 천장에 닿을 만큼 충분히 키가 크다."
+      "ko": "그는 천장에 닿을 만큼 충분히 키가 크다.",
+      "mark": "tall enough to touch",
+      "tag": "enough to"
      },
      {
       "en": "I don't have enough time to rest.",
-      "ko": "나는 쉴 충분한 시간이 없다."
+      "ko": "나는 쉴 충분한 시간이 없다.",
+      "mark": "enough time",
+      "tag": "enough + 명사"
      }
     ]
    },
@@ -19178,34 +20941,97 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "사역동사(시키다)와 지각동사(보다·듣다·느끼다) 뒤에는 '목적어 + 동사원형'이 와요. to를 쓰지 않는 것이 핵심이에요.",
-    "points": [
-     "사역동사 make(억지로 시키다), have(시키다), let(허락하다) + 목적어 + 동사원형 → Mom made me clean my room.",
-     "help + 목적어 + 동사원형 또는 to부정사 → He helped me (to) carry the box.",
-     "get은 사역의 뜻이어도 to부정사 → I got my friend to help me.",
-     "지각동사 see, watch, hear, feel, smell + 목적어 + 동사원형 또는 -ing(하고 있는 중) → I saw him cross(crossing) the street.",
-     "목적어가 '~되는' 쪽이면 과거분사 → I had my hair cut. / I heard my name called.",
-     "want, ask, tell, advise + 목적어 + to부정사와 헷갈리지 마세요 → Mom told me to study."
+    "formula": [
+     "사역동사 + 목적어 + 동사원형",
+     "지각동사 + 목적어 + 동사원형 / -ing"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "동사",
+        "목적어 뒤",
+        "예"
+       ],
+       "rows": [
+        [
+         "make · have · let",
+         "동사원형",
+         "Mom made me clean my room."
+        ],
+        [
+         "help",
+         "동사원형\n또는 to부정사",
+         "He helped me (to)\ncarry the box."
+        ],
+        [
+         "get",
+         "to부정사",
+         "I got my friend to help me."
+        ],
+        [
+         "see · watch\nhear · feel · smell",
+         "동사원형\n또는 -ing",
+         "I saw him cross the street.\nI saw him crossing\nthe street."
+        ]
+       ]
+      },
+      "points": [
+       "make(억지로 시키다), have(시키다), let(허락하다) / get은 사역의 뜻이어도 to부정사",
+       "지각동사 뒤의 -ing는 '하고 있는 중'이라는 뜻이에요",
+       "목적어가 '~되는' 쪽이면 과거분사 → I had my hair cut. / I heard my name called."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "points": [
+       "want, ask, tell, advise + 목적어 + to부정사와 헷갈리지 마세요 → Mom told me to study."
+      ],
+      "mistakes": [
+       {
+        "wrong": "Mom made me to clean my room.",
+        "right": "Mom made me clean my room.",
+        "why": "사역동사 뒤에는 to 없이 동사원형"
+       },
+       {
+        "wrong": "I had my hair cutting.",
+        "right": "I had my hair cut.",
+        "why": "머리카락은 '잘리는' 쪽이라 과거분사"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "My dad made me wash the car.",
-      "ko": "아빠는 나에게 세차를 시키셨다."
+      "ko": "아빠는 나에게 세차를 시키셨다.",
+      "mark": "made me wash",
+      "tag": "사역 make"
      },
      {
       "en": "The teacher let us leave early.",
-      "ko": "선생님은 우리가 일찍 가도록 허락하셨다."
+      "ko": "선생님은 우리가 일찍 가도록 허락하셨다.",
+      "mark": "let us leave",
+      "tag": "사역 let"
      },
      {
       "en": "I saw her dance on the stage.",
-      "ko": "나는 그녀가 무대에서 춤추는 것을 보았다."
+      "ko": "나는 그녀가 무대에서 춤추는 것을 보았다.",
+      "mark": "saw her dance",
+      "tag": "지각 + 동사원형"
      },
      {
       "en": "We heard the birds singing.",
-      "ko": "우리는 새들이 노래하고 있는 것을 들었다."
+      "ko": "우리는 새들이 노래하고 있는 것을 들었다.",
+      "mark": "heard the birds singing",
+      "tag": "지각 + -ing"
      },
      {
       "en": "I had my bike fixed.",
-      "ko": "나는 내 자전거를 수리받았다."
+      "ko": "나는 내 자전거를 수리받았다.",
+      "mark": "had my bike fixed",
+      "tag": "목적어 + p.p."
      }
     ]
    },
@@ -19879,35 +21705,106 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "결과(너무 ~해서), 목적(~하도록), 양보(비록 ~이지만)를 나타내는 접속사와 두 말을 짝지어 잇는 상관접속사를 배워요.",
-    "points": [
-     "so + 형용사/부사 + that: 너무 ~해서 …하다 → It was so cold that we stayed home.",
-     "such + a(n) + 형용사 + 명사 + that → It was such a good movie that I saw it twice. (so a good movie ✗)",
-     "so that + 주어 + can/could: ~하기 위해서, ~하도록 → I got up early so that I could catch the bus.",
-     "though / although + 주어 + 동사: 비록 ~이지만. but과 함께 쓰지 않아요 → Though it rained, we went out. (Though ~, but ✗)",
-     "not only A but also B: A뿐만 아니라 B도. 동사는 B에 맞춰요 → Not only Mina but also her friends are coming.",
-     "neither A nor B: A도 B도 아닌. 동사는 B에 맞춰요 → Neither my sister nor my brothers are at home.",
-     "too ~ to = so ~ that … can't → He is too weak to run. = He is so weak that he can't run."
+    "formula": [
+     "so / such ~ that … (너무 ~해서 …하다)",
+     "so that + 주어 + can / could (~하도록)"
+    ],
+    "sections": [
+     {
+      "title": "쓰임",
+      "table": {
+       "head": [
+        "표현",
+        "뜻"
+       ],
+       "rows": [
+        [
+         "so + 형용사/부사 + that",
+         "너무 ~해서 …하다\nIt was so cold that\nwe stayed home."
+        ],
+        [
+         "such + a(n) + 형용사\n+ 명사 + that",
+         "너무 ~한 (명사)여서 …하다\nIt was such a good movie\nthat I saw it twice."
+        ],
+        [
+         "so that + 주어 + can/could",
+         "~하기 위해서, ~하도록\nI got up early so that\nI could catch the bus."
+        ],
+        [
+         "though / although\n+ 주어 + 동사",
+         "비록 ~이지만"
+        ]
+       ]
+      },
+      "points": [
+       "too ~ to = so ~ that … can't → He is too weak to run. = He is so weak that he can't run."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "table": {
+       "head": [
+        "상관접속사",
+        "뜻",
+        "동사는"
+       ],
+       "rows": [
+        [
+         "not only A but also B",
+         "A뿐만 아니라 B도",
+         "B에 맞춰요\nNot only Mina but also\nher friends are coming."
+        ],
+        [
+         "neither A nor B",
+         "A도 B도 아닌",
+         "B에 맞춰요\nNeither my sister nor\nmy brothers are at home."
+        ]
+       ]
+      },
+      "mistakes": [
+       {
+        "wrong": "so a good movie",
+        "right": "such a good movie",
+        "why": "a(n) + 형용사 + 명사 앞에는 such"
+       },
+       {
+        "wrong": "Though it rained, but we went out.",
+        "right": "Though it rained, we went out.",
+        "why": "though / although는 but과 함께 쓰지 않아요"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "The test was so easy that everyone passed.",
-      "ko": "시험이 너무 쉬워서 모두가 통과했다."
+      "ko": "시험이 너무 쉬워서 모두가 통과했다.",
+      "mark": "so easy that",
+      "tag": "so ~ that"
      },
      {
       "en": "It was such a hot day that we went swimming.",
-      "ko": "너무 더운 날이어서 우리는 수영하러 갔다."
+      "ko": "너무 더운 날이어서 우리는 수영하러 갔다.",
+      "mark": "such a hot day that",
+      "tag": "such ~ that"
      },
      {
       "en": "I wrote it down so that I wouldn't forget it.",
-      "ko": "나는 잊지 않도록 그것을 적어 두었다."
+      "ko": "나는 잊지 않도록 그것을 적어 두었다.",
+      "mark": "so that",
+      "tag": "목적 so that"
      },
      {
       "en": "Although he is young, he is very wise.",
-      "ko": "그는 어리지만 매우 현명하다."
+      "ko": "그는 어리지만 매우 현명하다.",
+      "mark": "Although",
+      "tag": "양보"
      },
      {
       "en": "She is not only smart but also kind.",
-      "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+      "ko": "그녀는 똑똑할 뿐만 아니라 친절하다.",
+      "mark": "not only smart but also kind",
+      "tag": "상관접속사"
      }
     ]
    },
@@ -20575,33 +22472,98 @@ window.GRAMMAR_BANK = {
    ],
    "concept": {
     "summary": "조동사가 있는 문장, 목적어가 둘인 문장(4형식), 목적격보어가 있는 문장(5형식)도 수동태로 바꿀 수 있어요.",
-    "points": [
-     "조동사 수동태: 조동사 + be + 과거분사 → The work must be finished today. / Stars can be seen at night.",
-     "4형식(give, teach, send, show) 수동태는 두 가지: 사람 주어 → I was given a book by him. / 물건 주어 → A book was given to me by him.",
-     "물건이 주어일 때 사람 앞에는 to(give, send, teach, show) 또는 for(make, buy, cook)를 써요 → A cake was made for me.",
-     "5형식 수동태: 목적격보어는 be + 과거분사 뒤에 그대로 → He was called a hero. / She was told to wait.",
-     "사역동사 make·지각동사 see, hear의 수동태에서는 동사원형이 to부정사가 돼요 → He was made to clean the room. / She was seen to enter the building."
+    "formula": [
+     "조동사 + be + 과거분사 → The work must be finished today."
+    ],
+    "sections": [
+     {
+      "title": "모양",
+      "table": {
+       "head": [
+        "문장",
+        "수동태 모양",
+        "예"
+       ],
+       "rows": [
+        [
+         "4형식\n(사람 주어)",
+         "사람 + be + p.p.\n+ 물건",
+         "I was given a book by him."
+        ],
+        [
+         "4형식\n(물건 주어)",
+         "물건 + be + p.p.\n+ to / for + 사람",
+         "A book was given to me by him."
+        ],
+        [
+         "5형식",
+         "be + p.p. 뒤에\n목적격보어 그대로",
+         "He was called a hero.\nShe was told to wait."
+        ],
+        [
+         "사역 make,\n지각 see, hear",
+         "동사원형\n→ to부정사",
+         "He was made to clean the room.\nShe was seen to enter\nthe building."
+        ]
+       ]
+      },
+      "points": [
+       "조동사 수동태: Stars can be seen at night."
+      ]
+     },
+     {
+      "title": "쓰임",
+      "points": [
+       "4형식(give, teach, send, show) 수동태는 사람 주어와 물건 주어 두 가지",
+       "물건이 주어이면 사람 앞에 to(give, send, teach, show)나 for(make, buy, cook) → A cake was made for me."
+      ]
+     },
+     {
+      "title": "헷갈리는 것",
+      "mistakes": [
+       {
+        "wrong": "He was made clean the room.",
+        "right": "He was made to clean the room.",
+        "why": "사역·지각동사의 수동태에서는 동사원형이 to부정사로"
+       },
+       {
+        "wrong": "A cake was made to me.",
+        "right": "A cake was made for me.",
+        "why": "make, buy, cook은 사람 앞에 for"
+       }
+      ]
+     }
     ],
     "examples": [
      {
       "en": "This rule should be followed by everyone.",
-      "ko": "이 규칙은 모두에게 지켜져야 한다."
+      "ko": "이 규칙은 모두에게 지켜져야 한다.",
+      "mark": "should be followed",
+      "tag": "조동사 수동태"
      },
      {
       "en": "I was given a watch by my uncle.",
-      "ko": "나는 삼촌에게서 시계를 받았다."
+      "ko": "나는 삼촌에게서 시계를 받았다.",
+      "mark": "was given",
+      "tag": "4형식 (사람 주어)"
      },
      {
       "en": "A letter was sent to me by Tom.",
-      "ko": "편지 한 통이 Tom에 의해 나에게 보내졌다."
+      "ko": "편지 한 통이 Tom에 의해 나에게 보내졌다.",
+      "mark": "was sent to me",
+      "tag": "4형식 (물건 주어)"
      },
      {
       "en": "The baby was named Hana.",
-      "ko": "그 아기는 하나라고 이름 지어졌다."
+      "ko": "그 아기는 하나라고 이름 지어졌다.",
+      "mark": "was named Hana",
+      "tag": "5형식"
      },
      {
       "en": "He was made to wait for an hour.",
-      "ko": "그는 한 시간 동안 기다려야 했다."
+      "ko": "그는 한 시간 동안 기다려야 했다.",
+      "mark": "was made to wait",
+      "tag": "사역 → to부정사"
      }
     ]
    },

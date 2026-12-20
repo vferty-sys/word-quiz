@@ -11,34 +11,95 @@
   ],
   "concept": {
     "summary": "관계부사(when, where, why, how)는 앞의 명사(시간·장소·이유·방법)를 뒤에서 꾸며 주는 문장을 이어 줘요. 뒤 문장에는 빠진 말이 없어요.",
-    "points": [
-      "시간(the day, the time, the year …) + when → I remember the day when we first met.",
-      "장소(the place, the house, the city …) + where → This is the house where I was born.",
-      "이유(the reason) + why → Tell me the reason why you were late.",
-      "방법: the way 또는 how 중 하나만 써요 → This is how I solved it. / This is the way I solved it. (the way how ✗)",
-      "관계부사 = 전치사 + which → the house where I live = the house in which I live",
-      "관계부사 뒤 문장은 빠진 것이 없어요. 뒤 문장에 주어·목적어가 빠져 있으면 관계대명사(which, that)를 써요 → the house which I bought (bought의 목적어가 빠짐)"
+    "formula": [
+      "명사 + 관계부사 + 주어 + 동사 (빠진 말 없음)",
+      "관계부사 = 전치사 + which → where I live = in which I live"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "앞의 명사",
+            "관계부사",
+            "예"
+          ],
+          "rows": [
+            [
+              "시간\n(the day, the time,\nthe year …)",
+              "when",
+              "the day when we first met"
+            ],
+            [
+              "장소\n(the place, the house,\nthe city …)",
+              "where",
+              "the house where I was born"
+            ],
+            [
+              "이유\n(the reason)",
+              "why",
+              "the reason why you were late"
+            ],
+            [
+              "방법\n(the way)",
+              "how",
+              "how I solved it"
+            ]
+          ]
+        },
+        "points": [
+          "방법은 the way 또는 how 중 하나만 써요 → This is how I solved it. / This is the way I solved it."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "points": [
+          "뒤 문장에 주어·목적어가 빠져 있으면 관계대명사(which, that) → the house which I bought (bought의 목적어가 빠짐)"
+        ],
+        "mistakes": [
+          {
+            "wrong": "This is the way how I solved it.",
+            "right": "This is how I solved it.",
+            "why": "the way와 how는 함께 쓰지 않아요"
+          },
+          {
+            "wrong": "This is the house where I bought.",
+            "right": "This is the house which I bought.",
+            "why": "뒤 문장에 목적어가 빠져 있으면 관계대명사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I remember the day when we first met.",
-        "ko": "나는 우리가 처음 만난 날을 기억한다."
+        "ko": "나는 우리가 처음 만난 날을 기억한다.",
+        "mark": "when",
+        "tag": "시간 when"
       },
       {
         "en": "This is the park where I play soccer.",
-        "ko": "이곳은 내가 축구를 하는 공원이다."
+        "ko": "이곳은 내가 축구를 하는 공원이다.",
+        "mark": "where",
+        "tag": "장소 where"
       },
       {
         "en": "I don't know the reason why she left.",
-        "ko": "나는 그녀가 떠난 이유를 모른다."
+        "ko": "나는 그녀가 떠난 이유를 모른다.",
+        "mark": "why",
+        "tag": "이유 why"
       },
       {
         "en": "Show me how you made this cake.",
-        "ko": "네가 이 케이크를 만든 방법을 보여 줘."
+        "ko": "네가 이 케이크를 만든 방법을 보여 줘.",
+        "mark": "how",
+        "tag": "방법 how"
       },
       {
         "en": "Seoul is the city in which I grew up.",
-        "ko": "서울은 내가 자란 도시다."
+        "ko": "서울은 내가 자란 도시다.",
+        "mark": "in which",
+        "tag": "전치사 + which"
       }
     ]
   },

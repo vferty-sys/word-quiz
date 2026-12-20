@@ -100,6 +100,61 @@ def check_question(q, where, problems):
             problems.append("%s: modelAnswers는 모범답안 1개 이상이어야 해요" % here)
 
 
+def check_concept(concept, where, problems):
+    """개념 카드 (U10, docs/08_MODE_GRAMMAR.md 15장).
+
+    옛 모양: summary(글), points(글 목록), examples([{en, ko}])
+    새 모양: 위에 더해 formula(핵심 공식 글 목록), sections([{title, points, table, mistakes}]),
+             examples마다 mark(밑줄 칠 말, 예문 안에 그대로 있어야 함)와 tag(꼬리표 글)
+    예: {"sections": [{"title": "모양", "table": {"head": ["주어", "be동사"], "rows": [["I", "am"]]},
+                       "mistakes": [{"wrong": "I is", "right": "I am", "why": "I 뒤에는 am"}]}]} → 문제 없음
+        {"examples": [{"en": "I am a student.", "mark": "is"}]} → "mark(is)가 예문 안에 없어요"
+    """
+    if not isinstance(concept, dict) or not isinstance(concept.get("summary", ""), str) \
+            or not isinstance(concept.get("points", []), list) or not isinstance(concept.get("examples", []), list):
+        problems.append("%s: concept 모양이 틀려요 (summary 글, points 목록, examples 목록)" % where)
+        return
+    for i, ex in enumerate(concept.get("examples", [])):
+        if not isinstance(ex, dict) or not is_text(ex.get("en")):
+            problems.append("%s: concept.examples %d번째에 en이 없어요" % (where, i + 1))
+            continue
+        mark = ex.get("mark")
+        if mark is not None and (not is_text(mark) or mark not in ex["en"]):
+            problems.append("%s: concept.examples %d번째 mark(%s)가 예문 안에 없어요" % (where, i + 1, mark))
+        tag = ex.get("tag")
+        if tag is not None and not is_text(tag):
+            problems.append("%s: concept.examples %d번째 tag는 글이어야 해요" % (where, i + 1))
+    formula = concept.get("formula", [])
+    if not isinstance(formula, list) or not all(is_text(x) for x in formula):
+        problems.append("%s: concept.formula는 글 목록이어야 해요" % where)
+    sections = concept.get("sections", [])
+    if not isinstance(sections, list):
+        problems.append("%s: concept.sections는 목록이어야 해요" % where)
+        return
+    for i, sec in enumerate(sections):
+        here = "%s: concept.sections %d번째" % (where, i + 1)
+        if not isinstance(sec, dict) or not is_text(sec.get("title")):
+            problems.append("%s에 title이 없어요" % here)
+            continue
+        points = sec.get("points", [])
+        if not isinstance(points, list) or not all(is_text(x) for x in points):
+            problems.append("%s의 points는 글 목록이어야 해요" % here)
+        table = sec.get("table")
+        if table is not None:
+            head = table.get("head") if isinstance(table, dict) else None
+            rows = table.get("rows") if isinstance(table, dict) else None
+            if not is_text_list(head) or not isinstance(rows, list) or not rows or not all(
+                    isinstance(r, list) and len(r) == len(head) and all(isinstance(c, str) for c in r) for r in rows):
+                problems.append("%s의 table은 head(글 목록)와 rows(head와 칸 수가 같은 줄 목록)가 있어야 해요" % here)
+        mistakes = sec.get("mistakes", [])
+        if not isinstance(mistakes, list):
+            mistakes = [None]
+        for j, m in enumerate(mistakes):
+            if not isinstance(m, dict) or not is_text(m.get("wrong")) or not is_text(m.get("right")) \
+                    or not isinstance(m.get("why", ""), str):
+                problems.append("%s의 mistakes %d번째에는 wrong과 right(글)가 있어야 해요" % (here, j + 1))
+
+
 def check_unit(unit, entry, file_name, problems, warnings, seen_ids):
     where = "grammar/" + file_name
     if not isinstance(unit, dict):
@@ -109,14 +164,7 @@ def check_unit(unit, entry, file_name, problems, warnings, seen_ids):
         problems.append("%s: 단원 id(%s)가 index의 id(%s)와 달라요" % (where, unit.get("id"), entry.get("id")))
     if not is_text(unit.get("title")):
         problems.append("%s: title이 없어요" % where)
-    concept = unit.get("concept")
-    if not isinstance(concept, dict) or not isinstance(concept.get("summary", ""), str) \
-            or not isinstance(concept.get("points", []), list) or not isinstance(concept.get("examples", []), list):
-        problems.append("%s: concept 모양이 틀려요 (summary 글, points 목록, examples 목록)" % where)
-    else:
-        for i, ex in enumerate(concept.get("examples", [])):
-            if not isinstance(ex, dict) or not is_text(ex.get("en")):
-                problems.append("%s: concept.examples %d번째에 en이 없어요" % (where, i + 1))
+    check_concept(unit.get("concept"), where, problems)
     questions = unit.get("questions")
     if not isinstance(questions, list):
         problems.append("%s: questions 목록이 없어요" % where)

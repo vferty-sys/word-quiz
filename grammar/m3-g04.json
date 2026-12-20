@@ -11,35 +11,86 @@
   ],
   "concept": {
     "summary": "관계사 앞에 쉼표(,)를 쓰면 앞의 말에 대해 덧붙여 설명하는 계속적 용법이 돼요. 관계대명사 앞에 전치사를 둘 수도 있어요.",
-    "points": [
-      "계속적 용법: 명사 + , who/which → I have an uncle, who lives in Canada. (삼촌이 있는데, 그는 캐나다에 산다)",
-      "계속적 용법에는 that을 쓰지 않아요 → I have a cat, which is cute. (, that ✗)",
-      ", which는 앞 문장 전체를 받을 수 있어요 → He passed the test, which surprised everyone.",
-      "관계부사도 계속적 용법이 있어요 → We visited Gyeongju, where we saw old temples.",
-      "전치사 + 관계대명사: 사람은 whom, 사물은 which → the girl with whom I talked / the house in which I live (in that ✗, with who ✗)",
-      "전치사를 문장 끝에 두면 관계대명사를 생략할 수 있어요 → the girl (whom) I talked with",
-      "계속적 용법의 관계대명사와 전치사 바로 뒤의 관계대명사는 생략할 수 없어요"
+    "formula": [
+      "명사 + , who / , which ~ (계속적 용법: 덧붙여 설명)",
+      "전치사 + whom / which (the girl with whom I talked)"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "points": [
+          "계속적 용법: I have an uncle, who lives in Canada. (삼촌이 있는데, 그는 캐나다에 산다)",
+          ", which는 앞 문장 전체를 받을 수 있어요 → He passed the test, which surprised everyone.",
+          "관계부사도 계속적 용법이 있어요 → We visited Gyeongju, where we saw old temples.",
+          "전치사 + 관계대명사: 사람은 whom, 사물은 which → the girl with whom I talked / the house in which I live"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "관계대명사",
+            "생략"
+          ],
+          "rows": [
+            [
+              "목적격, 전치사를 문장 끝에 둘 때\nthe girl (whom) I talked with",
+              "할 수 있어요"
+            ],
+            [
+              "계속적 용법 (, who / , which)",
+              "할 수 없어요"
+            ],
+            [
+              "전치사 바로 뒤 (with whom, in which)",
+              "할 수 없어요"
+            ]
+          ]
+        },
+        "mistakes": [
+          {
+            "wrong": "I have a cat, that is cute.",
+            "right": "I have a cat, which is cute.",
+            "why": "계속적 용법에는 that을 쓰지 않아요"
+          },
+          {
+            "wrong": "the house in that I live",
+            "right": "the house in which I live",
+            "why": "전치사 뒤에는 that을 쓸 수 없어요 (with who도 ×, with whom)"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I have a sister, who is a nurse.",
-        "ko": "나에게는 누나가 있는데, 그녀는 간호사다."
+        "ko": "나에게는 누나가 있는데, 그녀는 간호사다.",
+        "mark": ", who",
+        "tag": "계속적 용법"
       },
       {
         "en": "She lent me her umbrella, which was kind of her.",
-        "ko": "그녀는 나에게 우산을 빌려주었는데, 그것은 친절한 일이었다."
+        "ko": "그녀는 나에게 우산을 빌려주었는데, 그것은 친절한 일이었다.",
+        "mark": ", which",
+        "tag": "앞 문장 전체"
       },
       {
         "en": "This is the house in which I was born.",
-        "ko": "이곳은 내가 태어난 집이다."
+        "ko": "이곳은 내가 태어난 집이다.",
+        "mark": "in which",
+        "tag": "전치사 + which"
       },
       {
         "en": "The boy with whom I play soccer is Jiho.",
-        "ko": "나와 함께 축구를 하는 남자아이는 지호다."
+        "ko": "나와 함께 축구를 하는 남자아이는 지호다.",
+        "mark": "with whom",
+        "tag": "전치사 + whom"
       },
       {
         "en": "We went to Jeju, where we rode horses.",
-        "ko": "우리는 제주에 갔는데, 거기에서 말을 탔다."
+        "ko": "우리는 제주에 갔는데, 거기에서 말을 탔다.",
+        "mark": ", where",
+        "tag": "계속적 where"
       }
     ]
   },

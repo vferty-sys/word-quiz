@@ -11,32 +11,93 @@
   ],
   "concept": {
     "summary": "지금 하고 있는 일은 'be동사(am/are/is) + 동사-ing'로 나타내요. '~하고 있다'라는 뜻이에요.",
-    "points": [
-      "대부분 +ing: read → reading, play → playing",
-      "-e로 끝나면 e를 빼고 +ing: make → making, come → coming",
-      "-ie로 끝나면 ie를 y로 바꾸고 +ing: lie → lying, die → dying",
-      "단모음 + 단자음으로 끝나면 자음을 한 번 더 쓰고 +ing: run → running, swim → swimming, sit → sitting",
-      "부정문: be동사 + not + -ing (He isn't sleeping.)",
-      "의문문: Be동사 + 주어 + -ing ~? (Are you listening?)",
-      "Look!, Listen!, now가 있으면 진행형을 떠올려요",
-      "소유·감정·생각을 나타내는 have(가지다), like, love, want, know는 진행형으로 쓰지 않아요 (have가 '먹다'일 때는 가능)"
+    "formula": [
+      "주어 + am / are / is + 동사-ing"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "동사 끝",
+            "-ing 붙이기",
+            "예"
+          ],
+          "rows": [
+            [
+              "대부분",
+              "+ing",
+              "read → reading, play → playing"
+            ],
+            [
+              "-e",
+              "e를 빼고 + ing",
+              "make → making, come → coming"
+            ],
+            [
+              "-ie",
+              "ie를 y로 + ing",
+              "lie → lying, die → dying"
+            ],
+            [
+              "단모음 + 단자음",
+              "자음을 한 번 더\n+ ing",
+              "run → running, swim → swimming\nsit → sitting"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "부정·의문",
+        "points": [
+          "부정문: be동사 + not + -ing (He isn't sleeping.)",
+          "의문문: Be동사 + 주어 + -ing ~? (Are you listening?)"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "Look!, Listen!, now가 있으면 진행형을 떠올려요"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "points": [
+          "소유·감정·생각을 나타내는 have(가지다), like, love, want, know는 진행형으로 쓰지 않아요 (have가 '먹다'일 때는 가능)"
+        ],
+        "mistakes": [
+          {
+            "wrong": "I am knowing the answer.",
+            "right": "I know the answer.",
+            "why": "know는 진행형으로 쓰지 않아요"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "She is cooking dinner now.",
-        "ko": "그녀는 지금 저녁을 요리하고 있다."
+        "ko": "그녀는 지금 저녁을 요리하고 있다.",
+        "mark": "is cooking",
+        "tag": "현재진행형"
       },
       {
         "en": "They are swimming in the pool.",
-        "ko": "그들은 수영장에서 수영하고 있다."
+        "ko": "그들은 수영장에서 수영하고 있다.",
+        "mark": "swimming",
+        "tag": "자음 한 번 더"
       },
       {
         "en": "He isn't watching TV.",
-        "ko": "그는 TV를 보고 있지 않다."
+        "ko": "그는 TV를 보고 있지 않다.",
+        "mark": "isn't watching",
+        "tag": "부정문"
       },
       {
         "en": "Is it raining outside?",
-        "ko": "밖에 비가 오고 있니?"
+        "ko": "밖에 비가 오고 있니?",
+        "mark": "Is",
+        "tag": "의문문"
       }
     ]
   },

@@ -11,36 +11,102 @@
   ],
   "concept": {
     "summary": "접속사는 두 문장을 이어 줘요. 시간·이유·조건·결과를 나타내는 접속사와 '~라는 것'을 나타내는 that이 있어요.",
-    "points": [
-      "시간: when(~할 때), while(~하는 동안), before(~하기 전에), after(~한 후에), until(~할 때까지)",
-      "이유: because + 주어 + 동사 / because of + 명사 → because it rained / because of the rain",
-      "결과: so(그래서) → It rained, so I stayed home.",
-      "조건: if(만약 ~하면) → If you hurry, you can catch the bus.",
-      "시간·조건을 나타내는 when, if, before, after 뒤에서는 미래의 일도 현재시제: If it rains tomorrow, I will stay home. (will rain ✗)",
-      "that + 주어 + 동사(~라는 것): I think that he is kind. 이때 that은 생략할 수 있어요",
-      "while(접속사) + 주어 + 동사 / during(전치사) + 명사 → while I was sleeping / during the night",
-      "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+    "formula": [
+      "접속사 + 주어 + 동사 (문장과 문장을 이어요)",
+      "If / When + 현재시제 ~, 주어 + will + 동사원형"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "뜻",
+            "접속사"
+          ],
+          "rows": [
+            [
+              "시간",
+              "when(~할 때), while(~하는 동안), before(~하기 전에),\nafter(~한 후에), until(~할 때까지)"
+            ],
+            [
+              "이유",
+              "because + 주어 + 동사"
+            ],
+            [
+              "결과",
+              "so(그래서) → It rained, so I stayed home."
+            ],
+            [
+              "조건",
+              "if(만약 ~하면) → If you hurry, you can catch the bus."
+            ],
+            [
+              "~라는 것",
+              "that + 주어 + 동사 → I think that he is kind.\n(이때 that은 생략할 수 있어요)"
+            ]
+          ]
+        },
+        "points": [
+          "both A and B(A와 B 둘 다)는 복수 동사, either A or B는 'A나 B 둘 중 하나'"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "접속사 + 주어 + 동사",
+            "전치사 + 명사"
+          ],
+          "rows": [
+            [
+              "because it rained",
+              "because of the rain"
+            ],
+            [
+              "while I was sleeping",
+              "during the night"
+            ]
+          ]
+        },
+        "mistakes": [
+          {
+            "wrong": "If it will rain tomorrow, I will stay home.",
+            "right": "If it rains tomorrow, I will stay home.",
+            "why": "시간·조건의 when, if, before, after 뒤에서는 미래의 일도 현재시제"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "When I was young, I lived in Busan.",
-        "ko": "나는 어렸을 때 부산에 살았다."
+        "ko": "나는 어렸을 때 부산에 살았다.",
+        "mark": "When",
+        "tag": "시간"
       },
       {
         "en": "I stayed home because I was sick.",
-        "ko": "나는 아파서 집에 있었다."
+        "ko": "나는 아파서 집에 있었다.",
+        "mark": "because I was sick",
+        "tag": "이유"
       },
       {
         "en": "If it snows tomorrow, we will make a snowman.",
-        "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다."
+        "ko": "내일 눈이 오면 우리는 눈사람을 만들 것이다.",
+        "mark": "If it snows",
+        "tag": "조건 + 현재시제"
       },
       {
         "en": "I think that she is right.",
-        "ko": "나는 그녀가 옳다고 생각한다."
+        "ko": "나는 그녀가 옳다고 생각한다.",
+        "mark": "that she is right",
+        "tag": "명사절 that"
       },
       {
         "en": "Both Tom and Jerry are my friends.",
-        "ko": "Tom과 Jerry 둘 다 내 친구다."
+        "ko": "Tom과 Jerry 둘 다 내 친구다.",
+        "mark": "Both Tom and Jerry are",
+        "tag": "both A and B"
       }
     ]
   },

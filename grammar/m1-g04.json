@@ -11,32 +11,116 @@
   ],
   "concept": {
     "summary": "대명사는 명사를 대신하는 말이고, 문장에서 하는 역할에 따라 모양이 바뀌어요.",
-    "points": [
-      "주격(~은/는): I, you, he, she, it, we, they",
-      "소유격(~의): my, your, his, her, its, our, their",
-      "목적격(~을/를, ~에게): me, you, him, her, it, us, them",
-      "소유대명사(~의 것): mine, yours, his, hers, ours, theirs",
-      "사람 이름의 소유격은 's: Mina's bag",
-      "this/these는 가까운 것, that/those는 먼 것 (these, those는 복수)",
-      "시간·날씨·요일·날짜·거리를 말할 때는 뜻이 없는 주어 it을 써요 (It is sunny.)",
-      "its(그것의)와 it's(it is의 줄임말)를 헷갈리지 마세요"
+    "formula": [
+      "소유격 + 명사 → my bag",
+      "소유대명사 = 소유격 + 명사 → mine = my bag"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "주격\n~은/는",
+            "소유격\n~의",
+            "목적격\n~을/를, ~에게",
+            "소유대명사\n~의 것"
+          ],
+          "rows": [
+            [
+              "I",
+              "my",
+              "me",
+              "mine"
+            ],
+            [
+              "you",
+              "your",
+              "you",
+              "yours"
+            ],
+            [
+              "he",
+              "his",
+              "him",
+              "his"
+            ],
+            [
+              "she",
+              "her",
+              "her",
+              "hers"
+            ],
+            [
+              "it",
+              "its",
+              "it",
+              "—"
+            ],
+            [
+              "we",
+              "our",
+              "us",
+              "ours"
+            ],
+            [
+              "they",
+              "their",
+              "them",
+              "theirs"
+            ]
+          ]
+        },
+        "points": [
+          "사람 이름의 소유격은 's: Mina's bag (미나의 가방)"
+        ]
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "this / these는 가까운 것, that / those는 먼 것 (these, those는 복수)",
+          "시간·날씨·요일·날짜·거리를 말할 때는 뜻이 없는 주어 it (It is sunny.)"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "I like it's color.",
+            "right": "I like its color.",
+            "why": "its는 '그것의', it's는 it is의 줄임말"
+          },
+          {
+            "wrong": "I like she.",
+            "right": "I like her.",
+            "why": "동사 뒤 '~을/를' 자리에는 목적격"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "This is my friend. His name is Jiho.",
-        "ko": "이 아이는 내 친구야. 그의 이름은 지호야."
+        "ko": "이 아이는 내 친구야. 그의 이름은 지호야.",
+        "mark": "His",
+        "tag": "소유격"
       },
       {
         "en": "I like her very much.",
-        "ko": "나는 그녀를 아주 좋아한다."
+        "ko": "나는 그녀를 아주 좋아한다.",
+        "mark": "her",
+        "tag": "목적격"
       },
       {
         "en": "That pen is mine.",
-        "ko": "저 펜은 내 것이다."
+        "ko": "저 펜은 내 것이다.",
+        "mark": "mine",
+        "tag": "소유대명사"
       },
       {
         "en": "It is rainy today.",
-        "ko": "오늘은 비가 온다."
+        "ko": "오늘은 비가 온다.",
+        "mark": "It",
+        "tag": "비인칭 주어 it"
       }
     ]
   },

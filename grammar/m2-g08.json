@@ -11,34 +11,97 @@
   ],
   "concept": {
     "summary": "관계대명사는 앞의 명사(선행사)를 뒤에서 꾸며 주는 문장을 이어 줘요. 선행사가 사람인지 사물인지, 뒤 문장에서 어떤 자리인지에 따라 골라요.",
-    "points": [
-      "사람 선행사: who (주격), who(m) (목적격) / 사물·동물 선행사: which / that은 사람·사물 모두 가능",
-      "주격: 관계대명사 + 동사 → I have a friend who lives in Jeju.",
-      "주격 관계대명사 뒤의 동사는 선행사에 수를 맞춰요 → the boy who plays / the boys who play",
-      "목적격: 관계대명사 + 주어 + 동사 → This is the bag which I bought. 목적격은 생략할 수 있어요",
-      "소유격 whose + 명사(~의) → I know a girl whose father is a pilot.",
-      "관계대명사 뒤 문장에는 선행사를 가리키는 말을 다시 쓰지 않아요 → the book which I read (it ✗)"
+    "formula": [
+      "주격: 선행사 + 관계대명사 + 동사",
+      "목적격: 선행사 + 관계대명사 + 주어 + 동사",
+      "소유격: 선행사 + whose + 명사"
+    ],
+    "sections": [
+      {
+        "title": "모양",
+        "table": {
+          "head": [
+            "선행사",
+            "주격",
+            "목적격",
+            "소유격"
+          ],
+          "rows": [
+            [
+              "사람",
+              "who",
+              "who(m)",
+              "whose"
+            ],
+            [
+              "사물·동물",
+              "which",
+              "which",
+              "whose"
+            ],
+            [
+              "둘 다",
+              "that",
+              "that",
+              "—"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "쓰임",
+        "points": [
+          "주격: I have a friend who lives in Jeju.",
+          "목적격: This is the bag which I bought. (목적격은 생략할 수 있어요)",
+          "소유격 whose + 명사(~의): I know a girl whose father is a pilot."
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "mistakes": [
+          {
+            "wrong": "the boys who plays",
+            "right": "the boys who play",
+            "why": "주격 관계대명사 뒤의 동사는 선행사에 수를 맞춰요"
+          },
+          {
+            "wrong": "the book which I read it",
+            "right": "the book which I read",
+            "why": "관계대명사 뒤 문장에는 선행사를 가리키는 말을 다시 쓰지 않아요"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I have a friend who lives in Jeju.",
-        "ko": "나에게는 제주에 사는 친구가 있다."
+        "ko": "나에게는 제주에 사는 친구가 있다.",
+        "mark": "who lives",
+        "tag": "주격 who"
       },
       {
         "en": "This is the cake which my mom made.",
-        "ko": "이것은 엄마가 만드신 케이크다."
+        "ko": "이것은 엄마가 만드신 케이크다.",
+        "mark": "which my mom made",
+        "tag": "목적격 which"
       },
       {
         "en": "The man that I met yesterday was kind.",
-        "ko": "내가 어제 만난 그 남자는 친절했다."
+        "ko": "내가 어제 만난 그 남자는 친절했다.",
+        "mark": "that I met",
+        "tag": "목적격 that"
       },
       {
         "en": "I know a girl whose brother is a singer.",
-        "ko": "나는 오빠가 가수인 여자아이를 안다."
+        "ko": "나는 오빠가 가수인 여자아이를 안다.",
+        "mark": "whose brother",
+        "tag": "소유격 whose"
       },
       {
         "en": "The dog that is running is mine.",
-        "ko": "달리고 있는 그 개는 내 개다."
+        "ko": "달리고 있는 그 개는 내 개다.",
+        "mark": "that is running",
+        "tag": "주격 that"
       }
     ]
   },

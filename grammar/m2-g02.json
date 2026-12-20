@@ -11,36 +11,88 @@
   ],
   "concept": {
     "summary": "동명사(동사원형 + -ing)는 '~하는 것'이라는 뜻으로 명사처럼 쓰여요.",
-    "points": [
-      "주어: Swimming is fun. (동명사 주어는 하나로 보아서 is를 써요)",
-      "목적어: I enjoy swimming. / 보어: My hobby is swimming.",
-      "동명사만 목적어로 쓰는 동사: enjoy, finish, mind, give up, keep, avoid, practice",
-      "to부정사만 목적어로 쓰는 동사: want, hope, plan, decide, promise",
-      "둘 다 쓰는 동사: like, love, hate, start, begin (I like to swim. = I like swimming.)",
-      "전치사 뒤에는 동명사: be good at -ing, be interested in -ing, Thank you for -ing, How about -ing?",
-      "go + -ing(~하러 가다): go swimming, go shopping, go camping",
-      "뜻이 달라져요: stop -ing(~하던 것을 멈추다) / stop to(~하려고 멈추다), remember -ing(~했던 것을 기억하다) / remember to(~할 것을 기억하다)"
+    "formula": [
+      "동사원형 + -ing = ~하는 것 (명사처럼)"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "points": [
+          "주어: Swimming is fun. (동명사 주어는 하나로 보아서 is를 써요)",
+          "목적어: I enjoy swimming. / 보어: My hobby is swimming.",
+          "전치사 뒤에는 동명사: be good at -ing, be interested in -ing, Thank you for -ing, How about -ing?",
+          "go + -ing(~하러 가다): go swimming, go shopping, go camping"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "table": {
+          "head": [
+            "목적어로 쓰는 말",
+            "동사"
+          ],
+          "rows": [
+            [
+              "동명사만",
+              "enjoy, finish, mind, give up\nkeep, avoid, practice"
+            ],
+            [
+              "to부정사만",
+              "want, hope, plan, decide, promise"
+            ],
+            [
+              "둘 다 (뜻이 같음)",
+              "like, love, hate, start, begin\n(I like to swim. = I like swimming.)"
+            ],
+            [
+              "둘 다 (뜻이 달라짐)",
+              "stop, remember"
+            ]
+          ]
+        },
+        "points": [
+          "stop -ing(~하던 것을 멈추다) / stop to(~하려고 멈추다)",
+          "remember -ing(~했던 것을 기억하다) / remember to(~할 것을 기억하다)"
+        ],
+        "mistakes": [
+          {
+            "wrong": "I enjoy to swim.",
+            "right": "I enjoy swimming.",
+            "why": "enjoy 뒤에는 동명사"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "I enjoy reading comic books.",
-        "ko": "나는 만화책 읽는 것을 즐긴다."
+        "ko": "나는 만화책 읽는 것을 즐긴다.",
+        "mark": "reading",
+        "tag": "목적어"
       },
       {
         "en": "Eating breakfast is important.",
-        "ko": "아침을 먹는 것은 중요하다."
+        "ko": "아침을 먹는 것은 중요하다.",
+        "mark": "Eating",
+        "tag": "주어"
       },
       {
         "en": "She is good at drawing.",
-        "ko": "그녀는 그림을 잘 그린다."
+        "ko": "그녀는 그림을 잘 그린다.",
+        "mark": "at drawing",
+        "tag": "전치사 + -ing"
       },
       {
         "en": "Thank you for inviting me.",
-        "ko": "초대해 줘서 고마워."
+        "ko": "초대해 줘서 고마워.",
+        "mark": "for inviting",
+        "tag": "전치사 + -ing"
       },
       {
         "en": "He stopped playing games.",
-        "ko": "그는 게임하던 것을 멈췄다."
+        "ko": "그는 게임하던 것을 멈췄다.",
+        "mark": "stopped playing",
+        "tag": "stop -ing"
       }
     ]
   },

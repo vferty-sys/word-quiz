@@ -11,32 +11,96 @@
   ],
   "concept": {
     "summary": "의문사는 '누가, 무엇을, 언제, 어디서, 왜, 어떻게'를 묻는 말이고, 문장 맨 앞에 와요.",
-    "points": [
-      "who 누구 / what 무엇 / which 어느 것 / whose 누구의",
-      "when 언제 / where 어디서 / why 왜(대답은 Because ~) / how 어떻게, 어떤",
-      "how many + 셀 수 있는 명사 복수(개수) / how much(양, 가격)",
-      "how old 몇 살 / how tall 키가 얼마 / how often 얼마나 자주 / how long 얼마나 오래",
-      "be동사: 의문사 + be동사 + 주어 ~? (Where is the bathroom?)",
-      "일반동사: 의문사 + do/does/did + 주어 + 동사원형 ~? (What did you eat?)",
-      "의문사가 주어일 때: 의문사 + 동사 ~? (Who lives here?) — who는 단수로 취급해요",
-      "의문사 의문문은 Yes나 No로 대답하지 않아요"
+    "formula": [
+      "의문사 + be동사 + 주어 ~? → Where is the bathroom?",
+      "의문사 + do / does / did + 주어 + 동사원형 ~? → What did you eat?",
+      "의문사(주어) + 동사 ~? → Who lives here?"
+    ],
+    "sections": [
+      {
+        "title": "쓰임",
+        "table": {
+          "head": [
+            "의문사",
+            "뜻",
+            "의문사",
+            "뜻"
+          ],
+          "rows": [
+            [
+              "who",
+              "누구",
+              "when",
+              "언제"
+            ],
+            [
+              "what",
+              "무엇",
+              "where",
+              "어디서"
+            ],
+            [
+              "which",
+              "어느 것",
+              "why",
+              "왜 (대답은 Because ~)"
+            ],
+            [
+              "whose",
+              "누구의",
+              "how",
+              "어떻게, 어떤"
+            ]
+          ]
+        },
+        "points": [
+          "how many + 셀 수 있는 명사 복수(개수) / how much(양, 가격)",
+          "how old 몇 살 / how tall 키가 얼마 / how often 얼마나 자주 / how long 얼마나 오래"
+        ]
+      },
+      {
+        "title": "헷갈리는 것",
+        "points": [
+          "의문사 의문문은 Yes나 No로 대답하지 않아요"
+        ],
+        "mistakes": [
+          {
+            "wrong": "Who live here?",
+            "right": "Who lives here?",
+            "why": "의문사 who가 주어면 단수로 취급해요"
+          },
+          {
+            "wrong": "What did you ate?",
+            "right": "What did you eat?",
+            "why": "did 뒤에는 동사원형"
+          }
+        ]
+      }
     ],
     "examples": [
       {
         "en": "Where do you live?",
-        "ko": "너는 어디에 사니?"
+        "ko": "너는 어디에 사니?",
+        "mark": "Where do",
+        "tag": "일반동사 현재"
       },
       {
         "en": "What did you do yesterday?",
-        "ko": "너는 어제 무엇을 했니?"
+        "ko": "너는 어제 무엇을 했니?",
+        "mark": "What did",
+        "tag": "일반동사 과거"
       },
       {
         "en": "How many brothers do you have?",
-        "ko": "너는 남자 형제가 몇 명이니?"
+        "ko": "너는 남자 형제가 몇 명이니?",
+        "mark": "How many",
+        "tag": "how many"
       },
       {
         "en": "Who broke the window?",
-        "ko": "누가 창문을 깼니?"
+        "ko": "누가 창문을 깼니?",
+        "mark": "Who broke",
+        "tag": "의문사 = 주어"
       }
     ]
   },
