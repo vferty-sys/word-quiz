@@ -2,6 +2,7 @@
 // 단원을 누르면 개념 카드(concept: 핵심 한 줄 · 핵심 공식 · 소제목 묶음 · 예문, U10)를 먼저 보여 주고 [시험 시작]
 // 예문 옆 🔊는 지금 발음(🔊) 설정을 따른다 (발음이 꺼져 있거나 영어 목소리가 없으면 버튼이 없다)
 // 틀린 문제가 있으면 [오답 다시 풀기 (N문제)] (08 문서 8장)
+// 기본 영작 문제가 있으면 [영작 연습 (N문제)]: 단어 카드를 순서대로 놓는 연습 (U12, 09 문서 8장. 시험 앞 연습이라 점수·⭐에 안 들어감)
 // 왼쪽은 개념 카드, 오른쪽은 안내 친구와 점수·[시험 시작] (개념 카드를 내려 읽어도 오른쪽이 따라와서 버튼이 늘 보인다)
 // 고난이도 줄(U6, 08 문서 11장): 왼쪽 개념 카드 바로 위 (오른쪽 칸 아래에 두면 첫 화면 밖으로 밀려서. 오른쪽 칸은 그대로)
 //   기본 시험 ⭐가 없으면 🔒 안내, 있으면 고난이도 점수·🏆·[고난이도 시험 시작]·고난이도 틀린 문제가 있으면 [고난이도 오답 다시 풀기 (N문제)]
@@ -205,6 +206,13 @@ Screens.grammarUnit = (function () {
     startBtn.id = "btn-grammar-start";
     startBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, from: "unit" }); });
     actions.appendChild(startBtn);
+    var arrangeN = Screens.grammarArrange ? Screens.grammarArrange.count(u) : 0;
+    if (arrangeN > 0) {
+      var arrangeBtn = el("button", "btn btn-arrange", "영작 연습 (" + arrangeN + "문제)");
+      arrangeBtn.id = "btn-grammar-arrange";
+      arrangeBtn.addEventListener("click", function () { leave("grammarArrange", { unitId: u.id }); });
+      actions.appendChild(arrangeBtn);
+    }
     var wrong = Grammar.wrongCount(App.data, studentId, u.id);
     if (wrong > 0) {
       var retryBtn = el("button", "btn", "오답 다시 풀기 (" + Math.min(wrong, Grammar.RETRY_MAX) + "문제)");
@@ -213,6 +221,7 @@ Screens.grammarUnit = (function () {
       actions.appendChild(retryBtn);
     }
     box.appendChild(actions);
+    if (arrangeN > 0) box.appendChild(el("p", "hint arrange-hint", "영작이 어려우면 시험 전에 [영작 연습]으로 단어 순서를 맞춰 봐요"));
     return box;
   }
 

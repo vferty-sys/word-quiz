@@ -3739,3 +3739,174 @@ h2 {
 .record-final td:nth-child(3) {
   color: #4b3a7a;
 }
+
+/* ===== 영작 연습: 단어 배열 (S18, U12) ===== */
+.arrange-body {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.arrange-guide {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #5f5c55;
+}
+
+.arrange-korean {
+  margin: 0 0 22px;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+/* 위 답 줄: 놓은 카드 + 빈 자리 + 끝 문장부호 */
+.arrange-answer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 92px;
+  padding: 14px;
+  margin: 0 0 18px;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: 16px;
+}
+
+.arrange-slot {
+  display: inline-block;
+  width: 72px;
+  height: 60px;
+  border-bottom: 3px dashed var(--color-border);
+}
+
+.arrange-end {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* 아래 카드 더미: 놓은 카드는 자리만 남긴다 (카드가 옆으로 밀리지 않게) */
+.arrange-pool {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  min-height: 80px;
+  margin: 0 0 12px;
+}
+
+.btn.arrange-card {
+  min-height: 60px;
+  padding: 8px 20px;
+  margin: 0;
+  font-size: 30px;
+  font-family: inherit;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn.arrange-card:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+}
+
+.btn.arrange-card.used {
+  visibility: hidden;
+}
+
+.btn.arrange-card:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn.arrange-card.correct {
+  color: #fff;
+  background: var(--color-correct);
+  border-color: var(--color-correct);
+}
+
+.btn.arrange-card.wrong {
+  color: #fff;
+  background: var(--color-wrong);
+  border-color: var(--color-wrong);
+}
+
+.arrange-actions {
+  justify-content: center;
+}
+
+.arrange-actions .btn {
+  margin: 0 10px 10px;
+}
+
+.arrange-feedback .feedback-answer {
+  margin-top: 4px;
+  color: var(--color-text);
+}
+
+.arrange-result {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.arrange-wrong-title {
+  margin: 18px 0 8px;
+  font-size: 26px;
+}
+
+.arrange-wrong {
+  padding: 0;
+  margin: 0 0 18px;
+  list-style: none;
+  text-align: left;
+}
+
+.arrange-wrong li {
+  padding: 12px 16px;
+  margin: 0 0 10px;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border-soft);
+  border-radius: 12px;
+}
+
+.arrange-wrong-ko {
+  font-size: 22px;
+  color: #5f5c55;
+}
+
+.arrange-wrong-en {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.arrange-hint {
+  margin-top: 4px;
+  word-break: keep-all;
+}
+
+@media (max-width: 600px) {
+  .arrange-korean {
+    font-size: 28px;
+  }
+
+  .btn.arrange-card {
+    min-height: 52px;
+    padding: 6px 14px;
+    font-size: 24px;
+  }
+
+  .arrange-slot {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.arrange-result .result-score {
+  margin: 8px 0;
+  font-size: 30px;
+  font-weight: bold;
+}
