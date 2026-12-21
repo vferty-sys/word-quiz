@@ -746,7 +746,7 @@
     {
       "id": "m2-g02-mc31",
       "type": "mc",
-      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "instruction": "괄호 안의 우리말 뜻에 맞게 빈칸에 알맞은 말을 고르세요.",
       "text": "I tried ___ the heavy box, but I couldn't. (무거운 상자를 들어 올리려고 애썼지만 못 했다)",
       "options": [
         "lifting",
@@ -760,7 +760,7 @@
     {
       "id": "m2-g02-mc32",
       "type": "mc",
-      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "instruction": "괄호 안의 우리말 뜻에 맞게 빈칸에 알맞은 말을 고르세요.",
       "text": "This cake is too sweet. Next time, try ___ less sugar. (다음에는 시험 삼아 설탕을 덜 넣어 봐)",
       "options": [
         "using",
@@ -774,7 +774,7 @@
     {
       "id": "m2-g02-mc33",
       "type": "mc",
-      "instruction": "빈칸에 알맞은 말을 고르세요.",
+      "instruction": "괄호 안의 우리말 뜻에 맞게 빈칸에 알맞은 말을 고르세요.",
       "text": "I'll never forget ___ a horse for the first time. (처음 말을 탔던 것을 절대 잊지 못할 거야)",
       "options": [
         "to ride",
