@@ -216,13 +216,13 @@ window.GRAMMAR_BANK = {
       "동명사의 쓰임 (주어·목적어·보어)",
       "동명사를 목적어로 쓰는 동사와 to부정사를 쓰는 동사",
       "전치사 뒤의 동명사와 go -ing",
-      "stop·remember 뒤의 동명사와 to부정사"
+      "stop·remember·forget·try 뒤의 동명사와 to부정사"
      ],
      "file": "m2-g02.json",
      "counts": {
-      "mc": 30,
-      "short": 10,
-      "writing": 10
+      "mc": 36,
+      "short": 12,
+      "writing": 12
      }
     },
     {
@@ -8829,7 +8829,7 @@ window.GRAMMAR_BANK = {
     "동명사의 쓰임 (주어·목적어·보어)",
     "동명사를 목적어로 쓰는 동사와 to부정사를 쓰는 동사",
     "전치사 뒤의 동명사와 go -ing",
-    "stop·remember 뒤의 동명사와 to부정사"
+    "stop·remember·forget·try 뒤의 동명사와 to부정사"
    ],
    "concept": {
     "summary": "동명사(동사원형 + -ing)는 '~하는 것'이라는 뜻으로 명사처럼 쓰여요.",
@@ -8856,11 +8856,11 @@ window.GRAMMAR_BANK = {
        "rows": [
         [
          "동명사만",
-         "enjoy, finish, mind, give up\nkeep, avoid, practice"
+         "enjoy, finish, mind, give up\nkeep, avoid, practice\nquit, suggest, consider"
         ],
         [
          "to부정사만",
-         "want, hope, plan, decide, promise"
+         "want, hope, plan, decide, promise\nexpect, agree, refuse"
         ],
         [
          "둘 다 (뜻이 같음)",
@@ -8868,19 +8868,26 @@ window.GRAMMAR_BANK = {
         ],
         [
          "둘 다 (뜻이 달라짐)",
-         "stop, remember"
+         "stop, remember\nforget, try"
         ]
        ]
       },
       "points": [
        "stop -ing(~하던 것을 멈추다) / stop to + 동사원형(~하려고 멈추다)",
-       "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)"
+       "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)",
+       "forget -ing(~했던 것을 잊다) / forget to + 동사원형(~할 것을 잊다)",
+       "try -ing(시험 삼아 ~해 보다) / try to + 동사원형(~하려고 애쓰다)"
       ],
       "mistakes": [
        {
         "wrong": "I enjoy to swim.",
         "right": "I enjoy swimming.",
         "why": "enjoy 뒤에는 동명사"
+       },
+       {
+        "wrong": "He refused helping me.",
+        "right": "He refused to help me.",
+        "why": "refuse 뒤에는 to부정사"
        }
       ]
      }
@@ -9557,6 +9564,133 @@ window.GRAMMAR_BANK = {
       "He stopped looking at his phone."
      ],
      "explanation": "'~하던 것을 멈추다'는 stop -ing예요."
+    },
+    {
+     "id": "m2-g02-mc31",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I tried ___ the heavy box, but I couldn't. (무거운 상자를 들어 올리려고 애썼지만 못 했다)",
+     "options": [
+      "lifting",
+      "to lift",
+      "lift",
+      "lifted"
+     ],
+     "answer": 1,
+     "explanation": "try to + 동사원형은 '~하려고 애쓰다'예요. 애썼지만 못 했다는 뜻이라 to lift예요."
+    },
+    {
+     "id": "m2-g02-mc32",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "This cake is too sweet. Next time, try ___ less sugar. (다음에는 시험 삼아 설탕을 덜 넣어 봐)",
+     "options": [
+      "using",
+      "to use",
+      "use",
+      "used"
+     ],
+     "answer": 0,
+     "explanation": "try -ing는 '시험 삼아 ~해 보다'예요. 설탕을 덜 넣어 보라는 뜻이라 using이에요."
+    },
+    {
+     "id": "m2-g02-mc33",
+     "type": "mc",
+     "instruction": "빈칸에 알맞은 말을 고르세요.",
+     "text": "I'll never forget ___ a horse for the first time. (처음 말을 탔던 것을 절대 잊지 못할 거야)",
+     "options": [
+      "to ride",
+      "riding",
+      "ride",
+      "rode"
+     ],
+     "answer": 1,
+     "explanation": "forget -ing는 '(전에) ~했던 것을 잊다'예요. 이미 말을 타 본 일이라 riding이에요."
+    },
+    {
+     "id": "m2-g02-mc34",
+     "type": "mc",
+     "instruction": "다음 중 어법상 틀린 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "My mom suggested going for a walk after dinner.",
+      "We expect to arrive in Busan at noon.",
+      "The boy refused telling us his name.",
+      "I am considering joining the drama club."
+     ],
+     "answer": 2,
+     "explanation": "refuse는 to부정사를 목적어로 써서 refused to tell이 맞아요. suggest·consider는 동명사, expect는 to부정사예요."
+    },
+    {
+     "id": "m2-g02-mc35",
+     "type": "mc",
+     "instruction": "다음 중 동명사만 목적어로 쓰는 동사를 고르세요.",
+     "text": "",
+     "options": [
+      "consider",
+      "expect",
+      "refuse",
+      "agree"
+     ],
+     "answer": 0,
+     "explanation": "consider는 동명사를 목적어로 써요. expect, refuse, agree는 to부정사를 목적어로 써요."
+    },
+    {
+     "id": "m2-g02-mc36",
+     "type": "mc",
+     "instruction": "다음 문장의 뜻으로 알맞은 것을 고르세요.\nI forgot to send the email to my teacher.",
+     "text": "",
+     "options": [
+      "선생님께 이메일 보낼 것을 잊어서 보내지 않았다.",
+      "선생님께 이메일을 보냈다는 것을 잊었다.",
+      "선생님께 이메일을 보내려고 애썼다.",
+      "선생님께 이메일을 시험 삼아 보내 보았다."
+     ],
+     "answer": 0,
+     "explanation": "forget to + 동사원형은 '(앞으로) ~할 것을 잊다'예요. 그래서 이메일을 보내지 않았어요."
+    },
+    {
+     "id": "m2-g02-sa11",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "I expect ___ a reply from Tom soon. (get)",
+     "answers": [
+      "to get"
+     ],
+     "explanation": "expect는 to부정사를 목적어로 써서 expect to get이에요."
+    },
+    {
+     "id": "m2-g02-sa12",
+     "type": "short",
+     "instruction": "괄호 안의 말을 이용하거나 지시에 맞게 빈칸에 알맞은 말을 쓰세요.",
+     "text": "We considered ___ the trip because of the heavy rain. (cancel)",
+     "answers": [
+      "canceling",
+      "cancelling"
+     ],
+     "explanation": "consider는 동명사를 목적어로 써요. canceling과 cancelling 둘 다 맞는 철자예요."
+    },
+    {
+     "id": "m2-g02-wr11",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "나는 그 비밀을 지키려고 애썼다.",
+     "hint": "try, keep the secret",
+     "modelAnswers": [
+      "I tried to keep the secret."
+     ],
+     "explanation": "try to + 동사원형은 '~하려고 애쓰다'예요. 그래서 tried to keep이에요."
+    },
+    {
+     "id": "m2-g02-wr12",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "그들은 다음 주에 다시 만나기로 동의했다.",
+     "hint": "agree, meet again, next week",
+     "modelAnswers": [
+      "They agreed to meet again next week."
+     ],
+     "explanation": "agree는 to부정사를 목적어로 써서 agreed to meet예요."
     }
    ]
   },
@@ -26661,6 +26795,61 @@ window.GRAMMAR_BANK = {
      ],
      "explanation": "동명사 주어는 하나로 보아 is예요.",
      "trap": "languages에 맞춰 are 쓰기"
+    },
+    {
+     "id": "m2-g02-amc13",
+     "type": "mc",
+     "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "Mr. Kim suggested to take a short break.",
+      "We agreed sharing the cost of the taxi.",
+      "They considered to change the plan.",
+      "He expects to finish the project by Friday."
+     ],
+     "answer": 3,
+     "explanation": "expect는 to부정사를 써요. suggest·consider는 동명사를, agree는 to부정사를 목적어로 써요.",
+     "trap": "suggest·consider를 to부정사로, agree를 동명사로 착각하기"
+    },
+    {
+     "id": "m2-g02-amc14",
+     "type": "mc",
+     "instruction": "다음 중 괄호 안의 우리말 뜻에 맞게 쓴 문장을 고르세요.",
+     "text": "",
+     "options": [
+      "I stopped to watch TV. (TV 보던 것을 멈췄다)",
+      "I remember to meet her before. (전에 그녀를 만났던 것을 기억한다)",
+      "Don't forget feeding the fish. (물고기에게 먹이 줄 것을 잊지 마)",
+      "I tried to fix the printer. (프린터를 고치려고 애썼다)"
+     ],
+     "answer": 3,
+     "explanation": "try to는 '~하려고 애쓰다'예요. 하던 것을 멈추면 stop -ing, 했던 것은 remember -ing, 할 것은 forget to예요.",
+     "trap": "stop·remember·forget·try 뒤의 -ing와 to부정사 뜻을 서로 바꿔 생각하기"
+    },
+    {
+     "id": "m2-g02-asa05",
+     "type": "short",
+     "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+     "text": "Mom asked him many times, but my brother refused ___ his room. (clean)",
+     "answers": [
+      "to clean"
+     ],
+     "explanation": "refuse는 to부정사를 목적어로 써요. 그래서 refused to clean이에요.",
+     "trap": "refuse를 동명사를 쓰는 동사로 착각해 cleaning 쓰기"
+    },
+    {
+     "id": "m2-g02-awr05",
+     "type": "writing",
+     "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+     "korean": "민수는 오늘 아침에 약 먹는 것을 깜빡 잊었다.",
+     "hint": "forget, take his medicine, this morning",
+     "modelAnswers": [
+      "Minsu forgot to take his medicine this morning.",
+      "This morning, Minsu forgot to take his medicine.",
+      "This morning Minsu forgot to take his medicine."
+     ],
+     "explanation": "아직 하지 않은 일을 잊었으니 forget to + 동사원형이에요. 과거(잊었다)라서 -ing로 쓰기 쉬워요.",
+     "trap": "과거에 잊은 일이라 forgot taking으로 쓰기"
     }
    ]
   },

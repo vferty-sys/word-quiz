@@ -281,6 +281,61 @@
       ],
       "explanation": "동명사 주어는 하나로 보아 is예요.",
       "trap": "languages에 맞춰 are 쓰기"
+    },
+    {
+      "id": "m2-g02-amc13",
+      "type": "mc",
+      "instruction": "다음 중 어법상 올바른 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "Mr. Kim suggested to take a short break.",
+        "We agreed sharing the cost of the taxi.",
+        "They considered to change the plan.",
+        "He expects to finish the project by Friday."
+      ],
+      "answer": 3,
+      "explanation": "expect는 to부정사를 써요. suggest·consider는 동명사를, agree는 to부정사를 목적어로 써요.",
+      "trap": "suggest·consider를 to부정사로, agree를 동명사로 착각하기"
+    },
+    {
+      "id": "m2-g02-amc14",
+      "type": "mc",
+      "instruction": "다음 중 괄호 안의 우리말 뜻에 맞게 쓴 문장을 고르세요.",
+      "text": "",
+      "options": [
+        "I stopped to watch TV. (TV 보던 것을 멈췄다)",
+        "I remember to meet her before. (전에 그녀를 만났던 것을 기억한다)",
+        "Don't forget feeding the fish. (물고기에게 먹이 줄 것을 잊지 마)",
+        "I tried to fix the printer. (프린터를 고치려고 애썼다)"
+      ],
+      "answer": 3,
+      "explanation": "try to는 '~하려고 애쓰다'예요. 하던 것을 멈추면 stop -ing, 했던 것은 remember -ing, 할 것은 forget to예요.",
+      "trap": "stop·remember·forget·try 뒤의 -ing와 to부정사 뜻을 서로 바꿔 생각하기"
+    },
+    {
+      "id": "m2-g02-asa05",
+      "type": "short",
+      "instruction": "괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요.",
+      "text": "Mom asked him many times, but my brother refused ___ his room. (clean)",
+      "answers": [
+        "to clean"
+      ],
+      "explanation": "refuse는 to부정사를 목적어로 써요. 그래서 refused to clean이에요.",
+      "trap": "refuse를 동명사를 쓰는 동사로 착각해 cleaning 쓰기"
+    },
+    {
+      "id": "m2-g02-awr05",
+      "type": "writing",
+      "instruction": "우리말과 같은 뜻이 되도록 주어진 말을 이용해 영어 문장을 쓰세요.",
+      "korean": "민수는 오늘 아침에 약 먹는 것을 깜빡 잊었다.",
+      "hint": "forget, take his medicine, this morning",
+      "modelAnswers": [
+        "Minsu forgot to take his medicine this morning.",
+        "This morning, Minsu forgot to take his medicine.",
+        "This morning Minsu forgot to take his medicine."
+      ],
+      "explanation": "아직 하지 않은 일을 잊었으니 forget to + 동사원형이에요. 과거(잊었다)라서 -ing로 쓰기 쉬워요.",
+      "trap": "과거에 잊은 일이라 forgot taking으로 쓰기"
     }
   ]
 }

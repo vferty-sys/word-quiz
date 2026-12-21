@@ -32,13 +32,13 @@
         "동명사의 쓰임 (주어·목적어·보어)",
         "동명사를 목적어로 쓰는 동사와 to부정사를 쓰는 동사",
         "전치사 뒤의 동명사와 go -ing",
-        "stop·remember 뒤의 동명사와 to부정사"
+        "stop·remember·forget·try 뒤의 동명사와 to부정사"
       ],
       "file": "m2-g02.json",
       "counts": {
-        "mc": 30,
-        "short": 10,
-        "writing": 10
+        "mc": 36,
+        "short": 12,
+        "writing": 12
       }
     },
     {
