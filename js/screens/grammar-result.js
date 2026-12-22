@@ -99,10 +99,13 @@ Screens.grammarResult = (function () {
       var saved = App.changeAndSave(function () {
         // 판정으로 통과가 되거나 오답 다시 풀기가 다 맞게 되면 그만큼 진행도 칸을 더한다 (U17, js/rewards.js)
         var attempt = Grammar.findAttempt(App.data, attemptId);
-        var before = Rewards.grammarPoints(attempt);
+        var before = attempt ? Rewards.grammarPointsFor(App.data, attempt.studentId, attempt) : 0;
         Grammar.judge(App.data, attemptId, index, verdict, new Date().toISOString());
-        var after = Rewards.grammarPoints(attempt);
-        if (attempt && after > before) Rewards.earn(App.data, attempt.studentId, after - before);
+        var after = attempt ? Rewards.grammarPointsFor(App.data, attempt.studentId, attempt) : 0;
+        if (attempt && after > before) {
+          var r = Rewards.earn(App.data, attempt.studentId, after - before);
+          attempt.reward = (typeof attempt.reward === "number" ? attempt.reward : 0) + r.added;
+        }
       });
       if (saved) ctx.done();
       else fail(App.saveFailMessage());

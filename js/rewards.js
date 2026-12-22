@@ -1,8 +1,12 @@
 // 진행도·선물 뽑기 (U17, 2026-12-22 부모님 결정, 05 문서 "진행도·선물 뽑기")
-// 통과할 때마다 진행도 칸을 채운다 (복습 포함, 플래시카드·실패는 세지 않는다)
-//   1칸: 단어 5지선다 통과, 문법 기본 시험 통과(⭐), 문법 오답 다시 풀기(기본·고난이도·종합)를 다 맞힘
-//   2칸: 단어 어려운 모드 통과, 문법 고난이도 통과(🏆), 종합 시험 통과(👑)
-//   오답 시험·전체 랜덤 시험도 같은 기준이다
+// 통과하면 진행도 칸을 채운다 (2026-12-22 부모님 수정: 처음 보는 시험만 칸, 이미 클리어한 것은 1칸·7일 쉼)
+//   단어장(1~40과): 5지선다 처음 통과 1칸, 어려운 모드 처음 통과 1칸(하나도 안 틀리면 2칸)
+//   문법 단원: 기본 시험 처음 통과 1칸, 고난이도 처음 통과 1칸(100점이면 2칸)
+//   이미 클리어한 단어장·단원(어려운 모드·고난이도 통과): 마지막 시험을 다시 통과하면 1칸. 그 단어장·단원에서
+//     마지막으로 칸을 받은 지 7일이 안 됐으면 0칸 (쉬는 중이라는 안내는 하지 않는다). 5지선다·기본 시험만 다시 통과하면 0칸
+//   오답 시험 클리어(어려운 모드 통과) 2칸, 전체 랜덤 시험 클리어 3칸, 시험마다 하루 한 번 (5지선다는 0칸)
+//   문법 종합 시험 통과 2칸, 문법 오답 다시 풀기를 다 맞히면 1칸 (그때마다)
+//   지난 통과는 기록(data.attempts)에서 찾고, 칸을 준 기록에는 reward(준 칸 수)를 남긴다 (별 초기화를 해도 기록은 남는다)
 // 목표 칸(처음 20칸, 부모님이 [설정]에서 바꿈)이 차면 선물 상자가 하나 생긴다. 넘친 칸은 다음 상자로 이어지고, 상자는 쌓인다
 // 상자를 열면 캡슐 뽑기 기계로 부모님이 [설정]에서 적은 선물 4~8칸 가운데 하나가 같은 확률로 나온다
 // 나온 선물은 "받은 선물" 목록에 남고, 부모님이 [설정]에서 [줬어요]를 누른다 ("꽝"은 줄 것이 없다)
@@ -20,8 +24,12 @@ var Rewards = (function () {
   var MIN_PRIZES = 4;
   var MAX_PRIZES = 8;
   var NOTHING = "꽝"; // 줄 것이 없는 칸
-  var WORD_POINTS = { mcq: 1, hard: 2 };
-  var DEFAULT_DAILY = 10; // 하루 한도
+  var SPECIAL_POINTS = { wrong: 2, random: 3 }; // 오답 시험·전체 랜덤 시험 클리어 (하루 한 번)
+  var FINAL_POINTS = 2;  // 문법 종합 시험 통과
+  var RETRY_POINTS = 1;  // 문법 오답 다시 풀기를 다 맞힘
+  var REST_DAYS = 7;     // 이미 클리어한 단어장·단원이 칸을 준 뒤 쉬는 날 수
+  var DAY_MS = 24 * 60 * 60 * 1000;
+  var DEFAULT_DAILY = 6; // 하루 한도 (2026-12-22 부모님이 10 → 6으로 바꿈)
   var MIN_DAILY = 1;
   var MAX_DAILY = 50;
   var DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -41,8 +49,8 @@ var Rewards = (function () {
     return typeof g === "number" && g >= MIN_GOAL && g <= MAX_GOAL && Math.floor(g) === g ? g : DEFAULT_GOAL;
   }
 
-  // 하루 한도 (1~50). 이상한 값이면 10
-  // 예: { settings: { rewardDailyLimit: 6 } } → 6, 없음 → 10, 0 → 10
+  // 하루 한도 (1~50). 이상한 값이면 6
+  // 예: { settings: { rewardDailyLimit: 10 } } → 10, 없음 → 6, 0 → 6
   function dailyLimitOf(data) {
     var d = data && data.settings ? data.settings.rewardDailyLimit : undefined;
     return typeof d === "number" && d >= MIN_DAILY && d <= MAX_DAILY && Math.floor(d) === d ? d : DEFAULT_DAILY;
@@ -146,23 +154,179 @@ var Rewards = (function () {
       points: s.points, goal: goal, left: goal - s.points, boxes: s.boxes, newBoxes: made };
   }
 
-  // 단어시험 단계를 통과했을 때 채울 칸. 예: "mcq" → 1, "hard" → 2, "flashcard" → 0
-  function wordPoints(stage) {
-    return WORD_POINTS[stage] || 0;
+  // ===== 어떤 시험이 몇 칸인지 (지난 기록으로 정한다) =====
+
+  function timeOf(iso) {
+    var t = typeof iso === "string" ? new Date(iso).getTime() : NaN;
+    return isNaN(t) ? null : t;
+  }
+
+  // 같은 학생의 다른 기록 가운데 조건에 맞는 것 (exceptId: 지금 기록은 빼고 센다)
+  function otherAttempts(data, studentId, exceptId, pred) {
+    var list = data && Array.isArray(data.attempts) ? data.attempts : [];
+    return list.filter(function (a) {
+      return isObject(a) && a.studentId === studentId && a.id !== exceptId && pred(a);
+    });
+  }
+
+  // 쉬는 중인지: 이 기록들 가운데 칸을 준(reward > 0) 마지막 기록이 7일 안이면 true
+  // 예: 3일 전에 1칸 받은 기록 → true, 8일 전 → false, 칸을 준 기록이 없음 → false
+  function resting(list) {
+    var last = null;
+    list.forEach(function (a) {
+      var t = timeOf(a.endedAt);
+      if (count(a.reward) > 0 && t !== null && (last === null || t > last)) last = t;
+    });
+    return last !== null && api.now().getTime() - last < REST_DAYS * DAY_MS;
+  }
+
+  // 처음 통과한 칸을 받은 통과인지. 하루 한도 때문에 0칸이었던 통과(reward 0)는 세지 않아서 다음 통과가 다시 '처음'이 된다
+  // 칸 규칙이 생기기 전의 통과(reward 없음)는 받은 것으로 센다
+  // 예: { result: "pass" } → true, { result: "pass", reward: 0 } → false, { result: "pass", reward: 1 } → true
+  function rewardedPass(a) {
+    return a.result === "pass" && (typeof a.reward !== "number" || a.reward > 0);
+  }
+
+  // 단어장 하나의 지난 단어시험 기록과 통과 (옛 백백시험 기록은 세지 않는다)
+  function wordHistory(data, studentId, bookId, exceptId) {
+    var list = otherAttempts(data, studentId, exceptId, function (a) {
+      return a.kind !== "grammar" && a.mode === "word" && a.bookId === bookId;
+    });
+    function passed(stage) { return list.some(function (a) { return rewardedPass(a) && a.stage === stage; }); }
+    return { list: list, mcq: passed("mcq"), hard: passed("hard") };
+  }
+
+  // 오답 시험·전체 랜덤 시험으로 오늘 이미 칸을 받았나 (kind: "wrong" | "random")
+  function specialDoneToday(data, studentId, kind, exceptId) {
+    var id = SpecialTests.KINDS[kind] ? SpecialTests.KINDS[kind].id : null;
+    var today = dayOf(api.now());
+    return otherAttempts(data, studentId, exceptId, function (a) {
+      var t = timeOf(a.endedAt);
+      return a.bookId === id && count(a.reward) > 0 && t !== null && dayOf(new Date(t)) === today;
+    }).length > 0;
+  }
+
+  // 단어시험 기록 하나로 채울 칸 (통과한 기록만. special: 오답 시험 "wrong"·전체 랜덤 시험 "random"·단어장 null)
+  // 예: 처음 5지선다 통과 → 1, 처음 어려운 모드 통과(2개 틀림) → 1, 하나도 안 틀림 → 2
+  //     클리어한 단어장의 어려운 모드 다시 통과 → 1 (7일 안에 칸을 받았으면 0), 5지선다 다시 통과 → 0
+  //     오답 시험 어려운 모드 통과 → 2, 전체 랜덤 시험 → 3 (그날 두 번째부터 0), 오답·랜덤 5지선다 → 0
+  function wordPointsFor(data, studentId, attempt, special) {
+    if (!isObject(attempt) || attempt.result !== "pass") return 0;
+    if (special) {
+      if (attempt.stage !== "hard" || !SPECIAL_POINTS[special]) return 0;
+      return specialDoneToday(data, studentId, special, attempt.id) ? 0 : SPECIAL_POINTS[special];
+    }
+    var h = wordHistory(data, studentId, attempt.bookId, attempt.id);
+    if (attempt.stage === "mcq") return h.mcq || h.hard ? 0 : 1;
+    if (attempt.stage !== "hard") return 0;
+    if (!h.hard) return count(attempt.wrongCount) === 0 ? 2 : 1;
+    return resting(h.list) ? 0 : 1;
+  }
+
+  // 문법 단원 하나의 지난 시험 기록 (오답 다시 풀기·종합 시험은 빼고)과 통과, 마지막 시험(고난이도가 있으면 고난이도)
+  function unitHistory(data, studentId, unitId, exceptId) {
+    var list = otherAttempts(data, studentId, exceptId, function (a) {
+      return a.kind === "grammar" && !a.retry && a.unitId === unitId && a.level !== "final";
+    });
+    function passed(level) {
+      return list.some(function (a) { return rewardedPass(a) && (a.level || "basic") === level; });
+    }
+    var u = typeof Grammar !== "undefined" ? Grammar.unit(unitId) : null;
+    return { list: list, basic: passed("basic"), advanced: passed("advanced"),
+      last: u && Grammar.hasAdvanced(u) ? "advanced" : "basic" };
   }
 
   // 문법 기록 하나로 채울 칸
-  // 오답 다시 풀기(retry): 채점 보류 없이 다 맞으면 1 / 시험: 통과면 기본 1, 고난이도·종합 2 / 그 밖 0
-  // 예: { retry: true, total: 3, correct: 3 } → 1, { result: "pass", level: "advanced" } → 2, { result: "fail" } → 0
-  function grammarPoints(attempt) {
+  // 예: 오답 다시 풀기 다 맞힘 → 1 (채점 보류가 남으면 0), 종합 시험 통과 → 2
+  //     기본 시험 처음 통과 → 1, 다시 통과 → 0 / 고난이도 처음 통과 → 1, 100점 → 2
+  //     고난이도 다시 통과(클리어한 단원) → 1 (7일 안에 칸을 받았으면 0) / 실패 → 0
+  function grammarPointsFor(data, studentId, attempt) {
     if (!isObject(attempt)) return 0;
     if (attempt.retry) {
       var items = Array.isArray(attempt.items) ? attempt.items : [];
       var all = items.length > 0 && items.every(function (it) { return isObject(it) && it.correct === true; });
-      return all ? 1 : 0;
+      return all ? RETRY_POINTS : 0;
     }
     if (attempt.result !== "pass") return 0;
-    return attempt.level === "advanced" || attempt.level === "final" ? 2 : 1;
+    var level = attempt.level || "basic";
+    if (level === "final") return FINAL_POINTS;
+    var h = unitHistory(data, studentId, attempt.unitId, attempt.id);
+    if (level === "basic") {
+      if (!h.basic && !h.advanced) return 1;
+      return h.last === "basic" && !resting(h.list) ? 1 : 0;
+    }
+    if (level !== "advanced") return 0;
+    if (!h.advanced) return attempt.score === 100 ? 2 : 1;
+    return resting(h.list) ? 0 : 1;
+  }
+
+  // ===== 시험을 고르기 전에 보여 줄 칸 (🎁 표시) =====
+  // { n: 받을 수 있는 칸, max: 가장 잘했을 때 } — n이 0이면 표시하지 않는다
+
+  // 단어장 단계 하나. 예: 처음 어려운 모드 → { n: 1, max: 2 }, 클리어한 단어장의 5지선다 → { n: 0, max: 0 }
+  function wordStageGift(data, studentId, book, stage) {
+    if (!book) return { n: 0, max: 0 };
+    if (book.special) {
+      var sp = stage === "hard" && !specialDoneToday(data, studentId, book.special, null) ? (SPECIAL_POINTS[book.special] || 0) : 0;
+      return { n: sp, max: sp };
+    }
+    var h = wordHistory(data, studentId, book.id, null);
+    if (stage === "mcq") return h.mcq || h.hard ? { n: 0, max: 0 } : { n: 1, max: 1 };
+    if (stage !== "hard") return { n: 0, max: 0 };
+    if (!h.hard) return { n: 1, max: 2 };
+    return resting(h.list) ? { n: 0, max: 0 } : { n: 1, max: 1 };
+  }
+
+  // 단어장 전체 (홈 과 상자): 남은 단계를 모두 통과했을 때 가장 많이 받는 칸
+  // 예: 처음 → 3 (5지선다 1 + 어려운 모드 2), 5지선다만 통과 → 2, 클리어 → 1 (쉬는 중이면 0)
+  function bookGift(data, studentId, book) {
+    if (!book || book.special) return 0;
+    return wordStageGift(data, studentId, book, "mcq").max + wordStageGift(data, studentId, book, "hard").max;
+  }
+
+  // 오답 시험·전체 랜덤 시험 버튼 (홈). 예: "random" → 3, 오늘 이미 받았으면 0
+  function specialGift(data, studentId, kind) {
+    return specialDoneToday(data, studentId, kind, null) ? 0 : (SPECIAL_POINTS[kind] || 0);
+  }
+
+  // 문법 단원 시험 하나 (level: "basic" | "advanced"). 예: 처음 고난이도 → { n: 1, max: 2 }
+  function unitStageGift(data, studentId, unitId, level) {
+    var h = unitHistory(data, studentId, unitId, null);
+    if (level === "basic") {
+      if (!h.basic && !h.advanced) return { n: 1, max: 1 };
+      return h.last === "basic" && !resting(h.list) ? { n: 1, max: 1 } : { n: 0, max: 0 };
+    }
+    if (level !== "advanced" || h.last !== "advanced") return { n: 0, max: 0 };
+    if (!h.advanced) return { n: 1, max: 2 };
+    return resting(h.list) ? { n: 0, max: 0 } : { n: 1, max: 1 };
+  }
+
+  // 문법 단원 전체 (홈 단원 줄). 예: 처음 → 3, 기본만 통과 → 2, 🏆 → 1 (쉬는 중이면 0)
+  function unitGift(data, studentId, unitId) {
+    return unitStageGift(data, studentId, unitId, "basic").max + unitStageGift(data, studentId, unitId, "advanced").max;
+  }
+
+  // 🎁 표시 글. 예: { n: 1, max: 2 } → "🎁1~2", { n: 3, max: 3 } → "🎁3", 0 → ""
+  function giftText(g) {
+    var n = typeof g === "number" ? g : g.n;
+    var max = typeof g === "number" ? g : g.max;
+    if (!max) return "";
+    return "🎁" + (n && n < max ? n + "~" + max : max);
+  }
+
+  // 오늘 더 채울 수 있는 칸. 예: 한도 6, 오늘 4칸 채움 → 2
+  function todayLeft(data, studentId) {
+    var v = view(data, studentId);
+    return Math.max(0, v.limit - v.today);
+  }
+
+  // 화면에 붙일 🎁 글: 오늘 남은 칸까지만 (오늘 한도를 다 채웠으면 "")
+  // 예: 처음 어려운 모드 { n: 1, max: 2 }, 오늘 1칸 남음 → "🎁1" / 남은 칸 0 → ""
+  function giftLabel(data, studentId, g) {
+    var left = todayLeft(data, studentId);
+    var n = typeof g === "number" ? g : g.n;
+    var max = typeof g === "number" ? g : g.max;
+    return giftText({ n: Math.min(n, left), max: Math.min(max, left) });
   }
 
   // 상자를 열 수 있나: 상자가 있고 선물이 4개 이상
@@ -241,6 +405,19 @@ var Rewards = (function () {
     MIN_DAILY: MIN_DAILY,
     MAX_DAILY: MAX_DAILY,
     dailyLimitOf: dailyLimitOf,
+    SPECIAL_POINTS: SPECIAL_POINTS,
+    FINAL_POINTS: FINAL_POINTS,
+    REST_DAYS: REST_DAYS,
+    wordPointsFor: wordPointsFor,
+    grammarPointsFor: grammarPointsFor,
+    wordStageGift: wordStageGift,
+    bookGift: bookGift,
+    specialGift: specialGift,
+    unitStageGift: unitStageGift,
+    unitGift: unitGift,
+    giftText: giftText,
+    todayLeft: todayLeft,
+    giftLabel: giftLabel,
     dayOf: dayOf,
     now: function () { return new Date(); }, // 하루 한도를 세는 날 (테스트에서 바꿔 끼운다)
     MIN_GOAL: MIN_GOAL,
@@ -253,8 +430,6 @@ var Rewards = (function () {
     prizesReady: prizesReady,
     view: view,
     earn: earn,
-    wordPoints: wordPoints,
-    grammarPoints: grammarPoints,
     canOpen: canOpen,
     open: open,
     isNothing: isNothing,

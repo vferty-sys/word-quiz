@@ -22,6 +22,12 @@ Screens.grammarUnit = (function () {
     wrong: " 틀린 문제는 [오답 다시 풀기]로 따로 연습할 수 있어"
   };
 
+  // 시험 시작 버튼에 🎁N (통과하면 받을 수 있는 진행도 칸, U17). 받을 칸이 없으면 붙이지 않는다
+  function appendGift(btn, g) {
+    var text = Rewards.giftLabel(App.data, App.data.currentStudentId, g);
+    if (text) btn.appendChild(el("span", "gift-badge start-gift", text));
+  }
+
   function el(tag, className, text) {
     var node = document.createElement(tag);
     if (className) node.className = className;
@@ -204,6 +210,7 @@ Screens.grammarUnit = (function () {
     var actions = el("div", "actions");
     var startBtn = el("button", "btn btn-primary btn-grammar-start", "시험 시작");
     startBtn.id = "btn-grammar-start";
+    appendGift(startBtn, Rewards.unitStageGift(App.data, App.data.currentStudentId, u.id, "basic"));
     startBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, from: "unit" }); });
     actions.appendChild(startBtn);
     var arrangeN = Screens.grammarArrange ? Screens.grammarArrange.count(u) : 0;
@@ -272,6 +279,7 @@ Screens.grammarUnit = (function () {
     var actions = el("div", "actions");
     var startBtn = el("button", "btn btn-primary btn-grammar-start btn-advanced-start", "고난이도 시험 시작");
     startBtn.id = "btn-advanced-start";
+    appendGift(startBtn, Rewards.unitStageGift(App.data, studentId, u.id, "advanced"));
     startBtn.addEventListener("click", function () { leave("grammarTest", { unitId: u.id, level: "advanced", from: "unit" }); });
     actions.appendChild(startBtn);
     var wrong = Grammar.wrongCount(App.data, studentId, u.id, "advanced");

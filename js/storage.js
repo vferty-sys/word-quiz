@@ -13,6 +13,7 @@ var AppStorage = (function () {
   // 6: 오답 시험·전체 랜덤 시험 칸(specialTests)을 더했다 (U14, 2026-12-22). 옛 자료(1~5)는 빈 칸 {}을 채운다
   // 7: 오답 졸업 칸(graduated, U15), 자동 백업 날짜(settings.autoBackupDay, U16), 진행도·선물 칸(rewards)과
   //    목표 칸·선물 목록·하루 한도(settings.rewardGoal·rewardPrizes·rewardDailyLimit, U17)를 더했다 (2026-12-22). 옛 자료(1~6)는 빈 칸을 채운다
+  //    (U17 수정) 기록(Attempt)에 reward(그 시험으로 채운 칸)를 남긴다. 없는 옛 기록도 그대로 읽는다 (js/rewards.js)
   var VERSION = 7;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
@@ -45,7 +46,7 @@ var AppStorage = (function () {
       // autoBackupDay: 그날 자동 백업을 했으면 그 날짜 "YYYY-MM-DD" (U16, js/auto-backup.js)
       // rewardGoal: 선물 상자까지 칸, rewardPrizes: 부모님이 적은 선물 이름, rewardDailyLimit: 하루에 채울 수 있는 칸 (U17, js/rewards.js)
       settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1",
-        autoBackupDay: null, rewardGoal: 20, rewardPrizes: [], rewardDailyLimit: 10 },
+        autoBackupDay: null, rewardGoal: 20, rewardPrizes: [], rewardDailyLimit: 6 },
       lastBackupAt: null,
       // 문법: { [학생 id]: { history, scores, wrong, advanced: { history, scores, wrong }, final: { history, scores, wrong } } }
       // (U4·U6·U8, 08 문서 7·11·13장. 계산은 js/grammar.js)

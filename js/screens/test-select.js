@@ -53,6 +53,10 @@ Screens.testSelect = (function () {
     btn.appendChild(badge);
     btn.appendChild(el("span", "stage-label", stage.label));
     btn.appendChild(el("span", "stage-status", status));
+    // 🎁N: 이 단계를 통과하면 받을 수 있는 진행도 칸 (U17)
+    var gift = stage.stage === "flashcard" ? "" :
+      Rewards.giftLabel(App.data, App.data.currentStudentId, Rewards.wordStageGift(App.data, App.data.currentStudentId, book, stage.stage));
+    if (gift) btn.appendChild(el("span", "gift-badge stage-gift", gift));
     btn.setAttribute("data-stage", stage.stage);
     btn.disabled = stage.state === "locked" || !ready;
     btn.addEventListener("click", function () {

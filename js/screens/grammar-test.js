@@ -376,10 +376,11 @@ Screens.grammarTest = (function () {
         endedAt: new Date().toISOString(),
         results: results
       });
-      var reward = null; // 통과(⭐ 1칸, 🏆·👑 2칸)나 오답 다시 풀기 다 맞힘(1칸)이면 진행도 (U17, js/rewards.js)
+      var reward = null; // 통과·오답 다시 풀기 다 맞힘이면 진행도 칸 (U17, js/rewards.js grammarPointsFor). 준 칸은 기록에 reward로 남긴다
       var saved = App.changeAndSave(function () {
+        reward = Rewards.earn(App.data, studentId, Rewards.grammarPointsFor(App.data, studentId, attempt));
+        attempt.reward = reward.added;
         Grammar.record(App.data, attempt, api.now());
-        reward = Rewards.earn(App.data, studentId, Rewards.grammarPoints(attempt));
       });
       // 시험 통과(⭐·🏆·👑)는 클리어: 오늘 처음이면 자동 백업 (U16). 오답 다시 풀기는 클리어가 아니다
       var autoBackup = saved && !attempt.retry && attempt.result === "pass" ? AutoBackup.run() : null;

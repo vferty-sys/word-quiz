@@ -182,6 +182,12 @@ Screens.settings = (function () {
     daily.value = String(Rewards.dailyLimitOf(App.data));
     card.appendChild(field("하루에 채울 수 있는 칸 (" + Rewards.MIN_DAILY + "~" + Rewards.MAX_DAILY + ")", daily,
       "하루에 이만큼 채우면 그날은 더 통과해도 칸이 늘지 않아요. 날짜가 바뀌면 다시 채울 수 있어요"));
+    card.appendChild(el("p", "hint reward-rules",
+      "칸 받는 법: 단어장 5지선다 처음 통과 1칸 · 어려운 모드 처음 통과 1칸(하나도 안 틀리면 2칸) · " +
+      "문법 기본 시험 처음 통과 1칸 · 고난이도 처음 통과 1칸(100점이면 2칸) · " +
+      "이미 클리어한 과·단원은 마지막 시험을 다시 통과하면 1칸(받은 뒤 " + Rewards.REST_DAYS + "일 동안은 0칸) · " +
+      "오답 시험 클리어 " + Rewards.SPECIAL_POINTS.wrong + "칸 · 전체 랜덤 시험 클리어 " + Rewards.SPECIAL_POINTS.random + "칸(각각 하루 한 번) · " +
+      "종합 시험 통과 " + Rewards.FINAL_POINTS + "칸 · 문법 오답 다시 풀기를 다 맞히면 1칸"));
 
     var now = Rewards.prizesOf(App.data);
     var examples = ["용돈 1,000원", "게임 30분", "좋아하는 간식", Rewards.NOTHING];

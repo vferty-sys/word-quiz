@@ -174,11 +174,14 @@ Screens.mcq = (function () {
       stopAll();
       var passed = QuizSession.passed(session);
       var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
-      var reward = null; // 통과하면 진행도 1칸 (U17, js/rewards.js)
+      var reward = null; // 처음 통과하면 진행도 1칸 (U17, js/rewards.js wordPointsFor). 준 칸은 기록에 reward로 남긴다
       var saved = App.changeAndSave(function () {
+        if (passed) {
+          reward = Rewards.earn(App.data, studentId, Rewards.wordPointsFor(App.data, studentId, attempt, book.special || null));
+          attempt.reward = reward.added;
+        }
         App.data.attempts.push(attempt);
         if (passed) Progress.markPassed(SpecialTests.findBook(App.data, bookId), studentId, mode, "mcq");
-        if (passed) reward = Rewards.earn(App.data, studentId, Rewards.wordPoints("mcq"));
       });
       App.go("result", {
         reward: saved ? reward : null,

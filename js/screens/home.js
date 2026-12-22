@@ -369,6 +369,8 @@ Screens.home = {
       sub.className = "special-note";
       sub.textContent = note;
       btn.appendChild(sub);
+      var gift = open ? Rewards.giftLabel(App.data, studentId, Rewards.specialGift(App.data, studentId, kind)) : "";
+      if (gift) btn.appendChild(Screens.home.giftBadge(gift, "special-gift"));
       btn.disabled = !open;
       btn.addEventListener("click", function () { Screens.home.startSpecial(kind, message); });
       row.appendChild(btn);
@@ -508,8 +510,22 @@ Screens.home = {
       state = " · 진행 중";
     }
     tile.title = Books.title(book) + (sub ? " · " + sub : "") + " · 단어 " + book.words.length + "개" + state;
+    // 오른쪽 아래 🎁N: 이 과에서 받을 수 있는 진행도 칸 (가장 잘했을 때, U17)
+    var gift = Rewards.giftLabel(App.data, App.data.currentStudentId, Rewards.bookGift(App.data, App.data.currentStudentId, book));
+    if (gift) {
+      tile.className += " has-gift";
+      tile.appendChild(Screens.home.giftBadge(gift, "lesson-gift"));
+    }
     tile.addEventListener("click", function () { App.go("testSelect", { bookId: book.id }); });
     return tile;
+  },
+
+  // 🎁 표시 하나 (시험을 고르기 전에 받을 수 있는 진행도 칸, U17). 예: giftBadge("🎁2", "lesson-gift")
+  giftBadge: function (text, extraClass) {
+    var badge = document.createElement("span");
+    badge.className = "gift-badge" + (extraClass ? " " + extraClass : "");
+    badge.textContent = text;
+    return badge;
   },
 
   // 시험 완료: 어려운 모드 통과 (옛 백백시험 진행은 세지 않는다)
@@ -646,6 +662,8 @@ Screens.home = {
     btn.className = "btn btn-final" + (open ? " btn-primary" : "");
     btn.appendChild(Deco.icon(open ? "crown" : "lock", 26));
     btn.appendChild(document.createTextNode("종합 시험"));
+    var gift = open ? Rewards.giftLabel(App.data, studentId, Rewards.FINAL_POINTS) : "";
+    if (gift) btn.appendChild(Screens.home.giftBadge(gift, "final-gift"));
     btn.disabled = !open;
     btn.addEventListener("click", function () { if (open) App.go("grammarFinal", { grade: grade }); });
     box.appendChild(btn);
@@ -743,6 +761,8 @@ Screens.home = {
       crown.title = "종합 시험 통과";
       open.appendChild(crown);
     }
+    var gift = Rewards.giftLabel(App.data, App.data.currentStudentId, Rewards.unitGift(App.data, App.data.currentStudentId, u.id));
+    if (gift) open.appendChild(Screens.home.giftBadge(gift, "unit-gift"));
     open.title = Books.gradeLabel(u.grade) + " 문법 " + Grammar.unitTitle(u) + " · 개념 카드 보기";
     open.addEventListener("click", function () { App.go("grammarUnit", { unitId: u.id }); });
     row.appendChild(open);
@@ -828,7 +848,8 @@ Screens.home = {
       heading("클리어하면 백업 파일을 저절로 받아요");
       line("단어시험 완료나 문법 ⭐·🏆·👑처럼 클리어하면, 하루 한 번 그날 처음 클리어할 때 백업 파일을 내려받기 폴더에 저절로 받아요.");
       heading("진행도와 선물 뽑기가 생겼어요");
-      line("통과할 때마다 맨 위 막대가 채워지고(하루 " + Rewards.dailyLimitOf(App.data) + "칸까지), " + Rewards.goalOf(App.data) + "칸이 차면 선물 상자가 생겨요. " +
+      line("시험을 통과하면 맨 위 막대가 채워지고(하루 " + Rewards.dailyLimitOf(App.data) + "칸까지), " + Rewards.goalOf(App.data) + "칸이 차면 선물 상자가 생겨요. " +
+        "과 상자와 시험 버튼의 🎁 숫자가 받을 수 있는 칸이에요. " +
         "상자를 열면 캡슐 뽑기로 부모님이 [설정]에서 적은 선물 가운데 하나가 나와요.");
     }
     // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업)는 끝에 한 번만
