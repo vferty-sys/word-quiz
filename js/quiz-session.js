@@ -7,14 +7,15 @@ var QuizSession = (function () {
   }
 
   // 시도의 공통 모양
-  function base(stage, words) {
-    var hearts = Rules.startHearts(words.length, stage);
+  // bonus(없어도 됨): 더 줄 허용 오답·하트 수 (오답 시험·전체 랜덤 시험은 1, U14)
+  function base(stage, words, bonus) {
+    var hearts = Rules.startHearts(words.length, stage, bonus);
     return {
       stage: stage,
       total: words.length,
       questions: [],
       index: 0,
-      allowedWrong: Rules.allowedWrong(words.length, stage),
+      allowedWrong: Rules.allowedWrong(words.length, stage, bonus),
       startHearts: hearts,
       heartsLeft: hearts,
       correctCount: 0,
@@ -28,10 +29,12 @@ var QuizSession = (function () {
 
   // 5지선다 시도를 만든다. 단어 순서는 섞고, 문제마다 A형(영→한)·B형(한→영)을 반반으로 정한다
   // builtins: 내장 단어 오답에 쓸 목록 (BuiltinWords.forGrade(학년)). 없으면 중학 내장 단어
+  // bonus(없어도 됨): 더 줄 허용 오답·하트 수 (U14)
   // 예: 테스트 단어장 10개 → total 10, 하트 2개, 문제마다 { word, direction, prompt, options(5개) }
   //     A형 prompt "run", B형 prompt "달리다, 운영하다"
-  function createMcq(words, rng, builtins) {
-    var session = base("mcq", words);
+  //     오답 시험 30개(bonus 1) → 허용 오답 2개, 하트 3개
+  function createMcq(words, rng, builtins, bonus) {
+    var session = base("mcq", words, bonus);
     session.questions = Random.shuffle(words, rng).map(function (word) {
       var direction = Random.coin(rng) ? "en-ko" : "ko-en";
       return {
@@ -48,8 +51,9 @@ var QuizSession = (function () {
   // Question = { word, direction, prompt, hint, answerText }
   // 예: run 영→한 → { prompt: "run", hint: null, answerText: "달리다, 운영하다" }
   //     big 한→영(테스트 단어장) → { prompt: "큰", hint: "b _ _", answerText: "big" }
-  function createHard(words, rng) {
-    var session = base("hard", words);
+  // bonus(없어도 됨): 더 줄 허용 오답·하트 수 (U14)
+  function createHard(words, rng, bonus) {
+    var session = base("hard", words, bonus);
     session.questions = Random.shuffle(words, rng).map(function (word) {
       var direction = Random.coin(rng) ? "en-ko" : "ko-en";
       var english = direction === "en-ko";

@@ -28,7 +28,8 @@ Screens.hard = (function () {
   function render(container, params) {
     var mode = params.mode || "word";
     var studentId = App.data.currentStudentId;
-    var book = Books.find(App.data, params.bookId);
+    // 단어장, 또는 오답 시험·전체 랜덤 시험 묶음 (U14)
+    var book = SpecialTests.findBook(App.data, params.bookId);
     var screen = el("div", "screen quiz-screen");
 
     if (!book) {
@@ -39,7 +40,7 @@ Screens.hard = (function () {
 
     var bookId = book.id;
     var title = TITLE;
-    var session = QuizSession.createHard(book.words, api.rng);
+    var session = QuizSession.createHard(book.words, api.rng, SpecialTests.bonusOf(book)); // 오답 시험·전체 랜덤 시험은 하트 하나 더 (U14)
     var clock = api.clock;
     var timers = [];
     var active = true;       // 이 화면을 떠나면 false
@@ -278,7 +279,7 @@ Screens.hard = (function () {
       var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
       var saved = App.changeAndSave(function () {
         App.data.attempts.push(attempt);
-        if (passed) Progress.markPassed(Books.find(App.data, bookId), studentId, mode, session.stage);
+        if (passed) Progress.markPassed(SpecialTests.findBook(App.data, bookId), studentId, mode, session.stage);
       });
       App.go("result", {
         bookId: bookId,

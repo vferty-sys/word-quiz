@@ -29,8 +29,15 @@ var Progress = (function () {
   // 단계 목록과 상태 (04 문서 2장 "단계 열림")
   // 예: 진행 없음 → [플래시카드 open, 5지선다 locked, 어려운 모드 locked]
   //     플래시카드 끝 → [passed, open, locked]
+  //     오답 시험·전체 랜덤 시험 묶음(book.special, U14) → 플래시카드 없이 [5지선다 open, 어려운 모드 locked]
   function stages(book, studentId, mode) {
     var p = of(book, studentId)[mode];
+    if (book.special) {
+      return [
+        { stage: "mcq", label: "5지선다", state: stateOf(p.mcqPassed, true) },
+        { stage: "hard", label: "어려운 모드", state: stateOf(p.hardPassed, p.mcqPassed) }
+      ];
+    }
     return [
       { stage: "flashcard", label: "플래시카드", state: stateOf(p.flashcardDone, true) },
       { stage: "mcq", label: "5지선다", state: stateOf(p.mcqPassed, p.flashcardDone) },

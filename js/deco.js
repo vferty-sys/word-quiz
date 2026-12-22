@@ -16,6 +16,9 @@ var Deco = (function () {
     check: '<path d="M5 12.5l4.5 4.5L19 7.5" ' + STROKE + ' stroke-width="3"/>',
     play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
     lock: '<g ' + STROKE + ' stroke-width="2.2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g>',
+    // 오답 시험(다시 하기 화살표)·전체 랜덤 시험(섞기 화살표) (U14)
+    redo: '<g ' + STROKE + ' stroke-width="2.2"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></g>',
+    shuffle: '<g ' + STROKE + ' stroke-width="2.2"><path d="M3 7h4c5 0 5 10 10 10h4"/><path d="M3 17h4c2 0 3-1.5 4-3.5"/><path d="M13 9.5c1-2 2-2.5 4-2.5h4"/><path d="M18 4l3 3-3 3M18 14l3 3-3 3"/></g>',
     // 고난이도 통과(U6) 트로피: 컵 · 손잡이 · 받침 (코드로 그린 도형)
     trophy: '<g stroke="#8A5A0B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">' +
       '<path d="M7.5 6H4.5v1.2a3.6 3.6 0 0 0 3.6 3.6M16.5 6h3v1.2a3.6 3.6 0 0 1-3.6 3.6" fill="none"/>' +

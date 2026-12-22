@@ -22,7 +22,8 @@ Screens.mcq = (function () {
   function render(container, params) {
     var mode = params.mode || "word";
     var studentId = App.data.currentStudentId;
-    var book = Books.find(App.data, params.bookId);
+    // 단어장, 또는 오답 시험·전체 랜덤 시험 묶음 (U14)
+    var book = SpecialTests.findBook(App.data, params.bookId);
     var screen = el("div", "screen quiz-screen");
 
     if (!book) {
@@ -35,7 +36,8 @@ Screens.mcq = (function () {
     var wasPassed = Progress.of(book, studentId)[mode].mcqPassed;
     var title = TITLE;
     // 고1~고3 단어장은 고등 내장 단어에서 오답 보기를 고른다 (04 문서 7장, U11)
-    var session = QuizSession.createMcq(book.words, api.rng, BuiltinWords.forGrade(book.grade));
+    // 오답 시험·전체 랜덤 시험은 뽑은 단어의 학년대로, 하트는 하나 더 (U14)
+    var session = QuizSession.createMcq(book.words, api.rng, SpecialTests.builtinsFor(book), SpecialTests.bonusOf(book));
     var clock = api.clock;
     var timers = [];
     var active = true;   // 이 화면을 떠나면 false (남은 예약이 움직이지 않게)
@@ -172,7 +174,7 @@ Screens.mcq = (function () {
       var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
       var saved = App.changeAndSave(function () {
         App.data.attempts.push(attempt);
-        if (passed) Progress.markPassed(Books.find(App.data, bookId), studentId, mode, "mcq");
+        if (passed) Progress.markPassed(SpecialTests.findBook(App.data, bookId), studentId, mode, "mcq");
       });
       App.go("result", {
         bookId: bookId,

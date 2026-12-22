@@ -46,7 +46,7 @@ var Records = (function () {
       .filter(function (a) {
         if (!shown(a)) return false;
         if (f === "all") return true;
-        if (f === "deleted") return !Books.find(data, a.bookId);
+        if (f === "deleted") return !Books.find(data, a.bookId) && !SpecialTests.isId(a.bookId);
         return a.bookId === f;
       })
       .slice()
@@ -59,7 +59,7 @@ var Records = (function () {
         return {
           attempt: a,
           when: dateLabel(a.endedAt),
-          bookName: book ? Books.title(book) : DELETED_BOOK,
+          bookName: bookNameOf(book, a.bookId),
           examLabel: EXAM_LABEL[a.mode] || EXAM_LABEL.word,
           stageLabel: STAGE_LABEL[a.stage] || a.stage,
           passed: a.result === "pass",
@@ -68,10 +68,18 @@ var Records = (function () {
       });
   }
 
+  // 기록의 단어장 이름: 단어장이면 "중1 3과", 오답 시험·전체 랜덤 시험(U14)이면 그 이름, 지운 단어장이면 (삭제된 단어장)
+  // 예: bookNameOf(null, "special-wrong") → "오답 시험", bookNameOf(null, "b1") → "(삭제된 단어장)"
+  function bookNameOf(book, bookId) {
+    if (book) return Books.title(book);
+    return SpecialTests.isId(bookId) ? SpecialTests.nameOf(bookId) : DELETED_BOOK;
+  }
+
   // 기록 화면의 단어장 고르기: 모든 단어장 + 지금 단어장 + 지운 단어장의 (보이는) 기록이 있으면 (삭제된 단어장)
   // 단어장 순서(U2): 학년 순 → 과 번호 순 → 과 없는 단어장은 그 학년 끝에 이름순. 보이는 이름은 Books.title("중1 3과")
   // 이름이 같은 단어장이 여럿이면(과 없는 단어장끼리 등) 만든 날짜·시각을 붙여 구별한다
   // 예: 중1 [3과, 1과, 기초], 지운 단어장 기록 있음 → [모든 단어장, 중1 1과, 중1 3과, 기초, (삭제된 단어장)]
+  //     오답 시험 기록 있음(U14) → [모든 단어장, …단어장, 오답 시험, (삭제된 단어장)]
   //     과 없는 "백백 1회"가 둘 → [모든 단어장, 백백 1회 (11월 1일 15:30 만듦), 백백 1회 (11월 5일 09:05 만듦)]
   function bookOptions(data) {
     var options = [{ value: "all", label: "모든 단어장" }];
@@ -93,7 +101,16 @@ var Records = (function () {
         var made = titleCount[t] > 1 && b.createdAt ? " (" + dateLabel(b.createdAt) + " 만듦)" : "";
         options.push({ value: b.id, label: t + made });
       });
-    var hasDeleted = data.attempts.some(function (a) { return shown(a) && !Books.find(data, a.bookId); });
+    // 오답 시험·전체 랜덤 시험(U14): 기록이 있으면 단어장 다음에
+    SpecialTests.ORDER.forEach(function (kind) {
+      var id = SpecialTests.KINDS[kind].id;
+      if (data.attempts.some(function (a) { return shown(a) && a.bookId === id; })) {
+        options.push({ value: id, label: SpecialTests.KINDS[kind].name });
+      }
+    });
+    var hasDeleted = data.attempts.some(function (a) {
+      return shown(a) && !Books.find(data, a.bookId) && !SpecialTests.isId(a.bookId);
+    });
     if (hasDeleted) options.push({ value: "deleted", label: DELETED_BOOK });
     return options;
   }

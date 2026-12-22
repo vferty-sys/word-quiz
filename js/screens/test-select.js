@@ -3,6 +3,7 @@
 // 오른쪽에는 안내 친구가 지금 할 단계를 알려 준다 (Claude Design 캔버스 "시험 선택")
 // 열렸어도 그 화면이 없거나 그 시험을 아직 지원하지 않으면 "(준비 중)"을 붙이고 누를 수 없게 한다.
 // 백백시험 카드와 [같은 뜻 묶음 고치기]는 U1(2026-12-18 백백시험 폐기)에 없앴다
+// 오답 시험·전체 랜덤 시험(U14)도 이 화면: 단계는 [5지선다] [어려운 모드]만, [고치기]·클리어 기록·[별 초기화] 대신 뽑은 단어 안내
 
 Screens.testSelect = (function () {
   var ICON = { open: "play", locked: "lock", passed: "check" };       // 단계 상태 아이콘 (js/deco.js)
@@ -15,6 +16,12 @@ Screens.testSelect = (function () {
     hard: "5지선다 통과! 마지막은 어려운 모드야. 직접 써 보자!"
   };
   var ALL_DONE = "다 끝냈어! 별 초기화를 하면 처음부터 다시 연습할 수 있어.";
+  // 오답 시험·전체 랜덤 시험의 안내 친구 말 (U14)
+  var SPECIAL_GUIDE = {
+    mcq: "모든 학년 단어에서 골랐어! 5지선다부터 해 보자. 하트가 하나 더 있어.",
+    hard: "5지선다 통과! 마지막은 어려운 모드야. 직접 써 보자!"
+  };
+  var SPECIAL_DONE = "다 끝냈어! 새 단어로 뽑아서 또 해 보자.";
 
   // 받침이 있으면 "을", 없으면 "를"
   function objectParticle(word) {
@@ -104,6 +111,34 @@ Screens.testSelect = (function () {
 
   var RESET_CONFIRM = "이 단어장의 별과 단계 통과를 처음으로 돌릴까요?\n클리어한 날짜 기록은 그대로 남아요.";
 
+  // 오답 시험·전체 랜덤 시험의 뽑은 단어 안내 (U14): 클리어 기록 자리에
+  // "단어 30개 · 하트 3개 (보통보다 하나 더)" + 학년별 수 "중1 12개 · 중2 18개"
+  // 어려운 모드까지 통과했으면 [새 단어로 뽑기]
+  function specialInfoBox(book) {
+    var studentId = App.data.currentStudentId;
+    var box = el("div", "clear-box special-info");
+    box.id = "special-info";
+    box.appendChild(el("h2", "", "뽑은 단어"));
+    var hearts = Rules.startHearts(book.words.length, "mcq", SpecialTests.bonusOf(book));
+    var count = el("p", "special-count", "단어 " + book.words.length + "개 · 하트 " + hearts + "개 (보통보다 하나 더)");
+    count.id = "special-count";
+    box.appendChild(count);
+    var grades = el("p", "special-grades", SpecialTests.gradeText(book));
+    grades.id = "special-grades";
+    box.appendChild(grades);
+    box.appendChild(el("p", "special-when", Records.dateLabel(book.createdAt) + "에 뽑았어요"));
+    if (SpecialTests.completed(book, studentId)) {
+      var message = el("p", "message-error");
+      message.id = "special-again-message";
+      var again = el("button", "btn btn-primary btn-small", "새 단어로 뽑기");
+      again.id = "btn-special-redraw";
+      again.addEventListener("click", function () { Screens.home.startSpecial(book.special, message); });
+      box.appendChild(again);
+      box.appendChild(message);
+    }
+    return box;
+  }
+
   // 오른쪽 안내 친구: 말풍선 + 얼굴 + 이름 + 단계 점 (통과 초록 · 지금 주황 · 남은 회색)
   function guideBox(book, info) {
     var stages = Progress.stages(book, App.data.currentStudentId, info.mode);
@@ -114,7 +149,9 @@ Screens.testSelect = (function () {
 
     var box = el("aside", "select-guide");
     box.id = "select-guide";
-    var talk = Deco.bubble(allDone ? ALL_DONE : (GUIDE[nowIndex >= 0 ? stages[nowIndex].stage : ""] || ALL_DONE), "guide-bubble");
+    var guide = book.special ? SPECIAL_GUIDE : GUIDE;
+    var done = book.special ? SPECIAL_DONE : ALL_DONE;
+    var talk = Deco.bubble(allDone ? done : (guide[nowIndex >= 0 ? stages[nowIndex].stage : ""] || done), "guide-bubble");
     box.appendChild(talk);
     box.appendChild(Deco.face(who, 200));
     box.appendChild(el("p", "guide-name", Cheer.FRIENDS[who].name));
@@ -132,7 +169,7 @@ Screens.testSelect = (function () {
 
   function render(container, params) {
     var screen = el("div", "screen");
-    var book = Books.find(App.data, params.bookId);
+    var book = SpecialTests.findBook(App.data, params.bookId); // 단어장, 또는 오답 시험·전체 랜덤 시험 묶음 (U14)
 
     var homeBtn = el("button", "btn btn-icon");
     homeBtn.appendChild(Deco.icon("back", 20));
@@ -155,8 +192,8 @@ Screens.testSelect = (function () {
     var heading = el("h1", "select-title", Books.title(book) + " ");
     heading.appendChild(el("span", "select-exam", "· " + info.title));
     topBar.appendChild(heading);
-    // 홈의 과 상자에는 [고치기]가 없어서 여기에 둔다
-    if (Object.prototype.hasOwnProperty.call(Screens, "bookEdit")) {
+    // 홈의 과 상자에는 [고치기]가 없어서 여기에 둔다 (오답 시험·전체 랜덤 시험은 고칠 단어장이 없다)
+    if (!book.special && Object.prototype.hasOwnProperty.call(Screens, "bookEdit")) {
       var editBtn = el("button", "btn btn-edit", "고치기");
       editBtn.id = "btn-edit-book";
       editBtn.addEventListener("click", function () { App.go("bookEdit", { bookId: book.id }); });
@@ -176,7 +213,7 @@ Screens.testSelect = (function () {
     var cards = el("div", "mode-cards");
     cards.appendChild(modeCard(book, info));
     main.appendChild(cards);
-    main.appendChild(clearBox(book));
+    main.appendChild(book.special ? specialInfoBox(book) : clearBox(book));
     layout.appendChild(main);
     layout.appendChild(guideBox(book, info));
     screen.appendChild(layout);

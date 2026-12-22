@@ -26,15 +26,17 @@ var Rules = (function () {
 
   // 단계별 허용 오답 수 (5지선다·어려운 모드 같음)
   // stage: "mcq"(5지선다) | "hard"(어려운 모드)
+  // bonus(없어도 됨): 더 줄 개수. 오답 시험·전체 랜덤 시험은 1 (U14, 04 문서 2장)
   // 예: allowedWrong(30, "mcq") → 1, allowedWrong(31, "mcq") → 2, allowedWrong(31, "hard") → 2
-  function allowedWrong(wordCount, stage) {
-    return wordCount <= 30 ? 1 : 2;
+  //     allowedWrong(30, "mcq", 1) → 2
+  function allowedWrong(wordCount, stage, bonus) {
+    return (wordCount <= 30 ? 1 : 2) + (bonus > 0 ? bonus : 0);
   }
 
   // 처음 하트 수 = 허용 오답 + 1 (하트는 남은 목숨. 다 없어지면 실패)
-  // 예: startHearts(10, "mcq") → 2, startHearts(31, "mcq") → 3
-  function startHearts(wordCount, stage) {
-    return allowedWrong(wordCount, stage) + 1;
+  // 예: startHearts(10, "mcq") → 2, startHearts(31, "mcq") → 3, startHearts(30, "mcq", 1) → 3
+  function startHearts(wordCount, stage, bonus) {
+    return allowedWrong(wordCount, stage, bonus) + 1;
   }
 
   return {

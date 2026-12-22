@@ -32,6 +32,8 @@ Screens.home = {
 
   // 오늘 (테스트에서 바꿔 끼울 수 있다)
   now: function () { return new Date(); },
+  // 전체 랜덤 시험에서 단어를 뽑을 때 쓰는 난수 (테스트에서 바꿔 끼울 수 있다, U14)
+  rng: Math.random,
 
   // 홈 백업 안내 (05 문서 1장): { text, warn(노란 상자) } 또는 null(안내 없음)
   // 예: 단어장 있음 + 백업 없음 → { "아직 백업한 적이 없어요. …", warn: true }
@@ -241,6 +243,7 @@ Screens.home = {
     summary.textContent = Screens.home.summary(App.data, grade);
     column.appendChild(summary);
     if (Object.prototype.hasOwnProperty.call(Screens, "csvImport")) column.appendChild(Screens.home.csvRow(grade));
+    column.appendChild(Screens.home.specialBox());
 
     var others = Screens.home.otherBooks(App.data, grade);
     if (others.length > 0) {
@@ -254,6 +257,83 @@ Screens.home = {
       column.appendChild(list);
     }
     return column;
+  },
+
+  // 과 상자 아래 새 칸 (U14, 02 문서 "오답 시험·전체 랜덤 시험"): 학년 탭과 상관없이 모든 학년 1~40과 단어로 보는 시험 2개
+  // 버튼 아래 작은 글: 보던 묶음이 있으면 "이어서 하기 · 단어 30개 · 어려운 모드 차례",
+  //   없으면 "틀린 단어 12개 · 많이 틀린 순 12개" / "1~40과 단어 245개 · 무작위 30개"
+  //   쓸 단어가 5개보다 적으면 누를 수 없고 "틀린 단어가 5개 이상 있어야 해요"
+  specialBox: function () {
+    var studentId = App.data.currentStudentId;
+    var box = document.createElement("section");
+    box.id = "special-box";
+    box.className = "special-box";
+    var title = document.createElement("h3");
+    title.className = "special-title";
+    title.textContent = "모든 학년 단어로 보는 시험";
+    box.appendChild(title);
+    var row = document.createElement("div");
+    row.className = "special-row";
+    var message = document.createElement("p");
+    message.id = "special-message";
+    message.className = "special-message message-error";
+    SpecialTests.ORDER.forEach(function (kind) {
+      var info = SpecialTests.KINDS[kind];
+      var set = SpecialTests.current(App.data, studentId, kind);
+      var going = !!set && !SpecialTests.completed(set, studentId);
+      var n = SpecialTests.count(App.data, kind);
+      var size = Math.min(n, SpecialTests.SIZE);
+      var open = going || n >= SpecialTests.MIN;
+      var note;
+      if (going) {
+        var mcqDone = Progress.of(set, studentId).word.mcqPassed;
+        note = "이어서 하기 · 단어 " + set.words.length + "개 · " + (mcqDone ? "어려운 모드" : "5지선다") + " 차례";
+      } else if (!open) {
+        note = info.empty;
+      } else if (kind === "wrong") {
+        note = "틀린 단어 " + n + "개 · 많이 틀린 순 " + size + "개";
+      } else {
+        note = "1~40과 단어 " + n + "개 · 무작위 " + size + "개";
+      }
+      var btn = document.createElement("button");
+      btn.id = "btn-special-" + kind;
+      btn.className = "btn special-btn" + (open ? "" : " locked") + (going ? " going" : "");
+      btn.setAttribute("data-kind", kind);
+      btn.appendChild(Deco.icon(open ? (kind === "wrong" ? "redo" : "shuffle") : "lock", 24));
+      var name = document.createElement("span");
+      name.className = "special-name";
+      name.textContent = info.name;
+      btn.appendChild(name);
+      var sub = document.createElement("span");
+      sub.className = "special-note";
+      sub.textContent = note;
+      btn.appendChild(sub);
+      btn.disabled = !open;
+      btn.addEventListener("click", function () { Screens.home.startSpecial(kind, message); });
+      row.appendChild(btn);
+    });
+    box.appendChild(row);
+    box.appendChild(message);
+    return box;
+  },
+
+  // 오답 시험·전체 랜덤 시험을 시작한다 (U14): 보던 묶음이 있으면 그것, 없거나 어려운 모드까지 통과했으면 새로 뽑아 저장하고
+  // 시험 선택 화면(S3)으로. 뽑을 단어가 모자라거나 저장하지 못하면 message에 안내
+  startSpecial: function (kind, message) {
+    var set = null;
+    var saved = App.changeAndSave(function () {
+      set = SpecialTests.start(App.data, App.data.currentStudentId, kind, Screens.home.rng, Screens.home.now().toISOString());
+    });
+    if (!set) {
+      if (message) message.textContent = SpecialTests.KINDS[kind].empty;
+      return false;
+    }
+    if (!saved) {
+      if (message) message.textContent = App.saveFailMessage();
+      return false;
+    }
+    App.go("testSelect", { bookId: set.id });
+    return true;
   },
 
   // 요약 줄 아래 CSV 줄 (U3, 07 문서 5장): [CSV로 한 번에 넣기] → S14, CSV로 내보내기 [중1](보는 학년) [전체]
@@ -620,6 +700,7 @@ Screens.home = {
   //            clash(U2 과 번호가 겹쳐 그 밖의 단어장으로 간 단어장), grammar(U4 문법 칸을 더함, 저장된 자료를 바꿀 때만),
   //            advanced(U6 문법 고난이도가 생김, version 3 자료를 바꿀 때만),
   //            final(U8 문법 종합 시험이 생김, version 3·4 자료를 바꿀 때만),
+  //            special(U14 오답 시험·전체 랜덤 시험이 생김, version 1~5 자료를 바꿀 때만),
   //            rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
@@ -670,8 +751,13 @@ Screens.home = {
         Grammar.FINAL_TOTAL + "문제를 볼 수 있어요. " + Grammar.FINAL_PASS_SCORE +
         "점 이상이면 그 단원들에 👑를 받아요. 단어장·문법 점수·⭐·🏆·기록은 그대로예요.");
     }
-    // 저장 모양이 바뀌는 안내(문법·고난이도·종합)는 끝에 한 번만
-    if (notice.grammar || notice.advanced || notice.final) {
+    if (notice.special) {
+      heading("오답 시험·전체 랜덤 시험이 생겼어요");
+      line("단어시험 칸의 과 상자 아래에 [오답 시험]과 [전체 랜덤 시험]이 생겼어요. 모든 학년 1~40과 단어에서 " +
+        SpecialTests.SIZE + "개를 골라 5지선다와 어려운 모드로 봐요. 단어장·진행(⭐)·기록은 그대로예요.");
+    }
+    // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험)는 끝에 한 번만
+    if (notice.grammar || notice.advanced || notice.final || notice.special) {
       line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");

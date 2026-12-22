@@ -55,7 +55,8 @@ Screens.result = (function () {
   }
 
   function render(container, params) {
-    var book = Books.find(App.data, params.bookId);
+    var book = SpecialTests.findBook(App.data, params.bookId); // 단어장, 또는 오답 시험·전체 랜덤 시험 묶음 (U14)
+    var special = !!(book && book.special);
     var timer = null; // 칭찬 층을 지우는 예약 (화면을 떠나면 지운다)
     var cheer = null; // 칭찬 친구들 (시험 완료 때는 차례로 말하는 예약이 있다)
     function leave(screenName, screenParams) {
@@ -92,15 +93,21 @@ Screens.result = (function () {
 
     if (completed) {
       // 금색 배지 "★ 단어시험 완료" + "단어장 이름 · N번째 클리어 · 12월 13일"
+      // 오답 시험·전체 랜덤 시험(U14): "★ 오답 시험 완료" + "단어 30개 · 다음에는 새 단어로 뽑아요" (단어장 클리어 날짜에 넣지 않는다)
       var complete = el("p", "result-complete result-badge");
       complete.id = "result-complete";
       complete.appendChild(Deco.icon("star", 28));
-      complete.appendChild(document.createTextNode(done.text));
+      complete.appendChild(document.createTextNode(special ? book.name + " 완료" : done.text));
       complete.classList.add("complete-pulse");
       box.appendChild(complete);
-      var clears = Records.clearDates(App.data, book, App.data.currentStudentId).length;
-      var info = el("p", "result-clear-info",
-        Books.title(book) + " · " + Math.max(clears, 1) + "번째 클리어 · " + Records.dayLabel(new Date().toISOString()));
+      var infoText;
+      if (special) {
+        infoText = "단어 " + book.words.length + "개 · 다음에는 새 단어로 뽑아요";
+      } else {
+        var clears = Records.clearDates(App.data, book, App.data.currentStudentId).length;
+        infoText = Books.title(book) + " · " + Math.max(clears, 1) + "번째 클리어 · " + Records.dayLabel(new Date().toISOString());
+      }
+      var info = el("p", "result-clear-info", infoText);
       info.id = "result-clear-info";
       box.appendChild(info);
     }
@@ -156,7 +163,21 @@ Screens.result = (function () {
     var nextScreen = next || null;
     var actions = el("div", "actions");
     // 시험 완료: [다음 과 하러 가기] (아직 완료 안 한 다음 과)
-    var nextBook = completed ? api.nextLesson(App.data, book) : null;
+    var nextBook = completed && !special ? api.nextLesson(App.data, book) : null;
+    // 오답 시험·전체 랜덤 시험을 다 끝냈으면 [새 단어로 다시 하기] (새로 뽑아 시험 선택으로, U14)
+    if (completed && special) {
+      var againBtn = el("button", "btn btn-primary", "새 단어로 다시 하기");
+      againBtn.id = "btn-special-again";
+      var againMessage = el("p", "message-error");
+      againMessage.id = "special-again-message";
+      againBtn.addEventListener("click", function () {
+        if (timer !== null) api.clock.clear(timer);
+        if (cheer) cheer.stop();
+        Sound.stop();
+        if (!Screens.home.startSpecial(book.special, againMessage)) box.appendChild(againMessage);
+      });
+      actions.appendChild(againBtn);
+    }
     if (nextBook) {
       var nextLessonBtn = el("button", "btn btn-primary", "다음 과 하러 가기");
       nextLessonBtn.id = "btn-next-lesson";

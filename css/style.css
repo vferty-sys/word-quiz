@@ -2346,6 +2346,97 @@ h2 {
   display: none;
 }
 
+/* ===== U14: 오답 시험·전체 랜덤 시험 (02 문서) ===== */
+/* 홈: 과 상자·CSV 줄 아래 새 칸 */
+.special-box {
+  margin: 20px 0 0;
+  padding: 16px 18px 18px;
+  background: var(--color-primary-soft);
+  border: 1.5px solid #ecc3b0;
+  border-radius: 18px;
+}
+
+.special-title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: var(--color-primary-dark);
+}
+
+.special-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn.special-btn {
+  flex: 1 1 220px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 2px;
+  margin: 0;
+  padding: 14px 18px;
+  text-align: left;
+  color: var(--color-primary-dark);
+  border-color: #e3a98f;
+}
+
+.btn.special-btn .icon {
+  grid-row: 1 / span 2;
+}
+
+.special-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.special-note {
+  font-size: 18px;
+  color: #6b675e;
+  word-break: keep-all;
+}
+
+.btn.special-btn.going {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.18);
+}
+
+.btn.special-btn.locked {
+  color: #8b877d;
+  border-style: dashed;
+}
+
+.special-message {
+  margin: 8px 0 0;
+  font-size: 18px;
+}
+
+.special-message:empty {
+  display: none;
+}
+
+/* 시험 선택: 클리어 기록 자리의 뽑은 단어 안내 */
+.special-info p {
+  margin: 0 0 6px;
+}
+
+.special-count {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.special-grades,
+.special-when {
+  font-size: 19px;
+  color: #5f5c55;
+}
+
+.special-info .btn {
+  margin: 8px 0 0;
+}
+
 /* S14 CSV 가져오기 */
 .csv-intro .hint {
   word-break: keep-all;
