@@ -9,6 +9,8 @@
 
 Screens.hard = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
+  // 오답 시험·전체 랜덤 시험은 그만하면 뽑은 단어를 버리고 새로 뽑는다 (U14, 2026-12-22 부모님 결정)
+  var QUIT_CONFIRM_SPECIAL = QUIT_CONFIRM + "\n그만하면 새 단어로 다시 뽑아요.";
   var DELAY = 800;     // 정답 뒤 넘어가기까지
   var MAX_WAIT = 2000; // 발음이 끝나지 않아도 넘어가는 때
   var OK_GUARD = 700;  // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다 (정답을 보도록, 사용자 결정)
@@ -315,14 +317,24 @@ Screens.hard = (function () {
       else input.focus();
     }
 
+    // [그만하기] 뒤: 단어장은 시험 선택으로. 오답 시험·전체 랜덤 시험은 뽑은 단어를 버리고 새로 뽑아 시험 선택으로
+    // (새로 뽑지 못하거나 저장하지 못하면 홈으로)
+    function leaveAfterQuit() {
+      if (!book.special) {
+        App.go("testSelect", { bookId: bookId });
+        return;
+      }
+      if (!Screens.home.startSpecial(book.special, null, true)) App.go("home");
+    }
+
     quitBtn.addEventListener("click", function () {
-      if (!App.confirm(QUIT_CONFIRM)) {
+      if (!App.confirm(book.special ? QUIT_CONFIRM_SPECIAL : QUIT_CONFIRM)) {
         refocus();
         return;
       }
       stopAll();
       Sound.stop();
-      App.go("testSelect", { bookId: bookId });
+      leaveAfterQuit();
     });
 
     showQuestion();

@@ -149,12 +149,27 @@ var SpecialTests = (function () {
     return !!set && Progress.of(set, studentId).word.hardPassed === true;
   }
 
-  // 시험을 시작한다: 보던 묶음이 있고 아직 어려운 모드를 통과하지 않았으면 그것을, 아니면 새로 뽑아 저장한다
+  // 이어서 할 묶음인지: 5지선다는 통과했고 어려운 모드는 아직. 뽑은 단어는 이때만 남긴다 (2026-12-22 부모님 결정)
+  // 예: 5지선다만 통과 → true / 막 뽑았거나 5지선다를 아직 통과 못 함 → false / 어려운 모드까지 통과 → false
+  function going(set, studentId) {
+    if (!set) return false;
+    var p = Progress.of(set, studentId).word;
+    return p.mcqPassed === true && p.hardPassed !== true;
+  }
+
+  // 묶음을 버린다: 시험 중 [그만하기]를 누르면 다음에는 새 단어로 뽑는다 (2026-12-22 부모님 결정)
+  // 자료(data)를 바꾸므로 App.changeAndSave 안에서 부른다. 예: discard(data, "s1", "random") → specialTests.s1.random = null
+  function discard(data, studentId, kind) {
+    var mine = data.specialTests && data.specialTests[studentId];
+    if (mine && mine[kind]) mine[kind] = null;
+  }
+
+  // 시험을 시작한다: 이어서 할 묶음(5지선다 통과, 어려운 모드 차례)이면 그것을, 아니면 새로 뽑아 저장한다
   // 자료(data)를 바꾸므로 App.changeAndSave 안에서 부른다. 후보가 MIN개보다 적어 뽑지 못하면 null (자료는 그대로)
-  // 예: 처음 → 새로 뽑음 / 5지선다만 통과한 묶음 → 그 묶음 / 어려운 모드 통과한 묶음 → 새로 뽑음
+  // 예: 처음 → 새로 뽑음 / 5지선다를 아직 통과 못 한 묶음 → 새로 뽑음 / 5지선다만 통과한 묶음 → 그 묶음 / 어려운 모드 통과한 묶음 → 새로 뽑음
   function start(data, studentId, kind, rng, nowIso) {
     var set = current(data, studentId, kind);
-    if (set && !completed(set, studentId)) return set;
+    if (going(set, studentId)) return set;
     var words = draw(data, kind, rng);
     if (words.length < MIN) return null;
     if (!data.specialTests || typeof data.specialTests !== "object") data.specialTests = {};
@@ -221,6 +236,8 @@ var SpecialTests = (function () {
     draw: draw,
     current: current,
     completed: completed,
+    going: going,
+    discard: discard,
     start: start,
     find: find,
     findBook: findBook,

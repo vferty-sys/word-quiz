@@ -114,7 +114,8 @@ Screens.testSelect = (function () {
   // 오답 시험·전체 랜덤 시험의 뽑은 단어 안내 (U14): 클리어 기록 자리에
   // "단어 30개 · 하트 3개 (보통보다 하나 더)" + 학년별 수 "중1 12개 · 중2 18개"
   // 어려운 모드까지 통과했으면 [새 단어로 뽑기]
-  function specialInfoBox(book) {
+  // redrawn: 시험 중 [그만하기]로 새로 뽑아 왔으면 true → "그만해서 새 단어로 다시 뽑았어요" (2026-12-22 부모님 결정)
+  function specialInfoBox(book, redrawn) {
     var studentId = App.data.currentStudentId;
     var box = el("div", "clear-box special-info");
     box.id = "special-info";
@@ -127,6 +128,11 @@ Screens.testSelect = (function () {
     grades.id = "special-grades";
     box.appendChild(grades);
     box.appendChild(el("p", "special-when", Records.dateLabel(book.createdAt) + "에 뽑았어요"));
+    if (redrawn) {
+      var redrawnNote = el("p", "special-redrawn", "그만해서 새 단어로 다시 뽑았어요");
+      redrawnNote.id = "special-redrawn";
+      box.appendChild(redrawnNote);
+    }
     if (SpecialTests.completed(book, studentId)) {
       var message = el("p", "message-error");
       message.id = "special-again-message";
@@ -213,7 +219,7 @@ Screens.testSelect = (function () {
     var cards = el("div", "mode-cards");
     cards.appendChild(modeCard(book, info));
     main.appendChild(cards);
-    main.appendChild(book.special ? specialInfoBox(book) : clearBox(book));
+    main.appendChild(book.special ? specialInfoBox(book, params.redrawn === true) : clearBox(book));
     layout.appendChild(main);
     layout.appendChild(guideBox(book, info));
     screen.appendChild(layout);

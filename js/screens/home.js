@@ -280,14 +280,13 @@ Screens.home = {
     SpecialTests.ORDER.forEach(function (kind) {
       var info = SpecialTests.KINDS[kind];
       var set = SpecialTests.current(App.data, studentId, kind);
-      var going = !!set && !SpecialTests.completed(set, studentId);
+      var going = SpecialTests.going(set, studentId); // 5지선다 통과, 어려운 모드 차례일 때만 이어서 한다
       var n = SpecialTests.count(App.data, kind);
       var size = Math.min(n, SpecialTests.SIZE);
       var open = going || n >= SpecialTests.MIN;
       var note;
       if (going) {
-        var mcqDone = Progress.of(set, studentId).word.mcqPassed;
-        note = "이어서 하기 · 단어 " + set.words.length + "개 · " + (mcqDone ? "어려운 모드" : "5지선다") + " 차례";
+        note = "이어서 하기 · 단어 " + set.words.length + "개 · 어려운 모드 차례";
       } else if (!open) {
         note = info.empty;
       } else if (kind === "wrong") {
@@ -317,11 +316,13 @@ Screens.home = {
     return box;
   },
 
-  // 오답 시험·전체 랜덤 시험을 시작한다 (U14): 보던 묶음이 있으면 그것, 없거나 어려운 모드까지 통과했으면 새로 뽑아 저장하고
+  // 오답 시험·전체 랜덤 시험을 시작한다 (U14): 이어서 할 묶음(5지선다 통과, 어려운 모드 차례)이면 그것, 아니면 새로 뽑아 저장하고
   // 시험 선택 화면(S3)으로. 뽑을 단어가 모자라거나 저장하지 못하면 message에 안내
-  startSpecial: function (kind, message) {
+  // fresh: 시험 중 [그만하기]를 눌렀을 때 true. 보던 묶음을 버리고 새로 뽑는다 (2026-12-22 부모님 결정)
+  startSpecial: function (kind, message, fresh) {
     var set = null;
     var saved = App.changeAndSave(function () {
+      if (fresh) SpecialTests.discard(App.data, App.data.currentStudentId, kind);
       set = SpecialTests.start(App.data, App.data.currentStudentId, kind, Screens.home.rng, Screens.home.now().toISOString());
     });
     if (!set) {
@@ -332,7 +333,7 @@ Screens.home = {
       if (message) message.textContent = App.saveFailMessage();
       return false;
     }
-    App.go("testSelect", { bookId: set.id });
+    App.go("testSelect", fresh ? { bookId: set.id, redrawn: true } : { bookId: set.id });
     return true;
   },
 

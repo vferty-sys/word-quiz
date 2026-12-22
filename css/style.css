@@ -2433,6 +2433,13 @@ h2 {
   color: #5f5c55;
 }
 
+/* 시험 중 [그만하기]로 새로 뽑아 왔을 때 한 줄 */
+.special-redrawn {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
 .special-info .btn {
   margin: 8px 0 0;
 }
