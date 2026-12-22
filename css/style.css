@@ -4424,3 +4424,18 @@ h2 {
     animation: none;
   }
 }
+
+/* 진행도 하루 한도 (U17) */
+.reward-today {
+  font-size: 20px;
+  color: var(--color-muted);
+}
+
+.reward-today.full {
+  color: var(--color-primary-dark);
+  font-weight: bold;
+}
+
+.result-reward.result-reward-full {
+  color: var(--color-muted);
+}

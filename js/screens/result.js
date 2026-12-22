@@ -62,12 +62,21 @@ Screens.result = (function () {
   // reward: Rewards.earn 결과 { added, left, newBoxes, boxes }, autoBackup: 내려받은 파일 이름
   // 예: { added: 2, left: 4, newBoxes: 0 } → "🎁 진행도 +2칸 · 선물까지 4칸 남았어요"
   //     { added: 1, newBoxes: 1 } → "🎁 진행도 +1칸 · 선물 상자가 생겼어요! 홈에서 열어 보세요"
+  // 예: +2칸 → "🎁 진행도 +2칸 · 선물까지 15칸 남았어요"
+  //     하루 한도에 걸려 +1칸만 → "🎁 진행도 +1칸 · 오늘 한도 10칸을 다 채웠어요 · 선물까지 …"
+  //     한도를 이미 다 채움 → "🎁 오늘 진행도 10칸을 다 채웠어요. 내일 또 채워요!"
   function extraLines(reward, autoBackup) {
     var out = [];
-    if (reward && reward.added > 0) {
-      var r = el("p", "result-reward" + (reward.newBoxes > 0 ? " result-reward-box" : ""),
-        "🎁 진행도 +" + reward.added + "칸 · " +
-        (reward.newBoxes > 0 ? "선물 상자가 생겼어요! 홈에서 열어 보세요" : "선물까지 " + reward.left + "칸 남았어요"));
+    if (reward && (reward.added > 0 || reward.capped)) {
+      var text;
+      if (reward.added === 0) {
+        text = "🎁 오늘 진행도 " + reward.limit + "칸을 다 채웠어요. 내일 또 채워요!";
+      } else {
+        text = "🎁 진행도 +" + reward.added + "칸 · " +
+          (reward.capped ? "오늘 한도 " + reward.limit + "칸을 다 채웠어요 · " : "") +
+          (reward.newBoxes > 0 ? "선물 상자가 생겼어요! 홈에서 열어 보세요" : "선물까지 " + reward.left + "칸 남았어요");
+      }
+      var r = el("p", "result-reward" + (reward.newBoxes > 0 ? " result-reward-box" : "") + (reward.added === 0 ? " result-reward-full" : ""), text);
       r.id = "result-reward";
       out.push(r);
     }

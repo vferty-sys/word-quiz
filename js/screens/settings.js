@@ -6,7 +6,7 @@
 //   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
 // 문법 출제 기록 초기화 (U4, 08 문서 4장 7): 단원 하나 또는 모든 단원. 점수·⭐·오답노트·시험 기록은 그대로
 // 선물 뽑기 (U17, 05 문서 "진행도·선물 뽑기"): 선물 상자까지 칸(5~100), 선물 이름 4~8칸 [저장],
-//   받은 선물 목록과 [줬어요] (꽝은 줄 것이 없어 버튼이 없다)
+//   하루에 채울 수 있는 칸(1~50, 처음 10), 받은 선물 목록과 [줬어요] (꽝은 줄 것이 없어 버튼이 없다)
 
 Screens.settings = (function () {
   var OFF_CONFIRM = "AI 채점 도우미를 끌까요? 저장한 주소와 비밀번호가 이 브라우저에서 지워져요.";
@@ -161,7 +161,7 @@ Screens.settings = (function () {
     card.id = "reward-card";
     card.appendChild(el("h2", "", "🎁 선물 뽑기 (부모님용)"));
     card.appendChild(el("p", "", "시험을 통과할 때마다 홈 맨 위 진행도가 채워져요 (5지선다·문법 기본 시험·오답 다시 풀기 다 맞힘 1칸, " +
-      "어려운 모드·고난이도·종합 시험 2칸). 목표 칸이 차면 선물 상자가 생기고, 캡슐 뽑기로 아래 선물 가운데 하나가 같은 확률로 나와요."));
+      "어려운 모드·고난이도·종합 시험 2칸, 하루 한도까지). 목표 칸이 차면 선물 상자가 생기고, 캡슐 뽑기로 아래 선물 가운데 하나가 같은 확률로 나와요."));
     card.appendChild(el("p", "hint", "선물은 " + Rewards.MIN_PRIZES + "~" + Rewards.MAX_PRIZES + "개 적어 주세요. '" + Rewards.NOTHING +
       "'이라고 적으면 줄 것이 없는 칸이에요. 설정 잠금을 만들어 두면 아이가 선물을 바꾸지 못해요."));
 
@@ -172,6 +172,16 @@ Screens.settings = (function () {
     goal.max = String(Rewards.MAX_GOAL);
     goal.value = String(Rewards.goalOf(App.data));
     card.appendChild(field("선물 상자까지 칸 (" + Rewards.MIN_GOAL + "~" + Rewards.MAX_GOAL + ")", goal));
+
+    // 하루 한도: 하루에 채울 수 있는 칸 (쉬운 것만 되풀이해 선물을 모으지 않게)
+    var daily = el("input", "settings-input reward-goal");
+    daily.id = "reward-daily";
+    daily.type = "number";
+    daily.min = String(Rewards.MIN_DAILY);
+    daily.max = String(Rewards.MAX_DAILY);
+    daily.value = String(Rewards.dailyLimitOf(App.data));
+    card.appendChild(field("하루에 채울 수 있는 칸 (" + Rewards.MIN_DAILY + "~" + Rewards.MAX_DAILY + ")", daily,
+      "하루에 이만큼 채우면 그날은 더 통과해도 칸이 늘지 않아요. 날짜가 바뀌면 다시 채울 수 있어요"));
 
     var now = Rewards.prizesOf(App.data);
     var examples = ["용돈 1,000원", "게임 30분", "좋아하는 간식", Rewards.NOTHING];
@@ -204,7 +214,7 @@ Screens.settings = (function () {
     saveBtn.addEventListener("click", function () {
       var problem = null;
       var saved = App.changeAndSave(function () {
-        problem = Rewards.saveSettings(App.data, goal.value, inputs.map(function (x) { return x.value; }));
+        problem = Rewards.saveSettings(App.data, goal.value, inputs.map(function (x) { return x.value; }), daily.value);
       });
       var ok = saved && !problem;
       message.textContent = problem || (saved ? "선물을 저장했어요 (" + Rewards.prizesOf(App.data).length + "개)" : App.saveFailMessage());

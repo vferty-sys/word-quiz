@@ -267,7 +267,7 @@ Screens.home = {
   //   쓸 단어가 5개보다 적으면 누를 수 없고 "틀린 단어가 5개 이상 있어야 해요"
   // 진행도 막대 (U17, 05 문서 "진행도·선물 뽑기"): 막대 + "12 / 20칸" + 선물 상자 버튼
   // 상자가 있으면 반짝이는 [선물 상자 열기 ×N] → 캡슐 뽑기 화면. 선물을 아직 안 적었으면 부모님께 부탁하는 안내
-  // 상자가 없으면 상자는 잠겨 있고 "N칸 남았어요"
+  // 상자가 없으면 상자는 잠겨 있고 "N칸 남았어요". 막대 옆에 오늘 채운 칸 "오늘 3 / 10칸" (하루 한도)
   rewardBar: function () {
     var v = Rewards.view(App.data, App.data.currentStudentId);
     var bar = document.createElement("section");
@@ -293,6 +293,12 @@ Screens.home = {
     countEl.className = "reward-count";
     countEl.textContent = v.points + " / " + v.goal + "칸";
     bar.appendChild(countEl);
+    // 하루 한도 (오늘 채운 칸 / 하루 한도, 05 문서 "진행도·선물 뽑기"). 다 채우면 "내일 또"
+    var todayEl = document.createElement("span");
+    todayEl.id = "reward-today";
+    todayEl.className = "reward-today" + (v.today >= v.limit ? " full" : "");
+    todayEl.textContent = v.today >= v.limit ? "오늘 " + v.limit + "칸 다 채움 · 내일 또" : "오늘 " + v.today + " / " + v.limit + "칸";
+    bar.appendChild(todayEl);
     var gift = document.createElement("button");
     gift.id = "btn-gift";
     gift.className = "btn gift-btn" + (v.boxes > 0 ? " ready" : "");
@@ -822,7 +828,7 @@ Screens.home = {
       heading("클리어하면 백업 파일을 저절로 받아요");
       line("단어시험 완료나 문법 ⭐·🏆·👑처럼 클리어하면, 하루 한 번 그날 처음 클리어할 때 백업 파일을 내려받기 폴더에 저절로 받아요.");
       heading("진행도와 선물 뽑기가 생겼어요");
-      line("통과할 때마다 맨 위 막대가 채워지고, " + Rewards.goalOf(App.data) + "칸이 차면 선물 상자가 생겨요. " +
+      line("통과할 때마다 맨 위 막대가 채워지고(하루 " + Rewards.dailyLimitOf(App.data) + "칸까지), " + Rewards.goalOf(App.data) + "칸이 차면 선물 상자가 생겨요. " +
         "상자를 열면 캡슐 뽑기로 부모님이 [설정]에서 적은 선물 가운데 하나가 나와요.");
     }
     // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업)는 끝에 한 번만

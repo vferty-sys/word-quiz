@@ -6,9 +6,12 @@
 // 목표 칸(처음 20칸, 부모님이 [설정]에서 바꿈)이 차면 선물 상자가 하나 생긴다. 넘친 칸은 다음 상자로 이어지고, 상자는 쌓인다
 // 상자를 열면 캡슐 뽑기 기계로 부모님이 [설정]에서 적은 선물 4~8칸 가운데 하나가 같은 확률로 나온다
 // 나온 선물은 "받은 선물" 목록에 남고, 부모님이 [설정]에서 [줬어요]를 누른다 ("꽝"은 줄 것이 없다)
-// 저장: AppData.rewards = { [학생 id]: { points(지금 막대 칸), boxes(열지 않은 상자), total(모은 칸 전체), prizes: [Prize] } }
+// 하루 한도 (2026-12-22 부모님 결정 "하루 한도를 두는 방향으로 하자"): 하루(PC 날짜)에 채울 수 있는 칸은 처음 10칸,
+//   부모님이 [설정]에서 1~50칸으로 바꾼다. 한도를 넘는 칸은 버린다 (다음 날로 넘기지 않는다)
+// 저장: AppData.rewards = { [학생 id]: { points(지금 막대 칸), boxes(열지 않은 상자), total(모은 칸 전체),
+//         day(오늘 칸을 센 날 "2026-12-22" | null), today(그날 채운 칸), prizes: [Prize] } }
 //       Prize = { id, name, at(뽑은 시각), givenAt(준 시각 | null) }
-//       AppData.settings.rewardGoal(목표 칸), settings.rewardPrizes(선물 이름 목록)
+//       AppData.settings.rewardGoal(목표 칸), settings.rewardPrizes(선물 이름 목록), settings.rewardDailyLimit(하루 한도)
 
 var Rewards = (function () {
   var DEFAULT_GOAL = 20;
@@ -18,6 +21,10 @@ var Rewards = (function () {
   var MAX_PRIZES = 8;
   var NOTHING = "꽝"; // 줄 것이 없는 칸
   var WORD_POINTS = { mcq: 1, hard: 2 };
+  var DEFAULT_DAILY = 10; // 하루 한도
+  var MIN_DAILY = 1;
+  var MAX_DAILY = 50;
+  var DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
   function isObject(x) {
     return !!x && typeof x === "object" && !Array.isArray(x);
@@ -32,6 +39,25 @@ var Rewards = (function () {
   function goalOf(data) {
     var g = data && data.settings ? data.settings.rewardGoal : undefined;
     return typeof g === "number" && g >= MIN_GOAL && g <= MAX_GOAL && Math.floor(g) === g ? g : DEFAULT_GOAL;
+  }
+
+  // 하루 한도 (1~50). 이상한 값이면 10
+  // 예: { settings: { rewardDailyLimit: 6 } } → 6, 없음 → 10, 0 → 10
+  function dailyLimitOf(data) {
+    var d = data && data.settings ? data.settings.rewardDailyLimit : undefined;
+    return typeof d === "number" && d >= MIN_DAILY && d <= MAX_DAILY && Math.floor(d) === d ? d : DEFAULT_DAILY;
+  }
+
+  // PC 날짜 글 (하루 한도를 세는 날). 예: 2026년 12월 22일 오후 3시 → "2026-12-22"
+  function dayOf(date) {
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    return date.getFullYear() + "-" + pad(date.getMonth() + 1) + "-" + pad(date.getDate());
+  }
+
+  // 오늘 이미 채운 칸 (다른 날에 센 것이면 0)
+  // 예: { day: "2026-12-22", today: 7 }, 오늘 "2026-12-22" → 7 / 오늘 "2026-12-23" → 0
+  function todayOf(s, dayKey) {
+    return s && s.day === dayKey ? count(s.today) : 0;
   }
 
   // 선물 이름 목록 (앞뒤 빈칸을 빼고 빈 것은 뺀다, 최대 8개)
@@ -62,12 +88,15 @@ var Rewards = (function () {
     s.points = count(s.points);
     s.boxes = count(s.boxes);
     s.total = count(s.total);
+    s.day = typeof s.day === "string" && DAY_RE.test(s.day) ? s.day : null;
+    s.today = count(s.today);
     if (!Array.isArray(s.prizes)) s.prizes = [];
     return s;
   }
 
   // 화면에 보일 진행도 (자료를 바꾸지 않는다). 막대가 목표를 넘으면(목표를 줄였을 때) 넘친 만큼 상자로 센다
   // 예: points 25, boxes 0, 목표 20 → { points: 5, boxes: 1, goal: 20, left: 15 }
+  //     today: 오늘 채운 칸, limit: 하루 한도 (예: 오늘 7칸, 한도 10 → today 7, limit 10)
   function view(data, studentId) {
     var s = isObject(data.rewards) && isObject(data.rewards[studentId]) ? data.rewards[studentId] : {};
     var goal = goalOf(data);
@@ -75,6 +104,7 @@ var Rewards = (function () {
     var boxes = count(s.boxes) + Math.floor(points / goal);
     points = points % goal;
     return { points: points, boxes: boxes, goal: goal, left: goal - points, total: count(s.total),
+      today: todayOf(s, dayOf(api.now())), limit: dailyLimitOf(data),
       prizes: Array.isArray(s.prizes) ? s.prizes : [] };
   }
 
@@ -89,20 +119,31 @@ var Rewards = (function () {
     return made;
   }
 
-  // 칸을 채운다 (App.changeAndSave 안에서). 결과: { added, points, goal, left, boxes, newBoxes }
-  // 예: 막대 19/20에서 2칸 → points 1, boxes 1, newBoxes 1 / 0칸 → added 0 (바꾸지 않는다)
+  // 칸을 채운다 (App.changeAndSave 안에서). 하루 한도를 넘는 칸은 버린다
+  // 결과: { added(실제로 채운 칸), capped(한도 때문에 덜 채웠나), today, limit, points, goal, left, boxes, newBoxes }
+  // 예: 막대 19/20에서 2칸 → points 1, boxes 1, newBoxes 1 / 0칸 → added 0, capped false (바꾸지 않는다)
+  //     오늘 9칸 채움, 한도 10, 2칸 → added 1, capped true / 오늘 10칸 채움 → added 0, capped true
   function earn(data, studentId, n) {
-    var added = count(n);
+    var want = count(n);
     var goal = goalOf(data);
-    if (added === 0) {
+    var limit = dailyLimitOf(data);
+    if (want === 0) {
       var v = view(data, studentId);
-      return { added: 0, points: v.points, goal: goal, left: v.left, boxes: v.boxes, newBoxes: 0 };
+      return { added: 0, capped: false, today: v.today, limit: limit, points: v.points, goal: goal, left: v.left, boxes: v.boxes, newBoxes: 0 };
     }
     var s = stateFor(data, studentId);
+    var dayKey = dayOf(api.now());
+    if (s.day !== dayKey) {
+      s.day = dayKey;
+      s.today = 0;
+    }
+    var added = Math.min(want, Math.max(0, limit - s.today));
+    s.today += added;
     s.points += added;
     s.total += added;
     var made = settle(s, goal);
-    return { added: added, points: s.points, goal: goal, left: goal - s.points, boxes: s.boxes, newBoxes: made };
+    return { added: added, capped: added < want, today: s.today, limit: limit,
+      points: s.points, goal: goal, left: goal - s.points, boxes: s.boxes, newBoxes: made };
   }
 
   // 단어시험 단계를 통과했을 때 채울 칸. 예: "mcq" → 1, "hard" → 2, "flashcard" → 0
@@ -158,14 +199,18 @@ var Rewards = (function () {
     return true;
   }
 
-  // 부모님 설정 저장 (App.changeAndSave 안에서): 목표 칸과 선물 목록. 문제가 있으면 안내 글, 없으면 null
-  // 예: 목표 3 → "목표 칸은 5~100 사이로 적어 주세요", 선물 3개 → "선물을 4개 이상 적어 주세요"
-  function saveSettings(data, goal, prizes) {
+  // 부모님 설정 저장 (App.changeAndSave 안에서): 목표 칸, 선물 목록, 하루 한도(빼면 그대로). 문제가 있으면 안내 글, 없으면 null
+  // 예: 목표 3 → "목표 칸은 5~100 사이로 적어 주세요", 선물 3개 → "선물을 4개 이상 적어 주세요",
+  //     하루 한도 0 → "하루 한도는 1~50칸 사이로 적어 주세요"
+  function saveSettings(data, goal, prizes, dailyLimit) {
     var g = Number(goal);
     if (!(g >= MIN_GOAL && g <= MAX_GOAL && Math.floor(g) === g)) return "목표 칸은 " + MIN_GOAL + "~" + MAX_GOAL + " 사이로 적어 주세요";
+    var d = dailyLimit === undefined ? dailyLimitOf(data) : Number(dailyLimit);
+    if (!(d >= MIN_DAILY && d <= MAX_DAILY && Math.floor(d) === d)) return "하루 한도는 " + MIN_DAILY + "~" + MAX_DAILY + "칸 사이로 적어 주세요";
     var list = cleanPrizes(prizes || []);
     if (list.length < MIN_PRIZES) return "선물을 " + MIN_PRIZES + "개 이상 적어 주세요";
     data.settings.rewardGoal = g;
+    data.settings.rewardDailyLimit = d;
     data.settings.rewardPrizes = list;
     return null;
   }
@@ -186,11 +231,18 @@ var Rewards = (function () {
     });
     var st = data.settings;
     if (st.rewardGoal !== undefined && goalOf(data) !== st.rewardGoal) st.rewardGoal = DEFAULT_GOAL;
+    if (st.rewardDailyLimit !== undefined && dailyLimitOf(data) !== st.rewardDailyLimit) st.rewardDailyLimit = DEFAULT_DAILY;
     st.rewardPrizes = Array.isArray(st.rewardPrizes) ? cleanPrizes(st.rewardPrizes) : [];
   }
 
-  return {
+  var api = {
     DEFAULT_GOAL: DEFAULT_GOAL,
+    DEFAULT_DAILY: DEFAULT_DAILY,
+    MIN_DAILY: MIN_DAILY,
+    MAX_DAILY: MAX_DAILY,
+    dailyLimitOf: dailyLimitOf,
+    dayOf: dayOf,
+    now: function () { return new Date(); }, // 하루 한도를 세는 날 (테스트에서 바꿔 끼운다)
     MIN_GOAL: MIN_GOAL,
     MAX_GOAL: MAX_GOAL,
     MIN_PRIZES: MIN_PRIZES,
@@ -210,4 +262,5 @@ var Rewards = (function () {
     saveSettings: saveSettings,
     normalize: normalize
   };
+  return api;
 })();

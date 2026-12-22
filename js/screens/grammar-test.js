@@ -384,7 +384,7 @@ Screens.grammarTest = (function () {
       // 시험 통과(⭐·🏆·👑)는 클리어: 오늘 처음이면 자동 백업 (U16). 오답 다시 풀기는 클리어가 아니다
       var autoBackup = saved && !attempt.retry && attempt.result === "pass" ? AutoBackup.run() : null;
       App.go("grammarResult", {
-        reward: saved && reward && reward.added > 0 ? reward : null,
+        reward: saved && reward && (reward.added > 0 || reward.capped) ? reward : null,
         autoBackup: autoBackup,
         attemptId: attempt.id,
         attempt: attempt,
