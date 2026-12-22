@@ -8,6 +8,7 @@
 //   단원 줄을 누르면 개념 카드(S15). 시험을 본 단원은 [바로 시험]으로 개념 카드를 건너뛴다
 // 제목 아래 [기록] [오답노트] [백업] [설정] 버튼 줄 (11단계, 설정은 AI 채점 도우미). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
 // 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, U4 문법 칸, 바꾸기 전 자료 백업 받기, [알겠어요])
+// 제목 줄 아래 진행도 막대 (U17, js/rewards.js): "🎁 선물까지 12 / 20칸" + 끝에 선물 상자. 상자가 있으면 [선물 상자 열기] → 캡슐 뽑기(S19)
 
 Screens.home = {
   // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
@@ -91,6 +92,7 @@ Screens.home = {
     screen.appendChild(titleRow);
 
     if (App.upgradeNotice) screen.appendChild(Screens.home.upgradeBox(App.upgradeNotice));
+    screen.appendChild(Screens.home.rewardBar());
 
     // 인사 칸: 친구 얼굴 줄 + 오늘의 인사 말풍선 + [기록] [오답노트] [백업] [설정] (진행 요약은 U2부터 과 상자 아래)
     var hero = document.createElement("section");
@@ -263,6 +265,60 @@ Screens.home = {
   // 버튼 아래 작은 글: 보던 묶음이 있으면 "이어서 하기 · 단어 30개 · 어려운 모드 차례",
   //   없으면 "틀린 단어 12개 · 많이 틀린 순 12개" / "1~40과 단어 245개 · 무작위 30개"
   //   쓸 단어가 5개보다 적으면 누를 수 없고 "틀린 단어가 5개 이상 있어야 해요"
+  // 진행도 막대 (U17, 05 문서 "진행도·선물 뽑기"): 막대 + "12 / 20칸" + 선물 상자 버튼
+  // 상자가 있으면 반짝이는 [선물 상자 열기 ×N] → 캡슐 뽑기 화면. 선물을 아직 안 적었으면 부모님께 부탁하는 안내
+  // 상자가 없으면 상자는 잠겨 있고 "N칸 남았어요"
+  rewardBar: function () {
+    var v = Rewards.view(App.data, App.data.currentStudentId);
+    var bar = document.createElement("section");
+    bar.id = "reward-bar";
+    bar.className = "reward-bar";
+    var label = document.createElement("span");
+    label.className = "reward-label";
+    label.textContent = "🎁 선물까지";
+    bar.appendChild(label);
+    var track = document.createElement("div");
+    track.className = "reward-track";
+    track.setAttribute("role", "progressbar");
+    track.setAttribute("aria-valuemin", "0");
+    track.setAttribute("aria-valuemax", String(v.goal));
+    track.setAttribute("aria-valuenow", String(v.points));
+    var fill = document.createElement("div");
+    fill.className = "reward-fill";
+    fill.style.width = Math.round(v.points * 100 / v.goal) + "%";
+    track.appendChild(fill);
+    bar.appendChild(track);
+    var countEl = document.createElement("span");
+    countEl.id = "reward-count";
+    countEl.className = "reward-count";
+    countEl.textContent = v.points + " / " + v.goal + "칸";
+    bar.appendChild(countEl);
+    var gift = document.createElement("button");
+    gift.id = "btn-gift";
+    gift.className = "btn gift-btn" + (v.boxes > 0 ? " ready" : "");
+    var giftIcon = document.createElement("span");
+    giftIcon.className = "gift-icon";
+    giftIcon.textContent = "🎁";
+    gift.appendChild(giftIcon);
+    gift.appendChild(document.createTextNode(v.boxes > 0
+      ? "선물 상자 열기" + (v.boxes > 1 ? " ×" + v.boxes : "")
+      : v.left + "칸 남았어요"));
+    gift.disabled = v.boxes === 0;
+    var message = document.createElement("p");
+    message.id = "gift-message";
+    message.className = "gift-message";
+    gift.addEventListener("click", function () {
+      if (!Rewards.prizesReady(App.data)) {
+        message.textContent = "선물 상자가 있어요! 부모님이 [설정]에서 선물을 " + Rewards.MIN_PRIZES + "개 이상 적어 주시면 열 수 있어요";
+        return;
+      }
+      App.go("prize");
+    });
+    bar.appendChild(gift);
+    bar.appendChild(message);
+    return bar;
+  },
+
   specialBox: function () {
     var studentId = App.data.currentStudentId;
     var box = document.createElement("section");
@@ -758,10 +814,16 @@ Screens.home = {
       line("단어시험 칸의 과 상자 아래에 [오답 시험]과 [전체 랜덤 시험]이 생겼어요. 모든 학년 1~40과 단어에서 " +
         SpecialTests.SIZE + "개를 골라 5지선다와 어려운 모드로 봐요. 단어장·진행(⭐)·기록은 그대로예요.");
     }
+    // U15~U17 (version 1~6 → 7): 오답 졸업, 클리어 자동 백업, 진행도·선물 뽑기
     if (notice.graduated) {
       heading("오답 졸업이 생겼어요");
       line("[오답 시험]의 어려운 모드를 통과하면, 그 시험에서 맞힌 단어가 오답노트와 오답 시험에서 빠져요(졸업). " +
         "나중에 또 틀리면 다시 들어와요. 지난 기록은 그대로예요.");
+      heading("클리어하면 백업 파일을 저절로 받아요");
+      line("단어시험 완료나 문법 ⭐·🏆·👑처럼 클리어하면, 하루 한 번 그날 처음 클리어할 때 백업 파일을 내려받기 폴더에 저절로 받아요.");
+      heading("진행도와 선물 뽑기가 생겼어요");
+      line("통과할 때마다 맨 위 막대가 채워지고, " + Rewards.goalOf(App.data) + "칸이 차면 선물 상자가 생겨요. " +
+        "상자를 열면 캡슐 뽑기로 부모님이 [설정]에서 적은 선물 가운데 하나가 나와요.");
     }
     // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업)는 끝에 한 번만
     if (notice.grammar || notice.advanced || notice.final || notice.special || notice.graduated) {

@@ -11,7 +11,8 @@ var AppStorage = (function () {
   // 5: 문법 종합 시험 칸(grammar[학생].final)과 종합 기록(level: "final", unitIds)을 더했다 (U8, 2026-12-20).
   //    옛 자료(1~4)는 그대로 읽고, 종합 칸은 js/grammar.js가 처음 쓸 때 만든다
   // 6: 오답 시험·전체 랜덤 시험 칸(specialTests)을 더했다 (U14, 2026-12-22). 옛 자료(1~5)는 빈 칸 {}을 채운다
-  // 7: 오답 졸업 칸(graduated)을 더했다 (U15, 2026-12-22). 옛 자료(1~6)는 빈 칸 {}을 채운다
+  // 7: 오답 졸업 칸(graduated, U15), 자동 백업 날짜(settings.autoBackupDay, U16), 진행도·선물 칸(rewards)과
+  //    목표 칸·선물 목록(settings.rewardGoal·rewardPrizes, U17)을 더했다 (2026-12-22). 옛 자료(1~6)는 빈 칸을 채운다
   var VERSION = 7;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
@@ -41,7 +42,10 @@ var AppStorage = (function () {
       books: [],
       attempts: [],
       // lastGrade: 홈 단어 칸에서 마지막으로 본 학년 탭 (U2), lastGrammarGrade: 홈 문법 칸에서 마지막으로 본 학년 탭 (U4)
-      settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1" },
+      // autoBackupDay: 그날 자동 백업을 했으면 그 날짜 "YYYY-MM-DD" (U16, js/auto-backup.js)
+      // rewardGoal: 선물 상자까지 칸, rewardPrizes: 부모님이 적은 선물 이름 (U17, js/rewards.js)
+      settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1",
+        autoBackupDay: null, rewardGoal: 20, rewardPrizes: [] },
       lastBackupAt: null,
       // 문법: { [학생 id]: { history, scores, wrong, advanced: { history, scores, wrong }, final: { history, scores, wrong } } }
       // (U4·U6·U8, 08 문서 7·11·13장. 계산은 js/grammar.js)
@@ -49,7 +53,9 @@ var AppStorage = (function () {
       // 오답 시험·전체 랜덤 시험: { [학생 id]: { wrong: 묶음 | null, random: 묶음 | null } } (U14, 05 문서 2장. 계산은 js/special-tests.js)
       specialTests: {},
       // 오답 졸업: { [학생 id]: { [영어 소문자]: 졸업한 시각 } } (U15, 02 문서 "오답 졸업". 계산은 js/records.js)
-      graduated: {}
+      graduated: {},
+      // 진행도·선물: { [학생 id]: { points, boxes, total, prizes } } (U17, 05 문서 2장. 계산은 js/rewards.js)
+      rewards: {}
     };
   }
 
@@ -93,7 +99,7 @@ var AppStorage = (function () {
     if (data.currentStudentId === undefined) {
       data.currentStudentId = data.students.length > 0 ? data.students[0].id : null;
     }
-    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests", "graduated"].forEach(function (k) {
+    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests", "graduated", "rewards"].forEach(function (k) {
       if (data[k] === undefined) data[k] = def[k];
     });
     Object.keys(def.settings).forEach(function (k) {
@@ -113,6 +119,13 @@ var AppStorage = (function () {
     if (!(oldVersion >= 6)) r.special = true;
     // 오답 졸업 (U15): 빈 칸 {}을 채웠다 (안내 한 번). 모양이 틀린 칸·시각은 뺀다
     normalizeGraduated(data);
+    // 자동 백업 날짜 (U16): 날짜 글("2026-12-22")이 아니면 null
+    if (!(typeof data.settings.autoBackupDay === "string" && /^\d{4}-\d{2}-\d{2}$/.test(data.settings.autoBackupDay))) {
+      data.settings.autoBackupDay = null;
+    }
+    // 진행도·선물 (U17): 모양이 틀린 칸은 고치거나 뺀다
+    Rewards.normalize(data, isDateText);
+    // U15~U17 안내는 한 번에 (홈 안내의 graduated)
     if (!(oldVersion >= 7)) r.graduated = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
@@ -340,7 +353,7 @@ var AppStorage = (function () {
   // 백업 파일 자료의 문제 (11단계 검토 반영: 다른 앱의 JSON이나 속이 깨진 파일로 자료를 지우거나, 가져온 뒤 화면이 멈추지 않게)
   // 새 버전 → "newer". version 숫자, books·attempts 배열, 단어(en 글자, meanings 글자 배열), 기록(객체, 시각, wrongItems 배열,
   // 문법 기록이면 items 배열), 학생(객체), 마지막 백업 날짜(없거나 날짜 글), 문법 칸(없거나 객체, U4),
-  // 오답 시험 칸(없거나 객체, U14), 오답 졸업 칸(없거나 객체, U15)이 아니면 → "corrupt"
+  // 오답 시험 칸(없거나 객체, U14), 오답 졸업 칸(없거나 객체, U15), 진행도·선물 칸(없거나 객체, U17)이 아니면 → "corrupt"
   // 예: "{}" → corrupt, { name: "my-app", version: "1.0.0" } → corrupt, attempts [null] → corrupt, grammar [] → corrupt
   function backupProblem(data) {
     if (!isObject(data)) return "corrupt";
@@ -362,7 +375,8 @@ var AppStorage = (function () {
     var grammarOk = data.grammar === undefined || isObject(data.grammar);
     var specialOk = data.specialTests === undefined || isObject(data.specialTests); // U14
     var graduatedOk = data.graduated === undefined || isObject(data.graduated); // U15
-    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk && graduatedOk ? null : "corrupt";
+    var rewardsOk = data.rewards === undefined || isObject(data.rewards); // U17
+    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk && graduatedOk && rewardsOk ? null : "corrupt";
   }
 
   // 백업 파일 이름: 그 날의 현지 날짜 (+ 붙일 말)

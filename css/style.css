@@ -1886,6 +1886,28 @@ h2 {
   border-radius: 12px;
 }
 
+/* 결과 화면: 진행도 +N칸 (U17), 자동 백업 (U16) */
+.result-reward {
+  margin: 0 0 10px;
+  font-size: 21px;
+  font-weight: bold;
+  color: #8a5a00;
+}
+
+.result-reward-box {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #fbeabd;
+  border: 1.5px solid #d9a93a;
+  border-radius: 12px;
+}
+
+.result-autobackup {
+  margin: 0 0 14px;
+  font-size: 19px;
+  color: #5f5c55;
+}
+
 /* 오답노트 단어 칸 위 "오답에서 졸업한 단어 N개" (U15) */
 .wrong-graduated {
   margin: 0 0 12px;
@@ -4028,4 +4050,377 @@ h2 {
   margin: 8px 0;
   font-size: 30px;
   font-weight: bold;
+}
+
+/* ===== 진행도 막대 (U17, 홈 맨 위) ===== */
+.reward-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin: 0 0 18px;
+  padding: 14px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.reward-label {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.reward-track {
+  flex: 1 1 260px;
+  height: 22px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.reward-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e9b43c, #d97757);
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.reward-count {
+  font-size: 20px;
+  font-weight: bold;
+  color: #8a5a00;
+  min-width: 90px;
+}
+
+.gift-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gift-btn .gift-icon {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.gift-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.gift-btn.ready {
+  background: #fbeabd;
+  border-color: #d9a93a;
+  color: #8a5a00;
+  font-weight: bold;
+  animation: gift-bounce 1.2s ease-in-out infinite;
+}
+
+@keyframes gift-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.gift-message {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 19px;
+  color: var(--color-primary-dark);
+}
+
+.gift-message:empty {
+  display: none;
+}
+
+/* ===== 캡슐 뽑기 화면 (S16, U17) ===== */
+.prize-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 32px 32px;
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+}
+
+.prize-boxes {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #8a5a00;
+}
+
+.capsule-machine {
+  position: relative;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.machine-dome {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 0 auto -30px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.95) 0 12%, rgba(214, 236, 248, 0.75) 40%, rgba(170, 206, 228, 0.6) 100%);
+  border: 6px solid #c7dbe8;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.capsule-ball {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0 -24px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--ball-color) 0 50%, #ffffff 50% 100%);
+  border: 2px solid rgba(0, 0, 0, 0.12);
+  box-shadow: inset -4px -6px 0 rgba(0, 0, 0, 0.06);
+}
+
+.machine-body {
+  position: relative;
+  height: 170px;
+  border-radius: 22px 22px 14px 14px;
+  background: linear-gradient(180deg, #e3876a, var(--color-primary-dark));
+  box-shadow: 0 6px 0 #a24f33;
+  z-index: 2;
+}
+
+.machine-handle {
+  position: absolute;
+  top: 46px;
+  left: 50%;
+  width: 84px;
+  height: 84px;
+  margin-left: -42px;
+  border-radius: 50%;
+  background: #fff7ec;
+  border: 5px solid #f2c9b9;
+  cursor: pointer;
+  padding: 0;
+}
+
+.machine-handle:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.machine-handle .handle-bar {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  right: 10px;
+  height: 16px;
+  margin-top: -8px;
+  border-radius: 8px;
+  background: var(--color-primary);
+}
+
+.machine-slot {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  width: 96px;
+  height: 22px;
+  margin-left: -48px;
+  border-radius: 10px;
+  background: #5b2c1d;
+}
+
+.capsule-machine.turning .handle-bar {
+  animation: handle-turn 0.9s ease-in-out;
+}
+
+.capsule-machine.turning .capsule-ball {
+  animation: ball-shake 0.25s ease-in-out 4;
+}
+
+@keyframes handle-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ball-shake {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-4px, 3px); }
+  75% { transform: translate(4px, -3px); }
+}
+
+.capsule-out-area {
+  min-height: 150px;
+  padding-top: 18px;
+}
+
+.capsule-out {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  animation: capsule-roll 0.7s ease-out;
+}
+
+.capsule-out .capsule-top,
+.capsule-out .capsule-bottom {
+  position: absolute;
+  left: 0;
+  width: 96px;
+  height: 48px;
+  border: 2px solid rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease;
+}
+
+.capsule-out .capsule-top {
+  top: 0;
+  border-radius: 48px 48px 0 0;
+  background: var(--ball-color);
+}
+
+.capsule-out .capsule-bottom {
+  bottom: 0;
+  border-radius: 0 0 48px 48px;
+  background: #ffffff;
+}
+
+.capsule-out.opened {
+  cursor: default;
+}
+
+.capsule-out.opened .capsule-top {
+  transform: translate(-34px, -26px) rotate(-28deg);
+}
+
+.capsule-out.opened .capsule-bottom {
+  transform: translate(30px, 12px) rotate(16deg);
+}
+
+@keyframes capsule-roll {
+  from { transform: translate(-80px, -40px) rotate(-200deg) scale(0.6); opacity: 0; }
+  to { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 1; }
+}
+
+.prize-reveal {
+  margin: 14px 0 6px;
+  font-size: 44px;
+  font-weight: bold;
+  color: var(--color-correct);
+  animation: prize-pop 0.5s ease-out;
+}
+
+.prize-reveal.nothing {
+  color: var(--color-muted);
+}
+
+@keyframes prize-pop {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.btn-turn {
+  margin-top: 8px;
+  font-size: 24px;
+  padding: 14px 32px;
+}
+
+.prize-message {
+  margin: 14px 0 0;
+  font-size: 20px;
+}
+
+.prize-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.prize-actions:empty {
+  display: none;
+}
+
+.prize-history {
+  max-width: 720px;
+  margin: 24px auto 0;
+}
+
+.prize-history-list {
+  margin: 0;
+  padding-left: 24px;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.prize-history-list .given {
+  color: var(--color-muted);
+}
+
+/* 설정: 선물 뽑기 칸 (U17) */
+.reward-goal {
+  max-width: 140px;
+}
+
+.reward-prize-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+  margin: 8px 0 4px;
+}
+
+.reward-history-title {
+  margin: 22px 0 8px;
+  font-size: 21px;
+}
+
+.reward-history {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reward-history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.reward-history-item.given {
+  color: var(--color-muted);
+}
+
+.reward-given {
+  font-size: 17px;
+  color: var(--color-correct);
+}
+
+@media (max-width: 600px) {
+  .reward-prize-grid {
+    grid-template-columns: 1fr;
+  }
+  .machine-dome {
+    width: 220px;
+    height: 220px;
+  }
+  .capsule-machine {
+    width: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-btn.ready,
+  .capsule-machine.turning .handle-bar,
+  .capsule-machine.turning .capsule-ball,
+  .capsule-out,
+  .prize-reveal {
+    animation: none;
+  }
 }

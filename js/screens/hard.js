@@ -280,15 +280,21 @@ Screens.hard = (function () {
       var passed = QuizSession.passed(session);
       var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
       var graduated = null; // 오답 시험 어려운 모드를 통과하면 맞힌 단어가 오답에서 졸업한다 (U15, 02 문서 "오답 졸업")
+      var reward = null;    // 통과하면 진행도 2칸 (U17, js/rewards.js)
       var saved = App.changeAndSave(function () {
         App.data.attempts.push(attempt);
         if (passed) Progress.markPassed(SpecialTests.findBook(App.data, bookId), studentId, mode, session.stage);
         if (passed && book.special === "wrong") {
           graduated = Records.graduate(App.data, studentId, book.words, attempt);
         }
+        if (passed) reward = Rewards.earn(App.data, studentId, Rewards.wordPoints(session.stage));
       });
+      // 어려운 모드 통과는 클리어(단어시험 완료, 오답·전체 랜덤 시험 완료): 오늘 처음이면 자동 백업 (U16)
+      var autoBackup = saved && passed && session.stage === "hard" ? AutoBackup.run() : null;
       App.go("result", {
         graduated: saved ? graduated : null,
+        reward: saved ? reward : null,
+        autoBackup: autoBackup,
         bookId: bookId,
         mode: mode,
         stage: session.stage,

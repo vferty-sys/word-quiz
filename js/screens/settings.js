@@ -5,6 +5,8 @@
 // 설정 잠금(js/settings-lock.js): 잠가 두면 [설정]에 들어올 때마다 부모님 비밀번호를 묻는다
 //   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
 // 문법 출제 기록 초기화 (U4, 08 문서 4장 7): 단원 하나 또는 모든 단원. 점수·⭐·오답노트·시험 기록은 그대로
+// 선물 뽑기 (U17, 05 문서 "진행도·선물 뽑기"): 선물 상자까지 칸(5~100), 선물 이름 4~8칸 [저장],
+//   받은 선물 목록과 [줬어요] (꽝은 줄 것이 없어 버튼이 없다)
 
 Screens.settings = (function () {
   var OFF_CONFIRM = "AI 채점 도우미를 끌까요? 저장한 주소와 비밀번호가 이 브라우저에서 지워져요.";
@@ -149,6 +151,104 @@ Screens.settings = (function () {
       fill();
     });
     fill();
+    return card;
+  }
+
+  // 선물 뽑기 칸 (U17): 목표 칸·선물 이름 저장, 받은 선물 [줬어요]
+  function rewardCard() {
+    var studentId = App.data.currentStudentId;
+    var card = el("section", "settings-card reward-card");
+    card.id = "reward-card";
+    card.appendChild(el("h2", "", "🎁 선물 뽑기 (부모님용)"));
+    card.appendChild(el("p", "", "시험을 통과할 때마다 홈 맨 위 진행도가 채워져요 (5지선다·문법 기본 시험·오답 다시 풀기 다 맞힘 1칸, " +
+      "어려운 모드·고난이도·종합 시험 2칸). 목표 칸이 차면 선물 상자가 생기고, 캡슐 뽑기로 아래 선물 가운데 하나가 같은 확률로 나와요."));
+    card.appendChild(el("p", "hint", "선물은 " + Rewards.MIN_PRIZES + "~" + Rewards.MAX_PRIZES + "개 적어 주세요. '" + Rewards.NOTHING +
+      "'이라고 적으면 줄 것이 없는 칸이에요. 설정 잠금을 만들어 두면 아이가 선물을 바꾸지 못해요."));
+
+    var goal = el("input", "settings-input reward-goal");
+    goal.id = "reward-goal";
+    goal.type = "number";
+    goal.min = String(Rewards.MIN_GOAL);
+    goal.max = String(Rewards.MAX_GOAL);
+    goal.value = String(Rewards.goalOf(App.data));
+    card.appendChild(field("선물 상자까지 칸 (" + Rewards.MIN_GOAL + "~" + Rewards.MAX_GOAL + ")", goal));
+
+    var now = Rewards.prizesOf(App.data);
+    var examples = ["용돈 1,000원", "게임 30분", "좋아하는 간식", Rewards.NOTHING];
+    var inputs = [];
+    var grid = el("div", "reward-prize-grid");
+    for (var i = 0; i < Rewards.MAX_PRIZES; i++) {
+      var input = el("input", "settings-input reward-prize");
+      input.id = "reward-prize-" + i;
+      input.type = "text";
+      input.maxLength = 30;
+      input.setAttribute("aria-label", "선물 " + (i + 1));
+      input.placeholder = i < examples.length ? "예: " + examples[i] : "선물 " + (i + 1) + " (비워도 돼요)";
+      input.value = now[i] || "";
+      inputs.push(input);
+      grid.appendChild(input);
+    }
+    card.appendChild(el("span", "settings-label", "선물 (" + Rewards.MIN_PRIZES + "~" + Rewards.MAX_PRIZES + "개)"));
+    card.appendChild(grid);
+
+    var actions = el("div", "settings-actions");
+    var saveBtn = el("button", "btn btn-primary", "선물 저장");
+    saveBtn.id = "btn-reward-save";
+    actions.appendChild(saveBtn);
+    card.appendChild(actions);
+    var message = el("p", "settings-message", "");
+    message.id = "reward-message";
+    message.setAttribute("role", "status");
+    card.appendChild(message);
+
+    saveBtn.addEventListener("click", function () {
+      var problem = null;
+      var saved = App.changeAndSave(function () {
+        problem = Rewards.saveSettings(App.data, goal.value, inputs.map(function (x) { return x.value; }));
+      });
+      var ok = saved && !problem;
+      message.textContent = problem || (saved ? "선물을 저장했어요 (" + Rewards.prizesOf(App.data).length + "개)" : App.saveFailMessage());
+      message.className = "settings-message " + (ok ? "message-ok" : "message-error");
+    });
+
+    // 받은 선물 (최근 것 먼저)
+    card.appendChild(el("h3", "reward-history-title", "받은 선물"));
+    var list = el("ul", "reward-history");
+    list.id = "reward-history";
+    card.appendChild(list);
+    function fillHistory() {
+      list.innerHTML = "";
+      var prizes = Rewards.view(App.data, studentId).prizes.slice().reverse();
+      if (prizes.length === 0) {
+        list.appendChild(el("li", "empty", "아직 뽑은 선물이 없어요"));
+        return;
+      }
+      prizes.forEach(function (p) {
+        var li = el("li", "reward-history-item" + (p.givenAt ? " given" : ""));
+        li.appendChild(el("span", "", p.name + " · " + Records.dayLabel(p.at)));
+        if (Rewards.isNothing(p)) {
+          // 꽝은 줄 것이 없다
+        } else if (p.givenAt) {
+          li.appendChild(el("span", "reward-given", "줬어요 ✔ (" + Records.dayLabel(p.givenAt) + ")"));
+        } else {
+          var btn = el("button", "btn btn-small", "줬어요");
+          btn.id = "btn-given-" + p.id;
+          btn.addEventListener("click", function () {
+            var saved = App.changeAndSave(function () {
+              Rewards.markGiven(App.data, studentId, p.id, new Date().toISOString());
+            });
+            if (!saved) {
+              message.textContent = App.saveFailMessage();
+              message.className = "settings-message message-error";
+            }
+            fillHistory();
+          });
+          li.appendChild(btn);
+        }
+        list.appendChild(li);
+      });
+    }
+    fillHistory();
     return card;
   }
 
@@ -297,6 +397,7 @@ Screens.settings = (function () {
 
     screen.appendChild(card);
     screen.appendChild(lockCard());
+    screen.appendChild(rewardCard());
     if (typeof Grammar !== "undefined" && Grammar.allUnits().length > 0) screen.appendChild(grammarCard());
     container.appendChild(screen);
 

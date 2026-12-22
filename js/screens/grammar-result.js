@@ -8,7 +8,7 @@
 // 종합 시험(U8, 08 문서 13장): 90점 이상이면 "종합 시험 통과!" + 👑와 👑를 받은 단원, 버튼은 [같은 단원으로 다시 보기]·[단원 다시 고르기]
 //   틀린 문제는 단원별 종합 오답 목록에 모여서 [오답노트에서 종합 오답 풀기]. 문제마다 그 문제의 단원으로 문제를 찾는다
 //   종합 오답 다시 풀기(단원 하나) 결과는 고난이도 오답 다시 풀기와 같은 모양
-// params = { attemptId, attempt(저장하지 못했을 때 보여 줄 기록), from, saveMessage,
+// params = { attemptId, attempt(저장하지 못했을 때 보여 줄 기록), from, saveMessage, reward(진행도, U17), autoBackup(자동 백업 파일 이름, U16),
 //            unlocked(이 화면에서 비밀번호를 이미 넣음), quiet(판정한 뒤 다시 그릴 때: 칭찬·소리를 다시 하지 않는다) }
 
 Screens.grammarResult = (function () {
@@ -97,7 +97,12 @@ Screens.grammarResult = (function () {
 
     function save() {
       var saved = App.changeAndSave(function () {
+        // 판정으로 통과가 되거나 오답 다시 풀기가 다 맞게 되면 그만큼 진행도 칸을 더한다 (U17, js/rewards.js)
+        var attempt = Grammar.findAttempt(App.data, attemptId);
+        var before = Rewards.grammarPoints(attempt);
         Grammar.judge(App.data, attemptId, index, verdict, new Date().toISOString());
+        var after = Rewards.grammarPoints(attempt);
+        if (attempt && after > before) Rewards.earn(App.data, attempt.studentId, after - before);
       });
       if (saved) ctx.done();
       else fail(App.saveFailMessage());
@@ -285,6 +290,8 @@ Screens.grammarResult = (function () {
       retryNote.id = "result-retry-note";
       box.appendChild(retryNote);
     }
+    // 진행도(U17)·자동 백업(U16) 줄 (단어시험 결과 화면과 같다)
+    Screens.result.extraLines(params.reward, params.autoBackup).forEach(function (node) { box.appendChild(node); });
     if (params.saveMessage) {
       var message = el("p", "message-error", params.saveMessage);
       message.id = "save-message";

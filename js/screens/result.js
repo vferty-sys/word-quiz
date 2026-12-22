@@ -4,7 +4,10 @@
 // 실패: 틀린 문제와 정답 + [처음부터 다시]
 // AI 채점 도우미가 판단한 답이 있으면 "AI가 확인한 답" 칸: AI 인정 / 부모님 확인 필요 (js/ai-check.js)
 // 오답 시험 어려운 모드를 통과하면 "오답에서 졸업한 단어 N개" (U15, 02 문서 "오답 졸업")
-// params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage, graduated(졸업한 단어 수, 오답 시험만) }
+// 진행도(U17): 통과하면 "🎁 진행도 +N칸 · 선물까지 N칸 남았어요" (상자가 생기면 "선물 상자가 생겼어요!")
+// 자동 백업(U16): 오늘 처음 클리어해서 백업 파일을 내려받았으면 "💾 오늘 첫 클리어라서 백업 파일을 저절로 받았어요"
+// params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage, graduated(졸업한 단어 수, 오답 시험만),
+//            reward(Rewards.earn 결과), autoBackup(내려받은 백업 파일 이름) }
 
 Screens.result = (function () {
   var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드" };
@@ -53,6 +56,27 @@ Screens.result = (function () {
       layer.appendChild(piece);
     }
     return layer;
+  }
+
+  // 진행도·자동 백업 줄 (문법 결과 화면도 같이 씀). 보일 것이 없으면 빈 배열
+  // reward: Rewards.earn 결과 { added, left, newBoxes, boxes }, autoBackup: 내려받은 파일 이름
+  // 예: { added: 2, left: 4, newBoxes: 0 } → "🎁 진행도 +2칸 · 선물까지 4칸 남았어요"
+  //     { added: 1, newBoxes: 1 } → "🎁 진행도 +1칸 · 선물 상자가 생겼어요! 홈에서 열어 보세요"
+  function extraLines(reward, autoBackup) {
+    var out = [];
+    if (reward && reward.added > 0) {
+      var r = el("p", "result-reward" + (reward.newBoxes > 0 ? " result-reward-box" : ""),
+        "🎁 진행도 +" + reward.added + "칸 · " +
+        (reward.newBoxes > 0 ? "선물 상자가 생겼어요! 홈에서 열어 보세요" : "선물까지 " + reward.left + "칸 남았어요"));
+      r.id = "result-reward";
+      out.push(r);
+    }
+    if (autoBackup) {
+      var b = el("p", "result-autobackup", "💾 오늘 첫 클리어라서 백업 파일을 저절로 받았어요 (" + autoBackup + ")");
+      b.id = "result-autobackup";
+      out.push(b);
+    }
+    return out;
   }
 
   function render(container, params) {
@@ -123,6 +147,8 @@ Screens.result = (function () {
       grad.id = "result-graduated";
       box.appendChild(grad);
     }
+
+    extraLines(params.reward, params.autoBackup).forEach(function (node) { box.appendChild(node); });
 
     if (params.passed && params.newlyOpened && next) {
       var nextLabel = STAGE_LABEL[next];
@@ -270,6 +296,7 @@ Screens.result = (function () {
     render: render,
     nextLesson: nextLesson,
     aiList: aiList,
+    extraLines: extraLines,     // 진행도·자동 백업 줄 (문법 결과 화면도 같이 씀, U16·U17)
     celebrate: celebrate,       // 별·색종이 층 (문법 결과 화면도 같이 씀, U4)
     CELEBRATE_MS: CELEBRATE_MS, // 칭찬 층을 지우기까지
     rng: Math.random, // 조각 위치·색 (테스트에서 바꿔 끼운다)

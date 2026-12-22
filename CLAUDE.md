@@ -49,12 +49,14 @@ word-quiz/
 │   ├── rules.js        // 단어 수 규칙, 허용 오답 수 계산
 │   ├── csv.js          // (U3) CSV로 단어장 한 번에 넣기·내보내기
 │   ├── special-tests.js// (U14) 오답 시험·전체 랜덤 시험: 모든 학년 1~40과 단어 모으기·뽑기
+│   ├── rewards.js      // (U17) 진행도 칸·선물 상자·캡슐 뽑기 선물 고르기
+│   ├── auto-backup.js  // (U16) 클리어하면 하루 한 번 백업 파일 저절로 받기
 │   ├── ai-check.js     // AI 채점 도우미 (서버에 묻기)
 │   ├── settings-lock.js// [설정] 부모님 비밀번호
 │   ├── sound.js        // 효과음, 발음(TTS)
 │   ├── grammar-data.js // (U4) grammar/*.json을 묶은 파일, tools/로 다시 만든다
 │   ├── grammar.js      // (U4) 문법 출제·채점·점수·오답·판정 로직
-│   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기, U12 grammar-arrange.js 영작 연습)
+│   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기, U12 grammar-arrange.js 영작 연습, U17 prize.js 캡슐 뽑기)
 │   └── app.js          // 화면 전환, 시작점
 ├── grammar/            // 문법 문제은행 JSON + README (문제 내용은 고치지 않음). advanced/ 고난이도(U6), final/ 종합 시험(U8)
 ├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만), 겹치는 문제 찾기 (python3 tools/check_grammar_similar.py m1)
