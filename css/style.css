@@ -4500,3 +4500,56 @@ h2 {
     bottom: 6px;
   }
 }
+
+/* ===== 홈: 휴대폰 너비에서 옆으로 넘치지 않게 (2026-12-22) =====
+   - 친구 얼굴 줄: JS가 얼굴 지름을 92px로 직접 넣어서(Deco.face) 줄어들지 않았다 → 휴대폰에서만 작게 (!important로 덮는다)
+   - 1~40과 상자: repeat(5, 1fr)의 1fr은 상자 내용보다 작아지지 않아 5칸이 칸 밖으로 나갔다 → minmax(0, 1fr)
+   - 상자 글자(22px)가 들어갈 자리를 내려고 홈 바깥 여백과 칸 안쪽 여백을 줄인다. PC 화면은 그대로 */
+@media (max-width: 700px) {
+  .screen.home-screen {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .home-hero {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .hero-faces {
+    flex: 0 1 auto;
+    min-width: 0;
+    padding-right: 12px;
+  }
+
+  .hero-faces .face {
+    width: 56px !important;
+    height: 56px !important;
+    margin-right: -12px;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+
+  .book-column {
+    padding: 20px 16px;
+  }
+
+  .lesson-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .lesson-tile {
+    min-width: 0;
+  }
+
+  /* "CSV로 내보내기 [중1] [전체]" 묶음: 휴대폰에서는 묶음이 줄 맨 앞에 오므로 앞 들여쓰기를 없애고,
+     360px 같은 더 좁은 휴대폰에서는 묶음 안에서 줄을 바꾼다 */
+  .lesson-csv-export {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+  .lesson-csv-export .lesson-csv-label {
+    margin-left: 0;
+  }
+}
