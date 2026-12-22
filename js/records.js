@@ -165,16 +165,20 @@ var Records = (function () {
 
   // 오답노트 목록: 모든 시도의 틀린 문제를 영어(소문자)로 합친다 (05 문서 2장, 결정 J)
   // 옛 백백시험 기록의 틀린 단어도 모은다 (기록 화면에서는 숨기지만 단어 공부에는 쓴다)
+  // 오답 졸업(U15, 02 문서 "오답 졸업"): 지금 학생이 졸업한 단어는 졸업한 시각 뒤에 틀린 것만 센다 (없으면 목록에서 빠진다)
   // Entry = { en(가장 최근 기록의 철자), meaning, count, lastAt }
   // 정렬: 많이 틀린 순 → 최근에 틀린 순 → 영어 순
   // 예: big 2번 + Big 1번 + run 1번 → [{ en: "big", count: 3 }, { en: "run", count: 1 }]
+  //     big 3번 틀린 뒤 졸업 → big 빠짐 / 졸업 뒤 big 1번 더 틀림 → { en: "big", count: 1 }
   function wrongNote(data) {
     var byKey = {};
     var entries = [];
+    var graduated = graduatedOf(data);
     data.attempts.forEach(function (a) {
       (a.wrongItems || []).forEach(function (item) {
         if (!item || typeof item.en !== "string" || item.en === "") return;
         var key = item.en.toLowerCase();
+        if (graduated[key] && !(a.endedAt > graduated[key])) return; // 졸업 전에 틀린 것
         var e = byKey[key];
         if (!e) {
           e = byKey[key] = { en: item.en, count: 0, lastAt: "", seen: [] };
@@ -200,6 +204,52 @@ var Records = (function () {
         if (x.lastAt !== y.lastAt) return x.lastAt < y.lastAt ? 1 : -1;
         return x.en.localeCompare(y.en);
       });
+  }
+
+  // 지금 학생의 오답 졸업 칸 { 영어 소문자: 졸업한 시각 } (U15). 없으면 빈 칸
+  function graduatedOf(data) {
+    var all = data.graduated;
+    var mine = all && typeof all === "object" ? all[data.currentStudentId] : null;
+    return mine && typeof mine === "object" ? mine : {};
+  }
+
+  // 지금 졸업해 있는 단어 수: 졸업한 뒤 다시 틀리지 않은 단어 (오답노트 위 "오답에서 졸업한 단어 N개", U15)
+  // 예: apple·cat 졸업, 그 뒤 cat을 또 틀림 → 1
+  function graduatedCount(data) {
+    var graduated = graduatedOf(data);
+    var again = {};
+    data.attempts.forEach(function (a) {
+      (a.wrongItems || []).forEach(function (item) {
+        if (!item || typeof item.en !== "string") return;
+        var key = item.en.toLowerCase();
+        if (graduated[key] && a.endedAt > graduated[key]) again[key] = true;
+      });
+    });
+    return Object.keys(graduated).filter(function (key) { return !again[key]; }).length;
+  }
+
+  // 오답 졸업 (U15): 오답 시험 어려운 모드를 통과한 시도(attempt)에서 맞힌 단어를 졸업시킨다
+  // 자료(data)를 바꾸므로 App.changeAndSave 안에서 부른다. 졸업한 단어 수를 돌려준다
+  // words: 그 시험의 단어 [{ en }], attempt.wrongItems에 있는 단어(틀린 단어, "부모님 확인 필요" 포함)는 졸업하지 않는다
+  // 예: 단어 30개, 틀린 2개 → 28개 졸업 (졸업 시각은 attempt.endedAt)
+  function graduate(data, studentId, words, attempt) {
+    var wrong = {};
+    (attempt.wrongItems || []).forEach(function (item) {
+      if (item && typeof item.en === "string") wrong[item.en.toLowerCase()] = true;
+    });
+    if (!data.graduated || typeof data.graduated !== "object" || Array.isArray(data.graduated)) data.graduated = {};
+    var mine = data.graduated[studentId];
+    if (!mine || typeof mine !== "object" || Array.isArray(mine)) mine = data.graduated[studentId] = {};
+    var n = 0;
+    var done = {};
+    words.forEach(function (w) {
+      var key = String(w.en).toLowerCase();
+      if (wrong[key] || done[key]) return;
+      done[key] = true;
+      mine[key] = attempt.endedAt;
+      n++;
+    });
+    return n;
   }
 
   // 오답노트 단어의 뜻 (05 문서 3장 S11)
@@ -258,6 +308,8 @@ var Records = (function () {
     bookOptions: bookOptions,
     grammarList: grammarList,
     wrongNote: wrongNote,
+    graduatedCount: graduatedCount,
+    graduate: graduate,
     meaningOf: meaningOf,
     bookText: bookText
   };

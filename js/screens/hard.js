@@ -279,11 +279,16 @@ Screens.hard = (function () {
       stopAll();
       var passed = QuizSession.passed(session);
       var attempt = QuizSession.toAttempt(session, { studentId: studentId, bookId: bookId, mode: mode });
+      var graduated = null; // 오답 시험 어려운 모드를 통과하면 맞힌 단어가 오답에서 졸업한다 (U15, 02 문서 "오답 졸업")
       var saved = App.changeAndSave(function () {
         App.data.attempts.push(attempt);
         if (passed) Progress.markPassed(SpecialTests.findBook(App.data, bookId), studentId, mode, session.stage);
+        if (passed && book.special === "wrong") {
+          graduated = Records.graduate(App.data, studentId, book.words, attempt);
+        }
       });
       App.go("result", {
+        graduated: saved ? graduated : null,
         bookId: bookId,
         mode: mode,
         stage: session.stage,

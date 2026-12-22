@@ -1873,6 +1873,27 @@ h2 {
   color: #5f5c55;
 }
 
+/* 오답 졸업 (U15): 오답 시험 어려운 모드를 통과하면 결과 화면에 "오답에서 졸업한 단어 N개" */
+.result-graduated {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 8px 18px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #2e6b45;
+  background: #e3f3e8;
+  border: 1.5px solid #8cc7a0;
+  border-radius: 12px;
+}
+
+/* 오답노트 단어 칸 위 "오답에서 졸업한 단어 N개" (U15) */
+.wrong-graduated {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #2e6b45;
+}
+
 /* 결과: 말하는 친구는 크게, 나머지는 흐리게 */
 .cheer-all .cheer-friend {
   opacity: 0.6;

@@ -3,7 +3,8 @@
 // 통과: 칭찬 + 처음 열린 단계 안내 + 한 번 더 볼 단어 + 다음 단계 버튼(그 화면이 있을 때만)
 // 실패: 틀린 문제와 정답 + [처음부터 다시]
 // AI 채점 도우미가 판단한 답이 있으면 "AI가 확인한 답" 칸: AI 인정 / 부모님 확인 필요 (js/ai-check.js)
-// params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage }
+// 오답 시험 어려운 모드를 통과하면 "오답에서 졸업한 단어 N개" (U15, 02 문서 "오답 졸업")
+// params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage, graduated(졸업한 단어 수, 오답 시험만) }
 
 Screens.result = (function () {
   var STAGE_LABEL = { mcq: "5지선다", hard: "어려운 모드" };
@@ -110,6 +111,17 @@ Screens.result = (function () {
       var info = el("p", "result-clear-info", infoText);
       info.id = "result-clear-info";
       box.appendChild(info);
+    }
+
+    // 오답 졸업 (U15): 오답 시험 어려운 모드를 통과해 저장되었을 때만. 틀린 단어(부모님 확인 필요 포함)는 오답에 남는다
+    if (params.passed && typeof params.graduated === "number") {
+      var left = {};
+      (params.wrongItems || []).forEach(function (item) { left[String(item.en).toLowerCase()] = true; });
+      var leftCount = Object.keys(left).length;
+      var grad = el("p", "result-graduated", "🎓 오답에서 졸업한 단어 " + params.graduated + "개" +
+        (leftCount > 0 ? " · 틀린 " + leftCount + "개는 오답에 남아요" : ""));
+      grad.id = "result-graduated";
+      box.appendChild(grad);
     }
 
     if (params.passed && params.newlyOpened && next) {

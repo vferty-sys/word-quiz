@@ -11,7 +11,8 @@ var AppStorage = (function () {
   // 5: 문법 종합 시험 칸(grammar[학생].final)과 종합 기록(level: "final", unitIds)을 더했다 (U8, 2026-12-20).
   //    옛 자료(1~4)는 그대로 읽고, 종합 칸은 js/grammar.js가 처음 쓸 때 만든다
   // 6: 오답 시험·전체 랜덤 시험 칸(specialTests)을 더했다 (U14, 2026-12-22). 옛 자료(1~5)는 빈 칸 {}을 채운다
-  var VERSION = 6;
+  // 7: 오답 졸업 칸(graduated)을 더했다 (U15, 2026-12-22). 옛 자료(1~6)는 빈 칸 {}을 채운다
+  var VERSION = 7;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -46,7 +47,9 @@ var AppStorage = (function () {
       // (U4·U6·U8, 08 문서 7·11·13장. 계산은 js/grammar.js)
       grammar: {},
       // 오답 시험·전체 랜덤 시험: { [학생 id]: { wrong: 묶음 | null, random: 묶음 | null } } (U14, 05 문서 2장. 계산은 js/special-tests.js)
-      specialTests: {}
+      specialTests: {},
+      // 오답 졸업: { [학생 id]: { [영어 소문자]: 졸업한 시각 } } (U15, 02 문서 "오답 졸업". 계산은 js/records.js)
+      graduated: {}
     };
   }
 
@@ -57,12 +60,13 @@ var AppStorage = (function () {
   // advanced: 문법 고난이도가 생겼다 (U6, version 3 → 4. version 1·2 자료는 grammar 안내가 대신한다)
   // final: 문법 종합 시험이 생겼다 (U8, version 3·4 → 5. version 1·2 자료는 grammar 안내가 대신한다)
   // special: 오답 시험·전체 랜덤 시험이 생겼다 (U14, version 1~5 → 6)
+  // graduated: 오답 졸업이 생겼다 (U15, version 1~6 → 7)
   function newReport() {
-    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false, special: false };
+    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false, special: false, graduated: false };
   }
 
-  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, advanced, final, special, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
-  // 문법 칸 안내(grammar)·고난이도 안내(advanced)·종합 시험 안내(final)·오답 시험 안내(special, U14)는 저장된 자료를 바꿀 때만
+  // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, advanced, final, special, graduated, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
+  // 문법 칸 안내(grammar)·고난이도 안내(advanced)·종합 시험 안내(final)·오답 시험 안내(special, U14)·오답 졸업 안내(graduated, U15)는 저장된 자료를 바꿀 때만
   // (예전 앱으로 못 여는 것을 알리고 바꾸기 전 백업을 권한다).
   // 옛 백업 파일을 가져올 때는 그 파일이 곧 바꾸기 전 자료라서 이 안내들을 하지 않는다
   function upgradeOf(report, rawBefore) {
@@ -71,9 +75,10 @@ var AppStorage = (function () {
     var advanced = report.advanced && !report.grammar && stored;
     var fin = report.final && !report.grammar && stored;
     var special = report.special && stored;
-    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced && !fin && !special) return null;
+    var graduated = report.graduated && stored;
+    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced && !fin && !special && !graduated) return null;
     return { names: report.converted, moved: report.moved, clash: report.clash, grammar: grammar, advanced: advanced, final: fin,
-      special: special, rawBefore: rawBefore };
+      special: special, graduated: graduated, rawBefore: rawBefore };
   }
 
   // 옛 자료에서 빠진 필드는 기본값으로 채우고, 옛 모양은 지금 모양(VERSION)으로 바꾼다. 있는 값은 되도록 건드리지 않는다
@@ -88,7 +93,7 @@ var AppStorage = (function () {
     if (data.currentStudentId === undefined) {
       data.currentStudentId = data.students.length > 0 ? data.students[0].id : null;
     }
-    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests"].forEach(function (k) {
+    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests", "graduated"].forEach(function (k) {
       if (data[k] === undefined) data[k] = def[k];
     });
     Object.keys(def.settings).forEach(function (k) {
@@ -106,12 +111,31 @@ var AppStorage = (function () {
     // 오답 시험·전체 랜덤 시험 (U14): 빈 칸 {}을 채웠다 (안내 한 번). 모양이 틀린 묶음은 null로 (다음에 누르면 새로 뽑는다)
     normalizeSpecial(data);
     if (!(oldVersion >= 6)) r.special = true;
+    // 오답 졸업 (U15): 빈 칸 {}을 채웠다 (안내 한 번). 모양이 틀린 칸·시각은 뺀다
+    normalizeGraduated(data);
+    if (!(oldVersion >= 7)) r.graduated = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
     });
     placeBooks(data, !(oldVersion >= 2), r);
     data.version = VERSION;
     return data;
+  }
+
+  // 오답 졸업 칸을 다듬는다 (U15, 05 문서 2장): 객체가 아니면 {}, 학생 칸이 객체가 아니면 빈 칸, 날짜 글이 아닌 시각은 뺀다
+  // 예: graduated: [] → {}, { s1: { apple: "어제", cat: "2026-12-22T05:00:00.000Z" } } → { s1: { cat: "2026-12-22T05:00:00.000Z" } }
+  function normalizeGraduated(data) {
+    if (!isObject(data.graduated)) data.graduated = {};
+    Object.keys(data.graduated).forEach(function (studentId) {
+      var mine = data.graduated[studentId];
+      if (!isObject(mine)) {
+        data.graduated[studentId] = {};
+        return;
+      }
+      Object.keys(mine).forEach(function (key) {
+        if (!isDateText(mine[key])) delete mine[key];
+      });
+    });
   }
 
   // 오답 시험·전체 랜덤 시험 칸을 다듬는다 (U14, 05 문서 2장 SpecialSet)
@@ -249,7 +273,7 @@ var AppStorage = (function () {
   // 결과: { data, problem, safeToSave, converted }
   //   problem: null(정상) | "corrupt"(깨짐) | "newer"(앱보다 새 버전) | "unavailable"(저장소 못 씀)
   //   safeToSave: false면 저장하면 안 된다 (읽지 못한 원본을 보관하지 못했거나 저장소를 못 씀)
-  //   upgrade: 옛 자료를 바꿨으면(U1 백백시험 단어장, U2 중1로 옮기기, U4 문법 칸, U6·U8·U14 새 시험) 홈 안내용 (upgradeOf), 아니면 null
+  //   upgrade: 옛 자료를 바꿨으면(U1 백백시험 단어장, U2 중1로 옮기기, U4 문법 칸, U6·U8·U14 새 시험, U15 오답 졸업) 홈 안내용 (upgradeOf), 아니면 null
   function load() {
     var backend = api.backend;
     var raw;
@@ -292,9 +316,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~6 파일을 모두 받는다 (05 문서 2장)
-  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, final: false, special: false, rawBefore: null }, 아니면 null
-  // 예: "{" → corrupt, { version: 7 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~7 파일을 모두 받는다 (05 문서 2장)
+  // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, final: false, special: false, graduated: false, rawBefore: null }, 아니면 null
+  // 예: "{" → corrupt, { version: 8 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
@@ -316,7 +340,7 @@ var AppStorage = (function () {
   // 백업 파일 자료의 문제 (11단계 검토 반영: 다른 앱의 JSON이나 속이 깨진 파일로 자료를 지우거나, 가져온 뒤 화면이 멈추지 않게)
   // 새 버전 → "newer". version 숫자, books·attempts 배열, 단어(en 글자, meanings 글자 배열), 기록(객체, 시각, wrongItems 배열,
   // 문법 기록이면 items 배열), 학생(객체), 마지막 백업 날짜(없거나 날짜 글), 문법 칸(없거나 객체, U4),
-  // 오답 시험 칸(없거나 객체, U14)이 아니면 → "corrupt"
+  // 오답 시험 칸(없거나 객체, U14), 오답 졸업 칸(없거나 객체, U15)이 아니면 → "corrupt"
   // 예: "{}" → corrupt, { name: "my-app", version: "1.0.0" } → corrupt, attempts [null] → corrupt, grammar [] → corrupt
   function backupProblem(data) {
     if (!isObject(data)) return "corrupt";
@@ -337,7 +361,8 @@ var AppStorage = (function () {
     var backupDateOk = data.lastBackupAt === undefined || data.lastBackupAt === null || isDateText(data.lastBackupAt);
     var grammarOk = data.grammar === undefined || isObject(data.grammar);
     var specialOk = data.specialTests === undefined || isObject(data.specialTests); // U14
-    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk ? null : "corrupt";
+    var graduatedOk = data.graduated === undefined || isObject(data.graduated); // U15
+    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk && graduatedOk ? null : "corrupt";
   }
 
   // 백업 파일 이름: 그 날의 현지 날짜 (+ 붙일 말)

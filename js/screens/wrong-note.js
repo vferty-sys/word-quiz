@@ -6,6 +6,7 @@
 //   오답 다시 풀기는 그 단원 오답 목록에서만 최대 10문제. 맞히면 목록에서 지운다 (js/grammar.js)
 //   고난이도 틀린 문제(U6, 08 문서 11장)는 같은 단원 칸 안에 "고난이도 틀린 문제"로 따로 모으고 [고난이도 오답 다시 풀기]도 따로
 //   종합 시험 틀린 문제(U8, 08 문서 13장)도 그 문제의 단원 칸 안에 "종합 틀린 문제"로 따로 모으고 [종합 오답 다시 풀기]도 따로
+// 오답 졸업(U15, 02 문서 "오답 졸업"): 졸업한 단어는 표에서 빠지고(틀린 횟수는 졸업 뒤부터), 단어 칸 위에 "오답에서 졸업한 단어 N개"
 // params = { tab: "word" | "grammar", checked(단어 칸: 체크해 둘 영어 목록) }
 
 Screens.wrongNote = (function () {
@@ -176,8 +177,15 @@ Screens.wrongNote = (function () {
       }
     }
 
+    var graduatedCount = Records.graduatedCount(App.data);
+    if (graduatedCount > 0) {
+      var grad = el("p", "wrong-graduated", "🎓 오답에서 졸업한 단어 " + graduatedCount + "개");
+      grad.id = "wrong-graduated";
+      screen.appendChild(grad);
+    }
+
     if (entries.length === 0) {
-      screen.appendChild(el("p", "empty", "아직 틀린 단어가 없어요"));
+      screen.appendChild(el("p", "empty", graduatedCount > 0 ? "남은 틀린 단어가 없어요" : "아직 틀린 단어가 없어요"));
       return;
     }
 

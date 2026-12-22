@@ -702,6 +702,7 @@ Screens.home = {
   //            advanced(U6 문법 고난이도가 생김, version 3 자료를 바꿀 때만),
   //            final(U8 문법 종합 시험이 생김, version 3·4 자료를 바꿀 때만),
   //            special(U14 오답 시험·전체 랜덤 시험이 생김, version 1~5 자료를 바꿀 때만),
+  //            graduated(U15 오답 졸업이 생김, version 1~6 자료를 바꿀 때만),
   //            rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
@@ -757,8 +758,13 @@ Screens.home = {
       line("단어시험 칸의 과 상자 아래에 [오답 시험]과 [전체 랜덤 시험]이 생겼어요. 모든 학년 1~40과 단어에서 " +
         SpecialTests.SIZE + "개를 골라 5지선다와 어려운 모드로 봐요. 단어장·진행(⭐)·기록은 그대로예요.");
     }
-    // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험)는 끝에 한 번만
-    if (notice.grammar || notice.advanced || notice.final || notice.special) {
+    if (notice.graduated) {
+      heading("오답 졸업이 생겼어요");
+      line("[오답 시험]의 어려운 모드를 통과하면, 그 시험에서 맞힌 단어가 오답노트와 오답 시험에서 빠져요(졸업). " +
+        "나중에 또 틀리면 다시 들어와요. 지난 기록은 그대로예요.");
+    }
+    // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업)는 끝에 한 번만
+    if (notice.grammar || notice.advanced || notice.final || notice.special || notice.graduated) {
       line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");
