@@ -4,12 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>영어 단어 외우기</title>
+  <!-- 앱으로 설치 (U18): 아이콘·색. manifest는 웹 주소로 열 때만 js/install.js가 붙인다 -->
+  <meta name="theme-color" content="#d97757">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="단어 외우기">
+  <link rel="icon" type="image/png" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div id="app"></div>
 
   <!-- file:// 에서 열기 때문에 ES 모듈 대신 일반 script를 순서대로 불러온다 -->
+  <script src="js/install.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/random.js"></script>
   <script src="js/rules.js"></script>

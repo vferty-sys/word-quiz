@@ -4500,3 +4500,274 @@ h2 {
     bottom: 6px;
   }
 }
+
+/* ===== 휴대폰·태블릿 화면 (U18) =====
+   PC 화면(1025px 이상)은 바꾸지 않는다. 태블릿은 여백만 줄이고, 휴대폰(600px 이하)은
+   위쪽 줄 버튼과 제목을 두 줄로 나누고 칸·표·글자를 좁은 폭에 맞춘다. */
+@media (max-width: 1024px) {
+  .screen {
+    padding: 32px 28px;
+  }
+  /* 제목과 [발음]·[효과음] 버튼: 자리가 모자라면 버튼이 아래 줄로 (제목 글자가 쪼개지지 않게) */
+  .home-title-row {
+    flex-wrap: wrap;
+  }
+  .home-title-row h1 {
+    flex: 1 1 auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --font-base: 20px;
+    --font-question: 40px;
+  }
+  .screen {
+    padding: 18px 14px 32px;
+  }
+  h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+  .btn {
+    min-height: 56px;
+    padding: 12px 20px;
+    margin: 0 10px 12px 0;
+    font-size: 21px;
+  }
+
+  /* 위쪽 줄: [홈으로]·[그만하기]·하트는 첫 줄, 제목·진행 글은 그 아래 한 줄 전체 */
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .top-bar > * {
+    order: 2;
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .top-bar > .btn,
+  .top-bar > .hearts {
+    order: 1;
+    flex: 0 0 auto;
+  }
+  .top-bar .btn {
+    min-height: 48px;
+    padding: 8px 16px;
+    font-size: 19px;
+  }
+  .top-bar h1,
+  .top-bar .select-title {
+    margin: 0;
+    font-size: 28px;
+  }
+  .hearts {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 62%;
+    font-size: 20px;
+  }
+  .hearts .icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* 홈: 제목, 인사 칸, 단어시험·문법 칸 */
+  .home-title-row h1 {
+    font-size: 32px;
+  }
+  .home-toggles {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn.btn-toggle {
+    min-height: 44px;
+    padding: 6px 14px;
+    font-size: 19px;
+  }
+  .home-hero {
+    gap: 14px;
+    padding: 18px 16px;
+    border-radius: 22px;
+  }
+  .hero-faces {
+    padding-right: 12px;
+  }
+  .hero-faces .face {
+    width: 58px !important;
+    height: 58px !important;
+    margin-right: -12px;
+  }
+  .hero-text {
+    flex: 1 1 100%;
+    padding-left: 0;
+  }
+  .bubble.hero-bubble {
+    padding: 10px 14px;
+    font-size: 20px;
+  }
+  .home-hero .home-actions {
+    width: 100%;
+  }
+  .home-hero .home-actions .btn {
+    flex: 1 1 auto;
+    min-height: 50px;
+    padding: 0 12px;
+    font-size: 20px;
+  }
+  .home-columns {
+    margin-top: 36px;
+    row-gap: 48px;
+  }
+  .book-column {
+    padding: 18px 14px;
+    border-radius: 18px;
+  }
+  .face.column-peek {
+    width: 62px !important;
+    height: 62px !important;
+    top: -34px;
+    right: 14px;
+  }
+  .grade-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .lesson-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .lesson-tile {
+    font-size: 18px;
+    border-radius: 10px;
+  }
+  .unit-open {
+    gap: 10px;
+    min-height: 64px;
+    padding: 8px 12px;
+  }
+
+  /* 문제 화면: 문제 글자 40px 이상 유지, 긴 단어는 칸 안에서 줄을 바꾼다 */
+  .prompt-en {
+    font-size: 44px;
+  }
+  .prompt-ko {
+    font-size: 40px;
+  }
+  .prompt-text {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  /* 시험 선택 단계 버튼: 이름은 줄을 바꾸지 않고, 상태 글("지금 할 차례")은 이름 아래로 */
+  .btn.stage {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    min-height: 68px;
+    padding: 8px 14px;
+    font-size: 23px;
+  }
+  .stage-label {
+    flex: 1 1 auto;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  .stage-status {
+    flex: 1 1 100%;
+    order: 3;
+    padding-left: 52px;
+    white-space: nowrap;
+  }
+  /* 플래시카드: 긴 단어도 카드 안에서 */
+  .card-face {
+    padding: 20px 14px;
+  }
+  .card-en {
+    font-size: 44px;
+  }
+  .card-ko {
+    font-size: 40px;
+  }
+  .card-en,
+  .card-ko {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  /* 어려운 모드 글자 수 힌트 "(e _ _ _)": 길면 문제 아래 줄로, 칸 안에서 줄을 바꾼다 */
+  .prompt {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .prompt-hint {
+    flex-shrink: 1;
+    max-width: 100%;
+    font-size: 22px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .reactor {
+    right: 10px;
+    bottom: 10px;
+    gap: 6px;
+  }
+  .reactor .face {
+    width: 70px !important;
+    height: 70px !important;
+  }
+  .reactor-bubble {
+    margin-bottom: 24px;
+    padding: 8px 12px;
+    font-size: 18px;
+  }
+
+  /* 카드 안쪽 여백 */
+  .mode-card {
+    padding: 18px 16px 8px;
+  }
+  .clear-box {
+    padding: 16px 18px;
+  }
+  .result-box {
+    padding: 24px 18px 12px;
+    border-radius: 22px;
+  }
+  .result-box h1 {
+    font-size: 34px;
+  }
+
+  /* 단어장 만들기: 입력과 미리보기를 위아래로 */
+  .edit-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* 표: 칸이 너무 좁아지지 않게, 넘치면 표 안에서 옆으로 밀어 본다 */
+  .records-table,
+  .preview-table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .records-table th,
+  .records-table td {
+    min-width: 4.5em;
+    padding: 10px;
+  }
+
+  /* 설정: 입력칸이 화면 밖으로 나가지 않게 */
+  .settings-input {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* 설정: 앱으로 설치 칸 (U18) */
+.install-steps {
+  margin: 12px 0;
+  padding-left: 24px;
+  word-break: keep-all;
+}
+.install-steps li {
+  margin: 6px 0;
+}

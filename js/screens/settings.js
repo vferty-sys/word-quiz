@@ -154,14 +154,45 @@ Screens.settings = (function () {
     return card;
   }
 
+  // 앱으로 설치 칸 (U18): 휴대폰·태블릿 홈 화면에 아이콘으로 놓기
+  function installCard() {
+    var card = el("section", "settings-card install-card");
+    card.id = "install-card";
+    card.appendChild(el("h2", "", "📱 앱으로 설치 (휴대폰·태블릿)"));
+    var state = Install.state();
+    var status = el("p", "settings-status", Install.statusText(state));
+    status.id = "install-status";
+    status.className = "settings-status " + (state === "installed" ? "status-on" : "status-off");
+    card.appendChild(status);
+
+    if (state === "ready") {
+      var btn = el("button", "btn btn-primary", "이 기기에 앱으로 설치");
+      btn.id = "btn-install";
+      btn.type = "button";
+      btn.addEventListener("click", function () {
+        Install.prompt().then(function (result) {
+          status.textContent = Install.statusText(result === "accepted" ? "installed" : Install.state());
+        });
+      });
+      card.appendChild(btn);
+    }
+    var steps = el("ul", "install-steps");
+    Install.STEPS.forEach(function (line) {
+      steps.appendChild(el("li", "", line));
+    });
+    card.appendChild(steps);
+    card.appendChild(el("p", "hint", Install.DATA_NOTE));
+    return card;
+  }
+
   // 선물 뽑기 칸 (U17): 목표 칸·선물 이름 저장, 받은 선물 [줬어요]
   function rewardCard() {
     var studentId = App.data.currentStudentId;
     var card = el("section", "settings-card reward-card");
     card.id = "reward-card";
     card.appendChild(el("h2", "", "🎁 선물 뽑기 (부모님용)"));
-    card.appendChild(el("p", "", "시험을 통과할 때마다 홈 맨 위 진행도가 채워져요 (5지선다·문법 기본 시험·오답 다시 풀기 다 맞힘 1칸, " +
-      "어려운 모드·고난이도·종합 시험 2칸, 하루 한도까지). 목표 칸이 차면 선물 상자가 생기고, 캡슐 뽑기로 아래 선물 가운데 하나가 같은 확률로 나와요."));
+    card.appendChild(el("p", "", "시험을 통과할 때마다 홈 맨 위 진행도가 채워져요 (아래 '칸 받는 법', 하루 한도까지). " +
+      "목표 칸이 차면 선물 상자가 생기고, 캡슐 뽑기로 아래 선물 가운데 하나가 같은 확률로 나와요."));
     card.appendChild(el("p", "hint", "선물은 " + Rewards.MIN_PRIZES + "~" + Rewards.MAX_PRIZES + "개 적어 주세요. '" + Rewards.NOTHING +
       "'이라고 적으면 줄 것이 없는 칸이에요. 설정 잠금을 만들어 두면 아이가 선물을 바꾸지 못해요."));
 
@@ -415,6 +446,7 @@ Screens.settings = (function () {
     screen.appendChild(lockCard());
     screen.appendChild(rewardCard());
     if (typeof Grammar !== "undefined" && Grammar.allUnits().length > 0) screen.appendChild(grammarCard());
+    screen.appendChild(installCard());
     container.appendChild(screen);
 
     function say(text, kind) {

@@ -37,8 +37,12 @@
 ```
 word-quiz/
 ├── index.html
+├── manifest.webmanifest // (U18) 앱으로 설치: 이름·아이콘 (웹 주소로 열 때만 붙인다)
+├── sw.js               // (U18) 서비스 워커: 앱 파일 저장, 인터넷 없이 열기
+├── img/                // (U18) 앱 아이콘
 ├── css/style.css
 ├── js/
+│   ├── install.js      // (U18) 앱으로 설치: manifest 붙이기·서비스 워커 등록·설치 창
 │   ├── storage.js      // localStorage 읽기/쓰기, 백업
 │   ├── parser.js       // 단어 입력 줄 해석
 │   ├── builtin-words.js// 내장 중학 기본 단어
