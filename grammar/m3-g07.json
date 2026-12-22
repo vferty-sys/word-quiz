@@ -77,6 +77,10 @@
         ]
       }
     ],
+    "tips": [
+      "too ~ to는 '너무 ~해서 …할 수 없다'(부정), enough to는 '…할 만큼 충분히 ~한'(긍정)",
+      "의미상 주어: 성격·태도 형용사(kind, nice, careless)면 of, 나머지는 for"
+    ],
     "examples": [
       {
         "en": "It is hard for me to get up early.",

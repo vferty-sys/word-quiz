@@ -71,6 +71,11 @@
         ]
       }
     ],
+    "tips": [
+      "간접의문문은 평서문 순서: 의문사 + 주어 + 동사 (where he is)",
+      "do·does·did는 빠지고 시제와 -s를 동사로 넘겨요 (What does she like? → what she likes)",
+      "의문사가 없으면 if나 whether(~인지 아닌지)를 넣어요 (I wonder if he is busy.)"
+    ],
     "examples": [
       {
         "en": "I don't know where he lives.",

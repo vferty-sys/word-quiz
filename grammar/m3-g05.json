@@ -72,6 +72,10 @@
         ]
       }
     ],
+    "tips": [
+      "뒤 문장의 주어가 '하는' 쪽이면 -ing, '되는' 쪽이면 과거분사로 시작해요",
+      "Being은 빼도 돼요: (Being) tired, I went to bed early."
+    ],
     "examples": [
       {
         "en": "Walking home, I met an old friend.",

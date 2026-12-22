@@ -74,6 +74,10 @@
         ]
       }
     ],
+    "tips": [
+      "진행형은 be동사와 -ing가 꼭 함께 와요. be동사를 빼먹지 마세요 (× I playing)",
+      "끝 자음을 한 번 더 쓰는 대표 단어: run → running, swim → swimming, sit → sitting"
+    ],
     "examples": [
       {
         "en": "She is cooking dinner now.",

@@ -68,6 +68,11 @@
         ]
       }
     ],
+    "tips": [
+      "I는 am, you와 복수는 are, 나머지 하나(he·she·it·Tom)는 is로 짝지어 외워요",
+      "There is / There are는 바로 뒤 명사를 보고 정해요: a pen이면 is, two pens면 are",
+      "be동사 문장은 do·does를 쓰지 않고 be동사만 움직여요 (Are you ~? / I'm not ~)"
+    ],
     "examples": [
       {
         "en": "I am a student.",

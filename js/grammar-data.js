@@ -623,6 +623,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "I는 am, you와 복수는 are, 나머지 하나(he·she·it·Tom)는 is로 짝지어 외워요",
+     "There is / There are는 바로 뒤 명사를 보고 정해요: a pen이면 is, two pens면 are",
+     "be동사 문장은 do·does를 쓰지 않고 be동사만 움직여요 (Are you ~? / I'm not ~)"
+    ],
     "examples": [
      {
       "en": "I am a student.",
@@ -1368,6 +1373,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "주어가 나·너가 아닌 한 사람·한 개(he·she·it·Tom)면 동사에 -s (3인칭 단수 현재)",
+     "does·doesn't가 -s를 가져가서 뒤 동사는 원형이에요 (Does he play? / He doesn't play.)",
+     "have는 haves가 아니라 has예요"
     ],
     "examples": [
      {
@@ -2147,6 +2157,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "a / an은 첫 글자가 아니라 첫 소리로 정해요: an hour(아워), a uniform(유니폼)",
+     "처음 말하는 것은 a, 다시 말하거나 서로 아는 것은 the (I have a dog. The dog is cute.)",
+     "셀 수 없는 명사는 단위만 복수로: two glasses of milk (milk는 그대로)"
+    ],
     "examples": [
      {
       "en": "I have two brothers.",
@@ -2909,6 +2924,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "주격-소유격-목적격-소유대명사 순서로 소리 내어 외워요: I-my-me-mine, she-her-her-hers",
+     "its는 '그것의', it's는 it is의 줄임말이에요. ' 표시가 있으면 줄임말",
+     "날씨·시간·요일·거리를 말하는 It은 '그것'으로 해석하지 않아요 (It is Monday.)"
     ],
     "examples": [
      {
@@ -3678,6 +3698,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "명사를 꾸미거나 be동사 뒤에 오면 형용사, 동사를 꾸미면 부사 (She is kind. / She sings well.)",
+     "빈도부사 자리는 'be동사·조동사 뒤, 일반동사 앞'으로 외워요",
+     "friendly, lovely는 -ly로 끝나도 형용사예요 (a friendly boy)"
+    ],
     "examples": [
      {
       "en": "She is a good singer. She sings well.",
@@ -4418,6 +4443,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "진행형은 be동사와 -ing가 꼭 함께 와요. be동사를 빼먹지 마세요 (× I playing)",
+     "끝 자음을 한 번 더 쓰는 대표 단어: run → running, swim → swimming, sit → sitting"
     ],
     "examples": [
      {
@@ -5174,6 +5203,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "did·didn't가 과거를 가져가서 뒤 동사는 원형이에요 (Did you go? / I didn't go.)",
+     "yesterday, last ~, ~ ago가 보이면 과거시제 신호예요",
+     "현재와 모양이 같은 과거형: put, cut, hit, read (read 과거형은 [레드]로 읽어요)"
+    ],
     "examples": [
      {
       "en": "I was sick yesterday.",
@@ -5906,6 +5940,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "will 뒤와 be going to 뒤에는 늘 동사원형이에요 (× will goes, × going to plays)",
+     "be going to의 be동사는 주어에 맞춰요: I'm / You're / He's going to",
+     "to 뒤가 동사원형이면 미래(I'm going to study.), 장소면 '가는 중'(I'm going to school.)"
     ],
     "examples": [
      {
@@ -6662,6 +6701,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "조동사 뒤에는 늘 동사원형, 조동사에는 -s를 붙이지 않아요 (He can swim.)",
+     "can = be able to, must = have to로 바꿔 쓸 수 있어요. 과거는 was able to, had to",
+     "May I ~?는 Can I ~?보다 더 공손하게 허락을 구하는 말이에요"
+    ],
     "examples": [
      {
       "en": "She can speak three languages.",
@@ -7411,6 +7455,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "순서는 의문사 → be동사·do → 주어 → 동사. 의문사가 주어면 바로 동사 (Who broke it?)",
+     "Who가 주어일 때 동사는 3인칭 단수로 써요 (Who lives here?)",
+     "Whose(누구의)와 Who's(= Who is)는 소리가 같아요. 뒤에 명사가 오면 Whose"
+    ],
     "examples": [
      {
       "en": "Where do you live?",
@@ -8143,6 +8192,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "'~하는 것'은 명사적, 명사 뒤 '~할'은 형용사적, '~하기 위해·~해서'는 부사적으로 구별해요",
+     "want·hope·plan·decide처럼 앞으로 할 일을 말하는 동사는 to부정사와 짝이에요",
+     "It ~ to 문장의 It은 가주어라서 '그것'으로 해석하지 않아요 (It is fun to swim.)"
     ],
     "examples": [
      {
@@ -8891,6 +8945,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "동명사만 쓰는 대표 동사를 묶어 외워요: mind, enjoy, give up, avoid, finish, practice",
+     "-ing는 이미 한 일, to는 앞으로 할 일 느낌: remember -ing(했던 것) / remember to(할 것)",
+     "look forward to의 to는 전치사라서 뒤에 -ing (I'm looking forward to seeing you.)"
     ],
     "examples": [
      {
@@ -9780,6 +9839,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "than이 보이면 비교급, the와 in·of(범위)가 보이면 최상급이에요",
+     "as ~ as 사이에는 원급 그대로 써요 (as tall as, × as taller as)",
+     "불규칙은 묶어 외워요: good/well-better-best, bad-worse-worst, many/much-more-most"
+    ],
     "examples": [
      {
       "en": "My brother is taller than me.",
@@ -10529,6 +10593,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "감각동사(look, sound, smell, taste, feel) 뒤는 '~하게'로 해석돼도 형용사예요",
+     "3형식으로 바꿀 때 to: give, send, show, teach, tell / for: make, buy, cook, get",
+     "want·ask·tell·advise + 목적어 + to부정사 (Mom wants me to study.)"
     ],
     "examples": [
      {
@@ -11287,6 +11356,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "때·조건의 when, if 뒤에는 미래 일이라도 현재시제예요 (If it rains tomorrow, ~)",
+     "because 뒤에는 주어 + 동사, because of 뒤에는 명사 (because it rained / because of the rain)",
+     "because는 이유 앞에, so는 결과 앞에 와요 (I was sick, so I stayed home.)"
     ],
     "examples": [
      {
@@ -12060,6 +12134,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "yesterday, last ~, ~ ago, when처럼 지난 때를 딱 말하면 현재완료가 아니라 과거시제예요",
+     "for + 기간(for three years), since + 시작한 때(since 2020)",
+     "'~해 본 적 있니?'는 Have you ever ~?, '한 번도 없어'는 never"
     ],
     "examples": [
      {
@@ -12842,6 +12921,11 @@ window.GRAMMAR_BANK = {
       }
      }
     ],
+    "tips": [
+     "주어가 '하는' 쪽이면 능동태, '되는·당하는' 쪽이면 수동태예요 (The window was broken.)",
+     "시제는 be동사가 맡아요: is made(현재), was made(과거), will be made(미래)",
+     "by 뒤에는 목적격을 써요 (by him, by them / × by he)"
+    ],
     "examples": [
      {
       "en": "This house was built in 1990.",
@@ -13589,6 +13673,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "관계대명사 뒤에 주어가 없으면 주격, 주어는 있고 목적어가 빠졌으면 목적격이에요",
+     "관계대명사 절은 앞 명사를 '~하는, ~한'으로 꾸며요 (the bag which I bought: 내가 산 가방)",
+     "whose 뒤에는 꼭 명사가 와요 (a girl whose father is a pilot)"
     ],
     "examples": [
      {
@@ -14348,6 +14437,10 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "감정 분사: 사람이 느끼면 -ed(I'm bored.), 감정을 주는 것이면 -ing(The movie is boring.)",
+     "-ing는 '~하는, ~하고 있는', 과거분사는 '~된, ~당한' (a sleeping baby / a broken window)"
+    ],
     "examples": [
      {
       "en": "Look at the smiling girl.",
@@ -15096,6 +15189,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "간접의문문은 평서문 순서: 의문사 + 주어 + 동사 (where he is)",
+     "do·does·did는 빠지고 시제와 -s를 동사로 넘겨요 (What does she like? → what she likes)",
+     "의문사가 없으면 if나 whether(~인지 아닌지)를 넣어요 (I wonder if he is busy.)"
+    ],
     "examples": [
      {
       "en": "I don't know where he lives.",
@@ -15839,6 +15937,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "과거에 일어난 두 일 중 더 먼저 일어난 쪽이 had + 과거분사, 나중 일은 과거시제예요",
+     "By the time + 과거 ~, 주어 + had + 과거분사가 자주 나오는 모양이에요"
     ],
     "examples": [
      {
@@ -16591,6 +16693,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "what = the thing which. 앞에 꾸밀 명사(선행사)가 있으면 what이 아니라 which·that",
+     "what 뒤에는 빠진 말(주어·목적어)이 있고, 접속사 that 뒤에는 빠진 말이 없어요"
     ],
     "examples": [
      {
@@ -17346,6 +17452,10 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "앞 명사로 골라요: 때 → when, 장소 → where, the reason → why, 방법 → how",
+     "장소 명사라도 뒤 문장에 목적어가 빠져 있으면 which (the city which I visited)"
+    ],
     "examples": [
      {
       "en": "I remember the day when we first met.",
@@ -18094,6 +18204,11 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "콤마(,) 뒤에는 that을 쓸 수 없어요 → , who / , which",
+     "전치사 바로 뒤에는 whom·which만 와요 (× in that, × with who)",
+     "계속적 용법은 '그런데 그 사람은·그것은 ~'으로 앞에서부터 차례로 해석해요"
     ],
     "examples": [
      {
@@ -18854,6 +18969,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "뒤 문장의 주어가 '하는' 쪽이면 -ing, '되는' 쪽이면 과거분사로 시작해요",
+     "Being은 빼도 돼요: (Being) tired, I went to bed early."
     ],
     "examples": [
      {
@@ -19619,6 +19738,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "가정법 과거는 모양은 과거, 뜻은 지금 사실의 반대예요",
+     "가정법에서 be동사는 주어와 상관없이 were (If I were you, ~)",
+     "I wish + 과거형 = '지금 ~라면 좋을 텐데' (아니라서 아쉬운 마음)"
+    ],
     "examples": [
      {
       "en": "If I were rich, I would travel around the world.",
@@ -20382,6 +20506,10 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "too ~ to는 '너무 ~해서 …할 수 없다'(부정), enough to는 '…할 만큼 충분히 ~한'(긍정)",
+     "의미상 주어: 성격·태도 형용사(kind, nice, careless)면 of, 나머지는 for"
+    ],
     "examples": [
      {
       "en": "It is hard for me to get up early.",
@@ -21138,6 +21266,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "make·have·let은 '시키다 3형제': 목적어 뒤에 동사원형 (Mom made me clean my room.)",
+     "help는 동사원형과 to부정사 둘 다 돼요 (help me (to) carry the box)"
     ],
     "examples": [
      {
@@ -21912,6 +22044,11 @@ window.GRAMMAR_BANK = {
       ]
      }
     ],
+    "tips": [
+     "so 뒤에는 형용사·부사, such 뒤에는 (a / an +) 형용사 + 명사 (so good / such a good movie)",
+     "so that이 붙어 있으면 목적(~하도록), so ~ that으로 떨어져 있으면 결과(너무 ~해서)",
+     "either A or B, neither A nor B, not only A but also B는 동사를 B에 맞춰요"
+    ],
     "examples": [
      {
       "en": "The test was so easy that everyone passed.",
@@ -22672,6 +22809,10 @@ window.GRAMMAR_BANK = {
        }
       ]
      }
+    ],
+    "tips": [
+     "조동사 수동태는 조동사 + be + 과거분사, be는 늘 원형이에요 (must be finished)",
+     "사역 make·지각동사 수동태에서는 동사원형이 to부정사로 바뀌어요 (He was made to clean the room.)"
     ],
     "examples": [
      {

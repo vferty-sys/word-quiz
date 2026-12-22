@@ -55,7 +55,7 @@ Screens.grammarUnit = (function () {
   }
 
   // ===== 개념 카드 (U10, 08 문서 15장) =====
-  // 위에서부터: 핵심 한 줄(summary) → 핵심 공식 상자(formula) → 소제목 묶음(sections: 표 · 핵심 · 자주 하는 실수 ○/×) → 예문
+  // 위에서부터: 핵심 한 줄(summary) → 핵심 공식 상자(formula) → 소제목 묶음(sections: 표 · 핵심 · 자주 하는 실수 ○/×) → 💡 팁(tips, U19) → 예문
   // 예문은 개념보다 작고 연한 회색으로 (부모님 결정, 2026-12-20): 한 줄에 꼬리표 · 영어(밑줄) · 우리말 · 🔊
   // sections가 없는 옛 카드는 points 목록을 그대로 그린다
 
@@ -165,6 +165,17 @@ Screens.grammarUnit = (function () {
     return box;
   }
 
+  // 💡 팁 (U19): 외우기 쉽게 하는 짧은 요령. 소제목 묶음 다음, 예문 앞
+  function tipBox(tips) {
+    var box = el("div", "concept-tips");
+    box.id = "concept-tips";
+    box.appendChild(el("h3", "concept-sub concept-tips-title", "💡 팁"));
+    var list = el("ul", "concept-tip-list");
+    tips.forEach(function (t) { list.appendChild(el("li", "concept-tip", t)); });
+    box.appendChild(list);
+    return box;
+  }
+
   function conceptCard(u) {
     var c = u.concept;
     var card = el("section", "concept-card");
@@ -177,6 +188,7 @@ Screens.grammarUnit = (function () {
     } else if (c.points.length > 0) {
       card.appendChild(pointList(c.points));
     }
+    if (c.tips.length > 0) card.appendChild(tipBox(c.tips));
     if (c.examples.length > 0) card.appendChild(exampleBox(c.examples));
     return card;
   }

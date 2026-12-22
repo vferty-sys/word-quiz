@@ -2928,6 +2928,36 @@ h2 {
   word-break: keep-all;
 }
 
+/* 💡 팁 (U19): 연한 노란 상자, 본문과 같은 크기 */
+.concept-tips {
+  margin-top: 28px;
+  padding: 14px 20px 16px;
+  background: #fff8e6;
+  border: 1px solid #f1dfae;
+  border-radius: 14px;
+}
+
+.concept-card .concept-tips-title {
+  margin: 0;
+  padding-left: 0;
+  color: #8a5a00;
+  border-left: none;
+}
+
+.concept-tip-list {
+  margin: 6px 0 0;
+  padding-left: 24px;
+}
+
+.concept-tip {
+  margin: 6px 0;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #3d3a33;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 /* 예문: 작고 연한 회색, 한 줄에 꼬리표 · 영어 · 우리말 · 🔊 */
 .concept-examples-box {
   margin-top: 32px;

@@ -106,6 +106,7 @@ def check_concept(concept, where, problems):
     옛 모양: summary(글), points(글 목록), examples([{en, ko}])
     새 모양: 위에 더해 formula(핵심 공식 글 목록), sections([{title, points, table, mistakes}]),
              examples마다 mark(밑줄 칠 말, 예문 안에 그대로 있어야 함)와 tag(꼬리표 글)
+             tips(팁 글 목록, 3개까지, 한 줄 80자 안쪽, U19)
     예: {"sections": [{"title": "모양", "table": {"head": ["주어", "be동사"], "rows": [["I", "am"]]},
                        "mistakes": [{"wrong": "I is", "right": "I am", "why": "I 뒤에는 am"}]}]} → 문제 없음
         {"examples": [{"en": "I am a student.", "mark": "is"}]} → "mark(is)가 예문 안에 없어요"
@@ -127,6 +128,11 @@ def check_concept(concept, where, problems):
     formula = concept.get("formula", [])
     if not isinstance(formula, list) or not all(is_text(x) for x in formula):
         problems.append("%s: concept.formula는 글 목록이어야 해요" % where)
+    tips = concept.get("tips", [])
+    if not isinstance(tips, list) or not all(is_text(x) for x in tips):
+        problems.append("%s: concept.tips는 글 목록이어야 해요" % where)
+    elif len(tips) > 3 or any(len(x) > 80 for x in tips):
+        problems.append("%s: concept.tips는 3개까지, 한 줄 80자 안쪽이어야 해요" % where)
     sections = concept.get("sections", [])
     if not isinstance(sections, list):
         problems.append("%s: concept.sections는 목록이어야 해요" % where)

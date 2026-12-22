@@ -61,6 +61,11 @@
         ]
       }
     ],
+    "tips": [
+      "콤마(,) 뒤에는 that을 쓸 수 없어요 → , who / , which",
+      "전치사 바로 뒤에는 whom·which만 와요 (× in that, × with who)",
+      "계속적 용법은 '그런데 그 사람은·그것은 ~'으로 앞에서부터 차례로 해석해요"
+    ],
     "examples": [
       {
         "en": "I have a sister, who is a nurse.",

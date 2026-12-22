@@ -84,6 +84,11 @@
         ]
       }
     ],
+    "tips": [
+      "than이 보이면 비교급, the와 in·of(범위)가 보이면 최상급이에요",
+      "as ~ as 사이에는 원급 그대로 써요 (as tall as, × as taller as)",
+      "불규칙은 묶어 외워요: good/well-better-best, bad-worse-worst, many/much-more-most"
+    ],
     "examples": [
       {
         "en": "My brother is taller than me.",

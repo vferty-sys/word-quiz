@@ -65,6 +65,10 @@
         ]
       }
     ],
+    "tips": [
+      "감정 분사: 사람이 느끼면 -ed(I'm bored.), 감정을 주는 것이면 -ing(The movie is boring.)",
+      "-ing는 '~하는, ~하고 있는', 과거분사는 '~된, ~당한' (a sleeping baby / a broken window)"
+    ],
     "examples": [
       {
         "en": "Look at the smiling girl.",

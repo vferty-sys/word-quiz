@@ -72,6 +72,11 @@
         ]
       }
     ],
+    "tips": [
+      "관계대명사 뒤에 주어가 없으면 주격, 주어는 있고 목적어가 빠졌으면 목적격이에요",
+      "관계대명사 절은 앞 명사를 '~하는, ~한'으로 꾸며요 (the bag which I bought: 내가 산 가방)",
+      "whose 뒤에는 꼭 명사가 와요 (a girl whose father is a pilot)"
+    ],
     "examples": [
       {
         "en": "I have a friend who lives in Jeju.",

@@ -75,6 +75,11 @@
         ]
       }
     ],
+    "tips": [
+      "주어가 나·너가 아닌 한 사람·한 개(he·she·it·Tom)면 동사에 -s (3인칭 단수 현재)",
+      "does·doesn't가 -s를 가져가서 뒤 동사는 원형이에요 (Does he play? / He doesn't play.)",
+      "have는 haves가 아니라 has예요"
+    ],
     "examples": [
       {
         "en": "She watches TV every evening.",

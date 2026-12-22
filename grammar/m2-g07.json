@@ -96,6 +96,11 @@
         }
       }
     ],
+    "tips": [
+      "주어가 '하는' 쪽이면 능동태, '되는·당하는' 쪽이면 수동태예요 (The window was broken.)",
+      "시제는 be동사가 맡아요: is made(현재), was made(과거), will be made(미래)",
+      "by 뒤에는 목적격을 써요 (by him, by them / × by he)"
+    ],
     "examples": [
       {
         "en": "This house was built in 1990.",

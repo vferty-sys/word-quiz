@@ -79,10 +79,11 @@ var Grammar = (function () {
   // 새 모양이 있으면 sections로 그리고, 없으면 옛 points를 그대로 그린다 (화면 js/screens/grammar-unit.js)
   // 예: conceptOf({ summary: "s", formula: ["주어 + am"], sections: [{ title: "모양", points: ["a"] }],
   //                 examples: [{ en: "I am a student.", ko: "나는 학생이다.", mark: "am", tag: "be동사" }] })
-  //   → { summary: "s", formula: ["주어 + am"], points: [],
+  //   → { summary: "s", formula: ["주어 + am"], points: [], tips: [],
   //       sections: [{ title: "모양", points: ["a"], table: null, mistakes: [] }],
   //       examples: [{ en: "I am a student.", ko: "나는 학생이다.", mark: "am", tag: "be동사" }] }
-  //   conceptOf(null) → { summary: "", formula: [], points: [], sections: [], examples: [] }
+  //   tips(팁 글 목록, U19)가 있으면 그대로: conceptOf({ tips: ["I는 am"] }).tips → ["I는 am"]
+  //   conceptOf(null) → { summary: "", formula: [], points: [], tips: [], sections: [], examples: [] }
   function textList(x) {
     return (Array.isArray(x) ? x : []).filter(isText);
   }
@@ -154,6 +155,7 @@ var Grammar = (function () {
       summary: typeof c.summary === "string" ? c.summary : "",
       formula: textList(c.formula),
       points: textList(c.points),
+      tips: textList(c.tips),
       sections: (Array.isArray(c.sections) ? c.sections : []).filter(isObject).map(sectionOf).filter(function (sec) {
         return sec.title || sec.points.length > 0 || sec.table || sec.mistakes.length > 0;
       }),

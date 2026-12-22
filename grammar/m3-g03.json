@@ -70,6 +70,10 @@
         ]
       }
     ],
+    "tips": [
+      "앞 명사로 골라요: 때 → when, 장소 → where, the reason → why, 방법 → how",
+      "장소 명사라도 뒤 문장에 목적어가 빠져 있으면 which (the city which I visited)"
+    ],
     "examples": [
       {
         "en": "I remember the day when we first met.",

@@ -70,6 +70,11 @@
         ]
       }
     ],
+    "tips": [
+      "'~하는 것'은 명사적, 명사 뒤 '~할'은 형용사적, '~하기 위해·~해서'는 부사적으로 구별해요",
+      "want·hope·plan·decide처럼 앞으로 할 일을 말하는 동사는 to부정사와 짝이에요",
+      "It ~ to 문장의 It은 가주어라서 '그것'으로 해석하지 않아요 (It is fun to swim.)"
+    ],
     "examples": [
       {
         "en": "I want to visit London.",

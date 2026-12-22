@@ -63,6 +63,10 @@
         ]
       }
     ],
+    "tips": [
+      "what = the thing which. 앞에 꾸밀 명사(선행사)가 있으면 what이 아니라 which·that",
+      "what 뒤에는 빠진 말(주어·목적어)이 있고, 접속사 that 뒤에는 빠진 말이 없어요"
+    ],
     "examples": [
       {
         "en": "What I want is a cup of hot chocolate.",

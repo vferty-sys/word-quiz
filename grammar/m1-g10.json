@@ -77,6 +77,11 @@
         ]
       }
     ],
+    "tips": [
+      "순서는 의문사 → be동사·do → 주어 → 동사. 의문사가 주어면 바로 동사 (Who broke it?)",
+      "Who가 주어일 때 동사는 3인칭 단수로 써요 (Who lives here?)",
+      "Whose(누구의)와 Who's(= Who is)는 소리가 같아요. 뒤에 명사가 오면 Whose"
+    ],
     "examples": [
       {
         "en": "Where do you live?",

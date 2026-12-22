@@ -77,6 +77,11 @@
         ]
       }
     ],
+    "tips": [
+      "때·조건의 when, if 뒤에는 미래 일이라도 현재시제예요 (If it rains tomorrow, ~)",
+      "because 뒤에는 주어 + 동사, because of 뒤에는 명사 (because it rained / because of the rain)",
+      "because는 이유 앞에, so는 결과 앞에 와요 (I was sick, so I stayed home.)"
+    ],
     "examples": [
       {
         "en": "When I was young, I lived in Busan.",

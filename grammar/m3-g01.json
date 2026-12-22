@@ -61,6 +61,10 @@
         ]
       }
     ],
+    "tips": [
+      "과거에 일어난 두 일 중 더 먼저 일어난 쪽이 had + 과거분사, 나중 일은 과거시제예요",
+      "By the time + 과거 ~, 주어 + had + 과거분사가 자주 나오는 모양이에요"
+    ],
     "examples": [
       {
         "en": "When I arrived, the movie had already started.",

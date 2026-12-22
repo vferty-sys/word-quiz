@@ -77,6 +77,11 @@
         ]
       }
     ],
+    "tips": [
+      "가정법 과거는 모양은 과거, 뜻은 지금 사실의 반대예요",
+      "가정법에서 be동사는 주어와 상관없이 were (If I were you, ~)",
+      "I wish + 과거형 = '지금 ~라면 좋을 텐데' (아니라서 아쉬운 마음)"
+    ],
     "examples": [
       {
         "en": "If I were rich, I would travel around the world.",

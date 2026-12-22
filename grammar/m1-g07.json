@@ -82,6 +82,11 @@
         ]
       }
     ],
+    "tips": [
+      "did·didn't가 과거를 가져가서 뒤 동사는 원형이에요 (Did you go? / I didn't go.)",
+      "yesterday, last ~, ~ ago가 보이면 과거시제 신호예요",
+      "현재와 모양이 같은 과거형: put, cut, hit, read (read 과거형은 [레드]로 읽어요)"
+    ],
     "examples": [
       {
         "en": "I was sick yesterday.",

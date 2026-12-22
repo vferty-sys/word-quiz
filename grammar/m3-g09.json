@@ -81,6 +81,11 @@
         ]
       }
     ],
+    "tips": [
+      "so 뒤에는 형용사·부사, such 뒤에는 (a / an +) 형용사 + 명사 (so good / such a good movie)",
+      "so that이 붙어 있으면 목적(~하도록), so ~ that으로 떨어져 있으면 결과(너무 ~해서)",
+      "either A or B, neither A nor B, not only A but also B는 동사를 B에 맞춰요"
+    ],
     "examples": [
       {
         "en": "The test was so easy that everyone passed.",

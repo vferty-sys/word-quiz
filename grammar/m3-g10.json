@@ -75,6 +75,10 @@
         ]
       }
     ],
+    "tips": [
+      "조동사 수동태는 조동사 + be + 과거분사, be는 늘 원형이에요 (must be finished)",
+      "사역 make·지각동사 수동태에서는 동사원형이 to부정사로 바뀌어요 (He was made to clean the room.)"
+    ],
     "examples": [
       {
         "en": "This rule should be followed by everyone.",

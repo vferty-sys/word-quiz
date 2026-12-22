@@ -73,6 +73,10 @@
         ]
       }
     ],
+    "tips": [
+      "make·have·let은 '시키다 3형제': 목적어 뒤에 동사원형 (Mom made me clean my room.)",
+      "help는 동사원형과 to부정사 둘 다 돼요 (help me (to) carry the box)"
+    ],
     "examples": [
       {
         "en": "My dad made me wash the car.",
