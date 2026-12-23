@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 275" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물질 A, B, C의 용해도 곡선</title>
+  <g stroke="#ddd" stroke-dasharray="4 4">
+    <path d="M160 230 V30 M250 230 V30 M340 230 V30 M430 230 V30"/>
+    <path d="M70 205 H440 M70 180 H440 M70 155 H440 M70 130 H440 M70 105 H440 M70 80 H440 M70 55 H440 M70 30 H440"/>
+  </g>
+  <path d="M70 230 H460 M70 230 V20" stroke="#333" stroke-width="2" fill="none"/>
+  <g font-size="12" fill="#333" text-anchor="middle">
+    <text x="70" y="247">0</text><text x="160" y="247">20</text><text x="250" y="247">40</text><text x="340" y="247">60</text><text x="430" y="247">80</text>
+  </g>
+  <g font-size="12" fill="#333" text-anchor="end">
+    <text x="62" y="234">0</text><text x="62" y="184">40</text><text x="62" y="134">80</text><text x="62" y="84">120</text><text x="62" y="34">160</text>
+  </g>
+  <text x="460" y="268" text-anchor="end" font-size="13" fill="#333">온도(℃)</text>
+  <text x="14" y="16" font-size="13" fill="#333">용해도(g/물 100 g)</text>
+  <path d="M70 215 C115 205 135 198 160 192.5 S225 172 250 160 S315 125 340 105 S405 50 430 30" fill="none" stroke="#c23b25" stroke-width="4"/>
+  <path d="M70 186.3 C160 185 250 184 340 182.5 S410 181.5 430 181.3" fill="none" stroke="#2557c2" stroke-width="4"/>
+  <path d="M70 212.5 C115 209 130 207 160 205 S225 199 250 195 S315 186 340 180 S405 167 430 161.3" fill="none" stroke="#2f8a4c" stroke-width="4"/>
+  <path d="M160 230 V192.5 M340 230 V105" stroke="#b4500a" stroke-dasharray="3 3"/>
+  <circle cx="160" cy="192.5" r="5" fill="#c23b25"/><circle cx="340" cy="105" r="5" fill="#c23b25"/>
+  <text x="168" y="201" font-size="13" font-weight="700" fill="#b4500a">30</text>
+  <text x="332" y="99" text-anchor="end" font-size="13" font-weight="700" fill="#b4500a">100</text>
+  <g font-size="15" font-weight="700">
+    <text x="438" y="36" fill="#c23b25">A</text><text x="438" y="178" fill="#2557c2">B</text><text x="438" y="160" fill="#2f8a4c">C</text>
+  </g>
+</svg>

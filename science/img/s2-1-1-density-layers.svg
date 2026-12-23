@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>밀도에 따라 층을 이룬 물질들</title>
+  <rect x="170" y="125" width="140" height="55" fill="#bfe3f7"/>
+  <rect x="170" y="180" width="140" height="60" fill="#f2c46d"/>
+  <rect x="170" y="75" width="140" height="50" fill="#f7e08a"/>
+  <path d="M170 25 V240 H310 V25" stroke="#333" stroke-width="3" fill="none"/>
+  <rect x="215" y="58" width="40" height="24" rx="5" fill="#a0704a" stroke="#5c3b22" stroke-width="2"/>
+  <circle cx="275" cy="228" r="11" fill="#8a8f96" stroke="#444" stroke-width="2"/>
+  <g font-size="13" fill="#333">
+    <path d="M258 66 H330 M310 100 H330 M310 152 H330 M310 210 H330 M287 228 H330" stroke="#777"/>
+    <text x="336" y="70">코르크 (약 0.2)</text>
+    <text x="336" y="104">식용유 (약 0.9)</text>
+    <text x="336" y="156">물 (1.0)</text>
+    <text x="336" y="214">물엿 (약 1.4)</text>
+    <text x="336" y="240">쇠구슬 (약 7.9)</text>
+  </g>
+  <text x="336" y="262" font-size="12" fill="#555">단위: g/cm³</text>
+  <path d="M120 70 V225" stroke="#b4500a" stroke-width="3" fill="none"/>
+  <path d="M112 213 L120 228 L128 213" stroke="#b4500a" stroke-width="3" fill="none"/>
+  <text x="120" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#b4500a">밀도 작음</text>
+  <text x="120" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#b4500a">밀도 큼</text>
+</svg>

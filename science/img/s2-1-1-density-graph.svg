@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>질량-부피 그래프와 밀도</title>
+  <path d="M70 220 H460 M70 220 V20" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="455" y="245" text-anchor="end" font-size="13" fill="#333">부피(cm³) →</text>
+  <text x="18" y="30" font-size="13" fill="#333">질량(g)</text>
+  <text x="62" y="236" text-anchor="end" font-size="12" fill="#333">0</text>
+  <path d="M250 220 V79" stroke="#999" stroke-dasharray="5 4"/>
+  <line x1="70" y1="220" x2="300" y2="40" stroke="#c23b25" stroke-width="4" stroke-linecap="round"/>
+  <line x1="70" y1="220" x2="440" y2="150" stroke="#2557c2" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="250" cy="79" r="5" fill="#c23b25"/>
+  <circle cx="250" cy="186" r="5" fill="#2557c2"/>
+  <text x="308" y="46" font-size="14" font-weight="700" fill="#c23b25">A: 가파름 → 밀도 큼</text>
+  <text x="322" y="140" font-size="14" font-weight="700" fill="#2557c2">B: 완만 → 밀도 작음</text>
+  <text x="258" y="105" font-size="12" fill="#333">같은 부피일 때</text>
+  <text x="258" y="122" font-size="12" fill="#333">A가 더 무겁다</text>
+</svg>

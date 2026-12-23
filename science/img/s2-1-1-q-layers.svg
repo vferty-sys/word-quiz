@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 액체 (가)~(다)와 고체 X</title>
+  <rect x="160" y="90" width="160" height="50" fill="#d9f2d0"/>
+  <rect x="160" y="140" width="160" height="50" fill="#cfe6fb"/>
+  <rect x="160" y="190" width="160" height="50" fill="#f6d5d5"/>
+  <path d="M160 40 V240 H320 V40" stroke="#333" stroke-width="3" fill="none"/>
+  <path d="M160 140 H320 M160 190 H320" stroke="#777" stroke-width="1.5"/>
+  <rect x="222" y="124" width="32" height="32" fill="#8a8f96" stroke="#444" stroke-width="2"/>
+  <g font-size="15" font-weight="700" fill="#333">
+    <text x="330" y="120">(가)</text><text x="330" y="170">(나)</text><text x="330" y="220">(다)</text>
+  </g>
+  <path d="M222 140 H140" stroke="#777"/>
+  <text x="132" y="145" text-anchor="end" font-size="15" font-weight="700" fill="#333">고체 X</text>
+  <text x="240" y="30" text-anchor="middle" font-size="12" fill="#555">세 액체는 서로 섞이지 않는다</text>
+</svg>

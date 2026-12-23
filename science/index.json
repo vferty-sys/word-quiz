@@ -51,15 +51,15 @@
               "id": "s2-1-1-l2",
               "order": 2,
               "title": "밀도",
-              "file": null,
-              "status": "planned"
+              "file": "s2-1-1-l2.json",
+              "status": "review"
             },
             {
               "id": "s2-1-1-l3",
               "order": 3,
               "title": "용해도",
-              "file": null,
-              "status": "planned"
+              "file": "s2-1-1-l3.json",
+              "status": "review"
             }
           ]
         },

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>온도에 따른 고체와 기체의 용해도</title>
+  <path d="M70 210 H460 M70 210 V20" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="455" y="235" text-anchor="end" font-size="13" fill="#333">온도 →</text>
+  <text x="18" y="30" font-size="13" fill="#333">용해도</text>
+  <path d="M80 190 C200 180 330 130 440 40" fill="none" stroke="#c23b25" stroke-width="4"/>
+  <path d="M80 50 C180 110 310 160 440 185" fill="none" stroke="#2557c2" stroke-width="4"/>
+  <text x="430" y="26" text-anchor="end" font-size="14" font-weight="700" fill="#c23b25">대부분의 고체: 뜨거울수록 ↑</text>
+  <text x="96" y="40" font-size="14" font-weight="700" fill="#2557c2">기체: 차가울수록 ↑</text>
+</svg>
