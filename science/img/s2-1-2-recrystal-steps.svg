@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>재결정 과정</title>
+  <rect x="36" y="92" width="88" height="67" fill="#fde2c4"/><path d="M35 60 V160 H125 V60" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M80 166 C74 172 74 178 80 182 C86 178 86 172 80 166 Z" fill="#f6a23a"/>
+  <rect x="196" y="92" width="88" height="67" fill="#d8ecf8"/><path d="M195 60 V160 H285 V60" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M204 149 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M220 151 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M238 148 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M254 150 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M270 149 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M228 143 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M248 143 l6 -7 l6 7 l-6 7 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M362 40 H438 L404 96 V128 H396 V96 Z" fill="#fff" stroke="#333" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M370 43 H430 L400 84 Z" fill="#f1efe6" stroke="#999" stroke-width="1.5"/>
+  <path d="M387 74 l5 -6 l5 6 l-5 6 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M399 74 l5 -6 l5 6 l-5 6 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M393 66 l5 -6 l5 6 l-5 6 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M405 66 l5 -6 l5 6 l-5 6 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <path d="M381 66 l5 -6 l5 6 l-5 6 z" fill="#fff" stroke="#5b6b7a" stroke-width="1.5"/>
+  <rect x="366" y="146" width="68" height="24" fill="#d8ecf8"/><path d="M364 112 V172 H436 V112" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M134 110 H178" stroke="#b4500a" stroke-width="3"/><path d="M170 102 L180 110 L170 118" stroke="#b4500a" stroke-width="3" fill="none"/>
+  <path d="M294 110 H338" stroke="#b4500a" stroke-width="3"/><path d="M330 102 L340 110 L330 118" stroke="#b4500a" stroke-width="3" fill="none"/>
+  <g font-size="12" fill="#333" text-anchor="middle">
+  <text x="80" y="204" font-weight="700">① 높은 온도에서</text><text x="80" y="220">모두 녹이기</text>
+  <text x="240" y="204" font-weight="700">② 식히기</text><text x="240" y="220">순수한 결정이 생겨요</text>
+  <text x="400" y="204" font-weight="700">③ 거르기</text><text x="400" y="220">결정만 거름종이에</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 275" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물과 에탄올 혼합물의 가열 곡선 (문제)</title>
+  <path d="M70 240 H455 M70 240 V18" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M70 50 H440" stroke="#ccc" stroke-dasharray="4 4"/>
+  <text x="455" y="264" text-anchor="end" font-size="13" fill="#333">가열 시간</text>
+  <text x="12" y="14" font-size="13" fill="#333">온도(℃)</text>
+  <g font-size="12" fill="#333" text-anchor="end"><text x="62" y="244">0</text><text x="62" y="149">50</text><text x="62" y="54">100</text></g>
+  <g stroke="#bbb" stroke-dasharray="2 4"><path d="M158 240 V94 M245 240 V82 M285 240 V50"/></g>
+  <path d="M70 202 L158 94 C180 90 215 86 245 82 C258 72 270 60 285 50 H440" fill="none" stroke="#c23b25" stroke-width="4"/>
+  <text x="122" y="162" font-size="15" font-weight="700" fill="#b4500a">(가)</text><text x="188" y="112" font-size="15" font-weight="700" fill="#b4500a">(나)</text><text x="272" y="88" font-size="15" font-weight="700" fill="#b4500a">(다)</text><text x="350" y="74" font-size="15" font-weight="700" fill="#b4500a">(라)</text>
+</svg>

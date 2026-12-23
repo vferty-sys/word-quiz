@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>소금물에 넣은 볍씨 (문제)</title>
+  <rect x="142" y="72" width="196" height="156" fill="#dfe9f1"/>
+  <path d="M140 30 V230 H340 V30" fill="none" stroke="#333" stroke-width="2.5"/>
+  <ellipse cx="170" cy="72" rx="11" ry="5" transform="rotate(-15 170 72)" fill="#e8d9a8" stroke="#9a8650" stroke-width="2"/>
+  <ellipse cx="200" cy="72" rx="11" ry="5" transform="rotate(10 200 72)" fill="#e8d9a8" stroke="#9a8650" stroke-width="2"/>
+  <ellipse cx="232" cy="72" rx="11" ry="5" transform="rotate(-5 232 72)" fill="#e8d9a8" stroke="#9a8650" stroke-width="2"/>
+  <ellipse cx="262" cy="72" rx="11" ry="5" transform="rotate(20 262 72)" fill="#e8d9a8" stroke="#9a8650" stroke-width="2"/>
+  <ellipse cx="296" cy="72" rx="11" ry="5" transform="rotate(-10 296 72)" fill="#e8d9a8" stroke="#9a8650" stroke-width="2"/>
+  <ellipse cx="168" cy="221" rx="11" ry="5" transform="rotate(5 168 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <ellipse cx="196" cy="221" rx="11" ry="5" transform="rotate(-12 196 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <ellipse cx="222" cy="221" rx="11" ry="5" transform="rotate(15 222 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <ellipse cx="250" cy="221" rx="11" ry="5" transform="rotate(-4 250 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <ellipse cx="278" cy="221" rx="11" ry="5" transform="rotate(10 278 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <ellipse cx="306" cy="221" rx="11" ry="5" transform="rotate(-8 306 221)" fill="#c9a24a" stroke="#7a5d1c" stroke-width="2"/>
+  <text x="372" y="78" font-size="15" font-weight="700" fill="#b4500a">(가)</text><path d="M368 73 L310 73" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="372" y="226" font-size="15" font-weight="700" fill="#b4500a">(나)</text><path d="M368 221 L320 221" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="372" y="154" font-size="13" fill="#333">소금물</text><path d="M368 150 L330 150" stroke="#777" stroke-width="1.5" fill="none"/>
+</svg>

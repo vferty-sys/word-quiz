@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>분별 깔때기 (문제)</title>
+  <defs><clipPath id="fn"><path d="M231 34 V62 C192 92 178 170 236 226 V300 H244 V226 C302 170 288 92 249 62 V34 Z"/></clipPath></defs>
+  <path d="M120 20 V330 M90 332 H200" stroke="#777" stroke-width="5" fill="none"/>
+  <path d="M231 34 V62 C192 92 178 170 236 226 V300 H244 V226 C302 170 288 92 249 62 V34 Z" fill="#fff"/>
+  <g clip-path="url(#fn)"><rect x="170" y="105" width="140" height="55" fill="#f7e08a"/><rect x="170" y="160" width="140" height="90" fill="#bfe3f7"/></g>
+  <path d="M231 34 V62 C192 92 178 170 236 226 V300 H244 V226 C302 170 288 92 249 62 V34 Z" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M120 110 H196" stroke="#777" stroke-width="4"/><ellipse cx="240" cy="110" rx="44" ry="5" fill="none" stroke="#777" stroke-width="3"/>
+  <rect x="227" y="22" width="26" height="14" rx="3" fill="#6b4a2f"/>
+  <rect x="226" y="249" width="28" height="9" rx="2" fill="#8a8f96" stroke="#333" stroke-width="1.5"/><rect x="254" y="250" width="16" height="7" rx="2" fill="#555"/>
+  <path d="M205 298 V330 H275 V298" fill="none" stroke="#333" stroke-width="2.5"/>
+  <text x="300" y="34" font-size="12" fill="#333">마개</text><path d="M296 30 L256 30" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="300" y="137" font-size="15" font-weight="700" fill="#b4500a">(가)</text><path d="M296 132 L276 132" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="300" y="205" font-size="15" font-weight="700" fill="#b4500a">(나)</text><path d="M296 200 L266 200" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="300" y="258" font-size="12" fill="#333">꼭지</text><path d="M296 254 L274 254" stroke="#777" stroke-width="1.5" fill="none"/>
+</svg>

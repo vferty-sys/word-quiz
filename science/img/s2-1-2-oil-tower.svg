@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>원유의 증류탑</title>
+  <rect x="150" y="30" width="90" height="250" rx="12" fill="#eef2f6" stroke="#333" stroke-width="2.5"/>
+  <g stroke="#999" stroke-width="2"><path d="M150 70 H240"/><path d="M150 110 H240"/><path d="M150 150 H240"/><path d="M150 190 H240"/><path d="M150 230 H240"/></g>
+  <path d="M240 48 H282" stroke="#333" stroke-width="3"/><path d="M276 43 L284 48 L276 53" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="53" font-size="13" fill="#333">석유 가스</text>
+  <path d="M240 92 H282" stroke="#333" stroke-width="3"/><path d="M276 87 L284 92 L276 97" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="97" font-size="13" fill="#333">휘발유</text>
+  <path d="M240 132 H282" stroke="#333" stroke-width="3"/><path d="M276 127 L284 132 L276 137" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="137" font-size="13" fill="#333">등유</text>
+  <path d="M240 172 H282" stroke="#333" stroke-width="3"/><path d="M276 167 L284 172 L276 177" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="177" font-size="13" fill="#333">경유</text>
+  <path d="M240 212 H282" stroke="#333" stroke-width="3"/><path d="M276 207 L284 212 L276 217" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="217" font-size="13" fill="#333">중유</text>
+  <path d="M240 262 H282" stroke="#333" stroke-width="3"/><path d="M276 257 L284 262 L276 267" stroke="#333" stroke-width="2.5" fill="none"/>
+  <text x="292" y="267" font-size="13" fill="#333">찌꺼기 (아스팔트 등)</text>
+  <path d="M195 318 V288" stroke="#c23b25" stroke-width="3"/><path d="M188 296 L195 284 L202 296" stroke="#c23b25" stroke-width="3" fill="none"/>
+  <text x="208" y="316" font-size="13" fill="#c23b25">가열한 원유</text>
+  <path d="M130 270 V48" stroke="#b4500a" stroke-width="3"/><path d="M122 60 L130 45 L138 60" stroke="#b4500a" stroke-width="3" fill="none"/>
+  <g font-size="12" fill="#b4500a" font-weight="700"><text x="6" y="132">위쪽일수록</text><text x="6" y="148">끓는점이 낮은</text><text x="6" y="164">물질이 나와요</text></g>
+  <text x="6" y="258" font-size="12" fill="#333">아래는 뜨겁고</text><text x="6" y="274" font-size="12" fill="#333">위쪽은 덜 뜨거워요</text>
+</svg>
