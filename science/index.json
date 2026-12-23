@@ -75,21 +75,21 @@
               "order": 1,
               "title": "끓는점 차로 분리하기(증류)",
               "file": "s2-1-2-l1.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-1-2-l2",
               "order": 2,
               "title": "밀도 차로 분리하기",
               "file": "s2-1-2-l2.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-1-2-l3",
               "order": 3,
               "title": "용해도 차로 분리하기(거름·재결정)",
               "file": "s2-1-2-l3.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         }
