@@ -1,7 +1,7 @@
-// 과학 단원 화면 (S20, SC2) — docs/science/S1 3장·S2
-// 홈 과학 칸의 대단원 줄을 누르면 연다: 대단원 제목, 교과서 차례 안내, 중단원마다 이름·교과서 쪽수·레슨 줄
+// 과학 단원 화면 (S21, SC2) — docs/science/S1 3장·S2
+// 과학 다락방(S20)의 대단원 줄을 누르면 연다: 위에 [과학 다락방], 대단원 제목, 교과서 차례 안내, 중단원마다 이름·교과서 쪽수·레슨 줄
 // 레슨 줄: 동그라미 번호 · 레슨 이름 · "개념카드 4장 · 시험 5문제"(열린 레슨) 또는 "준비 중"(누를 수 없음)
-// 열린 레슨을 누르면 과학 레슨 화면(S21)
+// 열린 레슨을 누르면 과학 레슨 화면(S22)
 // params = { unitId }
 
 Screens.scienceUnit = (function () {
@@ -48,12 +48,12 @@ Screens.scienceUnit = (function () {
   function render(container, params) {
     var screen = el("div", "screen science-unit-screen");
     var topBar = el("div", "top-bar");
-    var homeBtn = el("button", "btn btn-icon");
-    homeBtn.appendChild(Deco.icon("back", 20));
-    homeBtn.appendChild(document.createTextNode("홈으로"));
-    homeBtn.id = "btn-home";
-    homeBtn.addEventListener("click", function () { App.go("home"); });
-    topBar.appendChild(homeBtn);
+    var backBtn = el("button", "btn btn-icon");
+    backBtn.appendChild(Deco.icon("back", 20));
+    backBtn.appendChild(document.createTextNode("과학 다락방"));
+    backBtn.id = "btn-science-home";
+    backBtn.addEventListener("click", function () { App.go("scienceHome"); });
+    topBar.appendChild(backBtn);
     screen.appendChild(topBar);
 
     var u = typeof Science !== "undefined" ? Science.unit(params.unitId) : null;

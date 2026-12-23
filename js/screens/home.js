@@ -8,8 +8,8 @@
 //   단원 줄을 누르면 개념 카드(S15). 시험을 본 단원은 [바로 시험]으로 개념 카드를 건너뛴다
 // 제목 아래 [기록] [오답노트] [백업] [설정] 버튼 줄 (11단계, 설정은 AI 채점 도우미). 제목 줄 오른쪽에 🔊 발음 / 🎵 효과음 켜기·끄기 (12단계)
 // 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, U4 문법 칸, 바꾸기 전 자료 백업 받기, [알겠어요])
-// 문법 칸 다음에 과학 칸 (SC2, docs/science/S1 3장·S2): 학년 탭(과학 자료가 있는 중2만, 다른 학년은 "준비 중"), 교과서 차례 안내, 대단원 줄 8개, 요약 줄
-//   대단원 줄을 누르면 과학 단원 화면(S20: 중단원·레슨 목록). 넓은 화면에서는 단어·문법 칸 아래 한 줄을 다 쓴다
+// 과목 다락방 입구 (SC2, 2026-12-23 부모님 결정): 인사 칸의 친구 얼굴 중 한 명에 마우스를 올리면 "과학 다락방" 말풍선,
+//   누르면 따로 된 과학 홈 화면(S20 과학 다락방). 홈 아래로 내려 과학 칸을 찾지 않게. 나중에 국어도 SUBJECTS에 한 줄 더한다
 // 제목 줄 아래 진행도 막대 (U17, js/rewards.js): "🎁 선물까지 12 / 20칸" + 끝에 선물 상자. 상자가 있으면 [선물 상자 열기] → 캡슐 뽑기(S19)
 
 Screens.home = {
@@ -18,10 +18,14 @@ Screens.home = {
     { key: "ttsOn", id: "btn-tts", on: "발음 켜짐", off: "발음 꺼짐", iconOn: "speaker", iconOff: "speakerOff" },
     { key: "soundOn", id: "btn-sound", on: "효과음 켜짐", off: "효과음 꺼짐", iconOn: "music", iconOff: "musicOff" }
   ],
-  // 칸 위로 얼굴을 내민 친구 (Cheer.FRIENDS 번호): 단어 칸 서진, 문법 칸 도윤, 과학 칸 하린
+  // 칸 위로 얼굴을 내민 친구 (Cheer.FRIENDS 번호): 단어 칸 서진, 문법 칸 도윤
   PEEK: 2,
   GRAMMAR_PEEK: 4,
-  SCIENCE_PEEK: 1,
+  // 과목 다락방 입구: 인사 칸 친구 얼굴(friend = Cheer.FRIENDS 번호)을 누르면 그 과목 홈 화면. ready()가 false면 그냥 얼굴
+  // 나중에 국어: { id: "korean", friend: 3, name: "국어 다락방", screen: "koreanHome", ready: ... }
+  SUBJECTS: [
+    { id: "science", friend: 1, name: "과학 다락방", screen: "scienceHome", ready: function () { return Screens.home.hasScience(); } }
+  ],
   // 홈 인사말 (날마다 바뀐다). 단어장이 없으면 NO_BOOK_LINE
   GREETINGS: [
     "오늘도 한 과씩 끝내 보자! 어떤 과부터 할래?",
@@ -102,7 +106,7 @@ Screens.home = {
     hero.className = "home-hero";
     var faces = document.createElement("div");
     faces.className = "hero-faces";
-    Cheer.FRIENDS.forEach(function (f, i) { faces.appendChild(Deco.face(i, 92)); });
+    Cheer.FRIENDS.forEach(function (f, i) { faces.appendChild(Screens.home.heroFace(i)); });
     hero.appendChild(faces);
     var heroText = document.createElement("div");
     heroText.className = "hero-text";
@@ -159,7 +163,6 @@ Screens.home = {
     columns.className = "home-columns" + (grammar ? " two" : "");
     columns.appendChild(Screens.home.column(Books.EXAM_TITLE));
     if (grammar) columns.appendChild(Screens.home.grammarColumn());
-    if (Screens.home.hasScience()) columns.appendChild(Screens.home.scienceColumn());
     screen.appendChild(columns);
 
     var credit = document.createElement("p");
@@ -782,121 +785,34 @@ Screens.home = {
     return row;
   },
 
-  // ===== 과학 칸 (SC2, docs/science/S1 3장·S2) =====
-  // 과학 자료(js/science-data.js, js/science.js)와 과학 단원 화면이 있을 때만 그린다
+  // ===== 과목 다락방 입구 (SC2, 2026-12-23 부모님 결정) =====
+  // 과학 자료(js/science-data.js, js/science.js)와 과학 다락방 화면이 있을 때만 입구를 연다
   hasScience: function () {
     return typeof Science !== "undefined" && Science.hasBank() && Science.units().length > 0 &&
-      Object.prototype.hasOwnProperty.call(Screens, "scienceUnit");
+      Object.prototype.hasOwnProperty.call(Screens, "scienceHome");
   },
 
-  // 과학 칸: 제목, 안내, 학년 탭, 교과서 차례 안내(textbook.matched가 아닐 때), 대단원 줄, 요약 줄
-  // 예: h2 "과학", #science-tabs(6칸, 중2만 누름), #science-matching, #science-unit-list(8줄),
-  //     #science-summary "중2 과학2 · 대단원 8 · 중단원 19 · 레슨 51 · 열린 레슨 1"
-  scienceColumn: function () {
-    var grade = Science.grade();
-    var column = document.createElement("div");
-    column.className = "book-column science-column";
-    column.setAttribute("data-exam", "science");
-
-    var peek = Deco.face(Screens.home.SCIENCE_PEEK, 88);
-    peek.classList.add("column-peek");
-    column.appendChild(peek);
-
-    var heading = document.createElement("h2");
-    heading.textContent = "과학";
-    column.appendChild(heading);
-    var guide = document.createElement("p");
-    guide.className = "grammar-guide science-guide";
-    guide.textContent = "대단원을 누르면 중단원과 레슨이 보여요. 레슨마다 개념카드를 보고 짧은 시험을 봐요";
-    column.appendChild(guide);
-
-    column.appendChild(Screens.home.scienceTabs(grade));
-
-    if (!Science.matched()) {
-      var matching = document.createElement("p");
-      matching.id = "science-matching";
-      matching.className = "science-matching";
-      matching.textContent = Science.MATCHING_NOTE;
-      column.appendChild(matching);
-    }
-
-    var list = document.createElement("div");
-    list.id = "science-unit-list";
-    list.className = "unit-list science-unit-list";
-    Science.units().forEach(function (u) { list.appendChild(Screens.home.scienceUnitRow(u)); });
-    column.appendChild(list);
-
-    var c = Science.counts();
-    var summary = document.createElement("p");
-    summary.id = "science-summary";
-    summary.className = "lesson-summary";
-    summary.textContent = (grade ? Books.gradeLabel(grade) + " " : "") + Science.bookName() + " · 대단원 " + c.units +
-      " · 중단원 " + c.chapters + " · 레슨 " + c.lessons + " · 열린 레슨 " + c.open;
-    column.appendChild(summary);
-    return column;
-  },
-
-  // 과학 학년 탭 6개: 과학 자료가 있는 학년(지금은 중2)만 누를 수 있고 "51레슨", 나머지는 "준비 중"
-  // 과학은 한 학년뿐이라 저장하지 않는다 (늘 그 학년이 골라져 있다)
-  scienceTabs: function (grade) {
-    var tabs = document.createElement("div");
-    tabs.id = "science-tabs";
-    tabs.className = "grade-tabs science-tabs";
-    var total = Science.counts().lessons;
-    Books.GRADES.forEach(function (g) {
-      var tab = document.createElement("button");
-      var ready = g.id === grade;
-      tab.className = "grade-tab" + (ready ? " active" : " not-ready");
-      tab.setAttribute("data-grade", g.id);
-      tab.setAttribute("aria-pressed", ready ? "true" : "false");
-      tab.disabled = !ready;
-      var name = document.createElement("span");
-      name.className = "grade-name";
-      name.textContent = g.label;
-      tab.appendChild(name);
-      var count = document.createElement("span");
-      count.className = "grade-count";
-      count.textContent = ready ? total + "레슨" : "준비 중";
-      tab.appendChild(count);
-      tabs.appendChild(tab);
+  // 인사 칸 얼굴 하나. 과목 입구 친구면 누를 수 있는 버튼(마우스를 올리면 "과학 다락방" 말풍선), 아니면 그냥 얼굴
+  // 예: heroFace(1) → <button id="btn-subject-science" class="face-link">[하린 얼굴]<span class="face-tip">과학 다락방</span></button>
+  heroFace: function (i) {
+    var pic = Deco.face(i, 92);
+    var subject = null;
+    Screens.home.SUBJECTS.forEach(function (s) {
+      if (s.friend === i && s.ready() && Object.prototype.hasOwnProperty.call(Screens, s.screen)) subject = s;
     });
-    return tabs;
-  },
-
-  // 대단원 줄 하나: 로마 숫자 · 제목 · 중단원 이름들 · "레슨 6개 · 1개 열림"(열린 레슨이 없으면 "레슨 2개 · 준비 중")
-  // 준비 중인 대단원도 눌러서 중단원·레슨 목록을 볼 수 있다
-  // 예: Ⅰ. 물질의 특성 → "Ⅰ 물질의 특성 / 물질의 특성 · 혼합물의 분리 / 레슨 6개 · 1개 열림"
-  scienceUnitRow: function (u) {
-    var counts = Science.unitCounts(u);
-    var row = document.createElement("div");
-    row.className = "unit-row science-unit-row" + (counts.open > 0 ? " has-open" : " not-ready-unit");
-    row.setAttribute("data-unit", u.id);
-
-    var open = document.createElement("button");
-    open.className = "unit-open";
-    var num = document.createElement("span");
-    num.className = "unit-num science-roman";
-    num.textContent = Science.unitRoman(u);
-    open.appendChild(num);
-    var main = document.createElement("span");
-    main.className = "unit-main";
-    var title = document.createElement("span");
-    title.className = "unit-title";
-    title.textContent = u.title;
-    main.appendChild(title);
-    var topics = document.createElement("span");
-    topics.className = "unit-topics";
-    topics.textContent = Science.chapters(u).map(Science.chapterTitle).join(" · ");
-    main.appendChild(topics);
-    var score = document.createElement("span");
-    score.className = "unit-score";
-    score.textContent = "레슨 " + counts.lessons + "개 · " + (counts.open > 0 ? counts.open + "개 열림" : "준비 중");
-    main.appendChild(score);
-    open.appendChild(main);
-    open.title = Science.unitLabel(u) + " · 중단원과 레슨 보기";
-    open.addEventListener("click", function () { App.go("scienceUnit", { unitId: u.id }); });
-    row.appendChild(open);
-    return row;
+    if (!subject) return pic;
+    var btn = document.createElement("button");
+    btn.id = "btn-subject-" + subject.id;
+    btn.className = "face-link";
+    btn.setAttribute("data-subject", subject.id);
+    btn.setAttribute("aria-label", subject.name);
+    btn.appendChild(pic);
+    var tip = document.createElement("span");
+    tip.className = "face-tip";
+    tip.textContent = subject.name;
+    btn.appendChild(tip);
+    btn.addEventListener("click", function () { App.go(subject.screen); });
+    return btn;
   },
 
   // 옛 자료를 바꾼 뒤 한 번 보여 주는 안내 (10 문서 "단계마다 지킬 것": 바꾸기 전 백업 권하기)

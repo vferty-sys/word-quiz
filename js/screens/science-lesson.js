@@ -1,5 +1,5 @@
-// 과학 레슨 화면 (S21, SC2) — docs/science/S1 3장
-// 과학 단원 화면에서 열린 레슨을 누르면 연다: 레슨 이름, 어느 단원인지, 이 레슨에서 할 일
+// 과학 레슨 화면 (S22, SC2) — docs/science/S1 3장
+// 과학 단원 화면에서 열린 레슨을 누르면 연다: 위에 [Ⅰ단원으로] [과학 다락방], 레슨 이름, 어느 단원인지, 이 레슨에서 할 일
 // 개념카드 넘기기(SC3)와 레슨 시험(SC4)은 다음 단계에서 이 화면에 붙인다. 지금은 "곧 열려요" 안내
 // 준비 중인 레슨이면 "아직 준비 중이에요"
 // params = { lessonId }
@@ -30,7 +30,7 @@ Screens.scienceLesson = (function () {
         App.go("scienceUnit", { unitId: found.unit.id });
       }));
     }
-    topBar.appendChild(backButton("btn-home", "홈으로", function () { App.go("home"); }));
+    topBar.appendChild(backButton("btn-science-home", "과학 다락방", function () { App.go("scienceHome"); }));
     screen.appendChild(topBar);
 
     if (!found) {

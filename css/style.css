@@ -5236,12 +5236,72 @@ h3 {
 }
 
 /* ===== 과학 칸 (SC2, docs/science/S1 3장·S2) ===== */
-/* 홈: 단어·문법 두 칸 아래에 한 줄을 다 쓰고, 넓은 화면에서는 대단원 줄을 두 줄씩 */
-.home-columns.two .science-column {
-  grid-column: 1 / -1;
+/* 홈 인사 칸의 과목 입구 얼굴 (2026-12-23 부모님 결정): 마우스를 올리면 살짝 올라오고 위에 "과학 다락방" 말풍선 */
+.hero-faces .face-link {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0 -18px 0 0;
+  padding: 0;
+  font-family: inherit;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.hero-faces .face-link .face {
+  margin-right: 0;
+}
+.hero-faces .face-link:hover,
+.hero-faces .face-link:focus-visible {
+  z-index: 2;
+  transform: translateY(-6px);
+}
+.hero-faces .face-link:focus-visible {
+  outline: 3px solid var(--color-primary-dark);
+  outline-offset: 3px;
+}
+.face-tip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  padding: 6px 14px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  white-space: nowrap;
+  background: var(--color-primary);
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity 0.15s ease;
+}
+.face-tip::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -7px;
+  border: 7px solid transparent;
+  border-top-color: var(--color-primary);
+  content: "";
+}
+.face-link:hover .face-tip,
+.face-link:focus-visible .face-tip {
+  opacity: 1;
+}
+
+/* 과학 다락방 (S20): 칸 하나를 넓게, 넓은 화면에서는 대단원 줄을 두 줄씩 */
+.science-home-screen .science-column {
+  margin-top: 56px;
+}
+/* 칸 위로 내민 얼굴이 안내 글을 가리지 않게 */
+.science-home-screen .science-guide {
+  padding-right: 100px;
 }
 @media (min-width: 1101px) {
-  .home-columns.two .science-unit-list {
+  .science-unit-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -5407,6 +5467,15 @@ h3 {
 }
 
 @media (max-width: 700px) {
+  .hero-faces .face-link {
+    margin-right: -12px;
+  }
+  .science-home-screen .science-column {
+    margin-top: 44px;
+  }
+  .science-home-screen .science-guide {
+    padding-right: 64px;
+  }
   .science-chapter {
     padding: 16px 14px;
     border-radius: 18px;

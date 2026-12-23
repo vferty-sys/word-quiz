@@ -65,7 +65,7 @@ word-quiz/
 │   ├── science-data.js // (SC1) science/*.json을 묶은 파일, tools/build_science_data.py로 다시 만든다
 │   ├── science.js      // (SC2) 과학 목차 로직: 교과서 순서·이름, 열린 레슨
 │   ├── grammar.js      // (U4) 문법 출제·채점·점수·오답·판정 로직
-│   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기, U12 grammar-arrange.js 영작 연습, U17 prize.js 캡슐 뽑기, SC2 science-unit.js 과학 단원·science-lesson.js 과학 레슨)
+│   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기, U12 grammar-arrange.js 영작 연습, U17 prize.js 캡슐 뽑기, SC2 science-home.js 과학 다락방·science-unit.js 과학 단원·science-lesson.js 과학 레슨)
 │   └── app.js          // 화면 전환, 시작점
 ├── grammar/            // 문법 문제은행 JSON + README (문제 내용은 고치지 않음). advanced/ 고난이도(U6), final/ 종합 시험(U8)
 ├── science/            // (SC1) 과학 자료: index.json 목차, 레슨 JSON, img/ 그림 (카드·문제 내용은 고치지 않음)
