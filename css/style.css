@@ -5581,11 +5581,20 @@ h3 {
   font-weight: 800;
   color: #ffffff;
 }
-/* 형광펜: 글자 아래 절반만 노랗게 (시험에 꼭 나오는 문장) */
+/* 형광펜(시험에 꼭 나오는 문장): 노란 글자 + 얇은 밑줄 3px
+   (2026-12-23 부모님 결정: 굵은 띠(약 12px)가 보기 불편해 두께를 약 1/4로 줄이고 글자 색으로 강조) */
 .sci-mark {
-  background: linear-gradient(transparent 52%, rgba(255, 213, 74, 0.5) 52%);
-  color: inherit;
-  padding: 0 2px;
+  background: none;
+  color: #ffd54a;
+  text-decoration-line: underline;
+  text-decoration-color: rgba(255, 213, 74, 0.75);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+  text-decoration-skip-ink: none;
+}
+.sci-mark .sci-bold,
+.sci-bold .sci-mark {
+  color: #ffd54a;
 }
 
 /* key: 핵심 문장. ⭐면 연한 노란 바탕 */

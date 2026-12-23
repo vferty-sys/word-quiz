@@ -238,6 +238,13 @@ Screens.scienceCards = (function () {
 
     var index = Science.cardIndex(found.lesson.id, params.card);
 
+    // 다른 카드의 그림도 미리 불러 둔다 (넘길 때 그림 칸이 늦게 커지지 않게)
+    list.forEach(function (c) {
+      Science.visibleBlocks(c).forEach(function (b) {
+        if ((b.type === "figure" || b.type === "photo") && b.src) new Image().src = b.src;
+      });
+    });
+
     var card = el("section", "sci-card");
     card.id = "sci-card";
     var head = el("div", "sci-card-head");
