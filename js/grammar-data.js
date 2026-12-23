@@ -2159,7 +2159,7 @@ window.GRAMMAR_BANK = {
     ],
     "tips": [
      "a / an은 첫 글자가 아니라 첫 소리로 정해요: an hour(아워), a uniform(유니폼)",
-     "처음 말하는 것은 a, 다시 말하거나 서로 아는 것은 the (I have a dog. The dog is cute.)",
+     "처음 말하는 셀 수 있는 것 하나는 a, 다시 말하거나 서로 아는 것은 the (I have a dog. The dog is cute.)",
      "셀 수 없는 명사는 단위만 복수로: two glasses of milk (milk는 그대로)"
     ],
     "examples": [
@@ -2927,7 +2927,7 @@ window.GRAMMAR_BANK = {
     ],
     "tips": [
      "주격-소유격-목적격-소유대명사 순서로 소리 내어 외워요: I-my-me-mine, she-her-her-hers",
-     "its는 '그것의', it's는 it is의 줄임말이에요. ' 표시가 있으면 줄임말",
+     "its는 '그것의'(소유격), it's는 it is의 줄임말이에요. 소유격 its에는 ' 표시가 없어요",
      "날씨·시간·요일·거리를 말하는 It은 '그것'으로 해석하지 않아요 (It is Monday.)"
     ],
     "examples": [
@@ -3699,7 +3699,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "명사를 꾸미거나 be동사 뒤에 오면 형용사, 동사를 꾸미면 부사 (She is kind. / She sings well.)",
+     "명사를 꾸미거나 be동사 뒤에서 주어의 상태를 말하면 형용사, 동사를 꾸미면 부사 (She sings well.)",
      "빈도부사 자리는 'be동사·조동사 뒤, 일반동사 앞'으로 외워요",
      "friendly, lovely는 -ly로 끝나도 형용사예요 (a friendly boy)"
     ],
@@ -5944,7 +5944,7 @@ window.GRAMMAR_BANK = {
     "tips": [
      "will 뒤와 be going to 뒤에는 늘 동사원형이에요 (× will goes, × going to plays)",
      "be going to의 be동사는 주어에 맞춰요: I'm / You're / He's going to",
-     "to 뒤가 동사원형이면 미래(I'm going to study.), 장소면 '가는 중'(I'm going to school.)"
+     "be going to 뒤가 동사원형이면 미래(I'm going to study.), 장소면 '가는 중'(I'm going to school.)"
     ],
     "examples": [
      {
@@ -6703,7 +6703,7 @@ window.GRAMMAR_BANK = {
     ],
     "tips": [
      "조동사 뒤에는 늘 동사원형, 조동사에는 -s를 붙이지 않아요 (He can swim.)",
-     "can = be able to, must = have to로 바꿔 쓸 수 있어요. 과거는 was able to, had to",
+     "능력의 can = be able to, 의무의 must = have to로 바꿔 써요. 과거는 was able to, had to",
      "May I ~?는 Can I ~?보다 더 공손하게 허락을 구하는 말이에요"
     ],
     "examples": [
@@ -8914,11 +8914,11 @@ window.GRAMMAR_BANK = {
         ],
         [
          "to부정사만",
-         "want, hope, plan, decide, promise\nexpect, agree, refuse, wish\nintend, choose, offer, pretend\nmanage, fail, afford\nhesitate, prepare"
+         "want, hope, plan, decide, promise\nexpect, agree, refuse, wish\nchoose, offer, pretend\nmanage, fail, afford\nhesitate, prepare"
         ],
         [
          "둘 다 (뜻이 같음)",
-         "like, love, hate, start, begin\nprefer, continue\n(I like to swim. = I like swimming.)"
+         "like, love, hate, start, begin\nprefer, continue, intend\n(I like to swim. = I like swimming.)"
         ],
         [
          "둘 다 (뜻이 달라짐)",
@@ -8931,8 +8931,8 @@ window.GRAMMAR_BANK = {
        "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)",
        "forget -ing(~했던 것을 잊다) / forget to + 동사원형(~할 것을 잊다)",
        "try -ing(시험 삼아 ~해 보다) / try to + 동사원형(~하려고 애쓰다)",
-       "뜻: wish 바라다 · intend 의도하다 · choose 선택하다 · offer ~하겠다고 하다 · pretend ~인 척하다 · manage 간신히 ~해내다 · fail ~하지 못하다 · afford ~할 여유가 있다 · hesitate 망설이다 · prepare 준비하다",
-       "뜻: put off · postpone · delay 미루다 · deny 부인하다 · resist 참다 · prefer 더 좋아하다 · continue 계속하다"
+       "뜻: wish 바라다 · choose 선택하다 · offer ~하겠다고 하다 · pretend ~인 척하다 · manage 간신히 ~해내다 · fail ~하지 못하다 · afford ~할 여유가 있다 · hesitate 망설이다 · prepare 준비하다",
+       "뜻: put off · postpone · delay 미루다 · deny 부인하다 · resist 참다 · prefer 더 좋아하다 · continue 계속하다 · intend 의도하다"
       ],
       "mistakes": [
        {
@@ -8950,7 +8950,7 @@ window.GRAMMAR_BANK = {
     ],
     "tips": [
      "동명사만 쓰는 대표 동사를 묶어 외워요: mind, enjoy, give up, avoid, finish, practice",
-     "-ing는 이미 한 일, to는 앞으로 할 일 느낌: remember -ing(했던 것) / remember to(할 것)",
+     "-ing는 이미 한 일, to는 앞으로 할 일 느낌. remember·forget에서 특히 잘 맞아요",
      "look forward to의 to는 전치사라서 뒤에 -ing (I'm looking forward to seeing you.)"
     ],
     "examples": [
@@ -9842,7 +9842,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "than이 보이면 비교급, the와 in·of(범위)가 보이면 최상급이에요",
+     "than이 있으면 비교급, the와 in·of(범위)가 있으면 최상급을 먼저 떠올려요",
      "as ~ as 사이에는 원급 그대로 써요 (as tall as, × as taller as)",
      "불규칙은 묶어 외워요: good/well-better-best, bad-worse-worst, many/much-more-most"
     ],
@@ -10597,7 +10597,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "감각동사(look, sound, smell, taste, feel) 뒤는 '~하게'로 해석돼도 형용사예요",
+     "감각동사가 '~해 보이다·~하게 들리다'처럼 주어의 상태를 말하면 '~하게'로 해석돼도 형용사예요",
      "3형식으로 바꿀 때 to: give, send, show, teach, tell / for: make, buy, cook, get",
      "want·ask·tell·advise + 목적어 + to부정사 (Mom wants me to study.)"
     ],
@@ -12138,7 +12138,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "yesterday, last ~, ~ ago, when처럼 지난 때를 딱 말하면 현재완료가 아니라 과거시제예요",
+     "yesterday, last ~, ~ ago, When ~?처럼 지난 때를 딱 말하면 현재완료가 아니라 과거시제예요",
      "for + 기간(for three years), since + 시작한 때(since 2020)",
      "'~해 본 적 있니?'는 Have you ever ~?, '한 번도 없어'는 never"
     ],
@@ -15941,7 +15941,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "과거에 일어난 두 일 중 더 먼저 일어난 쪽이 had + 과거분사, 나중 일은 과거시제예요",
+     "과거의 어느 때보다 더 먼저 일어난 일은 had + 과거분사, 기준이 되는 일은 과거시제로 써요",
      "By the time + 과거 ~, 주어 + had + 과거분사가 자주 나오는 모양이에요"
     ],
     "examples": [
@@ -17455,7 +17455,7 @@ window.GRAMMAR_BANK = {
      }
     ],
     "tips": [
-     "앞 명사로 골라요: 때 → when, 장소 → where, the reason → why, 방법 → how",
+     "뒤 문장에 빠진 말이 없으면 앞 명사로 골라요: 때 → when, 장소 → where, the reason → why, 방법 → how",
      "장소 명사라도 뒤 문장에 목적어가 빠져 있으면 which (the city which I visited)"
     ],
     "examples": [
@@ -18209,7 +18209,7 @@ window.GRAMMAR_BANK = {
     ],
     "tips": [
      "콤마(,) 뒤에는 that을 쓸 수 없어요 → , who / , which",
-     "전치사 바로 뒤에는 whom·which만 와요 (× in that, × with who)",
+     "전치사 바로 뒤에는 that과 who를 쓸 수 없어요 → whom·which (× in that, × with who)",
      "계속적 용법은 '그런데 그 사람은·그것은 ~'으로 앞에서부터 차례로 해석해요"
     ],
     "examples": [

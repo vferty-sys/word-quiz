@@ -38,11 +38,11 @@
             ],
             [
               "to부정사만",
-              "want, hope, plan, decide, promise\nexpect, agree, refuse, wish\nintend, choose, offer, pretend\nmanage, fail, afford\nhesitate, prepare"
+              "want, hope, plan, decide, promise\nexpect, agree, refuse, wish\nchoose, offer, pretend\nmanage, fail, afford\nhesitate, prepare"
             ],
             [
               "둘 다 (뜻이 같음)",
-              "like, love, hate, start, begin\nprefer, continue\n(I like to swim. = I like swimming.)"
+              "like, love, hate, start, begin\nprefer, continue, intend\n(I like to swim. = I like swimming.)"
             ],
             [
               "둘 다 (뜻이 달라짐)",
@@ -55,8 +55,8 @@
           "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)",
           "forget -ing(~했던 것을 잊다) / forget to + 동사원형(~할 것을 잊다)",
           "try -ing(시험 삼아 ~해 보다) / try to + 동사원형(~하려고 애쓰다)",
-          "뜻: wish 바라다 · intend 의도하다 · choose 선택하다 · offer ~하겠다고 하다 · pretend ~인 척하다 · manage 간신히 ~해내다 · fail ~하지 못하다 · afford ~할 여유가 있다 · hesitate 망설이다 · prepare 준비하다",
-          "뜻: put off · postpone · delay 미루다 · deny 부인하다 · resist 참다 · prefer 더 좋아하다 · continue 계속하다"
+          "뜻: wish 바라다 · choose 선택하다 · offer ~하겠다고 하다 · pretend ~인 척하다 · manage 간신히 ~해내다 · fail ~하지 못하다 · afford ~할 여유가 있다 · hesitate 망설이다 · prepare 준비하다",
+          "뜻: put off · postpone · delay 미루다 · deny 부인하다 · resist 참다 · prefer 더 좋아하다 · continue 계속하다 · intend 의도하다"
         ],
         "mistakes": [
           {
@@ -74,7 +74,7 @@
     ],
     "tips": [
       "동명사만 쓰는 대표 동사를 묶어 외워요: mind, enjoy, give up, avoid, finish, practice",
-      "-ing는 이미 한 일, to는 앞으로 할 일 느낌: remember -ing(했던 것) / remember to(할 것)",
+      "-ing는 이미 한 일, to는 앞으로 할 일 느낌. remember·forget에서 특히 잘 맞아요",
       "look forward to의 to는 전치사라서 뒤에 -ing (I'm looking forward to seeing you.)"
     ],
     "examples": [

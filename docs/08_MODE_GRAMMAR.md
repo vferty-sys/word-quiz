@@ -335,7 +335,7 @@ AppData.grammar[studentId].advanced = { history: {...}, scores: {...}, wrong: {.
 **부모님이 정한 것 (2026-12-21):**
 - 더할 동사: 뜻이 달라지는 **forget·try**, 동명사만 쓰는 **quit·suggest·consider**, to부정사만 쓰는 **expect·agree·refuse**. regret·put off 같은 더 어려운 동사는 넣지 않는다.
   - **2026-12-23 부모님 결정 (U19 중):** 부모님이 가져온 "목적어 형태별 동사 정리" 표에 있는 동사 17개를 **개념 카드 표에만** 더했다. 문제는 그대로다.
-    - to부정사만: wish, intend, choose, offer, pretend, manage, fail, afford, hesitate, prepare
+    - to부정사만: wish, intend, choose, offer, pretend, manage, fail, afford, hesitate, prepare (검토 뒤 intend는 "둘 다 (뜻이 같음)"으로 옮김)
     - 동명사만: put off, postpone, delay, deny, resist
     - 둘 다 (뜻이 같음): prefer, continue
     - 표 아래 규칙 줄에 이 동사들의 뜻 두 줄을 더했다 (예: manage 간신히 ~해내다, afford ~할 여유가 있다).
@@ -363,3 +363,8 @@ AppData.grammar[studentId].advanced = { history: {...}, scores: {...}, wrong: {.
 - **화면:** 소제목 묶음("헷갈리는 것") 다음, 예문 앞에 연한 노란 상자 "💡 팁"으로 보여 준다. 글자는 20px(본문과 같은 크기)이다. 휴대폰에서도 옆으로 넘치지 않는다.
 - **검사:** 묶기 도구가 `tips`가 글 목록인지, 3줄까지인지, 한 줄 80자 안쪽인지 검사한다. 팁이 없는 카드는 상자를 그리지 않는다.
 - **검토:** 팁 81줄은 Gemini·GPT 검토를 받는다. 검토 의견은 부모님이 정한 것만 고친다.
+  - **검토 결과 (2026-12-23):** Gemini는 팁과 표 모두 "문제 없음". GPT 15개 의견 중 13개를 고쳤다 (부모님 "고치자").
+  - 너무 넓게 말하던 팁을 좁혔다: a는 "셀 수 있는 것 하나", 형용사는 "be동사 뒤에서 주어의 상태", be going to를 분명히, can·must는 "능력의 can·의무의 must", 비교급·최상급 신호는 "먼저 떠올려요", 감각동사는 "주어의 상태를 말할 때", 과거시제 신호 when은 "When ~?", 과거완료는 "과거의 어느 때보다 먼저", 관계부사는 "뒤 문장에 빠진 말이 없으면"
+  - 틀린 말을 고쳤다: "' 표시가 있으면 줄임말"(소유격 Mina's와 맞지 않음) → "소유격 its에는 ' 표시가 없어요", "전치사 뒤에는 whom·which만"(whose도 됨) → "that과 who를 쓸 수 없어요"
+  - 중2 2단원: "-ing는 이미 한 일, to는 앞으로 할 일 느낌"은 살리고 "remember·forget에서 특히 잘 맞아요"를 붙였다. 표의 intend는 intend doing도 맞아서 "둘 다 (뜻이 같음)" 칸으로 옮겼다
+  - 그대로 둔 것: 중3 5단원 "(Being) tired, I went to bed early." (Being을 빼는 예로 맞는 문장)
