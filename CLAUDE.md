@@ -15,7 +15,7 @@
 7. `docs/08_MODE_GRAMMAR.md` — 문법 모드 (`grammar/README.md`와 함께 읽는다)
 8. `docs/09_WRITING_AI_GRADING.md` — 영작 AI 채점
 9. `docs/10_ROADMAP_UPGRADE.md` — 업그레이드 순서 U1~U5. **지금 몇 단계인지 확인하고 그 단계만 작업한다**
-10. `docs/science/README.md`, `S1_OVERVIEW.md`~`S6_ROADMAP.md` — 과학 칸 (SC1~SC6). 과학 일을 할 때 S1부터 읽는다
+10. `docs/science/README.md`, `S1_OVERVIEW.md`~`S6_ROADMAP.md` — 과학 칸 (SC1~SC7). 과학 일을 할 때 S1부터 읽는다
 - 참고: `docs/06_ROADMAP.md`(지난 개발 순서, 1~12단계 완료), `docs/03_MODE_BAEKBAEK.md`(폐기, 기록용), `docs/00_REVIEW_2026-11-27.md`(결정 기록)
 
 문서끼리 내용이 다르면: 단어시험 규칙은 `04_QUIZ_RULES.md`, 문법·영작은 `08`·`09`가 우선이다. 문법 문제 내용과 파일 형식은 `grammar/README.md`가 기준이다. 과학은 `docs/science/`가 기준이고, 공통 기능(하트·진행도 칸·캡슐 뽑기·오답 졸업·자동 백업)은 지금 앱이 기준이다. 문서에 없는 결정이 필요하면 임의로 정하지 말고 사용자에게 질문한다.
