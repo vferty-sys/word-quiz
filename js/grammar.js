@@ -340,17 +340,13 @@ var Grammar = (function () {
     return isObject(h) && typeof h.lastShown === "number" ? h.lastShown : null;
   }
 
-  // 유형 하나에서 n개를 고른다 (설명서 5-2)
-  // 1) 한 번도 안 나온 문제를 먼저, 그중에서 무작위 2) 모자라면 가장 오래전에 나온 문제부터(lastShown이 작은 순), 같으면 무작위
+  // 유형 하나에서 n개를 고른다 (설명서 5-2, js/random.js pickFresh)
+  // 1) 한 번도 안 나온 문제를 먼저, 그중에서 무작위 2) 모자라면 오래전에 나온 쪽에서 무작위로 (최근에 나온 문제는 빼서 같은 묶음이 되풀이되지 않게)
   // 예: 문제 [a, b, c, d], 기록 { a: 200, b: 100 }, n 3 → c, d(무작위 순서) 다음 b (a보다 오래전에 나옴)
+  //     객관식 30문제를 6개씩 5번 다 봤다 → 6번째는 가장 오래된 12문제(1·2번째 시험) 중 무작위 6개
   //     문제 [a, b], 기록 없음, n 5 → a, b (있는 만큼만)
   function pick(pool, n, unitHistory, rng) {
-    var fresh = Random.shuffle(pool.filter(function (q) { return shownAt(unitHistory, q.id) === null; }), rng);
-    if (fresh.length >= n) return fresh.slice(0, n);
-    // 섞은 뒤 정렬: 정렬이 안정 정렬이라 같은 시각끼리는 섞인 순서가 남는다
-    var seen = Random.shuffle(pool.filter(function (q) { return shownAt(unitHistory, q.id) !== null; }), rng)
-      .sort(function (a, b) { return shownAt(unitHistory, a.id) - shownAt(unitHistory, b.id); });
-    return fresh.concat(seen.slice(0, n - fresh.length));
+    return Random.pickFresh(pool, n, function (q) { return shownAt(unitHistory, q.id); }, rng);
   }
 
   // 객관식 보기 순서를 섞는다 (설명서 5-3). 섞은 보기와 섞인 뒤의 정답 번호

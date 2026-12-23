@@ -86,14 +86,12 @@ var ScienceQuiz = (function () {
     return isObject(h) && typeof h.lastShown === "number" ? h.lastShown : null;
   }
 
-  // 유형 하나에서 n개: 한 번도 안 나온 문제 먼저(무작위) → 모자라면 가장 오래전에 나온 문제부터
+  // 유형 하나에서 n개: 한 번도 안 나온 문제 먼저(무작위) → 모자라면 오래전에 나온 쪽에서 무작위로 (js/random.js pickFresh)
+  // 한 바퀴를 다 본 뒤에도 방금 낸 문제는 빼고 새로 섞는다 (2026-12-23 부모님 결정)
   // 예: 문제 [a, b, c, d], 기록 { a: 200, b: 100 }, n 3 → c, d(무작위 순서) 다음 b
+  //     5지선다 9문제를 3개씩 3번 다 봤다 → 4번째는 1·2번째 시험에 나온 6문제 중 무작위 3개 (3번째에 나온 3문제는 빠짐)
   function pick(pool, n, history, rng) {
-    var fresh = Random.shuffle(pool.filter(function (q) { return shownAt(history, q.id) === null; }), rng);
-    if (fresh.length >= n) return fresh.slice(0, n);
-    var seen = Random.shuffle(pool.filter(function (q) { return shownAt(history, q.id) !== null; }), rng)
-      .sort(function (a, b) { return shownAt(history, a.id) - shownAt(history, b.id); });
-    return fresh.concat(seen.slice(0, n - fresh.length));
+    return Random.pickFresh(pool, n, function (q) { return shownAt(history, q.id); }, rng);
   }
 
   // 시험에 낼 문제 하나. 5지선다는 보기를 섞고 정답 번호를 다시 계산한다. fixedOrder면 섞지 않는다 (S4 2장)
@@ -161,40 +159,48 @@ var ScienceQuiz = (function () {
     }, 0);
   }
 
-  // 중단원 시험 한 번: 유형마다 plan 개수를 레슨마다 돌아가며 하나씩 고른다 (레슨 순서는 섞고, 유형이 바뀌어도 이어서 돈다)
-  // 레슨 안에서는 레슨 시험과 같은 순서(한 번도 안 나온 문제 먼저 → 가장 오래전에 나온 문제)로 고른다. 그 레슨에 남은 문제가 없으면 다음 레슨
+  // 중단원 시험 한 번: 유형마다 plan 개수를 레슨마다 돌아가며 한 자리씩 나눈다 (레슨 순서는 섞고, 유형이 바뀌어도 이어서 돈다)
+  // 그 레슨에 그 유형 문제가 모자라면 다음 레슨. 나눈 개수만큼 레슨마다 레슨 시험과 같은 방법(pick)으로 고른다
   // histories = { [레슨 id]: 출제 기록 }. 문제마다 item.lessonId를 붙인다. 5지선다 → OX → 단답 순서, 유형 안에서는 섞는다
   // 예: 레슨 3개(가·나·다 순서로 섞임), 5지선다 7·OX 1·단답 2 → 5지선다 가3·나2·다2, OX 나1, 단답 다1·가1 (레슨마다 4·3·3문제)
   function buildChapterTest(chapterId, histories, rng) {
     var p = chapterPlan();
     var lessonsIn = Random.shuffle(chapterLessons(chapterId).filter(function (l) { return Science.isOpen(l); }), rng);
     var hs = isObject(histories) ? histories : {};
-    // 레슨마다 유형별로 고를 순서대로 줄 세운 문제
-    var queues = lessonsIn.map(function (l) {
+    var shares = lessonsIn.map(function (l) {
       var all = questions(l.id);
-      var byType = {};
+      var pools = {};
+      var counts = {};
       TYPES.forEach(function (t) {
-        var pool = all.filter(function (q) { return q.type === t; });
-        byType[t] = pick(pool, pool.length, isObject(hs[l.id]) ? hs[l.id] : {}, rng);
+        pools[t] = all.filter(function (q) { return q.type === t; });
+        counts[t] = 0;
       });
-      return { lessonId: l.id, byType: byType };
+      return { lessonId: l.id, pools: pools, counts: counts };
     });
+    // 자리 나누기
     var cursor = 0;
+    TYPES.forEach(function (t) {
+      for (var k = 0; k < p[t]; k++) {
+        var placed = false;
+        for (var tries = 0; tries < shares.length && !placed; tries++) {
+          var j = (cursor + tries) % shares.length;
+          if (shares[j].counts[t] < shares[j].pools[t].length) {
+            shares[j].counts[t]++;
+            cursor = j + 1;
+            placed = true;
+          }
+        }
+        if (!placed) break; // 모든 레슨에 이 유형 문제가 모자란다
+      }
+    });
     var items = [];
     TYPES.forEach(function (t) {
       var chosen = [];
-      for (var k = 0; k < p[t]; k++) {
-        var got = null;
-        for (var tries = 0; tries < queues.length && !got; tries++) {
-          var j = (cursor + tries) % queues.length;
-          if (queues[j].byType[t].length > 0) {
-            got = { q: queues[j].byType[t].shift(), lessonId: queues[j].lessonId };
-            cursor = j + 1;
-          }
-        }
-        if (!got) break; // 모든 레슨에 이 유형 문제가 없다
-        chosen.push(got);
-      }
+      shares.forEach(function (sh) {
+        pick(sh.pools[t], sh.counts[t], isObject(hs[sh.lessonId]) ? hs[sh.lessonId] : {}, rng).forEach(function (q) {
+          chosen.push({ q: q, lessonId: sh.lessonId });
+        });
+      });
       Random.shuffle(chosen, rng).forEach(function (c) {
         var item = itemOf(c.q, rng);
         item.lessonId = c.lessonId;

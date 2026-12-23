@@ -175,19 +175,23 @@ grammar/
 
 1. 그 유형의 문제 중 **한 번도 안 나온 문제**를 먼저 후보로 모읍니다.
 2. 후보가 필요한 개수보다 많으면 그중에서 **무작위**로 고릅니다.
-3. 후보가 모자라면, 나머지는 **가장 오래전에 나온 문제부터**(`lastShown`이 작은 순) 채웁니다. `lastShown`이 같으면 무작위.
+3. 후보가 모자라면, 나머지는 **오래전에 나온 문제 쪽에서 무작위로** 채웁니다. 이미 나온 문제를 `lastShown`이 작은 순(오래된 순, 같으면 무작위)으로 세우고, 앞에서부터 **모자란 수의 2배**를 후보로 둡니다(다만 가장 최근에 나온 "모자란 수"만큼은 늘 뺍니다). 그 후보 중에서 무작위로 고릅니다. 후보가 모자란 수보다 적으면 오래된 순서대로 채웁니다.
+   - (2026-12-23 부모님 결정) 전에는 "가장 오래전에 나온 문제부터" 그대로 채워서, 한 바퀴를 다 본 뒤에는 1번째 시험과 똑같은 묶음이 6번째에 다시 나오는 식으로 같은 묶음이 차례로 되풀이됐습니다. 이제는 한 바퀴 뒤에 새로 섞입니다.
 4. 고른 문제의 순서도 섞어서 보여 줍니다(객관식 → 주관식 → 영작 순서로 묶고, 묶음 안에서는 무작위).
 
-이렇게 하면 한 단원의 문제를 다 한 번씩 볼 때까지(객관식 30문제 기준 5회) 같은 문제가 나오지 않고, 그 뒤에도 가장 오래된 문제부터 다시 나옵니다.
+이렇게 하면 한 단원의 문제를 다 한 번씩 볼 때까지(객관식 30문제 기준 5회) 같은 문제가 나오지 않고, 그 뒤에는 오래된 문제 쪽에서 새로 섞여 나옵니다 (객관식 30문제·6개씩이면 6번째 시험은 1·2번째에 나온 12문제 중 무작위 6개. 최근 3번 시험에 나온 문제는 나오지 않습니다).
 
 ```js
 function pickQuestions(pool, n, unitHistory) {
   const fresh = shuffle(pool.filter(q => !unitHistory[q.id]));
   if (fresh.length >= n) return fresh.slice(0, n);
+  const need = n - fresh.length;
   const seen = shuffle(pool.filter(q => unitHistory[q.id]))
     .sort((a, b) => unitHistory[a.id].lastShown - unitHistory[b.id].lastShown);
-  return fresh.concat(seen.slice(0, n - fresh.length));
+  const window = Math.max(need, Math.min(2 * need, seen.length - need)); // 오래된 쪽 후보 수
+  return fresh.concat(shuffle(seen.slice(0, window)).slice(0, need));
 }
+// 앱에서는 js/random.js의 Random.pickFresh (문법·과학 같이 씀)
 ```
 (`shuffle` 뒤에 `sort`를 하면 JS의 sort가 안정 정렬이라 같은 시각끼리는 무작위 순서가 유지됩니다.)
 
