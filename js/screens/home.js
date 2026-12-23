@@ -10,7 +10,7 @@
 // 옛 자료를 바꾼 뒤 처음 열면 맨 위에 안내 한 번 (U1 바꾼 백백시험 단어장, U2 중1로 옮김, U4 문법 칸, 바꾸기 전 자료 백업 받기, [알겠어요])
 // 과목 다락방 입구 (SC2, 2026-12-23 부모님 결정): 인사 칸의 친구 얼굴 중 한 명에 마우스를 올리면 "과학 다락방" 말풍선,
 //   누르면 따로 된 과학 홈 화면(S20 과학 다락방). 홈 아래로 내려 과학 칸을 찾지 않게. 나중에 국어도 SUBJECTS에 한 줄 더한다
-// 제목 줄 아래 진행도 막대 (U17, js/rewards.js): "🎁 선물까지 12 / 20칸" + 끝에 선물 상자. 상자가 있으면 [선물 상자 열기] → 캡슐 뽑기(S19)
+// 제목 줄 아래 진행도 막대 (U17, js/rewards.js): 차오르는 상자 고리 + "선물 12 / 20" + "오늘 3 / 6칸" + 막대 (2026-12-23 부모님 결정 C안). 상자가 있으면 [선물 상자 열기] → 캡슐 뽑기(S19)
 
 Screens.home = {
   // 오른쪽 위 켜기·끄기: 설정 이름, 버튼 id, 켜짐·꺼짐 글자 (누르면 바로 저장)
@@ -272,63 +272,83 @@ Screens.home = {
   // 버튼 아래 작은 글: 보던 묶음이 있으면 "이어서 하기 · 단어 30개 · 어려운 모드 차례",
   //   없으면 "틀린 단어 12개 · 많이 틀린 순 12개" / "1~40과 단어 245개 · 무작위 30개"
   //   쓸 단어가 5개보다 적으면 누를 수 없고 "틀린 단어가 5개 이상 있어야 해요"
-  // 진행도 막대 (U17, 05 문서 "진행도·선물 뽑기"): 막대 + "12 / 20칸" + 선물 상자 버튼
-  // 상자가 있으면 반짝이는 [선물 상자 열기 ×N] → 캡슐 뽑기 화면. 선물을 아직 안 적었으면 부모님께 부탁하는 안내
-  // 상자가 없으면 상자는 잠겨 있고 "N칸 남았어요". 막대 옆에 오늘 채운 칸 "오늘 3 / 10칸" (하루 한도)
+  // 진행도 막대 (U17, 05 문서 "진행도·선물 뽑기")
+  // 2026-12-23 부모님 결정 (C안 · 차오르는 상자): 왼쪽 상자 둘레의 고리가 칸만큼 차오르고, 옆에 "선물 12 / 20" (크게) + "오늘 3 / 6칸",
+  //   그 옆에 막대. "N칸 남았어요" 글은 없앴다
+  // 상자가 있으면 고리가 반짝이고 [선물 상자 열기 ×N] → 캡슐 뽑기 화면. 선물을 아직 안 적었으면 부모님께 부탁하는 안내
+  // 예: 12 / 20칸, 오늘 3 / 6칸, 상자 0개 → 고리 60% · "선물 12 / 20" · "오늘 3 / 6칸" · 버튼 없음
+  //     상자 1개 → 고리 반짝 · [🎁 선물 상자 열기]
   rewardBar: function () {
     var v = Rewards.view(App.data, App.data.currentStudentId);
     var bar = document.createElement("section");
     bar.id = "reward-bar";
     bar.className = "reward-bar";
+    var pct = Math.round(v.points * 100 / v.goal);
+    var ring = document.createElement("span");
+    ring.id = "reward-ring";
+    ring.className = "reward-ring" + (v.boxes > 0 ? " ready" : "");
+    ring.style.setProperty("--p", pct + "%");
+    ring.setAttribute("aria-hidden", "true");
+    var ringIcon = document.createElement("span");
+    ringIcon.className = "reward-ring-icon";
+    ringIcon.textContent = "🎁";
+    ring.appendChild(ringIcon);
+    bar.appendChild(ring);
+    var info = document.createElement("div");
+    info.className = "reward-info";
     var label = document.createElement("span");
     label.className = "reward-label";
-    label.textContent = "🎁 선물까지";
-    bar.appendChild(label);
-    var track = document.createElement("div");
-    track.className = "reward-track";
-    track.setAttribute("role", "progressbar");
-    track.setAttribute("aria-valuemin", "0");
-    track.setAttribute("aria-valuemax", String(v.goal));
-    track.setAttribute("aria-valuenow", String(v.points));
-    var fill = document.createElement("div");
-    fill.className = "reward-fill";
-    fill.style.width = Math.round(v.points * 100 / v.goal) + "%";
-    track.appendChild(fill);
-    bar.appendChild(track);
+    label.appendChild(document.createTextNode("선물 "));
     var countEl = document.createElement("span");
     countEl.id = "reward-count";
     countEl.className = "reward-count";
-    countEl.textContent = v.points + " / " + v.goal + "칸";
-    bar.appendChild(countEl);
+    var now = document.createElement("em");
+    now.textContent = String(v.points);
+    countEl.appendChild(now);
+    countEl.appendChild(document.createTextNode(" / " + v.goal));
+    label.appendChild(countEl);
+    info.appendChild(label);
     // 하루 한도 (오늘 채운 칸 / 하루 한도, 05 문서 "진행도·선물 뽑기"). 다 채우면 "내일 또"
     var todayEl = document.createElement("span");
     todayEl.id = "reward-today";
     todayEl.className = "reward-today" + (v.today >= v.limit ? " full" : "");
     todayEl.textContent = v.today >= v.limit ? "오늘 " + v.limit + "칸 다 채움 · 내일 또" : "오늘 " + v.today + " / " + v.limit + "칸";
-    bar.appendChild(todayEl);
-    var gift = document.createElement("button");
-    gift.id = "btn-gift";
-    gift.className = "btn gift-btn" + (v.boxes > 0 ? " ready" : "");
-    var giftIcon = document.createElement("span");
-    giftIcon.className = "gift-icon";
-    giftIcon.textContent = "🎁";
-    gift.appendChild(giftIcon);
-    gift.appendChild(document.createTextNode(v.boxes > 0
-      ? "선물 상자 열기" + (v.boxes > 1 ? " ×" + v.boxes : "")
-      : v.left + "칸 남았어요"));
-    gift.disabled = v.boxes === 0;
-    var message = document.createElement("p");
-    message.id = "gift-message";
-    message.className = "gift-message";
-    gift.addEventListener("click", function () {
-      if (!Rewards.prizesReady(App.data)) {
-        message.textContent = "선물 상자가 있어요! 부모님이 [설정]에서 선물을 " + Rewards.MIN_PRIZES + "개 이상 적어 주시면 열 수 있어요";
-        return;
-      }
-      App.go("prize");
-    });
-    bar.appendChild(gift);
-    bar.appendChild(message);
+    info.appendChild(todayEl);
+    bar.appendChild(info);
+    var track = document.createElement("div");
+    track.className = "reward-track";
+    track.setAttribute("role", "progressbar");
+    track.setAttribute("aria-label", "선물 상자까지 진행도");
+    track.setAttribute("aria-valuemin", "0");
+    track.setAttribute("aria-valuemax", String(v.goal));
+    track.setAttribute("aria-valuenow", String(v.points));
+    var fill = document.createElement("div");
+    fill.className = "reward-fill";
+    fill.style.width = pct + "%";
+    track.appendChild(fill);
+    bar.appendChild(track);
+    if (v.boxes > 0) {
+      var gift = document.createElement("button");
+      gift.id = "btn-gift";
+      gift.className = "btn gift-btn ready";
+      var giftIcon = document.createElement("span");
+      giftIcon.className = "gift-icon";
+      giftIcon.textContent = "🎁";
+      gift.appendChild(giftIcon);
+      gift.appendChild(document.createTextNode("선물 상자 열기" + (v.boxes > 1 ? " ×" + v.boxes : "")));
+      var message = document.createElement("p");
+      message.id = "gift-message";
+      message.className = "gift-message";
+      gift.addEventListener("click", function () {
+        if (!Rewards.prizesReady(App.data)) {
+          message.textContent = "선물 상자가 있어요! 부모님이 [설정]에서 선물을 " + Rewards.MIN_PRIZES + "개 이상 적어 주시면 열 수 있어요";
+          return;
+        }
+        App.go("prize");
+      });
+      bar.appendChild(gift);
+      bar.appendChild(message);
+    }
     return bar;
   },
 

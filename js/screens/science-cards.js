@@ -1,7 +1,9 @@
 // 과학 개념카드 화면 (S23, SC3) — docs/science/S3_CONCEPT_CARDS.md
 // 과학 레슨 화면의 [개념카드 보기]로 연다. 카드는 한 장씩, [◀ 이전] [다음 ▶] 버튼·키보드 ←/→·좌우로 밀기로 넘긴다
 // 위: [레슨으로] · 레슨 이름 · "카드 2 / 4", 카드 제목 + ⭐(0~3), ⭐3이면 "시험 단골" 띠
-// 가운데: 블록 9종류(key·formula·table·figure·photo·tip·mistake·exam·more)를 위에서 아래로. 넘치면 카드 안에서 세로로 넘긴다
+// 가운데: 블록 9종류(key·formula·table·figure·photo·tip·mistake·exam·more)를 위에서 아래로
+// 2026-12-23 부모님 결정 (3안): 카드를 화면 폭으로 크게 펼치고, 길면 화면 전체로 내려 본다 (카드 안 작은 스크롤 상자는 없앴다).
+//   [◀ 이전]·[다음 ▶]은 화면 아래에 붙어 있다. 카드 위 [보통·크게·아주 크게]로 글자 크기를 고르면 settings.sciFontSize에 기억한다
 // 그림·사진은 누르면 크게 보기(닫기·Esc·바깥 누르기로 닫음). 출처가 다 없는 사진은 보여 주지 않는다 (S5 3장)
 // 아래: ● ○ ○ ○ 위치 표시. 마지막 카드에서는 [시험 시작] (SC4. 낼 문제가 없는 레슨은 [다 봤어요] → 레슨 화면)
 // 마지막 카드까지 오면 "끝까지 봤다"(cardsSeen)를 저장한다. 그 뒤로는 레슨 화면에서 [바로 시험]도 보인다 (S3 5장)
@@ -225,6 +227,21 @@ Screens.scienceCards = (function () {
 
   // ===== 화면 =====
 
+  // 글자 크기 (2026-12-23 부모님 결정): 보통 25px · 크게 28px · 아주 크게 31px (휴대폰은 21·23·25px, CSS가 정한다)
+  var FONT_SIZES = [
+    { key: "normal", label: "보통" },
+    { key: "large", label: "크게" },
+    { key: "xlarge", label: "아주 크게" }
+  ];
+
+  // 저장된 글자 크기. 없거나 모르는 값이면 "normal"
+  // 예: { settings: { sciFontSize: "large" } } → "large", { settings: {} } → "normal", "huge" → "normal"
+  function fontSizeOf(data) {
+    var v = data && data.settings ? data.settings.sciFontSize : null;
+    for (var i = 0; i < FONT_SIZES.length; i++) if (FONT_SIZES[i].key === v) return v;
+    return "normal";
+  }
+
   function render(container, params) {
     params = params || {};
     var screen = el("div", "screen science-cards-screen");
@@ -265,7 +282,8 @@ Screens.scienceCards = (function () {
       });
     });
 
-    var card = el("section", "sci-card");
+    var fontSize = fontSizeOf(App.data);
+    var card = el("section", "sci-card fs-" + fontSize);
     card.id = "sci-card";
     var head = el("div", "sci-card-head");
     var pos = el("p", "sci-card-pos");
@@ -280,6 +298,45 @@ Screens.scienceCards = (function () {
     titleRow.appendChild(title);
     titleRow.appendChild(stars);
     titleRow.appendChild(ribbon);
+
+    // 글자 크기 고르기: 글자 [보통] [크게] [아주 크게]. 누르면 바로 바뀌고 저장한다 (저장하지 못해도 이번에는 바뀐 채로 본다)
+    var sizeBox = el("div", "sci-font-size");
+    sizeBox.id = "sci-font-size";
+    sizeBox.setAttribute("role", "group");
+    sizeBox.setAttribute("aria-label", "글자 크기");
+    sizeBox.appendChild(el("span", "sci-font-size-label", "글자"));
+    var sizeButtons = [];
+    FONT_SIZES.forEach(function (f) {
+      var b = el("button", "btn sci-font-btn", f.label);
+      b.type = "button";
+      b.id = "btn-sci-fs-" + f.key;
+      b.addEventListener("click", function () { setFontSize(f.key); });
+      sizeButtons.push({ key: f.key, btn: b });
+      sizeBox.appendChild(b);
+    });
+    titleRow.appendChild(sizeBox);
+
+    function paintFontButtons() {
+      sizeButtons.forEach(function (x) {
+        var on = x.key === fontSize;
+        x.btn.className = "btn sci-font-btn" + (on ? " on" : "");
+        x.btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function setFontSize(key) {
+      if (key === fontSize) return;
+      fontSize = key;
+      card.className = "sci-card fs-" + key;
+      paintFontButtons();
+      try {
+        App.changeAndSave(function () {
+          if (!App.data.settings) App.data.settings = {};
+          App.data.settings.sciFontSize = key;
+        });
+      } catch (e) { /* 저장하지 못해도 화면은 바뀐 채로 둔다 */ }
+    }
+    paintFontButtons();
     head.appendChild(pos);
     head.appendChild(titleRow);
     var body = el("div", "sci-card-body");
@@ -308,6 +365,7 @@ Screens.scienceCards = (function () {
     nav.appendChild(next);
     screen.appendChild(nav);
 
+    var shown = false; // 처음 보여 줄 때는 화면을 움직이지 않는다
     function show(i) {
       index = Math.max(0, Math.min(list.length - 1, i));
       var c = list[index];
@@ -323,6 +381,12 @@ Screens.scienceCards = (function () {
         if (node) body.appendChild(node);
       });
       body.scrollTop = 0;
+      // 카드가 길어 화면을 내려 봤으면, 다음 카드는 카드 머리부터 보이게 올린다
+      if (shown && window.scrollTo) {
+        var top = card.getBoundingClientRect().top + (window.pageYOffset || 0) - 16;
+        if ((window.pageYOffset || 0) > top) window.scrollTo(0, Math.max(0, top));
+      }
+      shown = true;
       Array.prototype.forEach.call(dots.children, function (d, k) {
         d.className = "sci-dot" + (k === index ? " active" : "");
         if (k === index) d.setAttribute("aria-current", "true");
@@ -397,5 +461,5 @@ Screens.scienceCards = (function () {
   }
 
   // 시험·결과 화면도 같은 그림 크게 보기와 굵게·형광펜을 쓴다
-  return { render: render, closeZoom: closeZoom, zoomableImage: zoomableImage, appendMarked: appendMarked };
+  return { render: render, closeZoom: closeZoom, zoomableImage: zoomableImage, appendMarked: appendMarked, fontSizeOf: fontSizeOf };
 })();

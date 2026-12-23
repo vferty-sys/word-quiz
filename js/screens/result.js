@@ -4,7 +4,7 @@
 // 실패: 틀린 문제와 정답 + [처음부터 다시]
 // AI 채점 도우미가 판단한 답이 있으면 "AI가 확인한 답" 칸: AI 인정 / 부모님 확인 필요 (js/ai-check.js)
 // 오답 시험 어려운 모드를 통과하면 "오답에서 졸업한 단어 N개" (U15, 02 문서 "오답 졸업")
-// 진행도(U17): 통과하면 "🎁 진행도 +N칸 · 선물까지 N칸 남았어요" (상자가 생기면 "선물 상자가 생겼어요!")
+// 진행도(U17): 통과하면 [고리 상자] "+N칸 · 선물 16 / 20" (상자가 생기면 "선물 상자가 생겼어요!", 2026-12-23 C안)
 // 자동 백업(U16): 오늘 처음 클리어해서 백업 파일을 내려받았으면 "💾 오늘 첫 클리어라서 백업 파일을 저절로 받았어요"
 // params = { bookId, mode, stage, passed, wrongItems, aiItems, newlyOpened, saveMessage, graduated(졸업한 단어 수, 오답 시험만),
 //            reward(Rewards.earn 결과), autoBackup(내려받은 백업 파일 이름) }
@@ -58,25 +58,32 @@ Screens.result = (function () {
     return layer;
   }
 
-  // 진행도·자동 백업 줄 (문법 결과 화면도 같이 씀). 보일 것이 없으면 빈 배열
-  // reward: Rewards.earn 결과 { added, left, newBoxes, boxes }, autoBackup: 내려받은 파일 이름
-  // 예: { added: 2, left: 4, newBoxes: 0 } → "🎁 진행도 +2칸 · 선물까지 4칸 남았어요"
-  //     { added: 1, newBoxes: 1 } → "🎁 진행도 +1칸 · 선물 상자가 생겼어요! 홈에서 열어 보세요"
-  // 예: +2칸 → "🎁 진행도 +2칸 · 선물까지 15칸 남았어요"
-  //     하루 한도에 걸려 +1칸만 → "🎁 진행도 +1칸 · 오늘 한도 10칸을 다 채웠어요 · 선물까지 …"
-  //     한도를 이미 다 채움 → "🎁 오늘 진행도 10칸을 다 채웠어요. 내일 또 채워요!"
+  // 진행도·자동 백업 줄 (문법·과학 결과 화면도 같이 씀). 보일 것이 없으면 빈 배열
+  // reward: Rewards.earn 결과 { added, capped, limit, points, goal, newBoxes }, autoBackup: 내려받은 파일 이름
+  // 2026-12-23 부모님 결정 (C안 · 차오르는 상자): [작은 고리 상자] +N칸 · 선물 16 / 20  ("선물까지 N칸 남았어요" 글은 없앴다)
+  // 예: { added: 2, points: 16, goal: 20 } → "+2칸 · 선물 16 / 20" (고리 80%)
+  //     { added: 1, newBoxes: 1 } → "+1칸 · 선물 상자가 생겼어요! 홈에서 열어 보세요" (고리 가득)
+  //     하루 한도에 걸려 +1칸만 → "+1칸 · 오늘 6칸 다 채움 · 선물 16 / 20"
+  //     한도를 이미 다 채움 → "🎁 오늘 진행도 6칸을 다 채웠어요. 내일 또 채워요!"
   function extraLines(reward, autoBackup) {
     var out = [];
     if (reward && (reward.added > 0 || reward.capped)) {
-      var text;
+      var r;
       if (reward.added === 0) {
-        text = "🎁 오늘 진행도 " + reward.limit + "칸을 다 채웠어요. 내일 또 채워요!";
+        r = el("p", "result-reward result-reward-full", "🎁 오늘 진행도 " + reward.limit + "칸을 다 채웠어요. 내일 또 채워요!");
       } else {
-        text = "🎁 진행도 +" + reward.added + "칸 · " +
-          (reward.capped ? "오늘 한도 " + reward.limit + "칸을 다 채웠어요 · " : "") +
-          (reward.newBoxes > 0 ? "선물 상자가 생겼어요! 홈에서 열어 보세요" : "선물까지 " + reward.left + "칸 남았어요");
+        r = el("p", "result-reward" + (reward.newBoxes > 0 ? " result-reward-box" : ""));
+        var pct = reward.newBoxes > 0 || !(reward.goal > 0) ? 100 : Math.round(reward.points * 100 / reward.goal);
+        var ring = el("span", "reward-ring small" + (reward.newBoxes > 0 ? " ready" : ""));
+        ring.style.setProperty("--p", pct + "%");
+        ring.setAttribute("aria-hidden", "true");
+        ring.appendChild(el("span", "reward-ring-icon", "🎁"));
+        r.appendChild(ring);
+        r.appendChild(el("strong", "result-reward-added", "+" + reward.added + "칸"));
+        r.appendChild(document.createTextNode(" · " +
+          (reward.capped ? "오늘 " + reward.limit + "칸 다 채움 · " : "") +
+          (reward.newBoxes > 0 ? "선물 상자가 생겼어요! 홈에서 열어 보세요" : "선물 " + reward.points + " / " + reward.goal)));
       }
-      var r = el("p", "result-reward" + (reward.newBoxes > 0 ? " result-reward-box" : "") + (reward.added === 0 ? " result-reward-full" : ""), text);
       r.id = "result-reward";
       out.push(r);
     }

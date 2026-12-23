@@ -1920,15 +1920,47 @@ h2 {
 }
 
 /* 결과 화면: 진행도 +N칸 (U17), 자동 백업 (U16) */
+/* 결과 상자는 가운데 정렬: 한 줄을 차지하되 내용 폭만큼만, 가운데에 둔다 */
 .result-reward {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  flex-wrap: wrap;
+  gap: 4px 12px;
   margin: 0 0 10px;
   font-size: 21px;
   font-weight: bold;
   color: #64b5ff;
 }
 
+.result-reward.result-reward-full {
+  display: block;
+}
+
+.result-reward .reward-ring.small {
+  width: 44px;
+  height: 44px;
+}
+
+.result-reward .reward-ring.small::after {
+  inset: 5px;
+}
+
+.result-reward .reward-ring.small .reward-ring-icon {
+  font-size: 20px;
+}
+
+.result-reward-added {
+  font-size: 24px;
+  color: #ffffff;
+}
+
 .result-reward-box {
-  display: inline-block;
+  display: flex;
   padding: 8px 18px;
   background: #0d2a4a;
   border: 1.5px solid #3b82d6;
@@ -4120,7 +4152,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px 16px;
+  gap: 12px 22px;
   margin: 0 0 18px;
   padding: 14px 20px;
   background: var(--color-surface);
@@ -4129,14 +4161,57 @@ h2 {
   box-shadow: var(--shadow-md);
 }
 
+/* 진행도 (2026-12-23 부모님 결정 C안 · 차오르는 상자): [고리 상자] 선물 12 / 20 · 오늘 3 / 6칸 [막대] */
+.reward-ring {
+  --p: 0%;
+  flex: none;
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-primary) 0 var(--p), var(--color-border) var(--p) 100%);
+}
+.reward-ring::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border-radius: 50%;
+  background: var(--color-surface);
+}
+.reward-ring-icon {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  line-height: 1;
+}
+.reward-ring.ready {
+  box-shadow: 0 0 0 4px rgba(100, 181, 255, 0.25), 0 0 18px rgba(100, 181, 255, 0.55);
+}
+.reward-ring.ready .reward-ring-icon {
+  animation: gift-bounce 1.2s ease-in-out infinite;
+}
+
+.reward-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 150px;
+}
+
 .reward-label {
-  font-size: 21px;
-  font-weight: bold;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .reward-track {
-  flex: 1 1 260px;
-  height: 22px;
+  flex: 1 1 220px;
+  height: 14px;
   background: var(--color-surface-2);
   border: 1px solid var(--color-border);
   border-radius: 999px;
@@ -4150,11 +4225,9 @@ h2 {
   transition: width 0.6s ease;
 }
 
-.reward-count {
-  font-size: 20px;
-  font-weight: bold;
+.reward-count em {
+  font-style: normal;
   color: #64b5ff;
-  min-width: 90px;
 }
 
 .gift-btn {
@@ -4480,6 +4553,7 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
   .gift-btn.ready,
+  .reward-ring.ready .reward-ring-icon,
   .capsule-machine.turning .handle-bar,
   .capsule-machine.turning .capsule-ball,
   .capsule-out,
@@ -4492,6 +4566,7 @@ h2 {
 .reward-today {
   font-size: 20px;
   color: var(--color-muted);
+  white-space: nowrap;
 }
 
 .reward-today.full {
@@ -5514,8 +5589,13 @@ h3 {
   font-size: 26px;
 }
 
+/* 과학 개념카드 (2026-12-23 부모님 결정 3안): 화면 폭으로 크게 펼치고, 글자 크기는 [보통·크게·아주 크게] (--sci-fs) */
+.science-cards-screen {
+  max-width: 1400px;
+}
+
 .sci-card {
-  max-width: 920px;
+  --sci-fs: 25px;
   margin: 18px 0 0;
   background: var(--color-surface);
   border: 1.5px solid var(--color-border-soft);
@@ -5523,13 +5603,19 @@ h3 {
   box-shadow: var(--shadow-md);
   overflow: hidden;
 }
+.sci-card.fs-large {
+  --sci-fs: 28px;
+}
+.sci-card.fs-xlarge {
+  --sci-fs: 31px;
+}
 .sci-card-head {
-  padding: 22px 34px 16px;
+  padding: 26px 48px 18px;
   border-bottom: 1px solid var(--color-border);
 }
 .sci-card-pos {
   margin: 0 0 6px;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 600;
   color: var(--color-muted);
 }
@@ -5541,7 +5627,7 @@ h3 {
 }
 .sci-card-title {
   margin: 0;
-  font-size: 32px;
+  font-size: 40px;
   line-height: 1.25;
 }
 .sci-card-stars {
@@ -5557,19 +5643,17 @@ h3 {
   font-weight: 800;
 }
 
-/* 블록이 많으면 카드 안에서 세로로 넘긴다 (아래 넘기기 버튼은 늘 보이게) */
+/* 카드가 길면 화면 전체로 내려 본다 (카드 안 작은 스크롤 상자는 없앴다, 2026-12-23). 아래 넘기기 버튼은 화면 아래에 붙는다 */
 .sci-card-body {
-  padding: 22px 34px 28px;
-  max-height: calc(100vh - 330px);
-  max-height: calc(100dvh - 330px);
-  min-height: 260px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  font-size: 21px;
-  line-height: 1.6;
+  padding: 30px 48px 40px;
+  font-size: var(--sci-fs);
+  line-height: 1.75;
 }
 .sci-block {
   margin: 0 0 18px;
+}
+.sci-card .sci-block {
+  margin-bottom: calc(var(--sci-fs) * 1.05);
 }
 .sci-block:last-child {
   margin-bottom: 0;
@@ -5737,7 +5821,10 @@ h3 {
   display: flex;
   gap: 10px;
 }
+/* 틀린 문장: 연한 빨강 글자 + 취소선만. 시험의 오답 칸(.wrong, 빨간 바탕)이 같이 걸리지 않게 바탕을 지운다 (2026-12-23 고침) */
 .sci-mistake-line.wrong {
+  background: none;
+  border-color: transparent;
   color: #ffb3ad;
   text-decoration: line-through;
   text-decoration-color: rgba(255, 105, 97, 0.7);
@@ -5785,14 +5872,77 @@ h3 {
   margin-top: 8px !important;
 }
 
-/* 아래 넘기기: [◀ 이전] ● ○ ○ ○ [다음 ▶] */
+/* 카드 안 글자·그림 크기: 글자 크기(--sci-fs)에 맞춰 함께 커진다 (시험 화면의 그림은 그대로) */
+.sci-card .sci-key-star {
+  font-size: calc(var(--sci-fs) * 0.96);
+}
+.sci-card .sci-formula-text {
+  font-size: calc(var(--sci-fs) * 1.44);
+}
+.sci-card .sci-formula-unit {
+  font-size: calc(var(--sci-fs) * 0.84);
+}
+.sci-card .sci-table {
+  font-size: calc(var(--sci-fs) * 0.92);
+}
+.sci-card .sci-figure-btn {
+  max-width: min(820px, 81vh);
+}
+.sci-card .sci-figure-img {
+  max-width: 100%;
+}
+.sci-card .sci-figure-caption {
+  font-size: calc(var(--sci-fs) * 0.84);
+}
+.sci-card .sci-zoom-hint {
+  font-size: calc(var(--sci-fs) * 0.72);
+}
+.sci-card .sci-photo-credit {
+  font-size: calc(var(--sci-fs) * 0.68);
+}
+.sci-card .sci-tag {
+  font-size: calc(var(--sci-fs) * 0.72);
+}
+.sci-card .sci-mistake-why {
+  font-size: calc(var(--sci-fs) * 0.88);
+}
+
+/* 글자 크기 고르기: 글자 [보통] [크게] [아주 크게] (카드 제목 줄 오른쪽) */
+.sci-font-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.sci-font-size-label {
+  font-size: 18px;
+  color: var(--color-muted);
+}
+.sci-card .sci-font-btn {
+  margin: 0;
+  min-height: 44px;
+  padding: 6px 16px;
+  font-size: 19px;
+  font-weight: 700;
+}
+.sci-card .sci-font-btn.on {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* 아래 넘기기: [◀ 이전] ● ○ ○ ○ [다음 ▶]. 카드가 길어도 화면 아래에 붙어 있다 */
 .sci-card-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  max-width: 920px;
-  margin: 18px 0 0;
+  margin: 0;
+  padding: 16px 0 18px;
+  background: linear-gradient(to top, var(--color-bg, #000) 72%, rgba(0, 0, 0, 0));
 }
 .sci-nav-btn {
   min-width: 150px;
@@ -5864,20 +6014,39 @@ h3 {
   .science-cards-screen .sci-cards-lesson {
     font-size: 22px;
   }
+  .sci-card {
+    --sci-fs: 21px;
+  }
+  .sci-card.fs-large {
+    --sci-fs: 23px;
+  }
+  .sci-card.fs-xlarge {
+    --sci-fs: 25px;
+  }
   .sci-card-head {
     padding: 16px 18px 12px;
   }
   .sci-card-title {
-    font-size: 26px;
+    font-size: 28px;
   }
   .sci-card-body {
-    padding: 16px 18px 20px;
-    max-height: calc(100vh - 356px);
-    max-height: calc(100dvh - 356px);
-    min-height: 220px;
-    font-size: 20px;
+    padding: 18px 18px 24px;
   }
   .sci-table {
+    font-size: 18px;
+  }
+  .sci-card .sci-table {
+    font-size: calc(var(--sci-fs) * 0.88);
+  }
+  .sci-card .sci-formula-text {
+    font-size: calc(var(--sci-fs) * 1.25);
+  }
+  .sci-font-size {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+  .sci-card .sci-font-btn {
+    padding: 6px 12px;
     font-size: 18px;
   }
   .sci-table th,

@@ -49,8 +49,9 @@ var AppStorage = (function () {
       // lastGrade: 홈 단어 칸에서 마지막으로 본 학년 탭 (U2), lastGrammarGrade: 홈 문법 칸에서 마지막으로 본 학년 탭 (U4)
       // autoBackupDay: 그날 자동 백업을 했으면 그 날짜 "YYYY-MM-DD" (U16, js/auto-backup.js)
       // rewardGoal: 선물 상자까지 칸, rewardPrizes: 부모님이 적은 선물 이름, rewardDailyLimit: 하루에 채울 수 있는 칸 (U17, js/rewards.js)
+      // sciFontSize: 과학 개념카드 글자 크기 "normal"·"large"·"xlarge" (2026-12-23, js/screens/science-cards.js)
       settings: { ttsOn: true, soundOn: true, lastGrade: "m1", lastGrammarGrade: "m1",
-        autoBackupDay: null, rewardGoal: 20, rewardPrizes: [], rewardDailyLimit: 6 },
+        autoBackupDay: null, rewardGoal: 20, rewardPrizes: [], rewardDailyLimit: 6, sciFontSize: "normal" },
       lastBackupAt: null,
       // 문법: { [학생 id]: { history, scores, wrong, advanced: { history, scores, wrong }, final: { history, scores, wrong } } }
       // (U4·U6·U8, 08 문서 7·11·13장. 계산은 js/grammar.js)
