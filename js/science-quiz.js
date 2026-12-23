@@ -4,6 +4,9 @@
 //                                     scores: { [레슨 id]: [{ at, score, attemptId }] }, wrong: { [레슨 id]: [문제 id] },
 //                                     cardsSeen: { [레슨 id]: 시각 } }  (S1 5장. SC4에서 history·cardsSeen, SC5에서 scores·wrong)
 //   시험 한 번은 기록 목록(AppData.attempts)에 kind "science"로 남긴다 (SC5, S1 4장)
+// (SC6) 중단원 시험 (S4 6장): 중단원 레슨이 다 준비되고 모두 ⭐이면 열린다. 레슨 문제은행에서 10문제(5지선다 7·OX 1·단답 2)를
+//   레슨마다 고르게 나눠 뽑고, 80점 이상이면 🏆. 점수는 science[학생].chapters[중단원 id]에, 기록은 attempts에 level "chapter"로.
+//   낸 문제는 그 레슨 출제 기록에 남기고, 틀린 문제는 그 레슨 오답 목록에 더한다 (2026-12-23 부모님 결정)
 
 var ScienceQuiz = (function () {
   var PASS_SCORE = 100; // 레슨 시험 통과 점수: 5문제를 다 맞혀야 ⭐ (2026-12-23 부모님 결정, 처음 S4 문서는 80점이었다)
@@ -11,6 +14,8 @@ var ScienceQuiz = (function () {
   var TYPES = ["mc", "ox", "short"];
   var TYPE_LABEL = { mc: "5지선다", ox: "OX", short: "단답" };
   var DEFAULT_PLAN = { mc: 3, ox: 1, short: 1 }; // index.json testPlan.lesson이 없을 때
+  var CHAPTER_PASS_SCORE = 80; // 중단원 시험 통과 점수 → 🏆 (S4 6장, index.json passRate.chapter 0.8)
+  var DEFAULT_CHAPTER_PLAN = { mc: 7, ox: 1, short: 2 }; // index.json testPlan.chapter가 없을 때 (S4 6장)
   var CIRCLED = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧"];
 
   function isObject(x) {
@@ -52,6 +57,11 @@ var ScienceQuiz = (function () {
     var bank = typeof window !== "undefined" ? window.SCIENCE_BANK : null;
     var idx = bank && bank.index && isObject(bank.index.testPlan) ? bank.index.testPlan.lesson : null;
     var src = d && isObject(d.testPlan) ? d.testPlan : isObject(idx) ? idx : DEFAULT_PLAN;
+    return planOf(src);
+  }
+
+  // 유형별 문제 수 다듬기 (0보다 큰 정수만). 예: { mc: "7", ox: 1, short: -1 } → { mc: 7, ox: 1, short: 0 }
+  function planOf(src) {
     var out = {};
     TYPES.forEach(function (t) {
       var n = Number(src[t]);
@@ -113,6 +123,87 @@ var ScienceQuiz = (function () {
     return items;
   }
 
+  // ===== 중단원 시험 (SC6, S4 6장) =====
+
+  // 중단원 시험 유형별 문제 수: index.json testPlan.chapter → 기본 (5지선다 7, OX 1, 단답 2)
+  function chapterPlan() {
+    var bank = typeof window !== "undefined" ? window.SCIENCE_BANK : null;
+    var idx = bank && bank.index && isObject(bank.index.testPlan) ? bank.index.testPlan.chapter : null;
+    return planOf(isObject(idx) ? idx : DEFAULT_CHAPTER_PLAN);
+  }
+
+  // 중단원의 레슨 (목차 순서, 준비 중인 레슨도 넣는다). 없는 중단원 → []
+  function chapterLessons(chapterId) {
+    var f = Science.findChapter(chapterId);
+    return f ? Science.lessons(f.chapter) : [];
+  }
+
+  // 중단원 시험이 열렸나: 레슨이 하나 이상이고, 모두 준비 완료(열림)이고, 모두 ⭐
+  // { total: 레슨 수, ready: 열린 레슨 수, passed: ⭐ 레슨 수, open }
+  // 예: 레슨 3개 다 ⭐ → { total: 3, ready: 3, passed: 3, open: true } / ⭐ 1개 → { …, passed: 1, open: false }
+  //     레슨 4개 중 1개가 준비 중 → open: false
+  function chapterStatus(data, studentId, chapterId) {
+    var list = chapterLessons(chapterId);
+    var ready = list.filter(function (l) { return Science.isOpen(l); });
+    var done = ready.filter(function (l) { return passed(data, studentId, l.id); });
+    return { total: list.length, ready: ready.length, passed: done.length,
+      open: list.length > 0 && ready.length === list.length && done.length === list.length };
+  }
+
+  // 중단원 시험 한 번에 내는 문제 수 (열린 레슨 문제은행이 모자라면 있는 만큼). 예: Ⅰ-1(레슨 3개, 15문제씩) → 10
+  function chapterTestSize(chapterId) {
+    var p = chapterPlan();
+    var lessonsIn = chapterLessons(chapterId).filter(function (l) { return Science.isOpen(l); });
+    var all = [];
+    lessonsIn.forEach(function (l) { all = all.concat(questions(l.id)); });
+    return TYPES.reduce(function (n, t) {
+      return n + Math.min(p[t], all.filter(function (q) { return q.type === t; }).length);
+    }, 0);
+  }
+
+  // 중단원 시험 한 번: 유형마다 plan 개수를 레슨마다 돌아가며 하나씩 고른다 (레슨 순서는 섞고, 유형이 바뀌어도 이어서 돈다)
+  // 레슨 안에서는 레슨 시험과 같은 순서(한 번도 안 나온 문제 먼저 → 가장 오래전에 나온 문제)로 고른다. 그 레슨에 남은 문제가 없으면 다음 레슨
+  // histories = { [레슨 id]: 출제 기록 }. 문제마다 item.lessonId를 붙인다. 5지선다 → OX → 단답 순서, 유형 안에서는 섞는다
+  // 예: 레슨 3개(가·나·다 순서로 섞임), 5지선다 7·OX 1·단답 2 → 5지선다 가3·나2·다2, OX 나1, 단답 다1·가1 (레슨마다 4·3·3문제)
+  function buildChapterTest(chapterId, histories, rng) {
+    var p = chapterPlan();
+    var lessonsIn = Random.shuffle(chapterLessons(chapterId).filter(function (l) { return Science.isOpen(l); }), rng);
+    var hs = isObject(histories) ? histories : {};
+    // 레슨마다 유형별로 고를 순서대로 줄 세운 문제
+    var queues = lessonsIn.map(function (l) {
+      var all = questions(l.id);
+      var byType = {};
+      TYPES.forEach(function (t) {
+        var pool = all.filter(function (q) { return q.type === t; });
+        byType[t] = pick(pool, pool.length, isObject(hs[l.id]) ? hs[l.id] : {}, rng);
+      });
+      return { lessonId: l.id, byType: byType };
+    });
+    var cursor = 0;
+    var items = [];
+    TYPES.forEach(function (t) {
+      var chosen = [];
+      for (var k = 0; k < p[t]; k++) {
+        var got = null;
+        for (var tries = 0; tries < queues.length && !got; tries++) {
+          var j = (cursor + tries) % queues.length;
+          if (queues[j].byType[t].length > 0) {
+            got = { q: queues[j].byType[t].shift(), lessonId: queues[j].lessonId };
+            cursor = j + 1;
+          }
+        }
+        if (!got) break; // 모든 레슨에 이 유형 문제가 없다
+        chosen.push(got);
+      }
+      Random.shuffle(chosen, rng).forEach(function (c) {
+        var item = itemOf(c.q, rng);
+        item.lessonId = c.lessonId;
+        items.push(item);
+      });
+    });
+    return items;
+  }
+
   // ===== 채점 (S4 2장) =====
 
   // 단답 다듬기: 띄어쓰기·마침표 등을 지우고 소문자로
@@ -156,14 +247,16 @@ var ScienceQuiz = (function () {
     return v ? "O (맞아요)" : "X (틀려요)";
   }
 
-  // 점수: 맞은 개수 ÷ 문제 수 × 100 (반올림), 100점(다 맞힘)이면 통과(⭐)
+  // 점수: 맞은 개수 ÷ 문제 수 × 100 (반올림), 통과 점수(passScore, 없으면 레슨 100점) 이상이면 통과
   // 예: [맞음 ×5] → { total: 5, correct: 5, score: 100, passed: true }
   //     [맞음, 맞음, 틀림, 맞음, 맞음] → { total: 5, correct: 4, score: 80, passed: false }
-  function summarize(results) {
+  //     중단원 시험 10문제 중 8개, passScore 80 → { score: 80, passed: true }
+  function summarize(results, passScore) {
+    var need = typeof passScore === "number" ? passScore : PASS_SCORE;
     var total = results.length;
     var correct = results.filter(function (r) { return r.correct === true; }).length;
     var score = total > 0 ? Math.round(correct / total * 100) : 0;
-    return { total: total, correct: correct, score: score, passed: total > 0 && score >= PASS_SCORE };
+    return { total: total, correct: correct, score: score, passed: total > 0 && score >= need };
   }
 
   // 결과 화면 순서 (S4 4장): 틀린 단골(star) → 틀린 문제 → 맞힌 문제. 같은 묶음 안에서는 푼 순서
@@ -179,7 +272,7 @@ var ScienceQuiz = (function () {
 
   // ===== 저장 (S1 5장) =====
 
-  var SLOTS = ["history", "scores", "wrong", "cardsSeen"];
+  var SLOTS = ["history", "scores", "wrong", "cardsSeen", "chapters"]; // chapters: 중단원 시험 점수 (SC6)
 
   // 학생의 과학 자료. 없거나 모양이 틀린 칸은 빈 칸으로 만든다 (자료를 바꿀 때 쓴다)
   function state(data, studentId) {
@@ -223,20 +316,24 @@ var ScienceQuiz = (function () {
   // 문제마다 { questionId, type, given(5지선다는 고른 보기 글, OX는 "O"·"X", 단답은 쓴 글), correct }
   // result: 시험은 "pass"·"fail", 오답 다시 풀기는 "done" (점수·⭐에 넣지 않는다)
   // 예: 5문제 다 맞힘 → { kind: "science", lessonId, score: 100, result: "pass", items: [5개] }
+  // (SC6) opts.chapterId가 있으면 중단원 시험: { kind: "science", level: "chapter", chapterId, … }, 문제마다 lessonId, 80점 이상 "pass"
+  //   예: 10문제 중 8개 → { level: "chapter", chapterId: "s2-1-1", score: 80, result: "pass" }
   function toAttempt(opts) {
+    var chapter = !opts.retry && typeof opts.chapterId === "string";
     var items = opts.results.map(function (r) {
       var q = r.item.question;
       var given = q.type === "mc" ? (typeof r.given === "number" ? String(r.item.options[r.given]) : "")
         : q.type === "ox" ? (r.given === true ? "O" : r.given === false ? "X" : "")
         : String(r.given === null || r.given === undefined ? "" : r.given).trim();
-      return { questionId: q.id, type: q.type, given: given, correct: r.correct === true };
+      var it = { questionId: q.id, type: q.type, given: given, correct: r.correct === true };
+      if (chapter) it.lessonId = r.item.lessonId;
+      return it;
     });
-    var sum = summarize(items);
-    return {
+    var sum = summarize(items, chapter ? CHAPTER_PASS_SCORE : PASS_SCORE);
+    var a = {
       id: AppStorage.newId(),
       studentId: opts.studentId,
       kind: "science",
-      lessonId: opts.lessonId,
       retry: !!opts.retry,
       startedAt: opts.startedAt,
       endedAt: opts.endedAt,
@@ -246,6 +343,13 @@ var ScienceQuiz = (function () {
       result: opts.retry ? "done" : (sum.passed ? "pass" : "fail"),
       items: items
     };
+    if (chapter) {
+      a.level = "chapter";
+      a.chapterId = opts.chapterId;
+    } else {
+      a.lessonId = opts.lessonId;
+    }
+    return a;
   }
 
   function addWrong(s, lessonId, id) {
@@ -264,11 +368,24 @@ var ScienceQuiz = (function () {
   // - 시험: 낸 문제마다 출제 기록, 점수 목록에 { at, score, attemptId }, 틀린 문제는 오답 목록에 더한다
   // - 오답 다시 풀기: 출제 기록과 점수는 그대로(S4 5장), 맞힌 문제는 오답 목록에서 뺀다(오답 졸업), 틀린 문제는 남는다
   // 예: 시험에서 mc04 틀림 → wrong["s2-1-1-l1"]에 "s2-1-1-l1-mc04", 오답 다시 풀기에서 mc04 맞힘 → 목록에서 빠짐
+  // (SC6) 중단원 시험: 문제마다 그 레슨(it.lessonId) 출제 기록에 남기고, 틀린 문제는 그 레슨 오답 목록에, 점수는 chapters[중단원 id]에
   function record(data, attempt, nowMs) {
     var s = state(data, attempt.studentId);
     var lessonId = attempt.lessonId;
     if (!Array.isArray(data.attempts)) data.attempts = [];
     data.attempts.push(attempt);
+    if (attempt.level === "chapter") {
+      var byLesson = {};
+      attempt.items.forEach(function (it) {
+        if (typeof it.lessonId !== "string") return;
+        (byLesson[it.lessonId] = byLesson[it.lessonId] || []).push(it.questionId);
+        if (it.correct === false) addWrong(s, it.lessonId, it.questionId);
+      });
+      Object.keys(byLesson).forEach(function (id) { recordShown(data, attempt.studentId, id, byLesson[id], nowMs); });
+      if (!Array.isArray(s.chapters[attempt.chapterId])) s.chapters[attempt.chapterId] = [];
+      s.chapters[attempt.chapterId].push({ at: attempt.endedAt, score: attempt.score, attemptId: attempt.id });
+      return;
+    }
     if (!attempt.retry) {
       recordShown(data, attempt.studentId, lessonId, attempt.items.map(function (it) { return it.questionId; }), nowMs);
       if (!Array.isArray(s.scores[lessonId])) s.scores[lessonId] = [];
@@ -320,6 +437,25 @@ var ScienceQuiz = (function () {
     return best !== null && best >= PASS_SCORE;
   }
 
+  // 중단원 시험 점수 목록 (SC6, 모양이 맞는 것만)
+  function chapterScoresOf(data, studentId, chapterId) {
+    var list = peek(data, studentId).chapters[chapterId];
+    return (Array.isArray(list) ? list : []).filter(function (x) { return isObject(x) && typeof x.score === "number"; });
+  }
+
+  // 중단원 시험 가장 높은 점수 (없으면 null)
+  function chapterBest(data, studentId, chapterId) {
+    var best = null;
+    chapterScoresOf(data, studentId, chapterId).forEach(function (x) { if (best === null || x.score > best) best = x.score; });
+    return best;
+  }
+
+  // 중단원 🏆 (80점 이상을 한 번이라도 받음). 예: [70, 90] → true, [70] → false
+  function chapterPassed(data, studentId, chapterId) {
+    var best = chapterBest(data, studentId, chapterId);
+    return best !== null && best >= CHAPTER_PASS_SCORE;
+  }
+
   // 출제 기록이 있는 문제 수 (lessonId가 null이면 모든 레슨). 예: 견본 레슨 시험 2번 → 10
   function shownCount(data, studentId, lessonId) {
     var h = peek(data, studentId).history;
@@ -356,7 +492,16 @@ var ScienceQuiz = (function () {
 
   return {
     PASS_SCORE: PASS_SCORE,
+    CHAPTER_PASS_SCORE: CHAPTER_PASS_SCORE,
     RETRY_MAX: RETRY_MAX,
+    chapterPlan: chapterPlan,
+    chapterLessons: chapterLessons,
+    chapterStatus: chapterStatus,
+    chapterTestSize: chapterTestSize,
+    buildChapterTest: buildChapterTest,
+    chapterScoresOf: chapterScoresOf,
+    chapterBest: chapterBest,
+    chapterPassed: chapterPassed,
     toAttempt: toAttempt,
     record: record,
     wrongOf: wrongOf,

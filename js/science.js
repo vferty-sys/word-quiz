@@ -157,6 +157,23 @@ var Science = (function () {
     return unitRoman(f.unit) + "-" + chapterNumber(f.unit, f.chapter) + " " + lessonMark(f.chapter, f.lesson) + " " + f.lesson.title;
   }
 
+  // 중단원 id로 { unit, chapter } (SC6). 없으면 null
+  function findChapter(id) {
+    var us = units();
+    for (var i = 0; i < us.length; i++) {
+      var cs = chapters(us[i]);
+      for (var j = 0; j < cs.length; j++) if (cs[j].id === id) return { unit: us[i], chapter: cs[j] };
+    }
+    return null;
+  }
+
+  // 중단원을 짧게 부르는 이름 (중단원 시험 결과·기록, SC6). 예: "s2-1-1" → "Ⅰ-1 물질의 특성", 목차에 없는 id → "과학 중단원 (id)"
+  function chapterShortLabel(id) {
+    var f = findChapter(id);
+    if (!f) return "과학 중단원 (" + id + ")";
+    return unitRoman(f.unit) + "-" + chapterNumber(f.unit, f.chapter) + " " + chapterTitle(f.chapter);
+  }
+
   // 열린 레슨 모두 (목차 순서). 예: 지금 → [견본 레슨 1개]
   function openLessons() {
     var out = [];
@@ -313,6 +330,8 @@ var Science = (function () {
     lessons: lessons,
     unit: unit,
     findLesson: findLesson,
+    findChapter: findChapter,
+    chapterShortLabel: chapterShortLabel,
     unitRoman: unitRoman,
     unitLabel: unitLabel,
     chapterTitle: chapterTitle,

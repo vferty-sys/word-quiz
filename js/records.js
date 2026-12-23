@@ -169,6 +169,7 @@ var Records = (function () {
   // 예: 견본 레슨 5문제 다 맞힘 → { lessonName: "Ⅰ-1 ① 순물질과 혼합물, 녹는점과 끓는점", kindLabel: "시험",
   //     resultLabel: "통과 ⭐", passed: true, score: "100점 (5 / 5)" }
   //     오답 다시 풀기 3문제 중 2개 → { kindLabel: "오답 다시 풀기", resultLabel: "끝", passed: false, score: "2 / 3" }
+  //     (SC6) 중단원 시험 10문제 중 8개 → { lessonName: "Ⅰ-1 물질의 특성", kindLabel: "중단원 시험", resultLabel: "통과 🏆", score: "80점 (8 / 10)" }
   function scienceList(data) {
     return data.attempts
       .filter(function (a) { return !!a && a.kind === "science" && Array.isArray(a.items); })
@@ -180,12 +181,15 @@ var Records = (function () {
       .map(function (x) {
         var a = x.a;
         var retry = !!a.retry;
+        var chapter = a.level === "chapter"; // 중단원 시험 (SC6): 이름은 중단원, 통과는 🏆
+        var hasScience = typeof Science !== "undefined";
         return {
           attempt: a,
           when: dateLabel(a.endedAt),
-          lessonName: typeof Science !== "undefined" ? Science.lessonLabel(a.lessonId) : "과학 " + a.lessonId,
-          kindLabel: retry ? "오답 다시 풀기" : "시험",
-          resultLabel: retry ? "끝" : a.result === "pass" ? "통과 ⭐" : "실패",
+          lessonName: chapter ? (hasScience ? Science.chapterShortLabel(a.chapterId) : "과학 " + a.chapterId)
+            : hasScience ? Science.lessonLabel(a.lessonId) : "과학 " + a.lessonId,
+          kindLabel: retry ? "오답 다시 풀기" : chapter ? "중단원 시험" : "시험",
+          resultLabel: retry ? "끝" : a.result === "pass" ? (chapter ? "통과 🏆" : "통과 ⭐") : "실패",
           passed: !retry && a.result === "pass",
           score: retry ? a.correct + " / " + a.total : a.score + "점 (" + a.correct + " / " + a.total + ")"
         };

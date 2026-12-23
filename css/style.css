@@ -6341,3 +6341,24 @@ h3 {
     font-size: 20px;
   }
 }
+
+/* 과학 SC6: 중단원 칸 맨 아래 "🏆 중단원 시험" 줄 (레슨 줄과 같은 모양, 위에 여백을 두고 금색 테두리) */
+.science-lesson.science-chapter-test {
+  margin-top: 8px;
+}
+.science-lesson.science-chapter-test.open {
+  border: 1.5px solid rgba(255, 213, 74, 0.7);
+  background: linear-gradient(90deg, rgba(255, 213, 74, 0.10), var(--color-surface) 60%);
+}
+.science-lesson.science-chapter-test.open:hover {
+  background: rgba(255, 213, 74, 0.16);
+  border-color: #ffd54a;
+}
+.science-lesson.science-chapter-test.not-ready .science-chapter-mark svg {
+  opacity: 0.4;
+  filter: grayscale(1);
+}
+.science-chapter-mark {
+  display: inline-flex;
+  align-items: center;
+}

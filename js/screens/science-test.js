@@ -11,12 +11,16 @@
 //   통과(5문제 다 맞힘)는 클리어: 오늘 처음이면 자동 백업 (U16). 오답 다시 풀기는 클리어가 아니다
 // 하트는 없다: 5문제를 끝까지 푼다 (2026-12-23 부모님 결정)
 // 오답 다시 풀기(retry): 그 레슨 오답 목록에서 최대 10문제. 출제 기록과 점수는 그대로, 맞힌 문제는 오답에서 빠진다 (S4 5장)
-// params = { lessonId, retry(오답 다시 풀기), from("wrongNote": 오답노트에서 옴, 없으면 레슨 화면) }
+// (SC6) 중단원 시험 (params.chapterId, S4 6장): 레슨을 모두 ⭐ 통과한 중단원만. 레슨마다 고르게 10문제, 위에 "중단원 시험 3 / 10"
+//   그만두면 단원 화면으로. 끝나면 80점 이상 🏆, 처음 통과 2칸·🏆 다시 통과 1칸(7일 쉼), 통과는 클리어(자동 백업)
+//   틀린 문제는 그 문제의 레슨 오답 목록에 더한다 (2026-12-23 부모님 결정)
+// params = { lessonId, retry(오답 다시 풀기), from("wrongNote": 오답노트에서 옴, 없으면 레슨 화면) } 또는 { chapterId }
 
 Screens.scienceTest = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
   var TITLE = "과학 시험";
   var RETRY_TITLE = "과학 오답 다시 풀기";
+  var CHAPTER_TITLE = "중단원 시험";
   var DELAY = 800;        // 정답 뒤 넘어가기까지
   var CLICK_GUARD = 300;  // 새 문제가 나온 뒤 이 시간 동안은 보기를 눌러도 무시
   var OK_GUARD = 700;     // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다
@@ -72,23 +76,39 @@ Screens.scienceTest = (function () {
   function render(container, params) {
     params = params || {};
     var studentId = App.data.currentStudentId;
-    var found = typeof Science !== "undefined" ? Science.findLesson(params.lessonId) : null;
-    var screen = el("div", "screen quiz-screen science-test");
-    var retry = !!params.retry;
+    var hasScience = typeof Science !== "undefined";
+    var chapterId = typeof params.chapterId === "string" ? params.chapterId : null;
+    var chapterFound = chapterId && hasScience ? Science.findChapter(chapterId) : null;
+    var found = !chapterId && hasScience ? Science.findLesson(params.lessonId) : null;
+    var screen = el("div", "screen quiz-screen science-test" + (chapterId ? " science-chapter-test-screen" : ""));
+    var retry = !chapterId && !!params.retry;
     var fromNote = params.from === "wrongNote";
-    var items = !found || !Science.isOpen(found.lesson) ? []
-      : retry ? ScienceQuiz.buildRetry(App.data, studentId, found.lesson.id, api.rng)
-      : ScienceQuiz.buildTest(found.lesson.id, ScienceQuiz.historyOf(App.data, studentId, found.lesson.id), api.rng);
+    var chapterOpen = !!chapterFound && ScienceQuiz.chapterStatus(App.data, studentId, chapterId).open;
+    var items;
+    if (chapterId) {
+      var histories = {};
+      ScienceQuiz.chapterLessons(chapterId).forEach(function (l) {
+        histories[l.id] = ScienceQuiz.historyOf(App.data, studentId, l.id);
+      });
+      items = chapterOpen ? ScienceQuiz.buildChapterTest(chapterId, histories, api.rng) : [];
+    } else {
+      items = !found || !Science.isOpen(found.lesson) ? []
+        : retry ? ScienceQuiz.buildRetry(App.data, studentId, found.lesson.id, api.rng)
+        : ScienceQuiz.buildTest(found.lesson.id, ScienceQuiz.historyOf(App.data, studentId, found.lesson.id), api.rng);
+    }
 
-    // 그만두거나 돌아갈 곳: 오답노트에서 왔으면 오답노트 [과학] 칸, 아니면 레슨 화면
+    // 그만두거나 돌아갈 곳: 중단원 시험은 단원 화면, 오답노트에서 왔으면 오답노트 [과학] 칸, 아니면 레슨 화면
     function goBack() {
-      if (fromNote) App.go("wrongNote", { tab: "science" });
+      if (chapterFound) App.go("scienceUnit", { unitId: chapterFound.unit.id });
+      else if (fromNote) App.go("wrongNote", { tab: "science" });
       else if (found) App.go("scienceLesson", { lessonId: found.lesson.id });
       else App.go("scienceHome");
     }
 
     if (items.length === 0) {
-      screen.appendChild(el("p", "notice", !found ? "과학 레슨을 찾을 수 없어요"
+      screen.appendChild(el("p", "notice", chapterId
+        ? (!chapterFound ? "과학 중단원을 찾을 수 없어요" : !chapterOpen ? "중단원 시험은 레슨을 모두 ⭐ 통과하면 열려요" : "이 중단원에는 낼 문제가 없어요")
+        : !found ? "과학 레슨을 찾을 수 없어요"
         : retry ? "이 레슨에는 다시 풀 틀린 문제가 없어요" : "이 레슨에는 낼 문제가 없어요"));
       var backBtn = el("button", "btn", "돌아가기");
       backBtn.id = "btn-back";
@@ -98,7 +118,7 @@ Screens.scienceTest = (function () {
       return;
     }
 
-    var lessonId = found.lesson.id;
+    var lessonId = found ? found.lesson.id : null;
     var startedAt = new Date().toISOString();
     var results = [];       // { item, given, correct }
     var index = 0;
@@ -181,7 +201,7 @@ Screens.scienceTest = (function () {
       if (locked) later(function () { locked = false; }, CLICK_GUARD);
       waitingOk = false;
       okReady = false;
-      top.set(retry ? RETRY_TITLE : TITLE, index, items.length);
+      top.set(chapterId ? CHAPTER_TITLE : retry ? RETRY_TITLE : TITLE, index, items.length);
       typeChip.textContent = ScienceQuiz.TYPE_LABEL[q.type];
       typeChip.className = "gq-type sq-type-" + q.type;
       questionBox.innerHTML = "";
@@ -314,6 +334,7 @@ Screens.scienceTest = (function () {
       var attempt = ScienceQuiz.toAttempt({
         studentId: studentId,
         lessonId: lessonId,
+        chapterId: chapterId,
         retry: retry,
         startedAt: startedAt,
         endedAt: new Date().toISOString(),
@@ -328,6 +349,7 @@ Screens.scienceTest = (function () {
       var autoBackup = saved && !retry && attempt.result === "pass" ? AutoBackup.run() : null;
       App.go("scienceResult", {
         lessonId: lessonId,
+        chapterId: chapterId,
         retry: retry,
         from: params.from,
         attemptId: attempt.id,

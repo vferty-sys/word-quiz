@@ -3,6 +3,9 @@
 // 레슨 줄: 동그라미 번호 · 레슨 이름 · "개념카드 4장 · 시험 5문제"(열린 레슨) 또는 "준비 중"(누를 수 없음)
 //   (SC5) 통과한 레슨은 ⭐, 오른쪽에 받을 수 있는 진행도 칸 🎁1 (받을 칸이 없으면 붙이지 않는다, 문법 단원 줄과 같다)
 // 열린 레슨을 누르면 과학 레슨 화면(S22)
+// (SC6) 중단원 칸 맨 아래 "🏆 중단원 시험" 줄 (S4 6장): 레슨을 모두 ⭐ 통과하면 열리고(누르면 과학 시험 화면), 아니면 누를 수 없고 몇 개 남았는지
+//   "레슨 N개에서 10문제 · 80점 이상이면 🏆" / "레슨을 모두 ⭐ 통과하면 열려요 (⭐ 1 / 3)" / "레슨이 다 준비되면 열려요"
+//   통과하면 🏆, 열렸으면 받을 수 있는 칸 🎁2(처음)·🎁1(다시, 7일 쉬는 중이면 없음)
 // params = { unitId }
 
 Screens.scienceUnit = (function () {
@@ -43,6 +46,46 @@ Screens.scienceUnit = (function () {
     return btn;
   }
 
+  // 중단원 시험 줄 (SC6). 예: Ⅰ-1 레슨 3개 다 ⭐ → [🏆 중단원 시험 / 레슨 3개에서 10문제 · 80점 이상이면 🏆 / 🎁2]
+  function chapterTestRow(c) {
+    var studentId = App.data.currentStudentId;
+    var st = ScienceQuiz.chapterStatus(App.data, studentId, c.id);
+    var size = ScienceQuiz.chapterTestSize(c.id);
+    var open = st.open && size > 0;
+    var won = ScienceQuiz.chapterPassed(App.data, studentId, c.id);
+    var btn = el("button", "science-lesson science-chapter-test" + (open ? " open" : " not-ready") + (won ? " passed" : ""));
+    btn.id = "btn-chapter-test-" + c.id;
+    btn.setAttribute("data-chapter-test", c.id);
+    btn.disabled = !open;
+    var mark = el("span", "science-lesson-mark science-chapter-mark");
+    mark.appendChild(Deco.icon("trophy", 26));
+    btn.appendChild(mark);
+    var main = el("span", "science-lesson-main");
+    main.appendChild(el("span", "science-lesson-title", "중단원 시험"));
+    var note = open ? "레슨 " + st.total + "개에서 " + size + "문제 · " + ScienceQuiz.CHAPTER_PASS_SCORE + "점 이상이면 🏆"
+      : st.ready < st.total ? "레슨이 다 준비되면 열려요"
+      : "레슨을 모두 ⭐ 통과하면 열려요 (⭐ " + st.passed + " / " + st.total + ")";
+    var noteNode = el("span", "science-lesson-note", note);
+    noteNode.setAttribute("data-chapter-note", "");
+    main.appendChild(noteNode);
+    btn.appendChild(main);
+    if (won) {
+      var badge = el("span", "science-lesson-star science-chapter-trophy");
+      badge.appendChild(Deco.icon("trophy", 28));
+      badge.setAttribute("aria-label", "중단원 통과");
+      btn.appendChild(badge);
+    }
+    if (open) {
+      var gift = Rewards.giftLabel(App.data, studentId, Rewards.chapterGift(App.data, studentId, c.id));
+      if (gift) btn.appendChild(Screens.home.giftBadge(gift, "science-gift"));
+      btn.title = "중단원 시험 보기";
+      btn.addEventListener("click", function () { App.go("scienceTest", { chapterId: c.id }); });
+    } else {
+      btn.title = note;
+    }
+    return btn;
+  }
+
   // 중단원 칸 하나: "1. 물질의 특성" + (교과서 쪽수) + 레슨 줄
   function chapterBox(u, c) {
     var box = el("section", "science-chapter");
@@ -52,6 +95,7 @@ Screens.scienceUnit = (function () {
     if (pages) box.appendChild(el("p", "science-pages", pages));
     var list = el("div", "science-lessons");
     Science.lessons(c).forEach(function (l) { list.appendChild(lessonRow(c, l)); });
+    if (Science.lessons(c).length > 0) list.appendChild(chapterTestRow(c));
     box.appendChild(list);
     return box;
   }

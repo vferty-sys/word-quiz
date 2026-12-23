@@ -28,6 +28,7 @@ var Rewards = (function () {
   var NOTHING = "꽝"; // 줄 것이 없는 칸
   var SPECIAL_POINTS = { wrong: 2, random: 3 }; // 오답 시험·전체 랜덤 시험 클리어 (하루 한 번)
   var FINAL_POINTS = 2;  // 문법 종합 시험 통과
+  var CHAPTER_POINTS = 2; // 과학 중단원 시험 처음 통과 (SC6, S1 4장). 🏆 중단원 다시 통과는 1칸(7일 쉼, 2026-12-23 부모님 결정)
   var RETRY_POINTS = 1;  // 문법 오답 다시 풀기를 다 맞힘
   var REST_DAYS = 7;     // 이미 클리어한 단어장·단원이 칸을 준 뒤 쉬는 날 수
   var DAY_MS = 24 * 60 * 60 * 1000;
@@ -265,7 +266,15 @@ var Rewards = (function () {
   // 과학 레슨 하나의 지난 시험 기록 (오답 다시 풀기는 빼고)과 통과 (SC5)
   function lessonHistory(data, studentId, lessonId, exceptId) {
     var list = otherAttempts(data, studentId, exceptId, function (a) {
-      return a.kind === "science" && !a.retry && a.lessonId === lessonId;
+      return a.kind === "science" && !a.retry && a.level !== "chapter" && a.lessonId === lessonId;
+    });
+    return { list: list, passed: list.some(rewardedPass) };
+  }
+
+  // 과학 중단원 하나의 지난 중단원 시험 기록과 통과 (SC6)
+  function chapterHistory(data, studentId, chapterId, exceptId) {
+    var list = otherAttempts(data, studentId, exceptId, function (a) {
+      return a.kind === "science" && a.level === "chapter" && a.chapterId === chapterId;
     });
     return { list: list, passed: list.some(rewardedPass) };
   }
@@ -273,8 +282,15 @@ var Rewards = (function () {
   // 과학 기록 하나로 채울 칸 (SC5)
   // 예: 오답 다시 풀기 다 맞힘 → 1, 하나라도 틀림 → 0 / 레슨 시험 처음 통과 → 1, 실패 → 0
   //     ⭐ 레슨 다시 통과 → 1 (7일 안에 칸을 받았으면 0)
+  //     (SC6) 중단원 시험 처음 통과 → 2, 🏆 중단원 다시 통과 → 1 (7일 안에 칸을 받았으면 0), 실패 → 0
   function sciencePointsFor(data, studentId, attempt) {
     if (!isObject(attempt)) return 0;
+    if (attempt.level === "chapter") {
+      if (attempt.result !== "pass") return 0;
+      var c = chapterHistory(data, studentId, attempt.chapterId, attempt.id);
+      if (!c.passed) return CHAPTER_POINTS;
+      return resting(c.list) ? 0 : 1;
+    }
     if (attempt.retry) {
       var items = Array.isArray(attempt.items) ? attempt.items : [];
       var all = items.length > 0 && items.every(function (it) { return isObject(it) && it.correct === true; });
@@ -292,6 +308,13 @@ var Rewards = (function () {
   function lessonGift(data, studentId, lessonId) {
     var h = lessonHistory(data, studentId, lessonId, null);
     return !h.passed || !resting(h.list) ? 1 : 0;
+  }
+
+  // 과학 중단원 시험 (SC6): 통과하면 받을 칸. 예: 처음 → 2, 🏆 중단원 → 1 (7일 쉬는 중이면 0)
+  function chapterGift(data, studentId, chapterId) {
+    var h = chapterHistory(data, studentId, chapterId, null);
+    if (!h.passed) return CHAPTER_POINTS;
+    return resting(h.list) ? 0 : 1;
   }
   // { n: 받을 수 있는 칸, max: 가장 잘했을 때 } — n이 0이면 표시하지 않는다
 
@@ -439,11 +462,13 @@ var Rewards = (function () {
     dailyLimitOf: dailyLimitOf,
     SPECIAL_POINTS: SPECIAL_POINTS,
     FINAL_POINTS: FINAL_POINTS,
+    CHAPTER_POINTS: CHAPTER_POINTS,
     REST_DAYS: REST_DAYS,
     wordPointsFor: wordPointsFor,
     grammarPointsFor: grammarPointsFor,
     sciencePointsFor: sciencePointsFor,
     lessonGift: lessonGift,
+    chapterGift: chapterGift,
     wordStageGift: wordStageGift,
     bookGift: bookGift,
     specialGift: specialGift,
