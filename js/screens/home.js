@@ -63,7 +63,7 @@ Screens.home = {
     var titleRow = document.createElement("div");
     titleRow.className = "home-title-row";
     var title = document.createElement("h1");
-    title.textContent = "영어 단어 외우기";
+    title.textContent = "배움 다락방";
     titleRow.appendChild(title);
     var toggles = document.createElement("div");
     toggles.className = "home-toggles";

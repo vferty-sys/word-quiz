@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "영어 단어 외우기",
-  "short_name": "단어 외우기",
+  "name": "배움 다락방",
+  "short_name": "배움 다락방",
   "description": "중학생 영어 단어·문법 공부",
   "lang": "ko",
   "start_url": "./index.html",
