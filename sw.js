@@ -5,6 +5,14 @@
 // - 처음 설치할 때 index.html에 적힌 파일(js·css·아이콘)을 모두 받아 둔다 (파일 목록을 따로 적지 않는다)
 var CACHE = "word-quiz-app";
 
+// css에서 부르는 글꼴은 index.html에 없어서 따로 적는다 (새 디자인, Pretendard)
+var FONTS = [
+  "fonts/Pretendard-Regular.subset.woff2",
+  "fonts/Pretendard-Medium.subset.woff2",
+  "fonts/Pretendard-Bold.subset.woff2",
+  "fonts/Pretendard-ExtraBold.subset.woff2"
+];
+
 // index.html에서 src="..."·href="..." 안의 같은 주소 파일을 뽑는다
 // 예: '<script src="js/app.js"></script><link href="css/style.css">' → ["js/app.js", "css/style.css"]
 function filesIn(html) {
@@ -19,7 +27,7 @@ self.addEventListener("install", function (event) {
   event.waitUntil(
     fetch("index.html", { cache: "no-cache" }).then(function (res) {
       return res.clone().text().then(function (html) {
-        var files = ["./", "manifest.webmanifest"].concat(filesIn(html));
+        var files = ["./", "manifest.webmanifest"].concat(filesIn(html), FONTS);
         return caches.open(CACHE).then(function (cache) {
           return cache.put("index.html", res).then(function () {
             return Promise.all(files.map(function (f) {

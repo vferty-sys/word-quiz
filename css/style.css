@@ -1,28 +1,63 @@
 /* 공통 디자인 — 중1 학생용 PC 전체화면, 마우스 클릭 중심
    기본 글자 20px 이상, 문제 글자 40px 이상, 정답 초록, 오답 빨강 (CLAUDE.md UI 원칙)
-   인터넷 없이 동작해야 하므로 외부 글꼴은 쓰지 않는다 */
+   새 디자인 (2026-12-23 부모님 지침): 연회색 바탕 + 흰 카드 + 파랑 강조, 알약 버튼, 얇은 선·옅은 그림자
+   글꼴: Pretendard (fonts/ 안에 넣어 둠, OFL — 인터넷 없이도, PC 파일로 열어도 보인다) */
+
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/Pretendard-Regular.subset.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/Pretendard-Medium.subset.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("../fonts/Pretendard-Bold.subset.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 800 900;
+  font-display: swap;
+  src: url("../fonts/Pretendard-ExtraBold.subset.woff2") format("woff2");
+}
 
 :root {
   --font-base: 22px;
   --font-question: 44px;
-  /* 따뜻한 종이색 바탕 + 테라코타 강조 (Claude 느낌) */
-  --color-correct: #3a9a5c;
-  --color-wrong: #d1493b;
-  --color-primary: #d97757;
-  --color-primary-dark: #c0603f;
-  --color-primary-soft: #fbeae2;
-  --color-notice-bg: #fbefd5;
-  --color-text: #2d2b27;
-  --color-muted: #8b877d;
-  --color-bg: #faf9f5;
+  /* 연회색 바탕 + 흰 카드 + 파랑 강조 */
+  --color-correct: #248a3d;       /* 맞음 글자·선 (읽기 쉬운 진한 초록) */
+  --color-wrong: #d70015;         /* 틀림 글자·선 (읽기 쉬운 진한 빨강) */
+  --color-correct-fill: #34c759;  /* 맞음 버튼 바탕 */
+  --color-wrong-fill: #ff3b30;    /* 틀림 버튼 바탕 */
+  --color-primary: #0071e3;       /* 주 버튼·진행 막대 */
+  --color-primary-dark: #0066cc;  /* 강조 글자·선택 탭·링크 */
+  --color-primary-hover: #0077ed;
+  --color-primary-soft: #e8f1fc;
+  --color-sky: #d2e6fa;           /* 맨 위 큰 카드 그라데이션 */
+  --color-notice-bg: #eaf2fc;
+  --color-text: #1d1d1f;
+  --color-muted: #6e6e73;
+  --color-faint: #8e8e93;
+  --color-bg: #f2f2f7;
   --color-surface: #ffffff;
-  --color-surface-2: #f3f0e8;
-  --color-border: #e2ddd1;
-  --color-border-soft: #ebe7dd;
-  --color-gold: #c98a12;
-  --shadow-sm: 0 1px 2px rgba(60, 50, 30, 0.05);
-  --shadow-md: 0 1px 2px rgba(60, 50, 30, 0.04), 0 6px 18px rgba(60, 50, 30, 0.07);
-  --shadow-lg: 0 2px 4px rgba(60, 50, 30, 0.05), 0 14px 36px rgba(60, 50, 30, 0.12);
+  --color-surface-2: #f2f2f4;     /* 보조 버튼·칩 바탕 */
+  --color-input: #e8e8ed;
+  --color-border: #e5e5ea;
+  --color-border-soft: #e5e5ea;
+  --color-gold: #0071e3;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
 * {
@@ -32,15 +67,17 @@
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", sans-serif;
   font-size: var(--font-base);
   line-height: 1.5;
+  letter-spacing: -0.01em;
   color: var(--color-text);
   background: var(--color-bg);
 }
 
 h1 {
   font-size: 40px;
+  font-weight: 800;
   margin: 0 0 32px;
 }
 
@@ -57,22 +94,24 @@ h1 {
   font-weight: bold;
 }
 
-/* 버튼: 크고 간격 넉넉하게 */
+/* 버튼: 크고 간격 넉넉하게 (알약 모양, 높이 56px 이상) */
 .btn {
-  min-height: 64px;
-  padding: 16px 32px;
-  margin: 0 20px 20px 0;
+  min-height: 56px;
+  padding: 12px 30px;
+  margin: 0 16px 16px 0;
   font-family: inherit;
-  font-size: 24px;
-  color: var(--color-text);
-  background: #fff;
-  border: 2px solid var(--color-border);
-  border-radius: 14px;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-primary-dark);
+  background: var(--color-surface-2);
+  border: 2px solid transparent;
+  border-radius: 999px;
   cursor: pointer;
 }
 
 .btn:hover {
-  border-color: var(--color-primary);
+  background: var(--color-input);
 }
 
 .btn-primary {
@@ -87,20 +126,21 @@ h1 {
 }
 
 .btn:disabled:hover {
-  border-color: var(--color-border);
+  border-color: transparent;
+  background: var(--color-surface-2);
 }
 
 /* 정답·오답 */
 .correct {
   color: #fff;
-  background: var(--color-correct);
-  border-color: var(--color-correct);
+  background: var(--color-correct-fill);
+  border-color: var(--color-correct-fill);
 }
 
 .wrong {
   color: #fff;
-  background: var(--color-wrong);
-  border-color: var(--color-wrong);
+  background: var(--color-wrong-fill);
+  border-color: var(--color-wrong-fill);
 }
 
 /* 안내 문구 (노란 상자) */
@@ -167,7 +207,7 @@ h1 {
 .hint {
   margin: 4px 0;
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .count-line {
@@ -223,18 +263,18 @@ h1 {
 .preview-table td {
   padding: 8px 12px;
   text-align: left;
-  border-bottom: 1px solid #eeeae1;
+  border-bottom: 1px solid #ededf0;
   vertical-align: top;
 }
 
 .preview-table th {
   position: sticky;
   top: 0;
-  background: #f4f1ea;
+  background: #f2f2f4;
 }
 
 .row-error td {
-  background: #fde2e2;
+  background: #ffe5e3;
 }
 
 .row-warning td {
@@ -303,7 +343,7 @@ h1 {
 
 .book-count {
   margin: 4px 0 16px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .book-card {
@@ -410,7 +450,7 @@ h1 {
 
 .card-back {
   transform: rotateY(180deg);
-  background: #fdfcf9;
+  background: #ffffff;
 }
 
 .card-en {
@@ -627,19 +667,19 @@ h1 {
   flex-shrink: 0;
   font-family: Consolas, "Courier New", monospace;
   font-size: 28px;
-  color: #7a766d;
+  color: #8e8e93;
   white-space: pre;
 }
 
 .feedback-warn {
-  color: #b26a00;
+  color: #c93400;
   font-weight: bold;
 }
 
 .answer-guide {
   margin: 0 0 8px;
   text-align: center;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .answer-row {
@@ -668,13 +708,13 @@ h1 {
 
 .answer-input.correct {
   color: var(--color-text);
-  background: #e6f6ea;
+  background: #e6f8ea;
   border-color: var(--color-correct);
 }
 
 .answer-input.wrong {
   color: var(--color-text);
-  background: #fde2e2;
+  background: #ffe5e3;
   border-color: var(--color-wrong);
 }
 
@@ -751,7 +791,7 @@ h1 {
   padding: 8px 20px;
   margin: 4px 0 0;
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* ===== 홈 버튼 줄 [기록] [오답노트] [백업] (11단계) ===== */
@@ -832,7 +872,7 @@ h1 {
 /* ===== 백업 (S12), 홈 백업 안내 ===== */
 .backup-last {
   margin: 0 0 16px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .backup-actions {
@@ -875,7 +915,7 @@ h1 {
 /* 꺼진 버튼은 회색 */
 .btn.btn-toggle.off {
   color: var(--color-muted);
-  background: #efebe3;
+  background: #e8e8ed;
 }
 
 /* ===== 칭찬: 화면 가득 별·색종이 (12단계) ===== */
@@ -922,7 +962,7 @@ h1 {
 
 /* 단어장 만들기: 아직 아무것도 넣지 않았을 때의 개수 안내 (회색) */
 .count-info {
-  color: #7a766d;
+  color: #8e8e93;
 }
 
 /* ===== 12단계: 미뤄 둔 작은 문제 ===== */
@@ -988,12 +1028,12 @@ h1 {
 }
 
 .lesson-tile.done {
-  background: #fdf4dc;
-  border-color: #dfae3c;
+  background: #eaf2fc;
+  border-color: #7ab4f0;
 }
 
 .lesson-tile.empty-lesson {
-  color: #bcb6a8;
+  color: #aeaeb2;
   background: transparent;
   border: 2px dashed var(--color-border);
   font-weight: normal;
@@ -1039,7 +1079,7 @@ h1 {
   margin: 0 0 12px;
   padding-left: 0;
   list-style: none;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .clear-dates li {
@@ -1048,7 +1088,7 @@ h1 {
 
 .btn.btn-reset {
   color: var(--color-wrong);
-  border-color: #f0c4c4;
+  border-color: #ffc2bd;
 }
 
 /* =====================================================================
@@ -1056,10 +1096,7 @@ h1 {
    위의 규칙을 덮어쓴다. 색은 :root 변수에서 고친다
    ===================================================================== */
 body {
-  background:
-    radial-gradient(1200px 600px at 100% -10%, #f6ebe3 0%, rgba(246, 235, 227, 0) 60%),
-    var(--color-bg);
-  background-attachment: fixed;
+  background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -1079,61 +1116,54 @@ h2 {
   height: 34px;
   margin-right: 12px;
   vertical-align: -3px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg stroke='%23d97757' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M20 4v32M4 20h32M8.7 8.7l22.6 22.6M31.3 8.7L8.7 31.3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg stroke='%230071e3' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M20 4v32M4 20h32M8.7 8.7l22.6 22.6M31.3 8.7L8.7 31.3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 /* 버튼 */
 .btn {
-  border-width: 1.5px;
-  border-radius: 16px;
-  box-shadow: var(--shadow-sm);
+  border-radius: 999px;
   transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.08s;
 }
 
 .btn:hover {
-  border-color: var(--color-primary);
-  box-shadow: var(--shadow-md);
+  background: var(--color-input);
 }
 
 .btn:active:not(:disabled) {
   transform: translateY(1px) scale(0.99);
 }
 
-.btn-primary {
-  box-shadow: 0 2px 0 var(--color-primary-dark), var(--shadow-sm);
-}
-
 .btn-primary:hover {
-  background: var(--color-primary-dark);
-  border-color: var(--color-primary-dark);
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
 }
 
 .btn:disabled:hover {
-  box-shadow: var(--shadow-sm);
+  box-shadow: none;
 }
 
 .btn:focus-visible,
 .lesson-tile:focus-visible {
-  outline: 3px solid rgba(217, 119, 87, 0.45);
+  outline: 3px solid rgba(0, 113, 227, 0.45);
   outline-offset: 2px;
 }
 
 .btn.correct,
 .btn.option.correct {
   color: #fff;
-  background: var(--color-correct);
-  border-color: var(--color-correct);
+  background: var(--color-correct-fill);
+  border-color: var(--color-correct-fill);
 }
 
 .btn.wrong,
 .btn.option.wrong {
   color: #fff;
-  background: var(--color-wrong);
-  border-color: var(--color-wrong);
+  background: var(--color-wrong-fill);
+  border-color: var(--color-wrong-fill);
 }
 
 .notice {
-  border: 1px solid #f1dfb3;
+  border: 1px solid var(--color-sky);
 }
 
 /* 홈 칸과 카드 */
@@ -1175,7 +1205,7 @@ h2 {
 
 /* 1~40과 상자 */
 .lesson-tile {
-  border: 1.5px solid #ecc6b6;
+  border: 1.5px solid #d2e6fa;
   box-shadow: var(--shadow-sm);
   transition: transform 0.12s, box-shadow 0.12s, background-color 0.12s;
 }
@@ -1187,12 +1217,12 @@ h2 {
 }
 
 .lesson-tile.done {
-  background: linear-gradient(160deg, #fff8e6, #fbe9bd);
-  border-color: #e2b552;
+  background: linear-gradient(160deg, #f0f6fe, #d6e8fc);
+  border-color: #7ab4f0;
 }
 
 .lesson-tile.empty-lesson {
-  border: 1.5px dashed #d8d2c4;
+  border: 1.5px dashed #d1d1d6;
   box-shadow: none;
 }
 
@@ -1206,11 +1236,11 @@ h2 {
 }
 
 .stage-passed {
-  background: #f1f8f2;
+  background: #eefaf1;
 }
 
 .stage-open:not(:disabled) {
-  border-color: #ecc6b6;
+  border-color: #d2e6fa;
 }
 
 .stage-open:not(:disabled):hover {
@@ -1225,13 +1255,13 @@ h2 {
 
 .answer-input {
   border-width: 2px;
-  box-shadow: inset 0 1px 2px rgba(60, 50, 30, 0.06);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 .answer-input:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 4px rgba(217, 119, 87, 0.18);
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.18);
 }
 
 /* 기록 표 */
@@ -1272,9 +1302,9 @@ h2 {
   width: 150px;
   height: 150px;
   overflow: hidden;
-  border: 2px solid var(--color-text);
+  border: 1px solid var(--color-border);
   border-radius: 50%;
-  box-shadow: 3px 3px 0 var(--color-text);
+  box-shadow: var(--shadow-sm);
   animation: cheer-hop 1.6s ease-in-out 0.7s infinite;
 }
 
@@ -1304,9 +1334,9 @@ h2 {
   word-break: keep-all;
   color: var(--color-text);
   background: #fff;
-  border: 2px solid var(--color-text);
+  border: 1px solid var(--color-border);
   border-radius: 24px;
-  box-shadow: 4px 4px 0 var(--color-text);
+  box-shadow: var(--shadow-lg);
   animation: bubble-in 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s both;
 }
 
@@ -1354,7 +1384,7 @@ h2 {
   left: var(--tail-x, 50%);
   bottom: -16px;
   border-width: 16px 10px 0 10px;
-  border-color: var(--color-text) transparent transparent transparent;
+  border-color: var(--color-border) transparent transparent transparent;
   transform: translateX(-50%);
   transition: left 0.35s ease;
 }
@@ -1443,9 +1473,9 @@ h2 {
    (홈 인사 칸·칸 위 친구, 시험 선택 안내 친구, 문제 진행 막대·친구 반응, 완료 배지)
    ===================================================================== */
 :root {
-  --ink: #141413;
-  --clay: #d97757;
-  --clay-dark: #b85c3c;
+  --ink: #1d1d1f;
+  --clay: #0071e3;
+  --clay-dark: #0066cc;
 }
 
 .icon {
@@ -1474,9 +1504,9 @@ h2 {
   width: 120px;
   height: 120px;
   overflow: hidden;
-  border: 2px solid var(--ink);
+  border: 1px solid var(--color-border);
   border-radius: 50%;
-  box-shadow: 3px 3px 0 var(--ink);
+  box-shadow: var(--shadow-sm);
 }
 
 .face img {
@@ -1495,9 +1525,9 @@ h2 {
   word-break: keep-all;
   color: var(--ink);
   background: #fff;
-  border: 2px solid var(--ink);
+  border: 1px solid var(--color-border);
   border-radius: 22px;
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-sm);
 }
 
 /* 홈: 인사 칸 */
@@ -1580,7 +1610,7 @@ h2 {
 .credit {
   margin: 32px 0 0;
   font-size: 15px;
-  color: #7a766d;
+  color: #8e8e93;
 }
 
 /* 시험 선택: 왼쪽 단계 + 오른쪽 안내 친구 */
@@ -1642,7 +1672,7 @@ h2 {
 }
 
 .btn.stage-passed {
-  background: #f1f8f2;
+  background: #eefaf1;
   border-color: var(--color-correct);
 }
 
@@ -1651,14 +1681,14 @@ h2 {
 }
 
 .stage-passed .stage-status {
-  color: #2e7d49;
+  color: #248a3d;
 }
 
 .btn.stage-open:not(:disabled) {
   font-weight: bold;
   background: var(--color-primary-soft);
-  border: 2px solid var(--clay);
-  box-shadow: 0 3px 0 var(--clay);
+  border: 2px solid var(--color-primary);
+  box-shadow: none;
 }
 
 .stage-open .stage-icon {
@@ -1666,22 +1696,22 @@ h2 {
 }
 
 .stage-open .stage-status {
-  color: #a8502f;
+  color: #0066cc;
 }
 
 .btn.stage-locked {
   color: var(--color-muted);
-  background: #f4f1ea;
+  background: #f2f2f4;
   opacity: 1;
 }
 
 .stage-locked .stage-icon {
-  color: #6e6a61;
+  color: #6e6e73;
   background: var(--color-border);
 }
 
 .stage-locked .stage-status {
-  color: #6e6a61;
+  color: #6e6e73;
 }
 
 .select-guide {
@@ -1716,7 +1746,7 @@ h2 {
 .guide-bubble::before {
   bottom: -17px;
   border-width: 16px 12px 0 12px;
-  border-color: var(--ink) transparent transparent transparent;
+  border-color: var(--color-border) transparent transparent transparent;
 }
 
 .guide-bubble::after {
@@ -1726,14 +1756,14 @@ h2 {
 }
 
 .select-guide .face {
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-sm);
 }
 
 .guide-name {
   margin: 0;
   font-size: 20px;
   font-weight: bold;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .stage-dots {
@@ -1743,13 +1773,13 @@ h2 {
   justify-content: center;
   gap: 8px;
   font-size: 17px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .stage-dot {
   width: 12px;
   height: 12px;
-  background: #d9d3c5;
+  background: #d1d1d6;
   border-radius: 50%;
 }
 
@@ -1767,7 +1797,7 @@ h2 {
 .stage-line {
   width: 40px;
   height: 3px;
-  background: #d9d3c5;
+  background: #d1d1d6;
 }
 
 .stage-line.on {
@@ -1811,7 +1841,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 4px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 문제 화면: 오른쪽 아래 친구 반응 (클릭을 막지 않음) */
@@ -1839,7 +1869,7 @@ h2 {
   padding: 12px 18px;
   font-size: 20px;
   border-radius: 18px;
-  box-shadow: 3px 3px 0 var(--ink);
+  box-shadow: var(--shadow-sm);
 }
 
 /* 결과: 완료 배지 + 클리어 정보 */
@@ -1850,7 +1880,7 @@ h2 {
 }
 
 .result-pass h1 {
-  color: #2e7d49;
+  color: #248a3d;
 }
 
 .result-complete.result-badge {
@@ -1861,16 +1891,16 @@ h2 {
   padding: 10px 22px;
   font-size: 26px;
   font-weight: bold;
-  color: #8a5a00;
-  background: #fbeabd;
-  border: 1.5px solid #d9a93a;
+  color: #0066cc;
+  background: #e8f1fc;
+  border: 1.5px solid #7ab4f0;
   border-radius: 999px;
 }
 
 .result-clear-info {
   margin: 0 0 16px;
   font-size: 19px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 오답 졸업 (U15): 오답 시험 어려운 모드를 통과하면 결과 화면에 "오답에서 졸업한 단어 N개" */
@@ -1880,9 +1910,9 @@ h2 {
   padding: 8px 18px;
   font-size: 22px;
   font-weight: bold;
-  color: #2e6b45;
-  background: #e3f3e8;
-  border: 1.5px solid #8cc7a0;
+  color: #248a3d;
+  background: #e6f8ea;
+  border: 1.5px solid #8ed9a2;
   border-radius: 12px;
 }
 
@@ -1891,21 +1921,21 @@ h2 {
   margin: 0 0 10px;
   font-size: 21px;
   font-weight: bold;
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .result-reward-box {
   display: inline-block;
   padding: 8px 18px;
-  background: #fbeabd;
-  border: 1.5px solid #d9a93a;
+  background: #e8f1fc;
+  border: 1.5px solid #7ab4f0;
   border-radius: 12px;
 }
 
 .result-autobackup {
   margin: 0 0 14px;
   font-size: 19px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 오답노트 단어 칸 위 "오답에서 졸업한 단어 N개" (U15) */
@@ -1913,7 +1943,7 @@ h2 {
   margin: 0 0 12px;
   font-size: 20px;
   font-weight: 700;
-  color: #2e6b45;
+  color: #248a3d;
 }
 
 /* 결과: 말하는 친구는 크게, 나머지는 흐리게 */
@@ -1950,7 +1980,7 @@ h2 {
 }
 
 @keyframes ai-checking {
-  50% { box-shadow: 0 0 0 6px rgba(201, 138, 18, 0.18); }
+  50% { box-shadow: 0 0 0 6px rgba(0, 113, 227, 0.18); }
 }
 
 .feedback-ai {
@@ -1961,7 +1991,7 @@ h2 {
 }
 
 .feedback-review {
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 /* 영작 AI 채점 (U5, js/screens/grammar-test.js): 기다리는 표시, AI 의견, AI 오답 표시 */
@@ -1974,7 +2004,7 @@ h2 {
 .ai-spinner {
   width: 26px;
   height: 26px;
-  border: 4px solid #f0d9a8;
+  border: 4px solid #cfe3fa;
   border-top-color: var(--color-gold);
   border-radius: 50%;
   animation: ai-spin 0.9s linear infinite;
@@ -2002,7 +2032,7 @@ h2 {
   max-width: 900px;
   margin: 2px auto 0;
   font-size: 20px;
-  color: #6b4a00;
+  color: #0066cc;
   word-break: keep-all;
 }
 
@@ -2016,7 +2046,7 @@ h2 {
 }
 
 .review-ai {
-  color: #6b4a00;
+  color: #0066cc;
 }
 
 /* [연결 확인] 결과가 두 줄(단어·영작)일 때 줄을 나눠 보인다 */
@@ -2036,14 +2066,14 @@ h2 {
 }
 
 .ai-accepted {
-  color: #6b4a00;
-  background: #fbefd5;
-  border: 1px solid #f0d9a8;
+  color: #0066cc;
+  background: #eaf2fc;
+  border: 1px solid #cfe3fa;
 }
 
 .ai-review {
   color: #fff;
-  background: #c47a16;
+  background: #0071e3;
 }
 
 .result-ai {
@@ -2172,7 +2202,7 @@ h2 {
 }
 
 .status-warn {
-  color: #a86a00;
+  color: #c93400;
 }
 
 .lock-card .settings-input {
@@ -2268,7 +2298,7 @@ h2 {
 }
 
 .grade-tab.active .grade-count {
-  color: #fde9df;
+  color: #d6e8fc;
 }
 
 .grade-tab:focus-visible {
@@ -2297,7 +2327,7 @@ h2 {
 .lesson-summary {
   margin: 14px 0 0;
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 시험 선택: 사람이 붙인 이름은 제목 아래 작게 */
@@ -2367,7 +2397,7 @@ h2 {
 .lesson-csv-label {
   margin-left: 12px;
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* "CSV로 내보내기 [중1] [전체]" 묶음: 칸이 좁으면 묶음째 다음 줄로 (U4 홈 두 칸) */
@@ -2381,7 +2411,7 @@ h2 {
 .lesson-csv-message {
   margin: 8px 0 0;
   font-size: 18px;
-  color: #5f5c55;
+  color: #6e6e73;
   word-break: keep-all;
 }
 
@@ -2395,7 +2425,7 @@ h2 {
   margin: 20px 0 0;
   padding: 16px 18px 18px;
   background: var(--color-primary-soft);
-  border: 1.5px solid #ecc3b0;
+  border: 1.5px solid #cfe3fa;
   border-radius: 18px;
 }
 
@@ -2422,7 +2452,7 @@ h2 {
   padding: 14px 18px;
   text-align: left;
   color: var(--color-primary-dark);
-  border-color: #e3a98f;
+  border-color: #a9cdf5;
 }
 
 .btn.special-btn .icon {
@@ -2437,17 +2467,17 @@ h2 {
 
 .special-note {
   font-size: 18px;
-  color: #6b675e;
+  color: #6e6e73;
   word-break: keep-all;
 }
 
 .btn.special-btn.going {
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.18);
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.18);
 }
 
 .btn.special-btn.locked {
-  color: #8b877d;
+  color: #8e8e93;
   border-style: dashed;
 }
 
@@ -2473,7 +2503,7 @@ h2 {
 .special-grades,
 .special-when {
   font-size: 19px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 시험 중 [그만하기]로 새로 뽑아 왔을 때 한 줄 */
@@ -2655,7 +2685,7 @@ h2 {
 .grammar-guide {
   margin: -6px 0 0;
   font-size: 19px;
-  color: #5f5c55;
+  color: #6e6e73;
   word-break: keep-all;
 }
 
@@ -2663,7 +2693,7 @@ h2 {
 .grade-tab.not-ready,
 .grade-tab.not-ready:hover {
   color: var(--color-muted);
-  background: #f4f1ea;
+  background: #f2f2f4;
   border-color: var(--color-border-soft);
   cursor: default;
   box-shadow: none;
@@ -2716,8 +2746,8 @@ h2 {
 }
 
 .unit-row.passed .unit-open {
-  background: #fffaf0;
-  border-color: #e3c06a;
+  background: #f5f9ff;
+  border-color: #a9cdf5;
 }
 
 .unit-num {
@@ -2757,7 +2787,7 @@ h2 {
 
 .unit-score {
   font-size: 18px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .unit-star {
@@ -2803,7 +2833,7 @@ h2 {
 .concept-formula {
   margin: 0 0 8px;
   padding: 14px 22px 16px;
-  border: 1.5px solid #ecd3c7;
+  border: 1.5px solid #d2e6fa;
   border-radius: 14px;
 }
 
@@ -2902,7 +2932,7 @@ h2 {
 .mistake-wrong {
   color: var(--color-wrong);
   text-decoration: line-through;
-  text-decoration-color: rgba(209, 73, 59, 0.45);
+  text-decoration-color: rgba(255, 59, 48, 0.45);
 }
 
 .mistake-right {
@@ -2924,7 +2954,7 @@ h2 {
 .mistake-why {
   margin: 2px 0 0;
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
   word-break: keep-all;
 }
 
@@ -2932,15 +2962,15 @@ h2 {
 .concept-tips {
   margin-top: 28px;
   padding: 14px 20px 16px;
-  background: #fff8e6;
-  border: 1px solid #f1dfae;
+  background: #f0f6fe;
+  border: 1px solid #d2e6fa;
   border-radius: 14px;
 }
 
 .concept-card .concept-tips-title {
   margin: 0;
   padding-left: 0;
-  color: #8a5a00;
+  color: #0066cc;
   border-left: none;
 }
 
@@ -2953,7 +2983,7 @@ h2 {
   margin: 6px 0;
   font-size: 20px;
   line-height: 1.6;
-  color: #3d3a33;
+  color: #1d1d1f;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -3007,7 +3037,7 @@ h2 {
   color: #5c5c5c;
   font-weight: bold;
   text-decoration: underline;
-  text-decoration-color: rgba(217, 119, 87, 0.75);
+  text-decoration-color: rgba(0, 113, 227, 0.6);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -3077,9 +3107,9 @@ h2 {
   gap: 6px;
   padding: 2px 14px;
   font-size: 20px;
-  color: #8a5a00;
-  background: #fbeabd;
-  border: 1.5px solid #d9a93a;
+  color: #0066cc;
+  background: #e8f1fc;
+  border: 1.5px solid #7ab4f0;
   border-radius: 999px;
 }
 
@@ -3123,7 +3153,7 @@ h2 {
 
 .gq-instruction {
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .gq-given,
@@ -3139,7 +3169,7 @@ h2 {
 
 .gq-hint {
   font-size: 19px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .gq-box {
@@ -3161,7 +3191,7 @@ h2 {
 
 .gq-big .gq-given {
   margin-bottom: 6px;
-  color: #3d3a34;
+  color: #1d1d1f;
 }
 
 .gq-big .gq-hint {
@@ -3206,12 +3236,12 @@ h2 {
 
 .answer-input.pending {
   color: var(--color-text);
-  background: #fdf3dc;
+  background: #eaf2fc;
   border-color: var(--color-gold);
 }
 
 .feedback-pending {
-  color: #6b4a00;
+  color: #0066cc;
 }
 
 .feedback-pending-title {
@@ -3222,7 +3252,7 @@ h2 {
   max-width: 900px;
   margin: 6px auto 0;
   font-size: 22px;
-  color: #5f5c55;
+  color: #6e6e73;
   word-break: keep-all;
 }
 
@@ -3238,7 +3268,7 @@ h2 {
 .result-unit {
   margin: -6px 0 8px;
   font-size: 22px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .grammar-score {
@@ -3257,7 +3287,7 @@ h2 {
 
 .score-detail {
   font-size: 24px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .pending-note,
@@ -3304,7 +3334,7 @@ h2 {
 
 .review-pending {
   border-left-color: var(--color-gold);
-  background: #fffaf0;
+  background: #f5f9ff;
 }
 
 .review-head {
@@ -3323,7 +3353,7 @@ h2 {
   padding: 1px 12px;
   font-size: 17px;
   font-weight: bold;
-  color: #5f5c55;
+  color: #6e6e73;
   background: var(--color-surface-2);
   border-radius: 999px;
 }
@@ -3341,7 +3371,7 @@ h2 {
 }
 
 .review-pending .review-mark {
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .judged-badge {
@@ -3366,7 +3396,7 @@ h2 {
 }
 
 .review-explain {
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 /* 부모님 판정 칸 */
@@ -3527,7 +3557,7 @@ h2 {
 
 .wrong-unit-count {
   font-size: 20px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .wrong-unit-head .btn {
@@ -3579,14 +3609,14 @@ h2 {
   gap: 12px 24px;
   margin: 0;
   padding: 16px 24px;
-  background: #fff7e6;
-  border: 1.5px solid #e3c06a;
+  background: #f0f6fe;
+  border: 1.5px solid #a9cdf5;
   border-radius: 20px;
 }
 
 .grammar-advanced.locked {
   background: var(--color-surface-2);
-  border: 1.5px dashed #c9c2b3;
+  border: 1.5px dashed #c7c7cc;
 }
 
 .advanced-info {
@@ -3604,11 +3634,11 @@ h2 {
   gap: 8px;
   margin: 0;
   font-size: 26px;
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .grammar-advanced.locked .advanced-title {
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .advanced-lock {
@@ -3618,7 +3648,7 @@ h2 {
   margin: 0;
   font-size: 22px;
   font-weight: bold;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .grammar-advanced .unit-stat {
@@ -3644,8 +3674,8 @@ h2 {
 }
 
 .unit-passed.advanced-passed {
-  color: #7a4a00;
-  background: #fde7b0;
+  color: #0066cc;
+  background: #d6e8fc;
 }
 
 .btn.btn-grammar-start.btn-advanced-start {
@@ -3658,8 +3688,8 @@ h2 {
 }
 
 .unit-row.advanced-passed .unit-open {
-  border-color: #d9a93a;
-  box-shadow: 0 0 0 2px #f6dc9a, var(--shadow-sm);
+  border-color: #7ab4f0;
+  box-shadow: 0 0 0 2px #cfe3fa, var(--shadow-sm);
 }
 
 .btn.btn-advanced-go {
@@ -3669,18 +3699,18 @@ h2 {
 }
 
 .grammar-test-advanced .progress-text {
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .grammar-result-advanced.result-pass h1 {
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .wrong-advanced {
   margin-top: 18px;
   padding: 16px 20px;
-  background: #fff7e6;
-  border: 1.5px solid #e3c06a;
+  background: #f0f6fe;
+  border: 1.5px solid #a9cdf5;
   border-radius: 16px;
 }
 
@@ -3690,12 +3720,12 @@ h2 {
   gap: 8px;
   margin: 0;
   font-size: 23px;
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .record-advanced td:nth-child(3) {
   font-weight: bold;
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 /* 문법 종합 시험 (U8, 08 문서 13장): 홈 [종합 시험] 줄, 단원 고르기 화면, 👑, 단원 화면 종합 줄, 결과, 오답노트 종합 묶음, 기록
@@ -3714,7 +3744,7 @@ h2 {
 
 .grammar-final-row.locked {
   background: var(--color-surface-2);
-  border: 1.5px dashed #c9c2b3;
+  border: 1.5px dashed #c7c7cc;
 }
 
 .btn.btn-final {
@@ -3734,7 +3764,7 @@ h2 {
 }
 
 .grammar-final-row.locked .final-note {
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .unit-crown {
@@ -3779,7 +3809,7 @@ h2 {
 
 .final-count {
   font-size: 21px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .final-count.ready {
@@ -3823,7 +3853,7 @@ h2 {
 }
 
 .final-unit.disabled .unit-num {
-  background: #b9b3a6;
+  background: #aeaeb2;
 }
 
 .final-check {
@@ -3921,7 +3951,7 @@ h2 {
 .arrange-guide {
   margin: 0 0 6px;
   font-size: 22px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .arrange-korean {
@@ -4046,7 +4076,7 @@ h2 {
 
 .arrange-wrong-ko {
   font-size: 22px;
-  color: #5f5c55;
+  color: #6e6e73;
 }
 
 .arrange-wrong-en {
@@ -4112,7 +4142,7 @@ h2 {
 
 .reward-fill {
   height: 100%;
-  background: linear-gradient(90deg, #e9b43c, #d97757);
+  background: var(--color-primary);
   border-radius: 999px;
   transition: width 0.6s ease;
 }
@@ -4120,7 +4150,7 @@ h2 {
 .reward-count {
   font-size: 20px;
   font-weight: bold;
-  color: #8a5a00;
+  color: #0066cc;
   min-width: 90px;
 }
 
@@ -4141,9 +4171,9 @@ h2 {
 }
 
 .gift-btn.ready {
-  background: #fbeabd;
-  border-color: #d9a93a;
-  color: #8a5a00;
+  background: #e8f1fc;
+  border-color: #7ab4f0;
+  color: #0066cc;
   font-weight: bold;
   animation: gift-bounce 1.2s ease-in-out infinite;
 }
@@ -4180,7 +4210,7 @@ h2 {
   margin: 0 0 16px;
   font-size: 22px;
   font-weight: bold;
-  color: #8a5a00;
+  color: #0066cc;
 }
 
 .capsule-machine {
@@ -4216,8 +4246,8 @@ h2 {
   position: relative;
   height: 170px;
   border-radius: 22px 22px 14px 14px;
-  background: linear-gradient(180deg, #e3876a, var(--color-primary-dark));
-  box-shadow: 0 6px 0 #a24f33;
+  background: linear-gradient(180deg, #2a86ec, var(--color-primary-dark));
+  box-shadow: 0 6px 0 #0058b0;
   z-index: 2;
 }
 
@@ -4229,8 +4259,8 @@ h2 {
   height: 84px;
   margin-left: -42px;
   border-radius: 50%;
-  background: #fff7ec;
-  border: 5px solid #f2c9b9;
+  background: #f5f9ff;
+  border: 5px solid #cfe3fa;
   cursor: pointer;
   padding: 0;
 }
@@ -4259,7 +4289,7 @@ h2 {
   height: 22px;
   margin-left: -48px;
   border-radius: 10px;
-  background: #5b2c1d;
+  background: #1d1d1f;
 }
 
 .capsule-machine.turning .handle-bar {
@@ -4478,9 +4508,9 @@ h2 {
   margin-left: 10px;
   font-size: 20px;
   font-weight: bold;
-  color: #b4532a;
-  background: #fff1e6;
-  border: 1.5px solid #f0b48f;
+  color: #0066cc;
+  background: #e8f1fc;
+  border: 1.5px solid #a9cdf5;
   border-radius: 999px;
   white-space: nowrap;
   line-height: 1.3;
@@ -4529,6 +4559,406 @@ h2 {
     margin-left: 0;
     bottom: 6px;
   }
+}
+
+/* =====================================================================
+   새 디자인 (2026-12-23 부모님 지침) — 위의 규칙을 덮어쓴다
+   연회색 바탕(#F2F2F7) 위에 흰 카드(얇은 선·옅은 그림자), 파랑 강조, 알약 버튼
+   글자 크기는 CLAUDE.md 규칙(기본 20px 이상, 문제 40px 이상)을 지키고 비율만 맞췄다
+   화면 구성·기능은 그대로 (색·글꼴·모양만)
+   ===================================================================== */
+
+/* 제목: 굵게, 자간 좁게 */
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h2,
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.home-title-row h1::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg stroke='%230071e3' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* 카드: 흰 바탕 + 얇은 회색 선 + 옅은 그림자, 모서리 20px */
+.book-column,
+.book-card,
+.mode-card,
+.clear-box,
+.reward-bar,
+.records-table,
+.settings-card,
+.concept-card,
+.select-guide,
+.card-face,
+.preview,
+.csv-table-wrap {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.book-column h2::before {
+  width: 8px;
+  height: 8px;
+}
+
+/* 맨 위 큰 카드: 흰색에서 오른쪽 위 옅은 하늘색으로 번진다 */
+.home-hero {
+  background:
+    radial-gradient(130% 120% at 100% 0%, var(--color-sky) 0%, rgba(210, 230, 250, 0) 55%),
+    var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.result-box {
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* 보조 버튼: 회색 바탕 위에서는 흰 알약(연회색은 바탕과 섞여 안 보여서), 흰 카드 안에서는 연회색 알약 */
+.btn {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn:hover {
+  background: var(--color-primary-soft);
+}
+
+.home-hero .btn,
+.book-column .btn,
+.result-box .btn,
+.settings-card .btn,
+.lock-card .btn,
+.mode-card .btn,
+.clear-box .btn,
+.concept-card .btn,
+.reward-bar .btn,
+.select-guide .btn,
+.grammar-start .btn,
+.wrong-unit .btn,
+.records-table .btn,
+.wrong-table .btn {
+  background: var(--color-surface-2);
+  box-shadow: none;
+}
+
+.home-hero .btn:hover,
+.book-column .btn:hover,
+.result-box .btn:hover,
+.settings-card .btn:hover,
+.lock-card .btn:hover,
+.mode-card .btn:hover,
+.clear-box .btn:hover,
+.concept-card .btn:hover,
+.reward-bar .btn:hover,
+.select-guide .btn:hover,
+.grammar-start .btn:hover,
+.wrong-unit .btn:hover,
+.records-table .btn:hover,
+.wrong-table .btn:hover {
+  background: var(--color-input);
+}
+
+.btn.btn-primary,
+.btn.btn-primary:hover {
+  color: #fff;
+  background: var(--color-primary);
+  box-shadow: none;
+}
+
+.btn.btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.btn:disabled,
+.btn:disabled:hover {
+  box-shadow: none;
+}
+
+/* 꺼진 소리 버튼은 회색 글자, 위험한 버튼은 빨간 글자 (테두리 없이) */
+.btn.btn-toggle.off {
+  color: var(--color-muted);
+  background: var(--color-input);
+  box-shadow: none;
+}
+
+.btn-danger,
+.btn.btn-reset {
+  color: var(--color-wrong);
+  border-color: transparent;
+}
+
+/* 선물 이름 칸: 글꼴이 바뀌어도 칸 너비를 넘지 않게 */
+.reward-prize-grid .settings-input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* 흰 카드로 보이게 하는 칸 (전에는 연회색 칸) */
+.grammar-start,
+.wrong-unit {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* 고르는 버튼(보기·단계·카드 모양 버튼)은 흰 카드 + 검정 글자 */
+.btn.option,
+.btn.stage,
+.btn.arrange-card,
+.btn.csv-choice {
+  font-weight: 500;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn.option:hover:not(:disabled),
+.btn.stage:hover:not(:disabled),
+.btn.arrange-card:hover:not(:disabled),
+.btn.csv-choice:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+  border-color: var(--color-sky);
+}
+
+.btn.option.correct,
+.btn.option.correct:hover {
+  color: #fff;
+  background: var(--color-correct-fill);
+  border-color: var(--color-correct-fill);
+}
+
+.btn.option.wrong,
+.btn.option.wrong:hover {
+  color: #fff;
+  background: var(--color-wrong-fill);
+  border-color: var(--color-wrong-fill);
+}
+
+.btn.stage {
+  font-weight: 700;
+}
+
+.btn.stage-passed {
+  background: #eefaf1;
+  border-color: #b9e8c5;
+}
+
+.btn.stage-open:not(:disabled) {
+  background: var(--color-primary-soft);
+  border: 2px solid var(--color-primary);
+}
+
+.btn.stage-locked {
+  color: var(--color-faint);
+  background: var(--color-surface-2);
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* 특별 시험 버튼 (오답 시험·전체 랜덤 시험) */
+.btn.special-btn {
+  color: var(--color-primary-dark);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.special-box {
+  background: var(--color-primary-soft);
+  border: 1px solid var(--color-sky);
+  border-radius: 20px;
+}
+
+/* 학년 칩: 고른 것은 파랑 바탕 흰 글자, 나머지는 연회색 바탕 회색 글자 */
+.grade-tab {
+  color: var(--color-muted);
+  background: var(--color-surface-2);
+  border: 1.5px solid transparent;
+  border-radius: 18px;
+  box-shadow: none;
+}
+
+.grade-tab:hover {
+  color: var(--color-primary-dark);
+  background: var(--color-input);
+}
+
+.grade-tab.active,
+.grade-tab.active:hover {
+  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.grade-tab .grade-count {
+  color: var(--color-faint);
+}
+
+.grade-tab.active .grade-count {
+  color: #d6e8fc;
+}
+
+.grade-tab.not-ready,
+.grade-tab.not-ready:hover {
+  color: var(--color-faint);
+  background: var(--color-surface);
+  border: 1.5px dashed var(--color-border);
+}
+
+/* 1~40과 상자: 단어장 있는 과는 연회색, 클리어한 과는 옅은 파랑, 빈 과는 점선 */
+.lesson-tile {
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 1.5px solid transparent;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.lesson-tile:hover {
+  background: var(--color-primary-soft);
+  border-color: var(--color-sky);
+  box-shadow: var(--shadow-sm);
+}
+
+.lesson-tile.done {
+  color: var(--color-primary-dark);
+  background: var(--color-primary-soft);
+  border-color: var(--color-sky);
+}
+
+.lesson-tile.empty-lesson,
+.lesson-tile.empty-lesson:hover {
+  color: var(--color-faint);
+  background: var(--color-surface);
+  border: 1.5px dashed var(--color-border);
+  box-shadow: none;
+}
+
+/* 문법 단원 줄 */
+.unit-open {
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.unit-open:hover {
+  background: var(--color-primary-soft);
+  border-color: var(--color-sky);
+}
+
+/* 기록·오답노트 탭 */
+.tab-btn {
+  border-radius: 999px;
+}
+
+.tab-btn.active {
+  color: var(--color-primary-dark);
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 입력칸: 연회색 바탕, 고르면 흰 바탕 + 파랑 선 */
+.answer-input,
+.settings-input,
+.records-filter,
+#book-name,
+#book-text,
+#book-grade,
+#book-lesson {
+  background-color: var(--color-input);
+  border: 2px solid transparent;
+  box-shadow: none;
+}
+
+.answer-input:focus,
+.settings-input:focus,
+.records-filter:focus,
+#book-name:focus,
+#book-text:focus,
+#book-grade:focus,
+#book-lesson:focus {
+  outline: none;
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.15);
+}
+
+.answer-input.correct {
+  background-color: #e6f8ea;
+  border-color: var(--color-correct-fill);
+}
+
+.answer-input.wrong {
+  background-color: #ffe5e3;
+  border-color: var(--color-wrong-fill);
+}
+
+/* 진행 막대: 바탕 #E5E5EA, 채움 파랑 */
+.quiz-bar,
+.reward-track {
+  background: var(--color-border);
+  border: none;
+}
+
+.quiz-bar-fill,
+.reward-fill {
+  background: var(--color-primary);
+}
+
+/* 안내 상자 */
+.notice {
+  background: var(--color-notice-bg);
+  border: 1px solid var(--color-sky);
+  border-radius: 16px;
+}
+
+/* 선물 상자 버튼 (받을 수 있을 때) */
+.gift-btn.ready {
+  color: var(--color-primary-dark);
+  background: var(--color-primary-soft);
+  border: 2px solid var(--color-primary);
+}
+
+/* 캐릭터 동그라미·말풍선: 얇은 회색 선 + 옅은 그림자 (밀린 검정 그림자 없앰) */
+.face,
+.cheer-pic {
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.bubble,
+.cheer-bubble {
+  font-weight: 700;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 개념 카드 💡 팁 (U19): 옅은 파랑 상자 */
+.concept-tips {
+  background: #f0f6fe;
+  border: 1px solid var(--color-sky);
+  border-radius: 16px;
+}
+
+.concept-card .concept-tips-title {
+  color: var(--color-primary-dark);
 }
 
 /* ===== 휴대폰·태블릿 화면 (U18) =====
