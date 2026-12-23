@@ -5495,3 +5495,410 @@ h3 {
     padding: 18px 14px;
   }
 }
+
+/* ===== 과학 개념카드 (SC3, docs/science/S3) ===== */
+.btn-science-cards {
+  display: block;
+  margin: 22px 0 0;
+  min-width: 300px;
+  font-size: 24px;
+}
+.science-cards-done {
+  margin: 18px 0 0;
+}
+.science-lesson-box .science-soon {
+  margin-top: 18px;
+}
+
+.science-cards-screen .sci-cards-lesson {
+  font-size: 26px;
+}
+
+.sci-card {
+  max-width: 920px;
+  margin: 18px 0 0;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-soft);
+  border-radius: 22px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+.sci-card-head {
+  padding: 22px 34px 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+.sci-card-pos {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.sci-card-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.sci-card-title {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.25;
+}
+.sci-card-stars {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+.sci-card-ribbon {
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: #ffd54a;
+  color: #1c1c1e;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* 블록이 많으면 카드 안에서 세로로 넘긴다 (아래 넘기기 버튼은 늘 보이게) */
+.sci-card-body {
+  padding: 22px 34px 28px;
+  max-height: calc(100vh - 330px);
+  max-height: calc(100dvh - 330px);
+  min-height: 260px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-size: 21px;
+  line-height: 1.6;
+}
+.sci-block {
+  margin: 0 0 18px;
+}
+.sci-block:last-child {
+  margin-bottom: 0;
+}
+.sci-block p {
+  margin: 0;
+}
+.sci-bold {
+  font-weight: 800;
+  color: #ffffff;
+}
+/* 형광펜: 글자 아래 절반만 노랗게 (시험에 꼭 나오는 문장) */
+.sci-mark {
+  background: linear-gradient(transparent 52%, rgba(255, 213, 74, 0.5) 52%);
+  color: inherit;
+  padding: 0 2px;
+}
+
+/* key: 핵심 문장. ⭐면 연한 노란 바탕 */
+.sci-key {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.sci-key.star {
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgba(255, 213, 74, 0.1);
+  border-left: 5px solid #ffd54a;
+}
+.sci-key-star {
+  flex: none;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* formula: 가운데 굵은 공식 상자 */
+.sci-formula {
+  padding: 18px 20px;
+  border: 2px solid var(--color-primary-dark);
+  border-radius: 16px;
+  text-align: center;
+}
+.sci-formula-text {
+  font-size: 30px;
+  font-weight: 800;
+}
+.sci-formula-unit {
+  margin-top: 6px !important;
+  font-size: 18px;
+  color: var(--color-muted);
+}
+
+/* table */
+.sci-table-wrap {
+  overflow-x: auto;
+}
+.sci-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 20px;
+}
+.sci-table th,
+.sci-table td {
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+.sci-table th {
+  background: var(--color-surface-2);
+  font-weight: 700;
+}
+
+/* figure·photo: 흰 바탕 상자 위 그림, 누르면 크게 */
+.sci-figure {
+  margin-left: 0;
+  margin-right: 0;
+}
+.sci-figure-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  padding: 14px;
+  background: #ffffff;
+  border: none;
+  border-radius: 14px;
+  cursor: zoom-in;
+}
+.sci-figure-btn:focus-visible {
+  outline: 3px solid var(--color-primary-dark);
+  outline-offset: 3px;
+}
+.sci-figure-img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: 0 auto;
+}
+.sci-zoom-hint {
+  font-size: 16px;
+  color: var(--color-faint);
+}
+.sci-figure-caption {
+  margin-top: 8px;
+  font-size: 18px;
+  color: var(--color-muted);
+}
+.sci-photo-credit {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 16px;
+  color: var(--color-faint);
+}
+
+/* 꼬리표 (꿀팁·실수·시험) */
+.sci-tag {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 2px 12px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* tip: 💡 꿀팁 (연한 초록) */
+.sci-tip {
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgba(47, 138, 76, 0.18);
+  border: 1.5px solid rgba(48, 209, 88, 0.45);
+}
+.sci-tip-tag {
+  background: rgba(48, 209, 88, 0.22);
+  color: #7ee2a0;
+}
+.sci-tip-title {
+  margin-bottom: 4px !important;
+  font-weight: 800;
+}
+
+/* mistake: ❌/⭕ 짝 (연한 빨강) */
+.sci-mistake {
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgba(255, 105, 97, 0.12);
+  border: 1.5px solid rgba(255, 105, 97, 0.4);
+}
+.sci-mistake-tag {
+  background: rgba(255, 105, 97, 0.2);
+  color: #ffb3ad;
+}
+.sci-mistake-line {
+  display: flex;
+  gap: 10px;
+}
+.sci-mistake-line.wrong {
+  color: #ffb3ad;
+  text-decoration: line-through;
+  text-decoration-color: rgba(255, 105, 97, 0.7);
+}
+.sci-mistake-line.right {
+  margin-top: 6px !important;
+  color: #9ff0b5;
+  font-weight: 700;
+}
+.sci-mistake-mark {
+  flex: none;
+  text-decoration: none;
+  display: inline-block;
+}
+.sci-mistake-why {
+  margin-top: 8px !important;
+  font-size: 19px;
+  color: var(--color-muted);
+}
+
+/* exam: 📝 시험에 이렇게 나와요 (연한 파랑) */
+.sci-exam {
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--color-primary-soft);
+  border: 1.5px solid rgba(10, 132, 255, 0.55);
+}
+.sci-exam-tag {
+  background: rgba(10, 132, 255, 0.25);
+  color: var(--color-primary-dark);
+}
+
+/* more: 접힌 더 알아보기 */
+.sci-more {
+  border: 1.5px dashed var(--color-border);
+  border-radius: 14px;
+  padding: 10px 18px;
+}
+.sci-more-title {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+.sci-more-text {
+  margin-top: 8px !important;
+}
+
+/* 아래 넘기기: [◀ 이전] ● ○ ○ ○ [다음 ▶] */
+.sci-card-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: 920px;
+  margin: 18px 0 0;
+}
+.sci-nav-btn {
+  min-width: 150px;
+  margin: 0;
+  font-size: 22px;
+}
+.sci-card-dots {
+  display: flex;
+  gap: 10px;
+}
+.sci-dot {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--color-muted);
+  background: transparent;
+  cursor: pointer;
+}
+.sci-dot.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+/* 그림 크게 보기 */
+.sci-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.88);
+}
+.sci-zoom-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  max-height: 100%;
+}
+.sci-zoom-img {
+  display: block;
+  width: min(1000px, 92vw);
+  max-height: calc(100vh - 170px);
+  object-fit: contain;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 16px;
+}
+.sci-zoom-caption {
+  margin: 0;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+.sci-zoom-close {
+  min-width: 140px;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .btn-science-cards {
+    width: 100%;
+    min-width: 0;
+  }
+  .science-cards-screen .sci-cards-lesson {
+    font-size: 22px;
+  }
+  .sci-card-head {
+    padding: 16px 18px 12px;
+  }
+  .sci-card-title {
+    font-size: 26px;
+  }
+  .sci-card-body {
+    padding: 16px 18px 20px;
+    max-height: calc(100vh - 356px);
+    max-height: calc(100dvh - 356px);
+    min-height: 220px;
+    font-size: 20px;
+  }
+  .sci-table {
+    font-size: 18px;
+  }
+  .sci-table th,
+  .sci-table td {
+    padding: 8px 10px;
+  }
+  .sci-formula-text {
+    font-size: 26px;
+  }
+  .sci-figure-btn {
+    padding: 8px;
+  }
+  .sci-nav-btn {
+    min-width: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 20px;
+  }
+  .sci-card-dots {
+    gap: 7px;
+  }
+  .sci-dot {
+    width: 14px;
+    height: 14px;
+  }
+  .sci-zoom {
+    padding: 12px;
+  }
+  .sci-zoom-img {
+    width: 96vw;
+    padding: 8px;
+  }
+}

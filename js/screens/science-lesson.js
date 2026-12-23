@@ -1,8 +1,8 @@
-// 과학 레슨 화면 (S22, SC2) — docs/science/S1 3장
+// 과학 레슨 화면 (S22, SC2·SC3) — docs/science/S1 3장, S3 5장
 // 과학 단원 화면에서 열린 레슨을 누르면 연다: 위에 [Ⅰ단원으로] [과학 다락방], 레슨 이름, 어느 단원인지, 이 레슨에서 할 일
-// 개념카드 넘기기(SC3)와 레슨 시험(SC4)은 다음 단계에서 이 화면에 붙인다. 지금은 "곧 열려요" 안내
+// [개념카드 보기]를 누르면 개념카드 화면(S23)으로 간다 (SC3). 레슨 시험(SC4)은 아직 "곧 열려요" 안내
 // 준비 중인 레슨이면 "아직 준비 중이에요"
-// params = { lessonId }
+// params = { lessonId, cardsDone }  cardsDone: 개념카드 마지막 장에서 [다 봤어요]로 돌아왔을 때 true
 
 Screens.scienceLesson = (function () {
   function el(tag, className, text) {
@@ -22,6 +22,7 @@ Screens.scienceLesson = (function () {
   }
 
   function render(container, params) {
+    params = params || {};
     var screen = el("div", "screen science-lesson-screen");
     var topBar = el("div", "top-bar");
     var found = typeof Science !== "undefined" ? Science.findLesson(params.lessonId) : null;
@@ -50,7 +51,20 @@ Screens.scienceLesson = (function () {
     if (Science.isOpen(found.lesson)) {
       box.appendChild(el("p", "science-lesson-plan", Science.lessonNote(found.lesson)));
       box.appendChild(el("p", "science-lesson-how", "개념카드를 한 장씩 넘겨 보고, 바로 짧은 시험을 봐요"));
-      var soon = el("p", "notice science-soon", "개념카드와 시험은 곧 열려요 (준비 중)");
+      var cardCount = Science.cards(found.lesson.id).length;
+      if (params.cardsDone) {
+        var done = el("p", "notice science-cards-done", "개념카드 " + cardCount + "장을 끝까지 봤어요!");
+        done.id = "science-cards-done";
+        box.appendChild(done);
+      }
+      var start = el("button", "btn btn-primary btn-science-cards", "개념카드 보기 (" + cardCount + "장)");
+      start.id = "btn-science-cards";
+      start.disabled = cardCount === 0;
+      start.addEventListener("click", function () {
+        App.go("scienceCards", { lessonId: found.lesson.id });
+      });
+      box.appendChild(start);
+      var soon = el("p", "notice science-soon", "레슨 시험은 곧 열려요 (준비 중)");
       soon.id = "science-soon";
       box.appendChild(soon);
     } else {

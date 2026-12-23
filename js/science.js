@@ -1,4 +1,4 @@
-// science.js — 과학 칸 목차 로직 (SC2, docs/science/S2_UNITS.md)
+// science.js — 과학 칸 목차·개념카드 로직 (SC2 목차 docs/science/S2_UNITS.md, SC3 개념카드 S3_CONCEPT_CARDS.md)
 // 묶음 파일(js/science-data.js)의 window.SCIENCE_BANK = { index, lessons } 를 읽어 대단원 → 중단원 → 레슨 목차를 만든다
 // 화면 코드(screens/science-unit.js, science-lesson.js, home.js 과학 칸)는 여기 함수만 쓴다
 // 과학 자료(science/) 내용은 고치지 않는다. 순서·이름은 index.json 값만 따른다 (S2 3장)
@@ -198,6 +198,84 @@ var Science = (function () {
     return out;
   }
 
+  // ===== 개념카드 (SC3, docs/science/S3) =====
+
+  // 글 안의 표시를 조각으로 나눈다: **굵게** → bold, ==형광펜== → mark, 나머지는 글자 그대로 (S3 3장)
+  // 안쪽에 다른 표시가 있으면 children으로 다시 나눈다. 다른 마크다운·HTML은 바꾸지 않는다 (화면은 글자로만 넣는다)
+  // 예: "**순물질**: ==한 가지 물질로만== 이루어진 물질"
+  //   → [{type:"bold", children:[{type:"text", text:"순물질"}]}, {type:"text", text:": "},
+  //      {type:"mark", children:[{type:"text", text:"한 가지 물질로만"}]}, {type:"text", text:" 이루어진 물질"}]
+  // 예: "녹는점 = 어는점" → [{type:"text", text:"녹는점 = 어는점"}] (= 하나는 그대로)
+  function parseMarks(text) {
+    var s = text === null || text === undefined ? "" : String(text);
+    var out = [];
+    var re = /\*\*(.+?)\*\*|==(.+?)==/g;
+    var last = 0;
+    var m;
+    while ((m = re.exec(s)) !== null) {
+      if (m.index > last) out.push({ type: "text", text: s.slice(last, m.index) });
+      if (m[1] !== undefined) out.push({ type: "bold", children: parseMarks(m[1]) });
+      else out.push({ type: "mark", children: parseMarks(m[2]) });
+      last = re.lastIndex;
+    }
+    if (last < s.length) out.push({ type: "text", text: s.slice(last) });
+    return out;
+  }
+
+  // 표시를 뺀 글. 예: "**끓**는점" → "끓는점"
+  function plainText(text) {
+    return parseMarks(text).map(function seg(x) {
+      return x.type === "text" ? x.text : x.children.map(seg).join("");
+    }).join("");
+  }
+
+  // 사진 블록을 보여 줄지 (S3 2장·S5 3장): status가 "ok"이고 src·author·license·sourceUrl이 다 있어야 한다
+  // 예: 견본 c4 압력솥 자리(status "todo") → false
+  function photoVisible(b) {
+    if (!b || b.type !== "photo" || b.status !== "ok") return false;
+    return ["src", "author", "license", "sourceUrl"].every(function (k) {
+      return typeof b[k] === "string" && b[k].trim() !== "";
+    });
+  }
+
+  // 카드에서 보여 줄 블록 (숨기는 사진 빼고, 순서 그대로)
+  function visibleBlocks(card) {
+    return (card && Array.isArray(card.blocks) ? card.blocks : []).filter(function (b) {
+      return b && (b.type !== "photo" || photoVisible(b));
+    });
+  }
+
+  // 사진 아래 출처 한 줄 (S5 3장). 예: "사진: 홍길동, CC BY-SA 4.0, 위키미디어 공용"
+  function photoCredit(b) {
+    return "사진: " + b.author + ", " + b.license + ", 위키미디어 공용";
+  }
+
+  // 레슨의 카드 목록
+  function cards(lessonId) {
+    var d = lessonData(lessonId);
+    return d && Array.isArray(d.cards) ? d.cards : [];
+  }
+
+  // 처음 보여 줄 카드 번호(0부터). card는 카드 id("s2-1-1-l1-c3") 또는 번호(0부터). 모르면 0
+  // 예: cardIndex("s2-1-1-l1", "s2-1-1-l1-c3") → 2, cardIndex("s2-1-1-l1", 9) → 0
+  function cardIndex(lessonId, card) {
+    var list = cards(lessonId);
+    if (typeof card === "number" && card >= 0 && card < list.length && Math.floor(card) === card) return card;
+    for (var i = 0; i < list.length; i++) if (list[i].id === card) return i;
+    return 0;
+  }
+
+  // 카드 ⭐ 수 (0~3). 3이면 "시험 단골" 띠
+  function cardStars(card) {
+    var n = num(card && card.star);
+    return n === null ? 0 : Math.max(0, Math.min(3, Math.floor(n)));
+  }
+
+  // 꿀팁 꼬리표. 예: "암기" → "💡 암기 팁", 모르는 kind → "💡 꿀팁"
+  function tipLabel(kind) {
+    return ["암기", "이해", "구분"].indexOf(kind) >= 0 ? "💡 " + kind + " 팁" : "💡 꿀팁";
+  }
+
   // 교과서 차례와 다 맞췄는지 (index.json textbook.matched). false면 목차 위에 안내를 보인다
   function matched() {
     var idx = index();
@@ -228,6 +306,15 @@ var Science = (function () {
     lessonNote: lessonNote,
     unitCounts: unitCounts,
     counts: counts,
-    matched: matched
+    matched: matched,
+    parseMarks: parseMarks,
+    plainText: plainText,
+    photoVisible: photoVisible,
+    visibleBlocks: visibleBlocks,
+    photoCredit: photoCredit,
+    cards: cards,
+    cardIndex: cardIndex,
+    cardStars: cardStars,
+    tipLabel: tipLabel
   };
 })();
