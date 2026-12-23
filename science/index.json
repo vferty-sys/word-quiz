@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "subject": "science",
+  "grade": "중2",
+  "book": "과학2",
+  "textbook": {
+    "publisher": "동아출판",
+    "author": "김호련",
+    "curriculum": "2022 개정",
+    "matched": false,
+    "note": "동아출판 차례 미확인. 2022 개정 과학2 공통 8대단원과, 다른 출판사(비상) 과학2의 중단원 이름을 기준으로 함. 교과서를 받으면 textbookOrder, textbookTitle, textbookPages를 채운다."
+  },
+  "testPlan": {
+    "lesson": {
+      "mc": 3,
+      "ox": 1,
+      "short": 1
+    },
+    "chapter": {
+      "mc": 7,
+      "ox": 1,
+      "short": 2
+    }
+  },
+  "passRate": {
+    "lesson": 0.8,
+    "chapter": 0.8
+  },
+  "units": [
+    {
+      "id": "s2-1",
+      "order": 1,
+      "title": "물질의 특성",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-1-1",
+          "order": 1,
+          "title": "물질의 특성",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-1-1-l1",
+              "order": 1,
+              "title": "순물질과 혼합물, 녹는점과 끓는점",
+              "file": "s2-1-1-l1.json",
+              "status": "ready"
+            },
+            {
+              "id": "s2-1-1-l2",
+              "order": 2,
+              "title": "밀도",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-1-1-l3",
+              "order": 3,
+              "title": "용해도",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-1-2",
+          "order": 2,
+          "title": "혼합물의 분리",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-1-2-l1",
+              "order": 1,
+              "title": "끓는점 차로 분리하기(증류)",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-1-2-l2",
+              "order": 2,
+              "title": "밀도 차로 분리하기",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-1-2-l3",
+              "order": 3,
+              "title": "용해도 차로 분리하기(거름·재결정)",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "order": 2,
+      "title": "지권의 변화",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-2-1",
+          "order": 1,
+          "title": "지권의 구성",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-2-1-l1",
+              "order": 1,
+              "title": "지구 내부 구조",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-2-1-l2",
+              "order": 2,
+              "title": "광물과 광물 구별",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-2-2",
+          "order": 2,
+          "title": "암석의 종류와 순환",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-2-2-l1",
+              "order": 1,
+              "title": "화성암",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-2-2-l2",
+              "order": 2,
+              "title": "퇴적암과 변성암",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-2-2-l3",
+              "order": 3,
+              "title": "암석의 순환",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-2-3",
+          "order": 3,
+          "title": "대륙 이동과 판의 경계",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-2-3-l1",
+              "order": 1,
+              "title": "대륙 이동설과 증거",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-2-3-l2",
+              "order": 2,
+              "title": "판과 판의 경계",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-2-3-l3",
+              "order": 3,
+              "title": "화산대와 지진대",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-3",
+      "order": 3,
+      "title": "빛과 파동",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-3-1",
+          "order": 1,
+          "title": "빛",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-3-1-l1",
+              "order": 1,
+              "title": "빛의 합성과 물체의 색",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-3-1-l2",
+              "order": 2,
+              "title": "빛의 반사와 평면거울",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-3-1-l3",
+              "order": 3,
+              "title": "빛의 굴절과 렌즈",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-3-2",
+          "order": 2,
+          "title": "파동",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-3-2-l1",
+              "order": 1,
+              "title": "파동의 종류와 표현",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-3-2-l2",
+              "order": 2,
+              "title": "소리의 세 요소",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-4",
+      "order": 4,
+      "title": "물질의 구성",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-4-1",
+          "order": 1,
+          "title": "원소와 화합물",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-4-1-l1",
+              "order": 1,
+              "title": "원소와 화합물",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-4-1-l2",
+              "order": 2,
+              "title": "원소 기호와 원소 확인(불꽃 반응)",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-4-2",
+          "order": 2,
+          "title": "물질의 구성 입자",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-4-2-l1",
+              "order": 1,
+              "title": "원자와 원자 모형",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-4-2-l2",
+              "order": 2,
+              "title": "분자와 화학식",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-4-2-l3",
+              "order": 3,
+              "title": "이온과 이온식",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-5",
+      "order": 5,
+      "title": "식물과 에너지",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-5-1",
+          "order": 1,
+          "title": "광합성과 에너지",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-5-1-l1",
+              "order": 1,
+              "title": "광합성의 재료와 산물",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-5-1-l2",
+              "order": 2,
+              "title": "광합성에 영향을 주는 조건",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-5-1-l3",
+              "order": 3,
+              "title": "잎의 구조와 증산 작용",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-5-2",
+          "order": 2,
+          "title": "식물의 호흡과 에너지",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-5-2-l1",
+              "order": 1,
+              "title": "식물의 호흡",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-5-2-l2",
+              "order": 2,
+              "title": "광합성과 호흡 비교",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-5-2-l3",
+              "order": 3,
+              "title": "양분의 이동과 저장",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-6",
+      "order": 6,
+      "title": "동물과 에너지",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-6-1",
+          "order": 1,
+          "title": "에너지원의 흡수",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-6-1-l1",
+              "order": 1,
+              "title": "영양소와 검출 반응",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-6-1-l2",
+              "order": 2,
+              "title": "소화 기관과 소화 효소",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-6-1-l3",
+              "order": 3,
+              "title": "영양소의 흡수",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-6-2",
+          "order": 2,
+          "title": "에너지원의 운반",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-6-2-l1",
+              "order": 1,
+              "title": "심장과 혈관",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-6-2-l2",
+              "order": 2,
+              "title": "혈액과 혈액 순환",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-6-3",
+          "order": 3,
+          "title": "세포호흡과 에너지",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-6-3-l1",
+              "order": 1,
+              "title": "호흡 기관과 호흡 운동",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-6-3-l2",
+              "order": 2,
+              "title": "배설",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-6-3-l3",
+              "order": 3,
+              "title": "세포호흡과 기관계의 협력",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-7",
+      "order": 7,
+      "title": "전기와 자기",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-7-1",
+          "order": 1,
+          "title": "전기의 발생",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-7-1-l1",
+              "order": 1,
+              "title": "마찰 전기",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-7-1-l2",
+              "order": 2,
+              "title": "정전기 유도와 검전기",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-7-2",
+          "order": 2,
+          "title": "전기 회로와 에너지",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-7-2-l1",
+              "order": 1,
+              "title": "전류·전압·저항(옴의 법칙)",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-7-2-l2",
+              "order": 2,
+              "title": "저항의 직렬·병렬 연결",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-7-2-l3",
+              "order": 3,
+              "title": "전기 에너지와 전력",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-7-3",
+          "order": 3,
+          "title": "전류의 자기 작용",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-7-3-l1",
+              "order": 1,
+              "title": "자기장과 전류가 만드는 자기장",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-7-3-l2",
+              "order": 2,
+              "title": "자기장 속 전류가 받는 힘과 전동기",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2-8",
+      "order": 8,
+      "title": "별과 우주",
+      "textbookOrder": null,
+      "chapters": [
+        {
+          "id": "s2-8-1",
+          "order": 1,
+          "title": "별",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-8-1-l1",
+              "order": 1,
+              "title": "별까지의 거리(연주 시차)",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-8-1-l2",
+              "order": 2,
+              "title": "별의 밝기와 등급",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-8-1-l3",
+              "order": 3,
+              "title": "별의 색과 표면 온도",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "s2-8-2",
+          "order": 2,
+          "title": "우리은하와 우주 탐사",
+          "textbookTitle": null,
+          "textbookPages": null,
+          "lessons": [
+            {
+              "id": "s2-8-2-l1",
+              "order": 1,
+              "title": "우리은하와 성단·성운",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-8-2-l2",
+              "order": 2,
+              "title": "팽창하는 우주",
+              "file": null,
+              "status": "planned"
+            },
+            {
+              "id": "s2-8-2-l3",
+              "order": 3,
+              "title": "우주 탐사",
+              "file": null,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

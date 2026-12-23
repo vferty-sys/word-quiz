@@ -15,9 +15,10 @@
 7. `docs/08_MODE_GRAMMAR.md` — 문법 모드 (`grammar/README.md`와 함께 읽는다)
 8. `docs/09_WRITING_AI_GRADING.md` — 영작 AI 채점
 9. `docs/10_ROADMAP_UPGRADE.md` — 업그레이드 순서 U1~U5. **지금 몇 단계인지 확인하고 그 단계만 작업한다**
+10. `docs/science/README.md`, `S1_OVERVIEW.md`~`S6_ROADMAP.md` — 과학 칸 (SC1~SC5). 과학 일을 할 때 S1부터 읽는다
 - 참고: `docs/06_ROADMAP.md`(지난 개발 순서, 1~12단계 완료), `docs/03_MODE_BAEKBAEK.md`(폐기, 기록용), `docs/00_REVIEW_2026-11-27.md`(결정 기록)
 
-문서끼리 내용이 다르면: 단어시험 규칙은 `04_QUIZ_RULES.md`, 문법·영작은 `08`·`09`가 우선이다. 문법 문제 내용과 파일 형식은 `grammar/README.md`가 기준이다. 문서에 없는 결정이 필요하면 임의로 정하지 말고 사용자에게 질문한다.
+문서끼리 내용이 다르면: 단어시험 규칙은 `04_QUIZ_RULES.md`, 문법·영작은 `08`·`09`가 우선이다. 문법 문제 내용과 파일 형식은 `grammar/README.md`가 기준이다. 과학은 `docs/science/`가 기준이고, 공통 기능(하트·진행도 칸·캡슐 뽑기·오답 졸업·자동 백업)은 지금 앱이 기준이다. 문서에 없는 결정이 필요하면 임의로 정하지 말고 사용자에게 질문한다.
 
 ## 기술 스택
 - HTML + CSS + 순수 JavaScript (프레임워크 없음, 빌드 도구 없음)
@@ -61,11 +62,13 @@ word-quiz/
 │   ├── settings-lock.js// [설정] 부모님 비밀번호
 │   ├── sound.js        // 효과음, 발음(TTS)
 │   ├── grammar-data.js // (U4) grammar/*.json을 묶은 파일, tools/로 다시 만든다
+│   ├── science-data.js // (SC1) science/*.json을 묶은 파일, tools/build_science_data.py로 다시 만든다
 │   ├── grammar.js      // (U4) 문법 출제·채점·점수·오답·판정 로직
 │   ├── screens/*.js    // 화면별 코드 (U4 문법: grammar-unit.js 개념 카드, grammar-test.js 시험, grammar-result.js 결과·판정, U8 grammar-final.js 종합 시험 단원 고르기, U12 grammar-arrange.js 영작 연습, U17 prize.js 캡슐 뽑기)
 │   └── app.js          // 화면 전환, 시작점
 ├── grammar/            // 문법 문제은행 JSON + README (문제 내용은 고치지 않음). advanced/ 고난이도(U6), final/ 종합 시험(U8)
-├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만), 겹치는 문제 찾기 (python3 tools/check_grammar_similar.py m1)
+├── science/            // (SC1) 과학 자료: index.json 목차, 레슨 JSON, img/ 그림 (카드·문제 내용은 고치지 않음)
+├── tools/              // (U4) 문법 문제은행 묶는 스크립트 (python3 tools/build_grammar_data.py, --check는 확인만), 겹치는 문제 찾기 (python3 tools/check_grammar_similar.py m1), (SC1) 과학 자료 묶기 (python3 tools/build_science_data.py)
 ├── server/             // AI 채점 중간 서버 (VM에서 실행, 설치 안내 README)
 ├── docs/ (md 문서들)
 └── CLAUDE.md
@@ -98,4 +101,5 @@ word-quiz/
 - 문서에 없는 기능을 임의로 추가
 - 통과 조건 완화 (예: "90%면 통과" 같은 임의 변경)
 - 문법 문제은행의 문제·정답·해설 고치기 (틀린 문제를 찾으면 고치지 말고 사용자에게 알린다. 부모님이 고치라고 정한 것만 고친다)
+- 과학 자료(`science/`)의 카드·문제 내용(글·정답·해설·그림) 고치기 (문법과 같다)
 - 백백시험 기능을 새로 만들거나 고치기 (U1에서 정리만 한다)

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 액체 A, B, C의 가열 곡선</title>
+  <path d="M70 220 H460 M70 220 V20" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="455" y="245" text-anchor="end" font-size="13" fill="#333">시간 →</text>
+  <text x="24" y="30" font-size="13" fill="#333">온도</text>
+  <path d="M70 130 H420 M70 70 H420" stroke="#bbb" stroke-dasharray="4 4"/>
+  <polyline points="80,205 130,130 210,130" fill="none" stroke="#2557c2" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="80,205 190,130 380,130" fill="none" stroke="#c23b25" stroke-width="4" stroke-linejoin="round"/>
+  <polyline points="80,205 200,70 400,70" fill="none" stroke="#2f8a4c" stroke-width="4" stroke-linejoin="round"/>
+  <text x="216" y="126" font-size="15" font-weight="700" fill="#2557c2">A</text>
+  <text x="386" y="126" font-size="15" font-weight="700" fill="#c23b25">B</text>
+  <text x="406" y="66" font-size="15" font-weight="700" fill="#2f8a4c">C</text></svg>

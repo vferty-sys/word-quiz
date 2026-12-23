@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물질의 분류: 순물질과 혼합물</title>
+  <rect x="190" y="10" width="100" height="36" rx="8" fill="#e8eef9" stroke="#3b5ba5"/>
+  <text x="240" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#1d2b4f">물질</text>
+  <path d="M240 46 V64 H110 V82 M240 64 H370 V82" fill="none" stroke="#555" stroke-width="2"/>
+  <rect x="40" y="82" width="140" height="36" rx="8" fill="#fff4d6" stroke="#d99a00"/>
+  <text x="110" y="106" text-anchor="middle" font-size="16" font-weight="700" fill="#5a3d00">순물질</text>
+  <rect x="300" y="82" width="140" height="36" rx="8" fill="#e3f4e8" stroke="#2f8a4c"/>
+  <text x="370" y="106" text-anchor="middle" font-size="16" font-weight="700" fill="#174a28">혼합물</text>
+  <text x="110" y="140" text-anchor="middle" font-size="13" fill="#333">한 가지 물질로만</text>
+  <text x="110" y="162" text-anchor="middle" font-size="13" fill="#333">물, 산소, 금,</text>
+  <text x="110" y="180" text-anchor="middle" font-size="13" fill="#333">염화 나트륨(소금)</text>
+  <text x="370" y="140" text-anchor="middle" font-size="13" fill="#333">두 가지 이상이 섞임</text>
+  <path d="M370 148 V160 H300 V176 M370 160 H440 V176" fill="none" stroke="#555" stroke-width="1.5"/>
+  <rect x="245" y="176" width="110" height="30" rx="6" fill="#f3fbf5" stroke="#2f8a4c"/>
+  <text x="300" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#174a28">균일 혼합물</text>
+  <rect x="385" y="176" width="90" height="30" rx="6" fill="#f3fbf5" stroke="#2f8a4c"/>
+  <text x="430" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#174a28">불균일 혼합물</text>
+  <text x="300" y="226" text-anchor="middle" font-size="12" fill="#333">소금물, 설탕물,</text>
+  <text x="300" y="244" text-anchor="middle" font-size="12" fill="#333">공기</text>
+  <text x="430" y="226" text-anchor="middle" font-size="12" fill="#333">흙탕물,</text>
+  <text x="430" y="244" text-anchor="middle" font-size="12" fill="#333">화강암</text></svg>
