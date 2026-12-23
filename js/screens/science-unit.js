@@ -1,6 +1,7 @@
 // 과학 단원 화면 (S21, SC2) — docs/science/S1 3장·S2
 // 과학 다락방(S20)의 대단원 줄을 누르면 연다: 위에 [과학 다락방], 대단원 제목, 교과서 차례 안내, 중단원마다 이름·교과서 쪽수·레슨 줄
 // 레슨 줄: 동그라미 번호 · 레슨 이름 · "개념카드 4장 · 시험 5문제"(열린 레슨) 또는 "준비 중"(누를 수 없음)
+//   (SC5) 통과한 레슨은 ⭐, 오른쪽에 받을 수 있는 진행도 칸 🎁1 (받을 칸이 없으면 붙이지 않는다, 문법 단원 줄과 같다)
 // 열린 레슨을 누르면 과학 레슨 화면(S22)
 // params = { unitId }
 
@@ -24,6 +25,16 @@ Screens.scienceUnit = (function () {
     main.appendChild(el("span", "science-lesson-note", Science.lessonNote(l)));
     btn.appendChild(main);
     if (open) {
+      var studentId = App.data.currentStudentId;
+      if (ScienceQuiz.passed(App.data, studentId, l.id)) {
+        btn.className += " passed";
+        var star = el("span", "science-lesson-star");
+        star.appendChild(Deco.icon("star", 26));
+        star.setAttribute("aria-label", "통과");
+        btn.appendChild(star);
+      }
+      var gift = ScienceQuiz.testSize(l.id) > 0 ? Rewards.giftLabel(App.data, studentId, Rewards.lessonGift(App.data, studentId, l.id)) : "";
+      if (gift) btn.appendChild(Screens.home.giftBadge(gift, "science-gift"));
       btn.title = l.title + " · 개념카드 보기";
       btn.addEventListener("click", function () { App.go("scienceLesson", { lessonId: l.id }); });
     } else {

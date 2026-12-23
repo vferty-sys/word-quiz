@@ -1,10 +1,12 @@
 // 과학 레슨 시험 결과 화면 (S25, SC4) — docs/science/S4_QUIZ_RULES.md 4장
-// 점수, 80점 이상이면 "통과!" + ⭐와 칭찬 친구·별 색종이·통과 소리 (문법 결과 화면과 같다)
+// 점수, 5문제를 다 맞히면(100점) "통과!" + ⭐와 칭찬 친구·별 색종이·통과 소리 (문법 결과 화면과 같다, 2026-12-23 부모님 결정)
 // 문제마다 맞음·틀림, 내 답, 정답, 해설. 단골 문제(star)는 "⭐ 시험 단골", 틀린 단골 → 틀린 문제 → 맞힌 문제 순서
 // 틀린 문제마다 [카드 다시 보기] → 그 문제의 카드(cardRef)부터 보고, [결과로]로 이 화면에 돌아온다 (칭찬은 다시 하지 않는다)
-// 아래 버튼: [다시 시험 보기] [개념카드 보기] [레슨으로]
-// 점수·⭐ 저장, 기록 목록, 오답노트, 진행도 칸, 자동 백업은 SC5에서 잇는다 (지금은 이 화면에서만 보인다)
-// params = { lessonId, startedAt, endedAt, results: [{ item, given, correct }], saveMessage, quiet(돌아왔을 때 칭찬·소리 없이) }
+// 아래 버튼: [다시 시험 보기] [오답 다시 풀기 (N문제)](틀린 문제가 있으면) [개념카드 보기] [레슨으로] (오답노트에서 왔으면 [오답노트로])
+// 저장은 시험 화면이 끝낼 때 한다 (SC5). 이 화면은 진행도 칸(U17)·자동 백업(U16) 줄을 보여 준다 (단어·문법 결과 화면과 같다)
+// 오답 다시 풀기 결과(retry): "오답 다시 풀기 끝!", 맞힌 개수, "맞힌 문제는 오답노트에서 지웠어요 · 남은 틀린 문제 N개" (점수·⭐ 없음)
+// params = { lessonId, retry, from, attemptId, startedAt, endedAt, results: [{ item, given, correct }], reward, autoBackup, saved,
+//            saveMessage, quiet(돌아왔을 때 칭찬·소리 없이) }
 
 Screens.scienceResult = (function () {
   // 칭찬 말 ({stage}는 레슨 이름)
@@ -43,8 +45,12 @@ Screens.scienceResult = (function () {
     }
 
     var lessonId = found.lesson.id;
+    var studentId = App.data.currentStudentId;
+    var retry = !!params.retry;
+    var fromNote = params.from === "wrongNote";
     var sum = ScienceQuiz.summarize(results);
-    var celebrateNow = sum.passed && !params.quiet;
+    var passed = !retry && sum.passed;
+    var celebrateNow = passed && !params.quiet;
 
     function leave(name, nextParams) {
       Screens.scienceCards.closeZoom();
@@ -56,11 +62,13 @@ Screens.scienceResult = (function () {
 
     // [카드 다시 보기]에서 돌아올 때 쓸 값 (칭찬·소리 없이 같은 결과를 다시 그린다)
     var backParams = {
-      lessonId: lessonId, startedAt: params.startedAt, endedAt: params.endedAt,
-      results: results, saveMessage: params.saveMessage, quiet: true
+      lessonId: lessonId, retry: retry, from: params.from, attemptId: params.attemptId,
+      startedAt: params.startedAt, endedAt: params.endedAt, results: results,
+      reward: params.reward, autoBackup: params.autoBackup, saved: params.saved,
+      saveMessage: params.saveMessage, quiet: true
     };
 
-    var box = el("div", "result-box grammar-result science-result " + (sum.passed ? "result-pass" : "result-fail"));
+    var box = el("div", "result-box grammar-result science-result " + (retry ? "result-done" : passed ? "result-pass" : "result-fail"));
     if (celebrateNow && typeof Cheer !== "undefined") {
       cheer = Cheer.one({
         data: App.data,
@@ -75,21 +83,25 @@ Screens.scienceResult = (function () {
     }
     if (celebrateNow) Sound.effect("pass");
 
-    var title = el("h1", "", sum.passed ? "통과!" : "아쉬워요! 다시 도전해 봐요");
+    var title = el("h1", "", retry ? "오답 다시 풀기 끝!" : passed ? "통과!" : "아쉬워요! 다시 도전해 봐요");
     title.id = "result-title";
     box.appendChild(title);
-    var lessonLine = el("p", "result-unit", Science.unitRoman(found.unit) + "-" + Science.chapterNumber(found.unit, found.chapter) + " " +
-      Science.lessonMark(found.chapter, found.lesson) + " " + found.lesson.title);
+    var lessonLine = el("p", "result-unit", Science.lessonLabel(lessonId));
     lessonLine.id = "result-unit";
     box.appendChild(lessonLine);
 
     var score = el("p", "grammar-score");
     score.id = "science-score";
-    score.appendChild(el("span", "score-num", sum.score + "점"));
+    if (!retry) score.appendChild(el("span", "score-num", sum.score + "점"));
     score.appendChild(el("span", "score-detail", sum.total + "문제 중 " + sum.correct + "개 맞음"));
     box.appendChild(score);
 
-    if (sum.passed) {
+    var wrongLeft = ScienceQuiz.wrongOf(App.data, studentId, lessonId).length;
+    if (retry) {
+      var retryNote = el("p", "result-retry-note", "맞힌 문제는 오답노트에서 지웠어요 · 남은 틀린 문제 " + wrongLeft + "개");
+      retryNote.id = "result-retry-note";
+      box.appendChild(retryNote);
+    } else if (passed) {
       var badge = el("p", "result-complete result-badge");
       badge.id = "result-star";
       badge.appendChild(Deco.icon("star", 28));
@@ -98,10 +110,13 @@ Screens.scienceResult = (function () {
       box.appendChild(badge);
     } else {
       var need = Math.ceil(ScienceQuiz.PASS_SCORE / 100 * sum.total);
-      var hint = el("p", "result-retry-note", sum.total + "문제 중 " + need + "개 이상 맞히면 ⭐를 받아요. 틀린 문제의 카드를 다시 보고 도전해 봐요");
+      var hint = el("p", "result-retry-note", (need >= sum.total ? sum.total + "문제를 다 맞히면" : sum.total + "문제 중 " + need + "개 이상 맞히면") +
+        " ⭐를 받아요. 틀린 문제의 카드를 다시 보고 도전해 봐요");
       hint.id = "result-need";
       box.appendChild(hint);
     }
+    // 진행도(U17)·자동 백업(U16) 줄 (단어·문법 결과 화면과 같다)
+    Screens.result.extraLines(params.reward, params.autoBackup).forEach(function (node) { box.appendChild(node); });
     if (params.saveMessage) {
       var message = el("p", "message-error", params.saveMessage);
       message.id = "save-message";
@@ -109,16 +124,33 @@ Screens.scienceResult = (function () {
     }
 
     var actions = el("div", "actions");
-    var again = el("button", "btn btn-primary", "다시 시험 보기");
-    again.id = "btn-again";
-    again.addEventListener("click", function () { leave("scienceTest", { lessonId: lessonId }); });
+    if (!retry) {
+      var again = el("button", "btn" + (passed ? "" : " btn-primary"), "다시 시험 보기");
+      again.id = "btn-again";
+      again.addEventListener("click", function () { leave("scienceTest", { lessonId: lessonId }); });
+      actions.appendChild(again);
+    }
+    if (wrongLeft > 0) {
+      var retryBtn = el("button", "btn" + (retry ? " btn-primary" : ""),
+        "오답 다시 풀기 (" + Math.min(wrongLeft, ScienceQuiz.RETRY_MAX) + "문제)");
+      retryBtn.id = "btn-science-retry";
+      retryBtn.addEventListener("click", function () {
+        leave("scienceTest", { lessonId: lessonId, retry: true, from: fromNote ? "wrongNote" : "lesson" });
+      });
+      actions.appendChild(retryBtn);
+    }
+    if (fromNote) {
+      var noteBtn = el("button", "btn", "오답노트로");
+      noteBtn.id = "btn-wrong-note";
+      noteBtn.addEventListener("click", function () { leave("wrongNote", { tab: "science" }); });
+      actions.appendChild(noteBtn);
+    }
     var cards = el("button", "btn", "개념카드 보기");
     cards.id = "btn-cards";
     cards.addEventListener("click", function () { leave("scienceCards", { lessonId: lessonId }); });
     var lessonBtn = el("button", "btn", "레슨으로");
     lessonBtn.id = "btn-lesson";
     lessonBtn.addEventListener("click", function () { leave("scienceLesson", { lessonId: lessonId }); });
-    actions.appendChild(again);
     actions.appendChild(cards);
     actions.appendChild(lessonBtn);
     box.appendChild(actions);

@@ -3,6 +3,7 @@
 // [개념카드 보기] → 개념카드 화면(S23). 카드 마지막 장의 [시험 시작] → 레슨 시험(S24)
 // 처음에는 카드부터 보게 하고, 카드를 한 번 끝까지 본 뒤(cardsSeen)에는 [바로 시험]도 보인다 (S3 5장)
 // 준비 중인 레슨이면 "아직 준비 중이에요"
+// (SC5) 시험을 본 레슨: "⭐ 통과" 또는 "최고 N점 · 5문제를 다 맞히면 ⭐", 시험 버튼에 받을 수 있는 진행도 칸 🎁1
 // params = { lessonId }
 
 Screens.scienceLesson = (function () {
@@ -52,6 +53,21 @@ Screens.scienceLesson = (function () {
     if (Science.isOpen(found.lesson)) {
       box.appendChild(el("p", "science-lesson-plan", Science.lessonNote(found.lesson)));
       box.appendChild(el("p", "science-lesson-how", "개념카드를 한 장씩 넘겨 보고, 바로 짧은 시험을 봐요"));
+      var studentId = App.data.currentStudentId;
+      var best = ScienceQuiz.bestScore(App.data, studentId, found.lesson.id);
+      if (best !== null) {
+        var status = el("p", "science-lesson-status");
+        status.id = "science-lesson-status";
+        if (ScienceQuiz.passed(App.data, studentId, found.lesson.id)) {
+          status.className += " is-passed";
+          status.appendChild(Deco.icon("star", 24));
+          status.appendChild(document.createTextNode("통과한 레슨이에요 · 다시 보면 안 나온 문제부터 나와요"));
+        } else {
+          status.textContent = "지난번 최고 " + best + "점 · 문제를 다 맞히면 ⭐를 받아요";
+        }
+        box.appendChild(status);
+      }
+      var gift = Rewards.giftLabel(App.data, studentId, Rewards.lessonGift(App.data, studentId, found.lesson.id));
       var cardCount = Science.cards(found.lesson.id).length;
       var testCount = ScienceQuiz.testSize(found.lesson.id);
       var seen = ScienceQuiz.cardsSeen(App.data, App.data.currentStudentId, found.lesson.id) || cardCount === 0;
@@ -66,6 +82,7 @@ Screens.scienceLesson = (function () {
       if (seen && testCount > 0) {
         var test = el("button", "btn btn-primary btn-science-test", "바로 시험 (" + testCount + "문제)");
         test.id = "btn-science-test";
+        if (gift) test.appendChild(el("span", "gift-badge start-gift", gift));
         test.addEventListener("click", function () {
           App.go("scienceTest", { lessonId: found.lesson.id });
         });

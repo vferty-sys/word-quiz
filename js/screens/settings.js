@@ -5,6 +5,7 @@
 // 설정 잠금(js/settings-lock.js): 잠가 두면 [설정]에 들어올 때마다 부모님 비밀번호를 묻는다
 //   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
 // 문법 출제 기록 초기화 (U4, 08 문서 4장 7): 단원 하나 또는 모든 단원. 점수·⭐·오답노트·시험 기록은 그대로
+// 과학 출제 기록 초기화 (SC5, docs/science/S1 4장): 레슨 하나 또는 모든 레슨. 점수·⭐·오답노트·시험 기록·카드 본 날은 그대로
 // 선물 뽑기 (U17, 05 문서 "진행도·선물 뽑기"): 선물 상자까지 칸(5~100), 선물 이름 4~8칸 [저장],
 //   하루에 채울 수 있는 칸(1~50, 처음 10), 받은 선물 목록과 [줬어요] (꽝은 줄 것이 없어 버튼이 없다)
 
@@ -15,6 +16,7 @@ Screens.settings = (function () {
   var LOCK_ON = "잠겨 있어요 — [설정]에 들어올 때마다 이 비밀번호를 물어요";
   var LOCK_OFF = "아직 잠금이 없어요 — 아이가 설정을 바꾸지 못하게 비밀번호를 만들어 두세요";
   var GRAMMAR_RESET_CONFIRM = "{what}의 문법 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·오답노트·시험 기록은 그대로예요.";
+  var SCIENCE_RESET_CONFIRM = "{what}의 과학 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·오답노트·시험 기록은 그대로예요.";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -146,6 +148,56 @@ Screens.settings = (function () {
       var what = unitId ? Grammar.unitLabel(unitId) : "모든 단원";
       if (!App.confirm(GRAMMAR_RESET_CONFIRM.replace("{what}", what))) return;
       var saved = App.changeAndSave(function () { Grammar.resetHistory(App.data, studentId, unitId); });
+      message.textContent = saved ? what + "의 출제 기록을 지웠어요" : App.saveFailMessage();
+      message.className = "settings-message " + (saved ? "message-ok" : "message-error");
+      fill();
+    });
+    fill();
+    return card;
+  }
+
+  // 과학 출제 기록 칸 (SC5): 고른 레슨(또는 모든 레슨)의 출제 기록을 지운다
+  // 예: "Ⅰ-1 ① 순물질과 혼합물, 녹는점과 끓는점 (출제 기록 10문제)" 고르고 [출제 기록 초기화] → 그 레슨 문제가 다시 처음부터 나온다
+  function scienceCard() {
+    var studentId = App.data.currentStudentId;
+    var card = el("section", "settings-card grammar-reset-card science-reset-card");
+    card.id = "science-reset-card";
+    card.appendChild(el("h2", "", "과학 출제 기록"));
+    card.appendChild(el("p", "", "과학 시험은 아직 안 나온 문제부터 내요. 출제 기록을 지우면 그 레슨의 모든 문제가 처음부터 다시 나와요."));
+    card.appendChild(el("p", "hint", "점수·⭐·오답노트·시험 기록은 지우지 않아요."));
+    var select = el("select", "settings-input grammar-reset-select");
+    select.id = "science-reset-lesson";
+    card.appendChild(field("지울 레슨", select));
+    var actions = el("div", "settings-actions");
+    var resetBtn = el("button", "btn btn-reset", "출제 기록 초기화");
+    resetBtn.id = "btn-science-reset";
+    actions.appendChild(resetBtn);
+    card.appendChild(actions);
+    var message = el("p", "settings-message", "");
+    message.id = "science-reset-message";
+    message.setAttribute("role", "status");
+    card.appendChild(message);
+
+    // 고르기 칸: 모든 레슨 + 열린 레슨마다 (출제 기록 N문제)
+    function fill() {
+      var keep = select.value || "all";
+      select.innerHTML = "";
+      var all = el("option", "", "모든 레슨 (출제 기록 " + ScienceQuiz.shownCount(App.data, studentId, null) + "문제)");
+      all.value = "all";
+      select.appendChild(all);
+      Science.openLessons().forEach(function (l) {
+        var option = el("option", "", Science.lessonLabel(l.id) + " (출제 기록 " + ScienceQuiz.shownCount(App.data, studentId, l.id) + "문제)");
+        option.value = l.id;
+        select.appendChild(option);
+      });
+      select.value = keep;
+    }
+
+    resetBtn.addEventListener("click", function () {
+      var lessonId = select.value === "all" ? null : select.value;
+      var what = lessonId ? Science.lessonLabel(lessonId) : "모든 레슨";
+      if (!App.confirm(SCIENCE_RESET_CONFIRM.replace("{what}", what))) return;
+      var saved = App.changeAndSave(function () { ScienceQuiz.resetHistory(App.data, studentId, lessonId); });
       message.textContent = saved ? what + "의 출제 기록을 지웠어요" : App.saveFailMessage();
       message.className = "settings-message " + (saved ? "message-ok" : "message-error");
       fill();
@@ -446,6 +498,7 @@ Screens.settings = (function () {
     screen.appendChild(lockCard());
     screen.appendChild(rewardCard());
     if (typeof Grammar !== "undefined" && Grammar.allUnits().length > 0) screen.appendChild(grammarCard());
+    if (Screens.records.hasScience()) screen.appendChild(scienceCard());
     screen.appendChild(installCard());
     container.appendChild(screen);
 

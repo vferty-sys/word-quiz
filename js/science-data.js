@@ -27,7 +27,7 @@ window.SCIENCE_BANK = {
    }
   },
   "passRate": {
-   "lesson": 0.8,
+   "lesson": 1.0,
    "chapter": 0.8
   },
   "units": [

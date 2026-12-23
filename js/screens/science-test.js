@@ -5,13 +5,18 @@
 //   단답: 입력칸 (Enter 또는 [제출], 한글 조합 중 Enter와 빈 답은 제출하지 않는다). 띄어쓰기는 보지 않는다
 //   정답: 초록 + 정답 소리 → 0.8초 뒤 저절로 다음
 //   오답: 빨강 + 내 답·정답·해설 → [확인]을 눌러야 다음 (0.7초 동안은 눌리지 않는다)
-// 다 풀면 출제 기록(lastShown·shownCount)을 저장하고 결과 화면으로. 중간에 그만두면 기록하지 않는다 (S4 3장)
-// 하트·기록 목록·오답노트·진행도 칸은 SC5에서 잇는다
-// params = { lessonId }
+// 다 풀면 결과 화면으로. 중간에 그만두면 기록하지 않는다 (S4 3장)
+//   저장 (SC5, js/science-quiz.js record): 기록 목록(kind "science"), 출제 기록, 점수, 틀린 문제는 오답 목록
+//   진행도 칸 (js/rewards.js sciencePointsFor): 처음 통과 1칸, ⭐ 레슨 다시 통과 1칸(7일 쉼), 오답 다시 풀기를 다 맞히면 1칸
+//   통과(5문제 다 맞힘)는 클리어: 오늘 처음이면 자동 백업 (U16). 오답 다시 풀기는 클리어가 아니다
+// 하트는 없다: 5문제를 끝까지 푼다 (2026-12-23 부모님 결정)
+// 오답 다시 풀기(retry): 그 레슨 오답 목록에서 최대 10문제. 출제 기록과 점수는 그대로, 맞힌 문제는 오답에서 빠진다 (S4 5장)
+// params = { lessonId, retry(오답 다시 풀기), from("wrongNote": 오답노트에서 옴, 없으면 레슨 화면) }
 
 Screens.scienceTest = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
   var TITLE = "과학 시험";
+  var RETRY_TITLE = "과학 오답 다시 풀기";
   var DELAY = 800;        // 정답 뒤 넘어가기까지
   var CLICK_GUARD = 300;  // 새 문제가 나온 뒤 이 시간 동안은 보기를 눌러도 무시
   var OK_GUARD = 700;     // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다
@@ -69,18 +74,25 @@ Screens.scienceTest = (function () {
     var studentId = App.data.currentStudentId;
     var found = typeof Science !== "undefined" ? Science.findLesson(params.lessonId) : null;
     var screen = el("div", "screen quiz-screen science-test");
-    var items = found && Science.isOpen(found.lesson)
-      ? ScienceQuiz.buildTest(found.lesson.id, ScienceQuiz.historyOf(App.data, studentId, found.lesson.id), api.rng)
-      : [];
+    var retry = !!params.retry;
+    var fromNote = params.from === "wrongNote";
+    var items = !found || !Science.isOpen(found.lesson) ? []
+      : retry ? ScienceQuiz.buildRetry(App.data, studentId, found.lesson.id, api.rng)
+      : ScienceQuiz.buildTest(found.lesson.id, ScienceQuiz.historyOf(App.data, studentId, found.lesson.id), api.rng);
+
+    // 그만두거나 돌아갈 곳: 오답노트에서 왔으면 오답노트 [과학] 칸, 아니면 레슨 화면
+    function goBack() {
+      if (fromNote) App.go("wrongNote", { tab: "science" });
+      else if (found) App.go("scienceLesson", { lessonId: found.lesson.id });
+      else App.go("scienceHome");
+    }
 
     if (items.length === 0) {
-      screen.appendChild(el("p", "notice", !found ? "과학 레슨을 찾을 수 없어요" : "이 레슨에는 낼 문제가 없어요"));
+      screen.appendChild(el("p", "notice", !found ? "과학 레슨을 찾을 수 없어요"
+        : retry ? "이 레슨에는 다시 풀 틀린 문제가 없어요" : "이 레슨에는 낼 문제가 없어요"));
       var backBtn = el("button", "btn", "돌아가기");
       backBtn.id = "btn-back";
-      backBtn.addEventListener("click", function () {
-        if (found) App.go("scienceLesson", { lessonId: found.lesson.id });
-        else App.go("scienceHome");
-      });
+      backBtn.addEventListener("click", goBack);
       screen.appendChild(backBtn);
       container.appendChild(screen);
       return;
@@ -169,7 +181,7 @@ Screens.scienceTest = (function () {
       if (locked) later(function () { locked = false; }, CLICK_GUARD);
       waitingOk = false;
       okReady = false;
-      top.set(TITLE, index, items.length);
+      top.set(retry ? RETRY_TITLE : TITLE, index, items.length);
       typeChip.textContent = ScienceQuiz.TYPE_LABEL[q.type];
       typeChip.className = "gq-type sq-type-" + q.type;
       questionBox.innerHTML = "";
@@ -296,18 +308,35 @@ Screens.scienceTest = (function () {
       else showQuestion();
     }
 
-    // 다 풀었다: 출제 기록을 저장하고 결과 화면으로 (점수·오답 목록·기록 목록은 SC5)
+    // 다 풀었다: 기록·출제 기록·점수·오답·진행도 칸을 저장하고 결과 화면으로
     function finish() {
       stopAll();
-      var ids = results.map(function (r) { return r.item.question.id; });
-      var saved = App.changeAndSave(function () {
-        ScienceQuiz.recordShown(App.data, studentId, lessonId, ids, api.now());
-      });
-      App.go("scienceResult", {
+      var attempt = ScienceQuiz.toAttempt({
+        studentId: studentId,
         lessonId: lessonId,
+        retry: retry,
         startedAt: startedAt,
         endedAt: new Date().toISOString(),
+        results: results
+      });
+      var reward = null; // 준 칸은 기록에 reward로 남긴다 (다음 칸 계산에 쓴다, U17과 같다)
+      var saved = App.changeAndSave(function () {
+        reward = Rewards.earn(App.data, studentId, Rewards.sciencePointsFor(App.data, studentId, attempt));
+        attempt.reward = reward.added;
+        ScienceQuiz.record(App.data, attempt, api.now());
+      });
+      var autoBackup = saved && !retry && attempt.result === "pass" ? AutoBackup.run() : null;
+      App.go("scienceResult", {
+        lessonId: lessonId,
+        retry: retry,
+        from: params.from,
+        attemptId: attempt.id,
+        startedAt: startedAt,
+        endedAt: attempt.endedAt,
         results: results,
+        reward: saved && reward && (reward.added > 0 || reward.capped) ? reward : null,
+        autoBackup: autoBackup,
+        saved: saved,
         saveMessage: saved ? null : App.saveFailMessage()
       });
     }
@@ -331,7 +360,7 @@ Screens.scienceTest = (function () {
         return;
       }
       stopAll();
-      App.go("scienceLesson", { lessonId: lessonId });
+      goBack();
     });
 
     showQuestion();

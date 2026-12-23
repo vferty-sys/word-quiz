@@ -6085,3 +6085,45 @@ h3 {
     padding: 10px 14px 12px;
   }
 }
+
+/* 과학 SC5: 레슨 줄 ⭐·🎁, 레슨 화면 최고 점수 줄 */
+.science-lesson.passed {
+  border-color: rgba(255, 213, 74, 0.55);
+}
+.science-lesson-star {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+.science-lesson .science-gift {
+  flex: 0 0 auto;
+  margin-left: 4px;
+}
+.science-lesson-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  font-size: 20px;
+  color: var(--color-muted);
+}
+.science-lesson-status.is-passed {
+  color: #ffd54a;
+  font-weight: bold;
+}
+.btn-science-test .start-gift {
+  margin-left: 12px;
+}
+.science-wrong-questions .sq-review-options {
+  margin-top: 6px;
+}
+
+/* 기록·오답노트 탭이 셋이 되었다 (SC5 [과학]): 좁은 화면에서는 세 탭이 한 줄에 나눠 들어가게 */
+@media (max-width: 700px) {
+  .tab-bar .tab-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 10px;
+    font-size: 20px;
+  }
+}

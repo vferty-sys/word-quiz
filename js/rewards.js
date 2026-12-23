@@ -6,6 +6,8 @@
 //     마지막으로 칸을 받은 지 7일이 안 됐으면 0칸 (쉬는 중이라는 안내는 하지 않는다). 5지선다·기본 시험만 다시 통과하면 0칸
 //   오답 시험 클리어(어려운 모드 통과) 2칸, 전체 랜덤 시험 클리어 3칸, 시험마다 하루 한 번 (5지선다는 0칸)
 //   문법 종합 시험 통과 2칸, 문법 오답 다시 풀기를 다 맞히면 1칸 (그때마다)
+//   과학 레슨 시험(SC5, 2026-12-23 부모님 결정): 처음 통과(5문제 다 맞힘) 1칸, ⭐ 레슨을 다시 통과하면 1칸(7일 쉼),
+//     과학 오답 다시 풀기를 다 맞히면 1칸 (그때마다). 고난이도가 없는 문법 단원과 같은 규칙
 //   지난 통과는 기록(data.attempts)에서 찾고, 칸을 준 기록에는 reward(준 칸 수)를 남긴다 (별 초기화를 해도 기록은 남는다)
 // 목표 칸(처음 20칸, 부모님이 [설정]에서 바꿈)이 차면 선물 상자가 하나 생긴다. 넘친 칸은 다음 상자로 이어지고, 상자는 쌓인다
 // 상자를 열면 캡슐 뽑기 기계로 부모님이 [설정]에서 적은 선물 4~8칸 가운데 하나가 같은 확률로 나온다
@@ -260,7 +262,37 @@ var Rewards = (function () {
     return resting(h.list) ? 0 : 1;
   }
 
+  // 과학 레슨 하나의 지난 시험 기록 (오답 다시 풀기는 빼고)과 통과 (SC5)
+  function lessonHistory(data, studentId, lessonId, exceptId) {
+    var list = otherAttempts(data, studentId, exceptId, function (a) {
+      return a.kind === "science" && !a.retry && a.lessonId === lessonId;
+    });
+    return { list: list, passed: list.some(rewardedPass) };
+  }
+
+  // 과학 기록 하나로 채울 칸 (SC5)
+  // 예: 오답 다시 풀기 다 맞힘 → 1, 하나라도 틀림 → 0 / 레슨 시험 처음 통과 → 1, 실패 → 0
+  //     ⭐ 레슨 다시 통과 → 1 (7일 안에 칸을 받았으면 0)
+  function sciencePointsFor(data, studentId, attempt) {
+    if (!isObject(attempt)) return 0;
+    if (attempt.retry) {
+      var items = Array.isArray(attempt.items) ? attempt.items : [];
+      var all = items.length > 0 && items.every(function (it) { return isObject(it) && it.correct === true; });
+      return all ? RETRY_POINTS : 0;
+    }
+    if (attempt.result !== "pass") return 0;
+    var h = lessonHistory(data, studentId, attempt.lessonId, attempt.id);
+    if (!h.passed) return 1;
+    return resting(h.list) ? 0 : 1;
+  }
+
   // ===== 시험을 고르기 전에 보여 줄 칸 (🎁 표시) =====
+
+  // 과학 레슨 (SC5): 통과하면 받을 칸. 예: 처음 → 1, ⭐ 레슨 → 1 (7일 쉬는 중이면 0)
+  function lessonGift(data, studentId, lessonId) {
+    var h = lessonHistory(data, studentId, lessonId, null);
+    return !h.passed || !resting(h.list) ? 1 : 0;
+  }
   // { n: 받을 수 있는 칸, max: 가장 잘했을 때 } — n이 0이면 표시하지 않는다
 
   // 단어장 단계 하나. 예: 처음 어려운 모드 → { n: 1, max: 2 }, 클리어한 단어장의 5지선다 → { n: 0, max: 0 }
@@ -410,6 +442,8 @@ var Rewards = (function () {
     REST_DAYS: REST_DAYS,
     wordPointsFor: wordPointsFor,
     grammarPointsFor: grammarPointsFor,
+    sciencePointsFor: sciencePointsFor,
+    lessonGift: lessonGift,
     wordStageGift: wordStageGift,
     bookGift: bookGift,
     specialGift: specialGift,

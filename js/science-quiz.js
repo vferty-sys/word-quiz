@@ -1,10 +1,13 @@
 // science-quiz.js — 과학 레슨 시험 출제·채점 로직 (SC4, docs/science/S4_QUIZ_RULES.md)
 // 화면 코드(js/screens/science-test.js·science-result.js)와 나눠 둔다 (CLAUDE.md: 시험 로직은 화면과 분리)
-// 저장: AppData.science[학생 id] = { history: { [레슨 id]: { [문제 id]: { lastShown, shownCount } } }, cardsSeen: { [레슨 id]: 시각 } }
-//   (S1 5장. 점수·오답 목록·기록은 SC5에서 더한다)
+// 저장: AppData.science[학생 id] = { history: { [레슨 id]: { [문제 id]: { lastShown, shownCount } } },
+//                                     scores: { [레슨 id]: [{ at, score, attemptId }] }, wrong: { [레슨 id]: [문제 id] },
+//                                     cardsSeen: { [레슨 id]: 시각 } }  (S1 5장. SC4에서 history·cardsSeen, SC5에서 scores·wrong)
+//   시험 한 번은 기록 목록(AppData.attempts)에 kind "science"로 남긴다 (SC5, S1 4장)
 
 var ScienceQuiz = (function () {
-  var PASS_SCORE = 80;  // 레슨 시험 통과 점수 (5문제 중 4개, S4 1장 passRate.lesson 0.8)
+  var PASS_SCORE = 100; // 레슨 시험 통과 점수: 5문제를 다 맞혀야 ⭐ (2026-12-23 부모님 결정, 처음 S4 문서는 80점이었다)
+  var RETRY_MAX = 10;   // 오답 다시 풀기 한 번에 내는 문제 수 (S4 5장)
   var TYPES = ["mc", "ox", "short"];
   var TYPE_LABEL = { mc: "5지선다", ox: "OX", short: "단답" };
   var DEFAULT_PLAN = { mc: 3, ox: 1, short: 1 }; // index.json testPlan.lesson이 없을 때
@@ -153,8 +156,9 @@ var ScienceQuiz = (function () {
     return v ? "O (맞아요)" : "X (틀려요)";
   }
 
-  // 점수: 맞은 개수 ÷ 문제 수 × 100 (반올림), 80점 이상이면 통과(⭐)
-  // 예: [맞음, 맞음, 틀림, 맞음, 맞음] → { total: 5, correct: 4, score: 80, passed: true }
+  // 점수: 맞은 개수 ÷ 문제 수 × 100 (반올림), 100점(다 맞힘)이면 통과(⭐)
+  // 예: [맞음 ×5] → { total: 5, correct: 5, score: 100, passed: true }
+  //     [맞음, 맞음, 틀림, 맞음, 맞음] → { total: 5, correct: 4, score: 80, passed: false }
   function summarize(results) {
     var total = results.length;
     var correct = results.filter(function (r) { return r.correct === true; }).length;
@@ -175,22 +179,23 @@ var ScienceQuiz = (function () {
 
   // ===== 저장 (S1 5장) =====
 
+  var SLOTS = ["history", "scores", "wrong", "cardsSeen"];
+
   // 학생의 과학 자료. 없거나 모양이 틀린 칸은 빈 칸으로 만든다 (자료를 바꿀 때 쓴다)
   function state(data, studentId) {
     if (!isObject(data.science)) data.science = {};
     if (!isObject(data.science[studentId])) data.science[studentId] = {};
     var s = data.science[studentId];
-    ["history", "cardsSeen"].forEach(function (k) { if (!isObject(s[k])) s[k] = {}; });
+    SLOTS.forEach(function (k) { if (!isObject(s[k])) s[k] = {}; });
     return s;
   }
 
   // 읽기만 할 때: 학생의 과학 자료 (자료를 바꾸지 않는다)
   function peek(data, studentId) {
     var s = data && isObject(data.science) && isObject(data.science[studentId]) ? data.science[studentId] : {};
-    return {
-      history: isObject(s.history) ? s.history : {},
-      cardsSeen: isObject(s.cardsSeen) ? s.cardsSeen : {}
-    };
+    var out = {};
+    SLOTS.forEach(function (k) { out[k] = isObject(s[k]) ? s[k] : {}; });
+    return out;
   }
 
   // 레슨의 출제 기록 (읽기만)
@@ -211,6 +216,133 @@ var ScienceQuiz = (function () {
     });
   }
 
+  // ===== 점수·오답·기록 (SC5, S1 4장·5장, S4 5장) =====
+
+  // 시험 결과를 기록(Attempt) 하나로 만든다
+  // opts = { studentId, lessonId, retry(오답 다시 풀기), startedAt, endedAt, results: [{ item, given, correct }] }
+  // 문제마다 { questionId, type, given(5지선다는 고른 보기 글, OX는 "O"·"X", 단답은 쓴 글), correct }
+  // result: 시험은 "pass"·"fail", 오답 다시 풀기는 "done" (점수·⭐에 넣지 않는다)
+  // 예: 5문제 다 맞힘 → { kind: "science", lessonId, score: 100, result: "pass", items: [5개] }
+  function toAttempt(opts) {
+    var items = opts.results.map(function (r) {
+      var q = r.item.question;
+      var given = q.type === "mc" ? (typeof r.given === "number" ? String(r.item.options[r.given]) : "")
+        : q.type === "ox" ? (r.given === true ? "O" : r.given === false ? "X" : "")
+        : String(r.given === null || r.given === undefined ? "" : r.given).trim();
+      return { questionId: q.id, type: q.type, given: given, correct: r.correct === true };
+    });
+    var sum = summarize(items);
+    return {
+      id: AppStorage.newId(),
+      studentId: opts.studentId,
+      kind: "science",
+      lessonId: opts.lessonId,
+      retry: !!opts.retry,
+      startedAt: opts.startedAt,
+      endedAt: opts.endedAt,
+      total: sum.total,
+      correct: sum.correct,
+      score: sum.score,
+      result: opts.retry ? "done" : (sum.passed ? "pass" : "fail"),
+      items: items
+    };
+  }
+
+  function addWrong(s, lessonId, id) {
+    if (!Array.isArray(s.wrong[lessonId])) s.wrong[lessonId] = [];
+    if (s.wrong[lessonId].indexOf(id) < 0) s.wrong[lessonId].push(id);
+  }
+
+  function removeWrong(s, lessonId, id) {
+    if (!Array.isArray(s.wrong[lessonId])) return;
+    s.wrong[lessonId] = s.wrong[lessonId].filter(function (x) { return x !== id; });
+    if (s.wrong[lessonId].length === 0) delete s.wrong[lessonId];
+  }
+
+  // 결과 화면이 나올 때 저장할 것을 자료에 넣는다 (App.changeAndSave 안에서)
+  // - 기록(attempts)에 더한다
+  // - 시험: 낸 문제마다 출제 기록, 점수 목록에 { at, score, attemptId }, 틀린 문제는 오답 목록에 더한다
+  // - 오답 다시 풀기: 출제 기록과 점수는 그대로(S4 5장), 맞힌 문제는 오답 목록에서 뺀다(오답 졸업), 틀린 문제는 남는다
+  // 예: 시험에서 mc04 틀림 → wrong["s2-1-1-l1"]에 "s2-1-1-l1-mc04", 오답 다시 풀기에서 mc04 맞힘 → 목록에서 빠짐
+  function record(data, attempt, nowMs) {
+    var s = state(data, attempt.studentId);
+    var lessonId = attempt.lessonId;
+    if (!Array.isArray(data.attempts)) data.attempts = [];
+    data.attempts.push(attempt);
+    if (!attempt.retry) {
+      recordShown(data, attempt.studentId, lessonId, attempt.items.map(function (it) { return it.questionId; }), nowMs);
+      if (!Array.isArray(s.scores[lessonId])) s.scores[lessonId] = [];
+      s.scores[lessonId].push({ at: attempt.endedAt, score: attempt.score, attemptId: attempt.id });
+    }
+    attempt.items.forEach(function (it) {
+      if (it.correct === false) addWrong(s, lessonId, it.questionId);
+      else if (it.correct === true && attempt.retry) removeWrong(s, lessonId, it.questionId);
+    });
+  }
+
+  // 레슨의 오답 목록 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 예: ["…-mc04", "…-mc04", "없는id"] → [mc04 문제]
+  function wrongOf(data, studentId, lessonId) {
+    var list = peek(data, studentId).wrong[lessonId];
+    var seen = {};
+    var out = [];
+    (Array.isArray(list) ? list : []).forEach(function (id) {
+      if (seen[id]) return;
+      seen[id] = true;
+      var q = questionOf(lessonId, id);
+      if (q) out.push(q);
+    });
+    return out;
+  }
+
+  // 오답 다시 풀기 문제: 오답 목록에서 최대 10문제 (섞어서)
+  // 예: 오답 3개 → 3문제, 오답 14개 → 10문제
+  function buildRetry(data, studentId, lessonId, rng) {
+    return Random.shuffle(wrongOf(data, studentId, lessonId), rng).slice(0, RETRY_MAX)
+      .map(function (q) { return itemOf(q, rng); });
+  }
+
+  // 레슨 점수 목록 (모양이 맞는 것만)
+  function scoresOf(data, studentId, lessonId) {
+    var list = peek(data, studentId).scores[lessonId];
+    return (Array.isArray(list) ? list : []).filter(function (x) { return isObject(x) && typeof x.score === "number"; });
+  }
+
+  // 가장 높은 점수 (없으면 null). 예: [60, 80, 40] → 80
+  function bestScore(data, studentId, lessonId) {
+    var best = null;
+    scoresOf(data, studentId, lessonId).forEach(function (x) { if (best === null || x.score > best) best = x.score; });
+    return best;
+  }
+
+  // 레슨 ⭐ (통과 점수 이상을 한 번이라도 받음). 예: [80, 100] → true, [80] → false
+  function passed(data, studentId, lessonId) {
+    var best = bestScore(data, studentId, lessonId);
+    return best !== null && best >= PASS_SCORE;
+  }
+
+  // 출제 기록이 있는 문제 수 (lessonId가 null이면 모든 레슨). 예: 견본 레슨 시험 2번 → 10
+  function shownCount(data, studentId, lessonId) {
+    var h = peek(data, studentId).history;
+    var ids = lessonId ? [lessonId] : Object.keys(h);
+    return ids.reduce(function (n, id) { return n + (isObject(h[id]) ? Object.keys(h[id]).length : 0); }, 0);
+  }
+
+  // 출제 기록 지우기 (설정, S1 4장): 레슨 하나 또는 모든 레슨(lessonId null). 점수·⭐·오답·기록·카드 본 날은 그대로
+  function resetHistory(data, studentId, lessonId) {
+    var s = state(data, studentId);
+    if (lessonId) delete s.history[lessonId];
+    else s.history = {};
+  }
+
+  // 기록 하나 (id로). 없으면 null
+  function findAttempt(data, attemptId) {
+    var list = data && Array.isArray(data.attempts) ? data.attempts : [];
+    for (var i = 0; i < list.length; i++) {
+      if (isObject(list[i]) && list[i].kind === "science" && list[i].id === attemptId) return list[i];
+    }
+    return null;
+  }
+
   // 개념카드를 끝까지 봤는지 (S3 5장: 처음 한 번은 카드부터 보게)
   function cardsSeen(data, studentId, lessonId) {
     return typeof peek(data, studentId).cardsSeen[lessonId] === "string";
@@ -224,6 +356,17 @@ var ScienceQuiz = (function () {
 
   return {
     PASS_SCORE: PASS_SCORE,
+    RETRY_MAX: RETRY_MAX,
+    toAttempt: toAttempt,
+    record: record,
+    wrongOf: wrongOf,
+    buildRetry: buildRetry,
+    scoresOf: scoresOf,
+    bestScore: bestScore,
+    passed: passed,
+    shownCount: shownCount,
+    resetHistory: resetHistory,
+    findAttempt: findAttempt,
     TYPES: TYPES,
     TYPE_LABEL: TYPE_LABEL,
     CIRCLED: CIRCLED,

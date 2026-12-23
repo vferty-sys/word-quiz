@@ -7,14 +7,16 @@
 //   고난이도 틀린 문제(U6, 08 문서 11장)는 같은 단원 칸 안에 "고난이도 틀린 문제"로 따로 모으고 [고난이도 오답 다시 풀기]도 따로
 //   종합 시험 틀린 문제(U8, 08 문서 13장)도 그 문제의 단원 칸 안에 "종합 틀린 문제"로 따로 모으고 [종합 오답 다시 풀기]도 따로
 // 오답 졸업(U15, 02 문서 "오답 졸업"): 졸업한 단어는 표에서 빠지고(틀린 횟수는 졸업 뒤부터), 단어 칸 위에 "오답에서 졸업한 단어 N개"
-// params = { tab: "word" | "grammar", checked(단어 칸: 체크해 둘 영어 목록) }
+// [과학] 탭 (SC5, docs/science/S4 5장): 레슨마다 틀린 문제(오답 목록)와 정답·해설, [오답 다시 풀기 (최대 10문제)]
+//   맞히면 오답 목록에서 빠진다(오답 졸업). 출제 기록은 바꾸지 않는다 (js/science-quiz.js)
+// params = { tab: "word" | "grammar" | "science", checked(단어 칸: 체크해 둘 영어 목록) }
 
 Screens.wrongNote = (function () {
   var FIRST_CHECKED = 50; // 처음 체크해 두는 개수 (한 단어장 권장 개수)
   var MIN_WORDS = 5;      // 단어장 최소 단어 수 (Rules.countCheck와 같음)
   var MAX_WORDS = 100;    // 단어장 최대 단어 수 (Rules.countCheck와 같음)
   var HEADERS = ["고르기", "영어", "뜻", "틀린 횟수", "마지막 틀린 날"];
-  var TABS = [{ id: "word", label: "단어" }, { id: "grammar", label: "문법·영작" }];
+  var TABS = [{ id: "word", label: "단어" }, { id: "grammar", label: "문법·영작" }, { id: "science", label: "과학" }];
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -98,6 +100,73 @@ Screens.wrongNote = (function () {
     return list;
   }
 
+  // 레슨마다 과학 오답 목록의 문제 (SC5). 남는 문제가 없는 레슨은 뺀다
+  // 예: 견본 레슨 오답 ["…-mc04", "…-ox02"] → [{ lesson: 견본, questions: [mc04, ox02] }]
+  function scienceGroups() {
+    var studentId = App.data.currentStudentId;
+    var groups = [];
+    Science.openLessons().forEach(function (l) {
+      var questions = ScienceQuiz.wrongOf(App.data, studentId, l.id);
+      if (questions.length > 0) groups.push({ lesson: l, questions: questions });
+    });
+    return groups;
+  }
+
+  // [과학] 칸: 틀린 문제가 있는 레슨마다 이름 · 틀린 문제 수 · [오답 다시 풀기] · 틀린 문제와 정답·해설
+  function renderScience(screen, groups) {
+    if (groups.length === 0) {
+      screen.appendChild(el("p", "empty", "아직 틀린 과학 문제가 없어요"));
+      return;
+    }
+    screen.appendChild(el("p", "hint", "과학 시험에서 틀린 문제가 레슨별로 모여요. [오답 다시 풀기]에서 맞히면 여기서 지워져요."));
+    var area = el("div", "wrong-units");
+    area.id = "science-wrong-lessons";
+    groups.forEach(function (g) {
+      var section = el("section", "wrong-unit");
+      section.setAttribute("data-lesson", g.lesson.id);
+      var head = el("div", "wrong-unit-head");
+      head.appendChild(el("h2", "", Science.lessonLabel(g.lesson.id)));
+      head.appendChild(el("span", "wrong-unit-count", "틀린 문제 " + g.questions.length + "개"));
+      var retryBtn = el("button", "btn btn-primary btn-science-retry",
+        "오답 다시 풀기 (" + Math.min(g.questions.length, ScienceQuiz.RETRY_MAX) + "문제)");
+      retryBtn.addEventListener("click", function () {
+        App.go("scienceTest", { lessonId: g.lesson.id, retry: true, from: "wrongNote" });
+      });
+      head.appendChild(retryBtn);
+      section.appendChild(head);
+      var list = el("ol", "review-list science-wrong-questions");
+      g.questions.forEach(function (q) {
+        // 오답노트에서는 보기를 문제은행 순서 그대로 보여 준다 (섞지 않는다)
+        var item = q.type === "mc" ? { question: q, options: q.options.slice(), answer: q.answer } : { question: q };
+        var li = el("li", "review-item review-wrong");
+        li.setAttribute("data-question", q.id);
+        var top = el("div", "review-head");
+        top.appendChild(el("span", "review-type", ScienceQuiz.TYPE_LABEL[q.type] || ""));
+        if (q.star === true) top.appendChild(el("span", "sq-star-badge", "⭐ 시험 단골"));
+        li.appendChild(top);
+        li.appendChild(Screens.scienceTest.questionView(q, false));
+        if (q.type === "mc") {
+          var opts = el("ol", "sq-review-options");
+          q.options.forEach(function (o, k) {
+            opts.appendChild(el("li", "sq-review-option" + (k === q.answer ? " is-answer" : ""), ScienceQuiz.CIRCLED[k] + " " + o));
+          });
+          li.appendChild(opts);
+        }
+        li.appendChild(el("p", "review-answer", "정답: " + ScienceQuiz.answerText(item)));
+        if (q.explanation) {
+          var ex = el("p", "review-explain");
+          ex.appendChild(document.createTextNode("해설: "));
+          Screens.scienceCards.appendMarked(ex, q.explanation);
+          li.appendChild(ex);
+        }
+        list.appendChild(li);
+      });
+      section.appendChild(list);
+      area.appendChild(section);
+    });
+    screen.appendChild(area);
+  }
+
   // 아직 판정하지 않은 채점 보류 문제 수 (모든 문법 기록). 예: 보류 2개 시험 + 보류 1개 시험 → 3
   function pendingTotal() {
     return Records.grammarList(App.data).reduce(function (n, r) { return n + (r.pending || 0); }, 0);
@@ -164,15 +233,26 @@ Screens.wrongNote = (function () {
     container.appendChild(screen);
 
     var entries = Records.wrongNote(App.data);
-    if (Screens.records.hasGrammar()) {
-      var groups = grammarGroups();
+    var withGrammar = Screens.records.hasGrammar();
+    var withScience = Screens.records.hasScience();
+    if (withGrammar || withScience) {
+      var groups = withGrammar ? grammarGroups() : [];
       var grammarCount = questionCount(groups);
-      // 탭을 정하지 않고 열면(홈 [오답노트]) 틀린 단어가 없고 틀린 문법 문제가 있을 때 [문법·영작]부터
-      var tab = Screens.records.pickTab(opts.tab, entries.length, grammarCount);
-      var tabs = [{ id: "word", label: TABS[0].label, count: entries.length }, { id: "grammar", label: TABS[1].label, count: grammarCount }];
+      var sGroups = withScience ? scienceGroups() : [];
+      var scienceCount = sGroups.reduce(function (n, g) { return n + g.questions.length; }, 0);
+      // 탭을 정하지 않고 열면(홈 [오답노트]) 틀린 단어가 없을 때 틀린 문제가 있는 칸부터 ([문법·영작] → [과학])
+      var tab = Screens.records.pickTab(opts.tab, entries.length, grammarCount, scienceCount);
+      if ((tab === "grammar" && !withGrammar) || (tab === "science" && !withScience)) tab = "word";
+      var tabs = [{ id: "word", label: TABS[0].label, count: entries.length }];
+      if (withGrammar) tabs.push({ id: "grammar", label: TABS[1].label, count: grammarCount });
+      if (withScience) tabs.push({ id: "science", label: TABS[2].label, count: scienceCount });
       screen.appendChild(Screens.records.tabBar("wrong-tabs", tabs, tab, function (t) { App.go("wrongNote", { tab: t }); }));
       if (tab === "grammar") {
         renderGrammar(screen, groups);
+        return;
+      }
+      if (tab === "science") {
+        renderScience(screen, sGroups);
         return;
       }
     }

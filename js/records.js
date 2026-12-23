@@ -1,6 +1,7 @@
 // records.js — 기록(S10)·오답노트(S11) 계산 (docs/05_DATA_SCREENS.md 2장 Attempt, 3장 S10·S11)
 // 화면과 따로, 저장된 시도 기록(data.attempts)에서 목록을 만든다.
 // 문법 기록(kind "grammar", U4)은 단어 기록 목록에 넣지 않고 grammarList로 따로 만든다
+// 과학 기록(kind "science", SC5)도 단어 기록 목록에 넣지 않고 scienceList로 따로 만든다
 
 var Records = (function () {
   // 단계 이름 (단어시험)
@@ -11,9 +12,9 @@ var Records = (function () {
 
   // 기록 화면 [단어] 칸에 보이는 시도인지. 옛 백백시험 기록(mode "baekbaek")은 지우지 않고 저장해 두지만(백업 파일에도 남는다)
   // 기록 화면에는 보이지 않는다 (2026-12-18 사용자 결정, U1). 문법 기록은 [문법] 칸에 따로 보인다 (U4)
-  // 예: { mode: "word" } → true, { mode: "baekbaek" } → false, { kind: "grammar" } → false
+  // 예: { mode: "word" } → true, { mode: "baekbaek" } → false, { kind: "grammar" } → false, { kind: "science" } → false
   function shown(a) {
-    return a.mode !== "baekbaek" && a.kind !== "grammar";
+    return a.mode !== "baekbaek" && a.kind !== "grammar" && a.kind !== "science";
   }
 
   function two(n) {
@@ -157,6 +158,36 @@ var Records = (function () {
           judged: a.items.filter(function (it) { return !!it && !!it.judged; }).length,
           aiAccepted: a.items.filter(function (it) { return !!it && it.ai === "accepted"; }).length,
           aiRejected: a.items.filter(function (it) { return !!it && it.ai === "rejected"; }).length
+        };
+      });
+  }
+
+  // ===== 과학 기록 (SC5) =====
+
+  // 과학 기록 목록. 최근(endedAt)이 먼저 (끝난 시각이 같으면 나중에 저장한 것이 위로)
+  // Row = { attempt, when, lessonName, kindLabel, resultLabel, passed, score }
+  // 예: 견본 레슨 5문제 다 맞힘 → { lessonName: "Ⅰ-1 ① 순물질과 혼합물, 녹는점과 끓는점", kindLabel: "시험",
+  //     resultLabel: "통과 ⭐", passed: true, score: "100점 (5 / 5)" }
+  //     오답 다시 풀기 3문제 중 2개 → { kindLabel: "오답 다시 풀기", resultLabel: "끝", passed: false, score: "2 / 3" }
+  function scienceList(data) {
+    return data.attempts
+      .filter(function (a) { return !!a && a.kind === "science" && Array.isArray(a.items); })
+      .map(function (a, i) { return { a: a, i: i }; })
+      .sort(function (x, y) {
+        if (x.a.endedAt === y.a.endedAt) return y.i - x.i;
+        return x.a.endedAt < y.a.endedAt ? 1 : -1;
+      })
+      .map(function (x) {
+        var a = x.a;
+        var retry = !!a.retry;
+        return {
+          attempt: a,
+          when: dateLabel(a.endedAt),
+          lessonName: typeof Science !== "undefined" ? Science.lessonLabel(a.lessonId) : "과학 " + a.lessonId,
+          kindLabel: retry ? "오답 다시 풀기" : "시험",
+          resultLabel: retry ? "끝" : a.result === "pass" ? "통과 ⭐" : "실패",
+          passed: !retry && a.result === "pass",
+          score: retry ? a.correct + " / " + a.total : a.score + "점 (" + a.correct + " / " + a.total + ")"
         };
       });
   }
@@ -307,6 +338,7 @@ var Records = (function () {
     list: list,
     bookOptions: bookOptions,
     grammarList: grammarList,
+    scienceList: scienceList,
     wrongNote: wrongNote,
     graduatedCount: graduatedCount,
     graduate: graduate,

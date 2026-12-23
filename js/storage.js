@@ -15,8 +15,10 @@ var AppStorage = (function () {
   //    목표 칸·선물 목록·하루 한도(settings.rewardGoal·rewardPrizes·rewardDailyLimit, U17)를 더했다 (2026-12-22). 옛 자료(1~6)는 빈 칸을 채운다
   //    (U17 수정) 기록(Attempt)에 reward(그 시험으로 채운 칸)를 남긴다. 없는 옛 기록도 그대로 읽는다 (js/rewards.js)
   // 8: 과학 칸(science)을 더했다 (SC4, 2026-12-23): 학생마다 출제 기록(history)·개념카드를 끝까지 본 날(cardsSeen).
-  //    옛 자료(1~7)는 빈 칸 {}을 채운다. 점수·오답 목록은 SC5에서 같은 칸 안에 더한다 (docs/science/S1 5장)
-  var VERSION = 8;
+  //    옛 자료(1~7)는 빈 칸 {}을 채운다 (docs/science/S1 5장)
+  // 9: 과학 점수·오답(science[학생].scores·wrong)과 과학 시험 기록(attempts의 kind "science")을 더했다 (SC5, 2026-12-23).
+  //    옛 자료(1~8)는 바꿀 모양이 없고(빈 칸은 처음 쓸 때 만든다) 안내만 한 번. 예전 앱이 과학 기록을 단어 기록으로 잘못 읽지 않게 올린다
+  var VERSION = 9;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -59,8 +61,9 @@ var AppStorage = (function () {
       graduated: {},
       // 진행도·선물: { [학생 id]: { points, boxes, total, prizes } } (U17, 05 문서 2장. 계산은 js/rewards.js)
       rewards: {},
-      // 과학: { [학생 id]: { history: { [레슨 id]: { [문제 id]: { lastShown, shownCount } } }, cardsSeen: { [레슨 id]: 시각 } }
-      // (SC4, docs/science/S1 5장. 계산은 js/science-quiz.js)
+      // 과학: { [학생 id]: { history: { [레슨 id]: { [문제 id]: { lastShown, shownCount } } }, scores: { [레슨 id]: [{ at, score, attemptId }] },
+      //                     wrong: { [레슨 id]: [문제 id] }, cardsSeen: { [레슨 id]: 시각 } }
+      // (SC4·SC5, docs/science/S1 5장. 계산은 js/science-quiz.js)
       science: {}
     };
   }
@@ -73,7 +76,7 @@ var AppStorage = (function () {
   // final: 문법 종합 시험이 생겼다 (U8, version 3·4 → 5. version 1·2 자료는 grammar 안내가 대신한다)
   // special: 오답 시험·전체 랜덤 시험이 생겼다 (U14, version 1~5 → 6)
   // graduated: 오답 졸업이 생겼다 (U15, version 1~6 → 7)
-  // science: 과학 레슨 시험이 생겼다 (SC4, version 1~7 → 8)
+  // science: 과학 레슨 시험·기록·오답노트가 생겼다 (SC4·SC5, version 1~8 → 9)
   function newReport() {
     return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false, special: false, graduated: false,
       science: false };
@@ -138,7 +141,7 @@ var AppStorage = (function () {
     if (!(oldVersion >= 7)) r.graduated = true;
     // 과학 (SC4): 모양이 틀리면(생기면 안 됨) 빈 칸으로. 학생별 안쪽 칸은 js/science-quiz.js가 읽을 때 다듬는다 (안내 한 번)
     if (!isObject(data.science)) data.science = {};
-    if (!(oldVersion >= 8)) r.science = true;
+    if (!(oldVersion >= 9)) r.science = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
     });
@@ -341,9 +344,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~8 파일을 모두 받는다 (05 문서 2장)
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~9 파일을 모두 받는다 (05 문서 2장)
   // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, final: false, special: false, graduated: false, rawBefore: null }, 아니면 null
-  // 예: "{" → corrupt, { version: 9 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 예: "{" → corrupt, { version: 10 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
@@ -380,7 +383,7 @@ var AppStorage = (function () {
     });
     var attemptsOk = data.attempts.every(function (a) {
       return isObject(a) && isDateText(a.endedAt) && (a.wrongItems === undefined || Array.isArray(a.wrongItems)) &&
-        (a.kind !== "grammar" || Array.isArray(a.items));
+        ((a.kind !== "grammar" && a.kind !== "science") || Array.isArray(a.items));
     });
     var studentsOk = data.students === undefined || data.students.every(isObject);
     var backupDateOk = data.lastBackupAt === undefined || data.lastBackupAt === null || isDateText(data.lastBackupAt);

@@ -149,6 +149,25 @@ var Science = (function () {
     return "";
   }
 
+  // 레슨을 짧게 부르는 이름 (기록·오답노트·설정, SC5). 예: 견본 → "Ⅰ-1 ① 순물질과 혼합물, 녹는점과 끓는점"
+  //   목차에 없는 id → "과학 레슨 (id)"
+  function lessonLabel(id) {
+    var f = findLesson(id);
+    if (!f) return "과학 레슨 (" + id + ")";
+    return unitRoman(f.unit) + "-" + chapterNumber(f.unit, f.chapter) + " " + lessonMark(f.chapter, f.lesson) + " " + f.lesson.title;
+  }
+
+  // 열린 레슨 모두 (목차 순서). 예: 지금 → [견본 레슨 1개]
+  function openLessons() {
+    var out = [];
+    units().forEach(function (u) {
+      chapters(u).forEach(function (c) {
+        lessons(c).forEach(function (l) { if (isOpen(l)) out.push(l); });
+      });
+    });
+    return out;
+  }
+
   // 묶음 파일 안의 레슨 자료 (카드·문제). 없으면 null
   function lessonData(id) {
     var b = bank();
@@ -301,6 +320,8 @@ var Science = (function () {
     chapterLabel: chapterLabel,
     chapterPages: chapterPages,
     lessonMark: lessonMark,
+    lessonLabel: lessonLabel,
+    openLessons: openLessons,
     lessonData: lessonData,
     isOpen: isOpen,
     lessonNote: lessonNote,
