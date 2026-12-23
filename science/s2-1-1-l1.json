@@ -309,7 +309,7 @@
     {
       "id": "s2-1-1-l1-mc05",
       "type": "mc",
-      "instruction": "그림은 액체 A, B, C를 같은 세기의 불꽃으로 가열할 때의 온도 변화예요. B의 평평한 구간이 A보다 긴 까닭을 고르세요.",
+      "instruction": "그림은 액체 A, B, C를 같은 세기의 불꽃으로 가열할 때의 온도 변화예요. B의 평평한 구간이 A보다 긴 까닭을 고르세요. (단, A와 B는 같은 물질이다.)",
       "text": "",
       "options": [
         "B의 양이 A보다 많아서",
@@ -479,7 +479,7 @@
     }
   ],
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 견본. Gemini·GPT 과학 내용 검토 전."
+    "status": "reviewed",
+    "note": "Gemini·GPT 검토 (2026-12-23). 부모님 결정으로 mc05 지시문에 'A와 B는 같은 물질' 조건을 더함."
   }
 }

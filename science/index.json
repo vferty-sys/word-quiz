@@ -52,14 +52,14 @@
               "order": 2,
               "title": "밀도",
               "file": "s2-1-1-l2.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-1-1-l3",
               "order": 3,
               "title": "용해도",
               "file": "s2-1-1-l3.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         },
