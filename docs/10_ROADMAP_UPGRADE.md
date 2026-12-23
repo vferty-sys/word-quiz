@@ -313,3 +313,4 @@
 - `tools/build_science_data.py`: 문법 묶음 도구와 같은 방식. `python3 tools/build_science_data.py`로 `js/science-data.js`를 만들고, `--check`는 확인만 한다. 목차에서 status가 `ready`인 레슨만 묶는다 (검토 전 레슨이 웹에 올라가지 않게). 카드 블록 종류, 문제 종류·보기 5개·정답 번호, cardRef, 그림 파일이 있는지를 확인하고, 틀리면 알려 주고 만들지 않는다
 - `index.html`이 `js/science-data.js`를 `<script>`로 읽는다 (서비스 워커도 이 파일을 받아 둔다). 아직 화면은 바뀌지 않는다 (SC2부터)
 - 확인: PC 파일(file://)·웹 주소 모양(http)에서 `window.SCIENCE_BANK`에 목차와 견본 레슨이 들어 있다. 일부러 틀린 자료(정답 번호·cardRef·그림 파일)를 넣으면 묶지 않고 멈춘다. 회귀 시험
+- 웹 사이트(gh-pages)에 올렸다 (2026-12-23 부모님 허락). 웹 주소에서도 `SCIENCE_BANK`에 목차(8·19·51)와 견본 레슨이 들어 있고 그림 6개가 열리며, 서비스 워커가 `js/science-data.js`를 받아 둔다. 기존 기능 확인(팁 10, 기본 기능 18, 선물 칸 59, 동명사 단원 21, 휴대폰·태블릿·앱 설치 21)도 모두 통과했다. 다음: 부모님 확인 → ✅ → SC2
