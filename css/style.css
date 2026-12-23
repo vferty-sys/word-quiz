@@ -5609,15 +5609,21 @@ h3 {
 .sci-card.fs-xlarge {
   --sci-fs: 31px;
 }
+/* 카드 머리는 얇게 한 줄로: 카드 2 / 4 · 제목 ⭐ 시험 단골 …… 글자 [보통][크게][아주 크게] (2026-12-23 부모님 요청 "헤드 부분을 조금 더 줄여") */
 .sci-card-head {
-  padding: 26px 48px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  padding: 12px 48px 10px;
   border-bottom: 1px solid var(--color-border);
 }
 .sci-card-pos {
-  margin: 0 0 6px;
-  font-size: 20px;
+  margin: 0;
+  font-size: 17px;
   font-weight: 600;
   color: var(--color-muted);
+  white-space: nowrap;
 }
 .sci-card-title-row {
   display: flex;
@@ -5625,9 +5631,13 @@ h3 {
   align-items: center;
   gap: 10px 14px;
 }
+.sci-card-head .sci-card-title-row {
+  flex: 1 1 auto;
+  min-width: 0;
+}
 .sci-card-title {
   margin: 0;
-  font-size: 40px;
+  font-size: 32px;
   line-height: 1.25;
 }
 .sci-card-stars {
@@ -5920,9 +5930,9 @@ h3 {
 }
 .sci-card .sci-font-btn {
   margin: 0;
-  min-height: 44px;
-  padding: 6px 16px;
-  font-size: 19px;
+  min-height: 40px;
+  padding: 4px 14px;
+  font-size: 18px;
   font-weight: 700;
 }
 .sci-card .sci-font-btn.on {
@@ -6024,10 +6034,10 @@ h3 {
     --sci-fs: 25px;
   }
   .sci-card-head {
-    padding: 16px 18px 12px;
+    padding: 10px 16px 10px;
   }
   .sci-card-title {
-    font-size: 28px;
+    font-size: 24px;
   }
   .sci-card-body {
     padding: 18px 18px 24px;
@@ -6041,13 +6051,48 @@ h3 {
   .sci-card .sci-formula-text {
     font-size: calc(var(--sci-fs) * 1.25);
   }
+  /* 휴대폰 카드 머리: 첫 줄 "카드 2 / 4 …… 글자 [보통][크게][아주 크게]", 둘째 줄 제목 ⭐ 시험 단골 */
+  .sci-card-head {
+    gap: 6px 10px;
+  }
+  .sci-card-head .sci-card-title-row {
+    display: contents;
+  }
+  .sci-card-pos {
+    order: 1;
+    font-size: 15px;
+  }
   .sci-font-size {
+    order: 2;
+    gap: 4px;
+    margin-left: auto;
+  }
+  .sci-card-head::after {
+    content: "";
+    order: 3;
     flex-basis: 100%;
-    margin-left: 0;
+    height: 0;
+  }
+  .sci-card-title,
+  .sci-card-stars,
+  .sci-card-ribbon {
+    order: 4;
+  }
+  .sci-card-stars {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  .sci-card-ribbon {
+    padding: 2px 10px;
+    font-size: 14px;
+  }
+  .sci-font-size-label {
+    font-size: 15px;
   }
   .sci-card .sci-font-btn {
-    padding: 6px 12px;
-    font-size: 18px;
+    min-height: 38px;
+    padding: 2px 10px;
+    font-size: 16px;
   }
   .sci-table th,
   .sci-table td {
