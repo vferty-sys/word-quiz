@@ -260,4 +260,5 @@
 - 30단원 개념 카드에 `concept.tips` 81줄 (단원마다 2~3줄, 한 줄 80자 안쪽). 내용과 화면은 `docs/08_MODE_GRAMMAR.md` 18장, 파일 형식은 `grammar/README.md`
 - 코드: `js/grammar.js` conceptOf에 tips, `js/screens/grammar-unit.js` 팁 상자(예문 앞), `css/style.css` `.concept-tips`, 묶기 도구 검사
 - 확인: 30단원 모두 팁 상자가 예문 앞에 나오고, 글자 20px 이상, 화면 글이 문제은행과 같고, PC(1366)·휴대폰(390)에서 옆으로 넘치지 않음 — PC 파일·http 모두 통과
+- 같이 한 것 (2026-12-23 부모님 "넣어줘"): 중2 2단원 개념 카드 표에 동사 17개를 더했다 (to부정사만 10, 동명사만 5, 둘 다 2). 표 아래에 뜻 두 줄. 문제는 그대로 (`docs/08_MODE_GRAMMAR.md` 16장)
 - 다음: Gemini·GPT 검토 → 부모님이 고칠 것 정하기 → 웹 사이트에 올리기

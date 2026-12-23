@@ -334,6 +334,11 @@ AppData.grammar[studentId].advanced = { history: {...}, scores: {...}, wrong: {.
 
 **부모님이 정한 것 (2026-12-21):**
 - 더할 동사: 뜻이 달라지는 **forget·try**, 동명사만 쓰는 **quit·suggest·consider**, to부정사만 쓰는 **expect·agree·refuse**. regret·put off 같은 더 어려운 동사는 넣지 않는다.
+  - **2026-12-23 부모님 결정 (U19 중):** 부모님이 가져온 "목적어 형태별 동사 정리" 표에 있는 동사 17개를 **개념 카드 표에만** 더했다. 문제는 그대로다.
+    - to부정사만: wish, intend, choose, offer, pretend, manage, fail, afford, hesitate, prepare
+    - 동명사만: put off, postpone, delay, deny, resist
+    - 둘 다 (뜻이 같음): prefer, continue
+    - 표 아래 규칙 줄에 이 동사들의 뜻 두 줄을 더했다 (예: manage 간신히 ~해내다, afford ~할 여유가 있다).
 - 개념 카드: [헷갈리는 것] 표에 위 동사를 더하고, forget·try의 뜻 차이를 stop·remember처럼 적는다. 예문 수는 그대로다 (15장).
 - 기본 문제: 지금 50문제는 그대로 두고 **10문제를 더해 60문제**로 한다 (객관식 36 · 주관식 12 · 영작 12). 시험 한 번은 그대로 10문제(6·2·2)이고, 같은 문제가 다시 나오기까지 6번이 된다.
 - 고난이도: **4문제를 더해 24문제**로 한다 (객관식 14 · 주관식 5 · 영작 5). 시험 한 번은 그대로 10문제.

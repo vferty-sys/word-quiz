@@ -34,15 +34,15 @@
           "rows": [
             [
               "동명사만",
-              "enjoy, finish, mind, give up\nkeep, avoid, practice\nquit, suggest, consider"
+              "enjoy, finish, mind, give up\nkeep, avoid, practice\nquit, suggest, consider\nput off, postpone, delay\ndeny, resist"
             ],
             [
               "to부정사만",
-              "want, hope, plan, decide, promise\nexpect, agree, refuse"
+              "want, hope, plan, decide, promise\nexpect, agree, refuse, wish\nintend, choose, offer, pretend\nmanage, fail, afford\nhesitate, prepare"
             ],
             [
               "둘 다 (뜻이 같음)",
-              "like, love, hate, start, begin\n(I like to swim. = I like swimming.)"
+              "like, love, hate, start, begin\nprefer, continue\n(I like to swim. = I like swimming.)"
             ],
             [
               "둘 다 (뜻이 달라짐)",
@@ -54,7 +54,9 @@
           "stop -ing(~하던 것을 멈추다) / stop to + 동사원형(~하려고 멈추다)",
           "remember -ing(~했던 것을 기억하다) / remember to + 동사원형(~할 것을 기억하다)",
           "forget -ing(~했던 것을 잊다) / forget to + 동사원형(~할 것을 잊다)",
-          "try -ing(시험 삼아 ~해 보다) / try to + 동사원형(~하려고 애쓰다)"
+          "try -ing(시험 삼아 ~해 보다) / try to + 동사원형(~하려고 애쓰다)",
+          "뜻: wish 바라다 · intend 의도하다 · choose 선택하다 · offer ~하겠다고 하다 · pretend ~인 척하다 · manage 간신히 ~해내다 · fail ~하지 못하다 · afford ~할 여유가 있다 · hesitate 망설이다 · prepare 준비하다",
+          "뜻: put off · postpone · delay 미루다 · deny 부인하다 · resist 참다 · prefer 더 좋아하다 · continue 계속하다"
         ],
         "mistakes": [
           {
