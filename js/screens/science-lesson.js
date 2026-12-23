@@ -1,8 +1,9 @@
-// 과학 레슨 화면 (S22, SC2·SC3) — docs/science/S1 3장, S3 5장
+// 과학 레슨 화면 (S22, SC2·SC3·SC4) — docs/science/S1 3장, S3 5장
 // 과학 단원 화면에서 열린 레슨을 누르면 연다: 위에 [Ⅰ단원으로] [과학 다락방], 레슨 이름, 어느 단원인지, 이 레슨에서 할 일
-// [개념카드 보기]를 누르면 개념카드 화면(S23)으로 간다 (SC3). 레슨 시험(SC4)은 아직 "곧 열려요" 안내
+// [개념카드 보기] → 개념카드 화면(S23). 카드 마지막 장의 [시험 시작] → 레슨 시험(S24)
+// 처음에는 카드부터 보게 하고, 카드를 한 번 끝까지 본 뒤(cardsSeen)에는 [바로 시험]도 보인다 (S3 5장)
 // 준비 중인 레슨이면 "아직 준비 중이에요"
-// params = { lessonId, cardsDone }  cardsDone: 개념카드 마지막 장에서 [다 봤어요]로 돌아왔을 때 true
+// params = { lessonId }
 
 Screens.scienceLesson = (function () {
   function el(tag, className, text) {
@@ -52,21 +53,34 @@ Screens.scienceLesson = (function () {
       box.appendChild(el("p", "science-lesson-plan", Science.lessonNote(found.lesson)));
       box.appendChild(el("p", "science-lesson-how", "개념카드를 한 장씩 넘겨 보고, 바로 짧은 시험을 봐요"));
       var cardCount = Science.cards(found.lesson.id).length;
-      if (params.cardsDone) {
-        var done = el("p", "notice science-cards-done", "개념카드 " + cardCount + "장을 끝까지 봤어요!");
-        done.id = "science-cards-done";
-        box.appendChild(done);
-      }
-      var start = el("button", "btn btn-primary btn-science-cards", "개념카드 보기 (" + cardCount + "장)");
+      var testCount = ScienceQuiz.testSize(found.lesson.id);
+      var seen = ScienceQuiz.cardsSeen(App.data, App.data.currentStudentId, found.lesson.id) || cardCount === 0;
+      var actions = el("div", "science-lesson-actions");
+      var start = el("button", "btn " + (seen && testCount > 0 ? "" : "btn-primary ") + "btn-science-cards", "개념카드 보기 (" + cardCount + "장)");
       start.id = "btn-science-cards";
       start.disabled = cardCount === 0;
       start.addEventListener("click", function () {
         App.go("scienceCards", { lessonId: found.lesson.id });
       });
-      box.appendChild(start);
-      var soon = el("p", "notice science-soon", "레슨 시험은 곧 열려요 (준비 중)");
-      soon.id = "science-soon";
-      box.appendChild(soon);
+      actions.appendChild(start);
+      if (seen && testCount > 0) {
+        var test = el("button", "btn btn-primary btn-science-test", "바로 시험 (" + testCount + "문제)");
+        test.id = "btn-science-test";
+        test.addEventListener("click", function () {
+          App.go("scienceTest", { lessonId: found.lesson.id });
+        });
+        actions.appendChild(test);
+      }
+      box.appendChild(actions);
+      if (testCount === 0) {
+        var none = el("p", "notice science-soon", "이 레슨은 아직 시험 문제가 없어요");
+        none.id = "science-soon";
+        box.appendChild(none);
+      } else if (!seen) {
+        var first = el("p", "science-first", "처음에는 개념카드를 끝까지 보고 시험을 봐요. 마지막 카드에서 [시험 시작]을 눌러요");
+        first.id = "science-first";
+        box.appendChild(first);
+      }
     } else {
       var wait = el("p", "notice science-soon", "이 레슨은 아직 준비 중이에요");
       wait.id = "science-soon";

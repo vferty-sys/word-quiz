@@ -822,6 +822,7 @@ Screens.home = {
   //            final(U8 문법 종합 시험이 생김, version 3·4 자료를 바꿀 때만),
   //            special(U14 오답 시험·전체 랜덤 시험이 생김, version 1~5 자료를 바꿀 때만),
   //            graduated(U15 오답 졸업이 생김, version 1~6 자료를 바꿀 때만),
+  //            science(SC4 과학 레슨 시험이 생김, version 1~7 자료를 바꿀 때만),
   //            rawBefore(바꾸기 전 저장 원문, 백업 파일을 가져온 경우 null) }
   // [바꾸기 전 자료 백업 받기]: 바꾸기 전 원문을 백업 파일로 내려받는다 (rawBefore가 있을 때만)
   // [알겠어요]: 바꾼 자료를 저장하고 안내를 닫는다
@@ -889,8 +890,14 @@ Screens.home = {
         "과 상자와 시험 버튼의 🎁 숫자가 받을 수 있는 칸이에요. " +
         "상자를 열면 캡슐 뽑기로 부모님이 [설정]에서 적은 선물 가운데 하나가 나와요.");
     }
-    // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업)는 끝에 한 번만
-    if (notice.grammar || notice.advanced || notice.final || notice.special || notice.graduated) {
+    // SC4 (version 1~7 → 8): 과학 다락방 레슨 시험과 출제 기록
+    if (notice.science) {
+      heading("과학 레슨 시험이 생겼어요");
+      line("과학 다락방에서 레슨 개념카드를 끝까지 보면 짧은 시험을 볼 수 있어요. 같은 문제가 덜 나오게 과학 출제 기록을 저장해요. " +
+        "단어장·문법 점수·진행도·기록은 그대로예요.");
+    }
+    // 저장 모양이 바뀌는 안내(문법·고난이도·종합·오답 시험·오답 졸업·과학)는 끝에 한 번만
+    if (notice.grammar || notice.advanced || notice.final || notice.special || notice.graduated || notice.science) {
       line("저장 방식이 바뀌어서, 이 자료를 한 번 저장하면 예전 앱으로는 열 수 없어요.");
     }
     if (notice.rawBefore) line("혹시 모르니 바꾸기 전 자료를 백업 파일로 받아 두세요.");

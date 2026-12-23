@@ -5911,3 +5911,177 @@ h3 {
     padding: 8px;
   }
 }
+
+/* ===== 과학 레슨 시험·결과 (SC4, docs/science/S4) ===== */
+.science-lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 22px 0 0;
+}
+.science-lesson-actions .btn {
+  margin: 0;
+}
+.btn-science-test {
+  min-width: 260px;
+  font-size: 24px;
+}
+.science-first {
+  margin: 16px 0 0;
+  font-size: 19px;
+  color: var(--color-muted);
+}
+
+.sq-type-mc {
+  background: var(--clay);
+}
+.sq-type-ox {
+  background: #7d9a5a;
+}
+.sq-type-short {
+  background: #6a9bcc;
+}
+
+/* <보기> 상자: ㄱ, ㄴ, ㄷ 줄마다 한 줄 (학교 시험 모양) */
+.sq-statements {
+  max-width: 900px;
+  margin: 14px auto 6px;
+  padding: 12px 22px 14px;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  text-align: left;
+}
+.sq-statements-title {
+  margin: 0 0 6px !important;
+  font-weight: 800;
+  text-align: center;
+  color: var(--color-muted);
+}
+.gq .sq-statement {
+  margin: 4px 0;
+}
+.gq-big .sq-statement {
+  font-size: 26px;
+}
+
+/* 문제 그림 */
+.sq-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 12px auto 4px;
+}
+.sq-figure .sci-figure-btn {
+  max-width: 560px;
+}
+.gq:not(.gq-big) .sq-figure .sci-figure-btn {
+  max-width: 380px;
+}
+
+/* 5지선다 보기: 앞에 ①~⑤ */
+.science-options .btn.option {
+  max-width: 900px;
+  font-size: 26px;
+  text-align: left;
+}
+.science-options.two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 900px;
+  margin: 0 auto;
+}
+.science-options.two-columns .btn.option {
+  max-width: none;
+}
+.sq-num {
+  font-weight: 800;
+}
+
+/* OX: 큰 두 버튼 */
+.science-options.sq-ox {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.btn.option.sq-ox-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  max-width: 42vw;
+  min-height: 170px;
+  margin: 0;
+  text-align: center;
+}
+.sq-ox-mark {
+  font-size: 64px;
+  line-height: 1.1;
+}
+.sq-ox-word {
+  margin-top: 6px;
+  font-size: 24px;
+}
+
+.science-input {
+  max-width: 600px;
+}
+
+/* 결과 */
+.sq-star-badge {
+  padding: 1px 12px;
+  border: 1px solid rgba(255, 213, 74, 0.6);
+  border-radius: 999px;
+  background: rgba(255, 213, 74, 0.14);
+  color: #ffd54a;
+  font-size: 16px;
+  font-weight: 800;
+}
+.sq-review-options {
+  margin: 2px 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.sq-review-option {
+  margin: 2px 0;
+  color: var(--color-muted);
+}
+.sq-review-option.is-answer {
+  color: var(--color-correct);
+  font-weight: 700;
+}
+.sq-review-option.is-given {
+  color: var(--color-wrong);
+  text-decoration: line-through;
+}
+.sq-card-again {
+  margin: 10px 0 0;
+}
+
+@media (max-width: 700px) {
+  .science-lesson-actions .btn {
+    width: 100%;
+    min-width: 0;
+  }
+  .science-options .btn.option {
+    font-size: 22px;
+  }
+  .science-options.two-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .btn.option.sq-ox-btn {
+    width: 44vw;
+    min-height: 130px;
+  }
+  .sq-ox-mark {
+    font-size: 48px;
+  }
+  .gq-big .sq-statement {
+    font-size: 21px;
+  }
+  .sq-statements {
+    padding: 10px 14px 12px;
+  }
+}

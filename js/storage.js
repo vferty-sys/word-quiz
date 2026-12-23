@@ -14,7 +14,9 @@ var AppStorage = (function () {
   // 7: 오답 졸업 칸(graduated, U15), 자동 백업 날짜(settings.autoBackupDay, U16), 진행도·선물 칸(rewards)과
   //    목표 칸·선물 목록·하루 한도(settings.rewardGoal·rewardPrizes·rewardDailyLimit, U17)를 더했다 (2026-12-22). 옛 자료(1~6)는 빈 칸을 채운다
   //    (U17 수정) 기록(Attempt)에 reward(그 시험으로 채운 칸)를 남긴다. 없는 옛 기록도 그대로 읽는다 (js/rewards.js)
-  var VERSION = 7;
+  // 8: 과학 칸(science)을 더했다 (SC4, 2026-12-23): 학생마다 출제 기록(history)·개념카드를 끝까지 본 날(cardsSeen).
+  //    옛 자료(1~7)는 빈 칸 {}을 채운다. 점수·오답 목록은 SC5에서 같은 칸 안에 더한다 (docs/science/S1 5장)
+  var VERSION = 8;
   var CORRUPT_PREFIX = KEY + "_corrupt_";
   var idCounter = 0;
 
@@ -56,7 +58,10 @@ var AppStorage = (function () {
       // 오답 졸업: { [학생 id]: { [영어 소문자]: 졸업한 시각 } } (U15, 02 문서 "오답 졸업". 계산은 js/records.js)
       graduated: {},
       // 진행도·선물: { [학생 id]: { points, boxes, total, prizes } } (U17, 05 문서 2장. 계산은 js/rewards.js)
-      rewards: {}
+      rewards: {},
+      // 과학: { [학생 id]: { history: { [레슨 id]: { [문제 id]: { lastShown, shownCount } } }, cardsSeen: { [레슨 id]: 시각 } }
+      // (SC4, docs/science/S1 5장. 계산은 js/science-quiz.js)
+      science: {}
     };
   }
 
@@ -68,8 +73,10 @@ var AppStorage = (function () {
   // final: 문법 종합 시험이 생겼다 (U8, version 3·4 → 5. version 1·2 자료는 grammar 안내가 대신한다)
   // special: 오답 시험·전체 랜덤 시험이 생겼다 (U14, version 1~5 → 6)
   // graduated: 오답 졸업이 생겼다 (U15, version 1~6 → 7)
+  // science: 과학 레슨 시험이 생겼다 (SC4, version 1~7 → 8)
   function newReport() {
-    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false, special: false, graduated: false };
+    return { converted: [], moved: 0, clash: [], grammar: false, advanced: false, final: false, special: false, graduated: false,
+      science: false };
   }
 
   // 바꾼 것이 있으면 홈 안내에 쓸 { names, moved, clash, grammar, advanced, final, special, graduated, rawBefore(바꾸기 전 원문, 백업 파일을 가져온 경우 null) }, 없으면 null
@@ -83,9 +90,10 @@ var AppStorage = (function () {
     var fin = report.final && !report.grammar && stored;
     var special = report.special && stored;
     var graduated = report.graduated && stored;
-    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced && !fin && !special && !graduated) return null;
+    var science = report.science && stored;
+    if (report.converted.length === 0 && report.moved === 0 && !grammar && !advanced && !fin && !special && !graduated && !science) return null;
     return { names: report.converted, moved: report.moved, clash: report.clash, grammar: grammar, advanced: advanced, final: fin,
-      special: special, graduated: graduated, rawBefore: rawBefore };
+      special: special, graduated: graduated, science: science, rawBefore: rawBefore };
   }
 
   // 옛 자료에서 빠진 필드는 기본값으로 채우고, 옛 모양은 지금 모양(VERSION)으로 바꾼다. 있는 값은 되도록 건드리지 않는다
@@ -100,7 +108,7 @@ var AppStorage = (function () {
     if (data.currentStudentId === undefined) {
       data.currentStudentId = data.students.length > 0 ? data.students[0].id : null;
     }
-    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests", "graduated", "rewards"].forEach(function (k) {
+    ["books", "attempts", "settings", "lastBackupAt", "grammar", "specialTests", "graduated", "rewards", "science"].forEach(function (k) {
       if (data[k] === undefined) data[k] = def[k];
     });
     Object.keys(def.settings).forEach(function (k) {
@@ -128,6 +136,9 @@ var AppStorage = (function () {
     Rewards.normalize(data, isDateText);
     // U15~U17 안내는 한 번에 (홈 안내의 graduated)
     if (!(oldVersion >= 7)) r.graduated = true;
+    // 과학 (SC4): 모양이 틀리면(생기면 안 됨) 빈 칸으로. 학생별 안쪽 칸은 js/science-quiz.js가 읽을 때 다듬는다 (안내 한 번)
+    if (!isObject(data.science)) data.science = {};
+    if (!(oldVersion >= 8)) r.science = true;
     data.books.forEach(function (book) {
       if (normalizeBook(book)) r.converted.push(String(book.name));
     });
@@ -330,9 +341,9 @@ var AppStorage = (function () {
   }
 
   // 백업 파일 글을 읽는다 (가져오기). 결과: { data, problem: null | "corrupt" | "newer", upgrade }
-  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~7 파일을 모두 받는다 (05 문서 2장)
+  // 저장된 자료보다 엄격하게, 단어장마다 words 배열이 있어야 한다. version 1~8 파일을 모두 받는다 (05 문서 2장)
   // upgrade: 옛 파일이라 바꿨으면 홈 안내용 { names, moved, clash, grammar: false, advanced: false, final: false, special: false, graduated: false, rawBefore: null }, 아니면 null
-  // 예: "{" → corrupt, { version: 8 } → newer, { books: [{ id: "b" }] } → corrupt
+  // 예: "{" → corrupt, { version: 9 } → newer, { books: [{ id: "b" }] } → corrupt
   function parseBackup(text) {
     var data = parseJson(text);
     var problem = backupProblem(data);
@@ -354,7 +365,7 @@ var AppStorage = (function () {
   // 백업 파일 자료의 문제 (11단계 검토 반영: 다른 앱의 JSON이나 속이 깨진 파일로 자료를 지우거나, 가져온 뒤 화면이 멈추지 않게)
   // 새 버전 → "newer". version 숫자, books·attempts 배열, 단어(en 글자, meanings 글자 배열), 기록(객체, 시각, wrongItems 배열,
   // 문법 기록이면 items 배열), 학생(객체), 마지막 백업 날짜(없거나 날짜 글), 문법 칸(없거나 객체, U4),
-  // 오답 시험 칸(없거나 객체, U14), 오답 졸업 칸(없거나 객체, U15), 진행도·선물 칸(없거나 객체, U17)이 아니면 → "corrupt"
+  // 오답 시험 칸(없거나 객체, U14), 오답 졸업 칸(없거나 객체, U15), 진행도·선물 칸(없거나 객체, U17), 과학 칸(없거나 객체, SC4)이 아니면 → "corrupt"
   // 예: "{}" → corrupt, { name: "my-app", version: "1.0.0" } → corrupt, attempts [null] → corrupt, grammar [] → corrupt
   function backupProblem(data) {
     if (!isObject(data)) return "corrupt";
@@ -377,7 +388,9 @@ var AppStorage = (function () {
     var specialOk = data.specialTests === undefined || isObject(data.specialTests); // U14
     var graduatedOk = data.graduated === undefined || isObject(data.graduated); // U15
     var rewardsOk = data.rewards === undefined || isObject(data.rewards); // U17
-    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk && graduatedOk && rewardsOk ? null : "corrupt";
+    var scienceOk = data.science === undefined || isObject(data.science); // SC4
+    return booksOk && attemptsOk && studentsOk && backupDateOk && grammarOk && specialOk && graduatedOk && rewardsOk && scienceOk
+      ? null : "corrupt";
   }
 
   // 백업 파일 이름: 그 날의 현지 날짜 (+ 붙일 말)

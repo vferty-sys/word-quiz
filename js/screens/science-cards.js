@@ -3,9 +3,11 @@
 // 위: [레슨으로] · 레슨 이름 · "카드 2 / 4", 카드 제목 + ⭐(0~3), ⭐3이면 "시험 단골" 띠
 // 가운데: 블록 9종류(key·formula·table·figure·photo·tip·mistake·exam·more)를 위에서 아래로. 넘치면 카드 안에서 세로로 넘긴다
 // 그림·사진은 누르면 크게 보기(닫기·Esc·바깥 누르기로 닫음). 출처가 다 없는 사진은 보여 주지 않는다 (S5 3장)
-// 아래: ● ○ ○ ○ 위치 표시. 마지막 카드에서는 [다 봤어요] (레슨 시험은 SC4에서 [시험 시작]으로 바뀐다)
+// 아래: ● ○ ○ ○ 위치 표시. 마지막 카드에서는 [시험 시작] (SC4. 낼 문제가 없는 레슨은 [다 봤어요] → 레슨 화면)
+// 마지막 카드까지 오면 "끝까지 봤다"(cardsSeen)를 저장한다. 그 뒤로는 레슨 화면에서 [바로 시험]도 보인다 (S3 5장)
 // 글은 모두 textContent로 넣는다 (**굵게**·==형광펜==만 strong·mark로 바꾼다, HTML로 넣지 않는다)
-// params = { lessonId, card }  card: 처음 열 카드 id 또는 번호(0부터), 없으면 첫 카드
+// params = { lessonId, card, back }  card: 처음 열 카드 id 또는 번호(0부터), 없으면 첫 카드
+//   back: 결과 화면의 [카드 다시 보기]로 왔을 때 { label, screen, params } — 위 버튼과 마지막 버튼이 그 화면으로 돌아간다
 
 Screens.scienceCards = (function () {
   var SWIPE_MIN = 60; // 이만큼(px) 넘게 좌우로 밀면 카드를 넘긴다
@@ -47,6 +49,9 @@ Screens.scienceCards = (function () {
   }
 
   // ===== 그림 크게 보기 =====
+  // 카드·시험·결과 화면이 같이 쓴다. Esc로 닫기는 여기서 (열려 있을 때만 키를 듣는다)
+
+  var zoomKey = null;
 
   function openZoom(src, alt, caption) {
     closeZoom();
@@ -71,10 +76,20 @@ Screens.scienceCards = (function () {
       if (e.target === overlay) closeZoom();
     });
     document.body.appendChild(overlay);
+    zoomKey = function (e) {
+      if (e.key !== "Escape") return;
+      e.preventDefault();
+      closeZoom();
+    };
+    document.addEventListener("keydown", zoomKey);
     close.focus();
   }
 
   function closeZoom() {
+    if (zoomKey) {
+      document.removeEventListener("keydown", zoomKey);
+      zoomKey = null;
+    }
     var old = document.getElementById("sci-zoom");
     if (old) old.parentNode.removeChild(old);
   }
@@ -217,7 +232,12 @@ Screens.scienceCards = (function () {
     var found = typeof Science !== "undefined" ? Science.findLesson(params.lessonId) : null;
     var list = found && Science.isOpen(found.lesson) ? Science.cards(found.lesson.id) : [];
 
-    if (found) {
+    var back = params.back && params.back.screen ? params.back : null;
+    if (back) {
+      topBar.appendChild(backButton("btn-science-back", back.label || "돌아가기", function () {
+        App.go(back.screen, back.params);
+      }));
+    } else if (found) {
       topBar.appendChild(backButton("btn-science-lesson", "레슨으로", function () {
         App.go("scienceLesson", { lessonId: found.lesson.id });
       }));
@@ -310,14 +330,33 @@ Screens.scienceCards = (function () {
       });
       prev.disabled = index === 0;
       var last = index === list.length - 1;
-      next.textContent = last ? "다 봤어요" : "다음 ▶";
+      next.textContent = last ? lastLabel : "다음 ▶";
       next.className = "btn btn-primary sci-nav-btn" + (last ? " sci-done" : "");
+      if (last) markSeen();
+    }
+
+    // 마지막 카드 버튼: 결과에서 왔으면 그 화면으로, 낼 문제가 있으면 [시험 시작], 없으면 [다 봤어요]
+    var hasTest = ScienceQuiz.testSize(found.lesson.id) > 0;
+    var lastLabel = back ? (back.label || "돌아가기") : hasTest ? "시험 시작" : "다 봤어요";
+    var seenSaved = false;
+
+    // 끝까지 봤다(cardsSeen)를 한 번 저장한다. 저장하지 못해도 카드는 그대로 본다
+    function markSeen() {
+      if (seenSaved || !App.data) return;
+      seenSaved = true;
+      var studentId = App.data.currentStudentId;
+      if (ScienceQuiz.cardsSeen(App.data, studentId, found.lesson.id)) return;
+      App.changeAndSave(function () {
+        ScienceQuiz.markCardsSeen(App.data, studentId, found.lesson.id, new Date().toISOString());
+      });
     }
 
     prev.addEventListener("click", function () { show(index - 1); });
     next.addEventListener("click", function () {
       if (index < list.length - 1) show(index + 1);
-      else App.go("scienceLesson", { lessonId: found.lesson.id, cardsDone: true });
+      else if (back) App.go(back.screen, back.params);
+      else if (hasTest) App.go("scienceTest", { lessonId: found.lesson.id });
+      else App.go("scienceLesson", { lessonId: found.lesson.id });
     });
 
     // 좌우로 밀어서 넘기기 (휴대폰·태블릿). 세로로 더 많이 움직였으면 글 넘기기로 보고 무시한다
@@ -357,5 +396,6 @@ Screens.scienceCards = (function () {
     container.appendChild(screen);
   }
 
-  return { render: render, closeZoom: closeZoom };
+  // 시험·결과 화면도 같은 그림 크게 보기와 굵게·형광펜을 쓴다
+  return { render: render, closeZoom: closeZoom, zoomableImage: zoomableImage, appendMarked: appendMarked };
 })();
