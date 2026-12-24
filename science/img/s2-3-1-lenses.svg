@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 228" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>볼록 렌즈와 오목 렌즈를 지난 빛</title>
+  <path d="M116 44 Q146 114 116 184 Q86 114 116 44 Z" fill="#d7ecfa" stroke="#4a7fa5" stroke-width="2" stroke-linejoin="round" fill-opacity=".8"/>
+  <path d="M16 68 L116 68" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 68.0 L51.5 73.4 L51.5 62.6 Z" fill="#b4500a"/>
+  <path d="M116 68 L233.048 137.028" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 141.6 L230.3 141.7 L235.8 132.4 Z" fill="#2557c2"/>
+  <path d="M16 91 L116 91" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 91.0 L51.5 96.4 L51.5 85.6 Z" fill="#b4500a"/>
+  <path d="M116 91 L232.167 125.255" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 127.8 L230.6 130.4 L233.7 120.1 Z" fill="#2557c2"/>
+  <path d="M16 114 L116 114" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 114.0 L51.5 119.4 L51.5 108.6 Z" fill="#b4500a"/>
+  <path d="M116 114 L231.8 114" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 114.0 L231.8 119.4 L231.8 108.6 Z" fill="#2557c2"/>
+  <path d="M16 137 L116 137" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 137.0 L51.5 142.4 L51.5 131.6 Z" fill="#b4500a"/>
+  <path d="M116 137 L232.167 102.745" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 100.2 L233.7 107.9 L230.6 97.6 Z" fill="#2557c2"/>
+  <path d="M16 160 L116 160" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 160.0 L51.5 165.4 L51.5 154.6 Z" fill="#b4500a"/>
+  <path d="M116 160 L233.048 90.9719" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 86.4 L235.8 95.6 L230.3 86.3 Z" fill="#2557c2"/>
+  <circle cx="194" cy="114" r="4.5" fill="#c23b25"/>
+  <path d="M350 44 H382 Q362 114 382 184 H350 Q370 114 350 44 Z" fill="#d7ecfa" stroke="#4a7fa5" stroke-width="2" stroke-linejoin="round" fill-opacity=".8"/>
+  <path d="M266 68 L366 68" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 68.0 L301.5 73.4 L301.5 62.6 Z" fill="#b4500a"/>
+  <path d="M366 68 L444.048 21.9719" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 17.4 L446.8 26.6 L441.3 17.3 Z" fill="#2557c2"/>
+  <path d="M366 68 L288 114" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 91 L366 91" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 91.0 L301.5 96.4 L301.5 85.6 Z" fill="#b4500a"/>
+  <path d="M366 91 L443.167 68.2455" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 65.7 L444.7 73.4 L441.6 63.1 Z" fill="#2557c2"/>
+  <path d="M366 91 L288 114" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 114 L366 114" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 114.0 L301.5 119.4 L301.5 108.6 Z" fill="#b4500a"/>
+  <path d="M366 114 L442.8 114" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 114.0 L442.8 119.4 L442.8 108.6 Z" fill="#2557c2"/>
+  <path d="M266 137 L366 137" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 137.0 L301.5 142.4 L301.5 131.6 Z" fill="#b4500a"/>
+  <path d="M366 137 L443.167 159.755" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 162.3 L441.6 164.9 L444.7 154.6 Z" fill="#2557c2"/>
+  <path d="M366 137 L288 114" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 160 L366 160" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 160.0 L301.5 165.4 L301.5 154.6 Z" fill="#b4500a"/>
+  <path d="M366 160 L444.048 206.028" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 210.6 L441.3 210.7 L446.8 201.4 Z" fill="#2557c2"/>
+  <path d="M366 160 L288 114" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <text x="116" y="26" font-size="16" fill="#222" font-weight="700" text-anchor="middle">볼록 렌즈</text>
+  <text x="366" y="26" font-size="16" fill="#222" font-weight="700" text-anchor="middle">오목 렌즈</text>
+  <text x="196" y="98" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">초점</text>
+  <text x="116" y="218" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">빛을 모아요</text>
+  <text x="366" y="218" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">빛을 퍼뜨려요</text>
+</svg>

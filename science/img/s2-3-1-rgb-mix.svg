@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 278" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>빛의 삼원색을 합성한 모습</title>
+  <rect x="6" y="6" width="468" height="266" rx="12" fill="#15171c" stroke="none" stroke-width="0"/>
+  <clipPath id="v0"><circle cx="240.0" cy="100.0" r="78" fill="#000" /></clipPath>
+  <clipPath id="v1"><circle cx="196.5" cy="175.0" r="78" fill="#000" /></clipPath>
+  <clipPath id="v2"><circle cx="283.5" cy="175.0" r="78" fill="#000" /></clipPath>
+  <circle cx="240.0" cy="100.0" r="78" fill="#e53a35" />
+  <circle cx="196.5" cy="175.0" r="78" fill="#2fae4a" />
+  <circle cx="283.5" cy="175.0" r="78" fill="#3560dd" />
+  <circle cx="196.5" cy="175.0" r="78" fill="#ffe04a" clip-path="url(#v0)"/>
+  <circle cx="283.5" cy="175.0" r="78" fill="#4ed3e0" clip-path="url(#v1)"/>
+  <circle cx="283.5" cy="175.0" r="78" fill="#e25bd0" clip-path="url(#v0)"/>
+  <g clip-path="url(#v0)"><g clip-path="url(#v1)"><circle cx="283.5" cy="175.0" r="78" fill="#ffffff" /></g></g>
+  <text x="240" y="68" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">빨간색</text>
+  <text x="156" y="206" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">초록색</text>
+  <text x="324" y="206" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">파란색</text>
+  <text x="190" y="131" font-size="15" fill="#222" font-weight="700" text-anchor="middle">노란색</text>
+  <text x="290" y="131" font-size="15" fill="#222" font-weight="700" text-anchor="middle">자홍색</text>
+  <text x="240" y="214" font-size="15" fill="#222" font-weight="700" text-anchor="middle">청록색</text>
+  <text x="240" y="156" font-size="15" fill="#222" font-weight="700" text-anchor="middle">흰색</text>
+</svg>

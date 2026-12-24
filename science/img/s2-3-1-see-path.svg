@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물체를 보는 과정</title>
+  <text x="118" y="24" font-size="15" fill="#222" font-weight="700" text-anchor="middle">광원을 볼 때</text>
+  <circle cx="60" cy="90" r="17" fill="#ffe680" stroke="#b58900" stroke-width="2"/><rect x="52" y="61" width="16" height="13" rx="2" fill="#8a8f96" stroke="#333" stroke-width="1.5"/><path d="M82 90 L90 90" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M76.853 104.141 L82.9813 109.284" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M60 112 L60 120" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M43.147 104.141 L37.0187 109.284" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M38 90 L30 90" stroke="#e0a800" stroke-width="2.5" fill="none" />
+  <path d="M86 96 L176 122" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M141.3 112.0 L129.0 114.7 L132.4 103.1 Z" fill="#b4500a"/>
+  <g transform="translate(204 128) scale(1 1)"><path d="M-20 0 Q0 -17 20 0 Q0 13 -20 0 Z" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-7" cy="-2" r="7" fill="#5a4636"/><circle cx="-9" cy="-3" r="2.4" fill="#fff"/><path d="M-20 -10 Q0 -27 20 -10" fill="none" stroke="#333" stroke-width="2.4"/></g>
+  <path d="M248 16 L248 206" stroke="#ccc" stroke-width="1.5" fill="none" />
+  <text x="368" y="24" font-size="15" fill="#222" font-weight="700" text-anchor="middle">광원이 아닌 물체를 볼 때</text>
+  <circle cx="292" cy="82" r="17" fill="#ffe680" stroke="#b58900" stroke-width="2"/><rect x="284" y="53" width="16" height="13" rx="2" fill="#8a8f96" stroke="#333" stroke-width="1.5"/><path d="M314 82 L322 82" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M308.853 96.1413 L314.981 101.284" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M292 104 L292 112" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M275.147 96.1413 L269.019 101.284" stroke="#e0a800" stroke-width="2.5" fill="none" /><path d="M270 82 L262 82" stroke="#e0a800" stroke-width="2.5" fill="none" />
+  <path d="M314 178 l36 -9 l36 9 v26 l-36 -9 l-36 9 z M350 169 v26" fill="#dce9fb" stroke="#333" stroke-width="2" stroke-linejoin="round" />
+  <path d="M306 102 L346 164" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M331.3 141.1 L320.2 135.2 L330.3 128.6 Z" fill="#b4500a"/>
+  <path d="M356 164 L432 100" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M402.4 124.9 L397.8 136.6 L390.1 127.4 Z" fill="#b4500a"/>
+  <g transform="translate(452 86) scale(1 1)"><path d="M-20 0 Q0 -17 20 0 Q0 13 -20 0 Z" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-7" cy="-2" r="7" fill="#5a4636"/><circle cx="-9" cy="-3" r="2.4" fill="#fff"/><path d="M-20 -10 Q0 -27 20 -10" fill="none" stroke="#333" stroke-width="2.4"/></g>
+  <text x="118" y="176" font-size="14" fill="#333" text-anchor="middle">빛이 눈으로 바로</text>
+  <text x="118" y="195" font-size="14" fill="#333" text-anchor="middle">들어와요</text>
+  <text x="440" y="162" font-size="14" fill="#333" text-anchor="middle">반사된 빛이</text>
+  <text x="440" y="181" font-size="14" fill="#333" text-anchor="middle">눈에 들어와요</text>
+</svg>

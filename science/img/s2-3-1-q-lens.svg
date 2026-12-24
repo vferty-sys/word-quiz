@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 228" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 렌즈를 지난 빛 (문제)</title>
+  <path d="M116 34 Q146 104 116 174 Q86 104 116 34 Z" fill="#d7ecfa" stroke="#4a7fa5" stroke-width="2" stroke-linejoin="round" fill-opacity=".8"/>
+  <path d="M16 58 L116 58" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 58.0 L51.5 63.4 L51.5 52.6 Z" fill="#b4500a"/>
+  <path d="M116 58 L233.048 127.028" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 131.6 L230.3 131.7 L235.8 122.4 Z" fill="#2557c2"/>
+  <path d="M16 81 L116 81" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 81.0 L51.5 86.4 L51.5 75.6 Z" fill="#b4500a"/>
+  <path d="M116 81 L232.167 115.255" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 117.8 L230.6 120.4 L233.7 110.1 Z" fill="#2557c2"/>
+  <path d="M16 104 L116 104" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 104.0 L51.5 109.4 L51.5 98.6 Z" fill="#b4500a"/>
+  <path d="M116 104 L231.8 104" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 104.0 L231.8 109.4 L231.8 98.6 Z" fill="#2557c2"/>
+  <path d="M16 127 L116 127" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 127.0 L51.5 132.4 L51.5 121.6 Z" fill="#b4500a"/>
+  <path d="M116 127 L232.167 92.7455" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 90.2 L233.7 97.9 L230.6 87.6 Z" fill="#2557c2"/>
+  <path d="M16 150 L116 150" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M61.4 150.0 L51.5 155.4 L51.5 144.6 Z" fill="#b4500a"/>
+  <path d="M116 150 L233.048 80.9719" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M240.8 76.4 L235.8 85.6 L230.3 76.3 Z" fill="#2557c2"/>
+  <path d="M350 34 H382 Q362 104 382 174 H350 Q370 104 350 34 Z" fill="#d7ecfa" stroke="#4a7fa5" stroke-width="2" stroke-linejoin="round" fill-opacity=".8"/>
+  <path d="M266 58 L366 58" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 58.0 L301.5 63.4 L301.5 52.6 Z" fill="#b4500a"/>
+  <path d="M366 58 L444.048 11.9719" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 7.4 L446.8 16.6 L441.3 7.3 Z" fill="#2557c2"/>
+  <path d="M366 58 L288 104" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 81 L366 81" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 81.0 L301.5 86.4 L301.5 75.6 Z" fill="#b4500a"/>
+  <path d="M366 81 L443.167 58.2455" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 55.7 L444.7 63.4 L441.6 53.1 Z" fill="#2557c2"/>
+  <path d="M366 81 L288 104" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 104 L366 104" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 104.0 L301.5 109.4 L301.5 98.6 Z" fill="#b4500a"/>
+  <path d="M366 104 L442.8 104" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 104.0 L442.8 109.4 L442.8 98.6 Z" fill="#2557c2"/>
+  <path d="M266 127 L366 127" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 127.0 L301.5 132.4 L301.5 121.6 Z" fill="#b4500a"/>
+  <path d="M366 127 L443.167 149.755" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 152.3 L441.6 154.9 L444.7 144.6 Z" fill="#2557c2"/>
+  <path d="M366 127 L288 104" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M266 150 L366 150" stroke="#b4500a" stroke-width="2.4" fill="none" /><path d="M311.4 150.0 L301.5 155.4 L301.5 144.6 Z" fill="#b4500a"/>
+  <path d="M366 150 L444.048 196.028" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M451.8 200.6 L441.3 200.7 L446.8 191.4 Z" fill="#2557c2"/>
+  <path d="M366 150 L288 104" stroke="#9db0d6" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <text x="116" y="214" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="366" y="214" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+</svg>

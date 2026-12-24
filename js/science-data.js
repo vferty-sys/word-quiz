@@ -207,22 +207,22 @@ window.SCIENCE_BANK = {
         "id": "s2-3-1-l1",
         "order": 1,
         "title": "빛의 합성과 물체의 색",
-        "file": null,
-        "status": "planned"
+        "file": "s2-3-1-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-3-1-l2",
         "order": 2,
         "title": "빛의 반사와 평면거울",
-        "file": null,
-        "status": "planned"
+        "file": "s2-3-1-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-3-1-l3",
         "order": 3,
         "title": "빛의 굴절과 렌즈",
-        "file": null,
-        "status": "planned"
+        "file": "s2-3-1-l3.json",
+        "status": "review"
        }
       ]
      },

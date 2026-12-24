@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 266" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>빛이 공기에서 물로 비스듬히 들어가는 모습 (문제)</title>
+  <rect x="60" y="122" width="360" height="138" fill="#cfe8f7"/><path d="M60 122 L420 122" stroke="#5b8bb0" stroke-width="2" fill="none" />
+  <path d="M240 16 L240 218" stroke="#888" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M148.075 44.8655 L240 122" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M203.2 91.1 L190.9 88.7 L198.7 79.5 Z" fill="#b4500a"/>
+  <path d="M240 122 L332.924 141.752" stroke="#777" stroke-width="2.4" fill="none" /><path d="M341.7 143.6 L331.8 147.0 L334.0 136.5 Z" fill="#777"/>
+  <circle cx="356.4" cy="146.741" r="11" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="356.4" y="152.241" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M240 122 L312.774 183.065" stroke="#777" stroke-width="2.4" fill="none" /><path d="M319.7 188.8 L309.3 187.2 L316.2 178.9 Z" fill="#777"/>
+  <circle cx="331.159" cy="198.492" r="11" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="331.159" y="203.992" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M240 122 L294.594 199.746" stroke="#777" stroke-width="2.4" fill="none" /><path d="M299.8 207.1 L290.2 202.8 L299.0 196.6 Z" fill="#777"/>
+  <circle cx="308.387" cy="219.387" r="11" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="308.387" y="224.887" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <path d="M240 122 L240 217" stroke="#777" stroke-width="2.4" fill="none" /><path d="M240.0 226.0 L234.6 217.0 L245.4 217.0 Z" fill="#777"/>
+  <circle cx="240" cy="241" r="11" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="240" y="246.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <path d="M240 122 L185.51 199.819" stroke="#777" stroke-width="2.4" fill="none" /><path d="M180.3 207.2 L181.1 196.7 L189.9 202.9 Z" fill="#777"/>
+  <circle cx="171.744" cy="219.479" r="11" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="171.744" y="224.979" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+  <text x="70" y="112" font-size="14" fill="#555" font-weight="700">공기</text>
+  <text x="70" y="248" font-size="14" fill="#1d5f8a" font-weight="700">물</text>
+</svg>

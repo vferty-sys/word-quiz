@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 250" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>빨간색 조명 아래의 물체 (문제)</title>
+  <path d="M206 14 h80 l18 34 h-116 z" fill="#4a4e57" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+  <path d="M188 48 L60 196 H432 L304 48 Z" fill="#e53a35" stroke="none" stroke-width="0" stroke-linejoin="round" fill-opacity=".16"/>
+  <text x="318" y="34" font-size="15" fill="#c23b25" font-weight="700">빨간색 조명</text>
+  <path d="M40 196 L452 196" stroke="#555" stroke-width="2.5" fill="none" />
+  <rect x="92" y="142" width="66" height="52" rx="2" fill="#fff" stroke="#333" stroke-width="2"/>
+  <circle cx="246" cy="168" r="27" fill="#e23b32" stroke="#333" stroke-width="2"/>
+  <path d="M334 192 C322 150 352 132 388 130 C390 166 372 190 334 192 Z M334 192 Q352 160 378 140" fill="#36a852" stroke="#333" stroke-width="2" stroke-linejoin="round" />
+  <text x="125" y="218" font-size="15" fill="#222" font-weight="700" text-anchor="middle">흰 종이</text>
+  <text x="246" y="218" font-size="15" fill="#222" font-weight="700" text-anchor="middle">빨간 공</text>
+  <text x="362" y="218" font-size="15" fill="#222" font-weight="700" text-anchor="middle">초록 잎</text>
+  <text x="246" y="240" font-size="13" fill="#333" text-anchor="middle">물체는 흰색 조명에서 본 색으로 그렸어요</text>
+</svg>
