@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 142" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>줄을 한 번 튕겨 만든 볼록한 모양이 오른쪽으로 나아가는 모습</title>
+  <circle cx="42" cy="92" r="12" fill="#f3c9a5" stroke="#a5744a" stroke-width="1.5" />
+  <path d="M50 92 H86 C110.2 92 108 46 130 46 C152 46 149.8 92 174 92 H440" fill="none" stroke="#2557c2" stroke-width="4" stroke-linejoin="round" />
+  <path d="M186 60 L250 60" stroke="#b4500a" stroke-width="3.5" fill="none" /><path d="M262.0 60.0 L250.0 67.2 L250.0 52.8 Z" fill="#b4500a"/>
+  <circle cx="330" cy="92" r="7.5" fill="#c23b25" stroke="#fff" stroke-width="2" />
+  <text x="330" y="120" font-size="18" fill="#c23b25" font-weight="700" text-anchor="middle">R</text>
+  <rect x="438" y="72" width="14" height="40" rx="0" fill="#999" stroke="#555" stroke-width="1.5"/>
+  <text x="42" y="122" font-size="14" fill="#666" text-anchor="middle">손</text>
+  <text x="445" y="130" font-size="14" fill="#666" text-anchor="middle">벽</text>
+</svg>

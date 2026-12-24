@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>모눈 위에 나타낸 파동의 모습</title>
+  <rect x="30" y="12" width="276" height="184" rx="0" fill="#fafcff" stroke="#999" stroke-width="1.3"/>
+  <path d="M53 12 L53 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M76 12 L76 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M99 12 L99 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M122 12 L122 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M145 12 L145 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M168 12 L168 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M191 12 L191 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M214 12 L214 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M237 12 L237 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M260 12 L260 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M283 12 L283 196" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 35 L306 35" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 58 L306 58" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 81 L306 81" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 104 L306 104" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 127 L306 127" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 150 L306 150" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 173 L306 173" stroke="#d5dbe5" stroke-width="1" fill="none" />
+  <path d="M30 104 L306 104" stroke="#777" stroke-width="1.6" fill="none" />
+  <path d="M30.0 104.0 L32.3 93.2 L34.6 82.7 L36.9 72.7 L39.2 63.4 L41.5 55.2 L43.8 48.2 L46.1 42.5 L48.4 38.4 L50.7 35.8 L53.0 35.0 L55.3 35.8 L57.6 38.4 L59.9 42.5 L62.2 48.2 L64.5 55.2 L66.8 63.4 L69.1 72.7 L71.4 82.7 L73.7 93.2 L76.0 104.0 L78.3 114.8 L80.6 125.3 L82.9 135.3 L85.2 144.6 L87.5 152.8 L89.8 159.8 L92.1 165.5 L94.4 169.6 L96.7 172.2 L99.0 173.0 L101.3 172.2 L103.6 169.6 L105.9 165.5 L108.2 159.8 L110.5 152.8 L112.8 144.6 L115.1 135.3 L117.4 125.3 L119.7 114.8 L122.0 104.0 L124.3 93.2 L126.6 82.7 L128.9 72.7 L131.2 63.4 L133.5 55.2 L135.8 48.2 L138.1 42.5 L140.4 38.4 L142.7 35.8 L145.0 35.0 L147.3 35.8 L149.6 38.4 L151.9 42.5 L154.2 48.2 L156.5 55.2 L158.8 63.4 L161.1 72.7 L163.4 82.7 L165.7 93.2 L168.0 104.0 L170.3 114.8 L172.6 125.3 L174.9 135.3 L177.2 144.6 L179.5 152.8 L181.8 159.8 L184.1 165.5 L186.4 169.6 L188.7 172.2 L191.0 173.0 L193.3 172.2 L195.6 169.6 L197.9 165.5 L200.2 159.8 L202.5 152.8 L204.8 144.6 L207.1 135.3 L209.4 125.3 L211.7 114.8 L214.0 104.0 L216.3 93.2 L218.6 82.7 L220.9 72.7 L223.2 63.4 L225.5 55.2 L227.8 48.2 L230.1 42.5 L232.4 38.4 L234.7 35.8 L237.0 35.0 L239.3 35.8 L241.6 38.4 L243.9 42.5 L246.2 48.2 L248.5 55.2 L250.8 63.4 L253.1 72.7 L255.4 82.7 L257.7 93.2 L260.0 104.0 L262.3 114.8 L264.6 125.3 L266.9 135.3 L269.2 144.6 L271.5 152.8 L273.8 159.8 L276.1 165.5 L278.4 169.6 L280.7 172.2 L283.0 173.0 L285.3 172.2 L287.6 169.6 L289.9 165.5 L292.2 159.8 L294.5 152.8 L296.8 144.6 L299.1 135.3 L301.4 125.3 L303.7 114.8 L306.0 104.0" fill="none" stroke="#2557c2" stroke-width="3" stroke-linejoin="round" />
+  <text x="322" y="74" font-size="15" fill="#222" font-weight="700">가로 한 칸: 5 cm</text>
+  <text x="322" y="100" font-size="15" fill="#222" font-weight="700">세로 한 칸: 2 cm</text>
+  <text x="322" y="134" font-size="14" fill="#333">가로축: 거리</text>
+  <text x="322" y="154" font-size="14" fill="#333">세로축: 높이</text>
+</svg>

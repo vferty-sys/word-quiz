@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 162" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 소리를 잰 결과</title>
+  <rect x="30" y="8" width="420" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 44 L450 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 80 L450 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 116 L450 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 152 L450 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 8 L110 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M230 8 L230 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M330 8 L330 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="70" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소리</text>
+  <text x="170" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진동한 횟수</text>
+  <text x="280" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">걸린 시간</text>
+  <text x="390" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진폭</text>
+  <text x="70" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="170" y="67.4" font-size="15" fill="#222" text-anchor="middle">800번</text>
+  <text x="280" y="67.4" font-size="15" fill="#222" text-anchor="middle">2초</text>
+  <text x="390" y="67.4" font-size="15" fill="#222" text-anchor="middle">1칸</text>
+  <text x="70" y="103.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="170" y="103.4" font-size="15" fill="#222" text-anchor="middle">900번</text>
+  <text x="280" y="103.4" font-size="15" fill="#222" text-anchor="middle">3초</text>
+  <text x="390" y="103.4" font-size="15" fill="#222" text-anchor="middle">3칸</text>
+  <text x="70" y="139.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="170" y="139.4" font-size="15" fill="#222" text-anchor="middle">500번</text>
+  <text x="280" y="139.4" font-size="15" fill="#222" text-anchor="middle">1초</text>
+  <text x="390" y="139.4" font-size="15" fill="#222" text-anchor="middle">2칸</text>
+</svg>

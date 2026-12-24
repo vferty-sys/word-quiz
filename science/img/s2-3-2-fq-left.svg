@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 178" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>왼쪽으로 나아가는 줄의 파동과 점 P, Q, R</title>
+  <text x="300" y="26" font-size="15" fill="#b4500a" font-weight="700">파동이 나아가는 방향</text>
+  <path d="M290 21 L183 21" stroke="#b4500a" stroke-width="3.5" fill="none" /><path d="M170.0 21.0 L183.0 13.2 L183.0 28.8 Z" fill="#b4500a"/>
+  <path d="M30 108 L450 108" stroke="#999" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M30.0 108.0 L35.2 100.5 L40.5 93.2 L45.8 86.2 L51.0 79.8 L56.2 74.1 L61.5 69.2 L66.8 65.2 L72.0 62.3 L77.2 60.6 L82.5 60.0 L87.8 60.6 L93.0 62.3 L98.2 65.2 L103.5 69.2 L108.8 74.1 L114.0 79.8 L119.2 86.2 L124.5 93.2 L129.8 100.5 L135.0 108.0 L140.2 115.5 L145.5 122.8 L150.8 129.8 L156.0 136.2 L161.2 141.9 L166.5 146.8 L171.8 150.8 L177.0 153.7 L182.2 155.4 L187.5 156.0 L192.8 155.4 L198.0 153.7 L203.2 150.8 L208.5 146.8 L213.8 141.9 L219.0 136.2 L224.2 129.8 L229.5 122.8 L234.8 115.5 L240.0 108.0 L245.2 100.5 L250.5 93.2 L255.8 86.2 L261.0 79.8 L266.2 74.1 L271.5 69.2 L276.8 65.2 L282.0 62.3 L287.2 60.6 L292.5 60.0 L297.8 60.6 L303.0 62.3 L308.2 65.2 L313.5 69.2 L318.8 74.1 L324.0 79.8 L329.2 86.2 L334.5 93.2 L339.8 100.5 L345.0 108.0 L350.2 115.5 L355.5 122.8 L360.8 129.8 L366.0 136.2 L371.2 141.9 L376.5 146.8 L381.8 150.8 L387.0 153.7 L392.2 155.4 L397.5 156.0 L402.8 155.4 L408.0 153.7 L413.2 150.8 L418.5 146.8 L423.8 141.9 L429.0 136.2 L434.2 129.8 L439.5 122.8 L444.8 115.5 L450.0 108.0" fill="none" stroke="#2557c2" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="135" cy="108" r="7" fill="#c23b25" stroke="#fff" stroke-width="2" />
+  <text x="155" y="104" font-size="18" fill="#c23b25" font-weight="700" text-anchor="middle">P</text>
+  <circle cx="240" cy="108" r="7" fill="#c23b25" stroke="#fff" stroke-width="2" />
+  <text x="220" y="104" font-size="18" fill="#c23b25" font-weight="700" text-anchor="middle">Q</text>
+  <circle cx="345" cy="108" r="7" fill="#c23b25" stroke="#fff" stroke-width="2" />
+  <text x="365" y="104" font-size="18" fill="#c23b25" font-weight="700" text-anchor="middle">R</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>거울에 비친 시계</title>
+  <rect x="130" y="8" width="220" height="208" rx="10" fill="#e9f3fb" stroke="#5b7fa3" stroke-width="5"/>
+  <circle cx="240" cy="112" r="86" fill="#fff" stroke="#333" stroke-width="3" />
+  <path d="M240 50 L240 33" stroke="#333" stroke-width="4.5" fill="none" />
+  <path d="M275 51.3782 L279.5 43.584" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M300.622 77 L308.416 72.5" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M302 112 L319 112" stroke="#333" stroke-width="4.5" fill="none" />
+  <path d="M300.622 147 L308.416 151.5" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M275 172.622 L279.5 180.416" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M240 174 L240 191" stroke="#333" stroke-width="4.5" fill="none" />
+  <path d="M205 172.622 L200.5 180.416" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M179.378 147 L171.584 151.5" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M178 112 L161 112" stroke="#333" stroke-width="4.5" fill="none" />
+  <path d="M179.378 77 L171.584 72.5" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M205 51.3782 L200.5 43.584" stroke="#333" stroke-width="2.2" fill="none" />
+  <path d="M240 112 L205.596 136.09" stroke="#222" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M240 112 L184.574 80" stroke="#222" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <circle cx="240" cy="112" r="6" fill="#222" stroke="none" stroke-width="1.5" />
+  <text x="364" y="30" font-size="15" fill="#3a5d80" font-weight="700">거울</text>
+</svg>

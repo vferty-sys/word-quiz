@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 162" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 파동을 잰 결과</title>
+  <rect x="10" y="8" width="460" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 44 L470 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 80 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 116 L470 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 152 L470 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M80 8 L80 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M190 8 L190 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M290 8 L290 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="45" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">파동</text>
+  <text x="135" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">진동한 횟수</text>
+  <text x="240" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">걸린 시간</text>
+  <text x="380" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">골에서 마루까지의 높이</text>
+  <text x="45" y="67.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="135" y="67.04" font-size="14" fill="#222" text-anchor="middle">20번</text>
+  <text x="240" y="67.04" font-size="14" fill="#222" text-anchor="middle">4초</text>
+  <text x="380" y="67.04" font-size="14" fill="#222" text-anchor="middle">6 cm</text>
+  <text x="45" y="103.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="135" y="103.04" font-size="14" fill="#222" text-anchor="middle">12번</text>
+  <text x="240" y="103.04" font-size="14" fill="#222" text-anchor="middle">2초</text>
+  <text x="380" y="103.04" font-size="14" fill="#222" text-anchor="middle">4 cm</text>
+  <text x="45" y="139.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="135" y="139.04" font-size="14" fill="#222" text-anchor="middle">15번</text>
+  <text x="240" y="139.04" font-size="14" fill="#222" text-anchor="middle">5초</text>
+  <text x="380" y="139.04" font-size="14" fill="#222" text-anchor="middle">10 cm</text>
+</svg>

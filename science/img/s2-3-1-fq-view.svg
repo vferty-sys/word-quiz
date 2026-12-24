@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>벽에 걸린 평면거울과 인형, 사람 A~E (위에서 본 그림)</title>
+  <path d="M74 238 L74 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M106 238 L106 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M138 238 L138 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M170 238 L170 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M202 238 L202 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M234 238 L234 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M266 238 L266 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M298 238 L298 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M330 238 L330 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M362 238 L362 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M394 238 L394 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M426 238 L426 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M458 238 L458 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 238 L458 238" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 208 L458 208" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 178 L458 178" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 148 L458 148" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 118 L458 118" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 88 L458 88" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 58 L458 58" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M74 28 L458 28" stroke="#ddd" stroke-width="1" fill="none" />
+  <path d="M330 238 L330 28" stroke="#999" stroke-width="3" fill="none" />
+  <rect x="326" y="118" width="8" height="60" rx="0" fill="#2f7fc4" stroke="#1b4f80" stroke-width="1.5"/>
+  <text x="340" y="152.5" font-size="15" fill="#1b4f80" font-weight="700">거울</text>
+  <text x="340" y="52" font-size="14" fill="#666">벽</text>
+  <circle cx="234" cy="208" r="7" fill="#c23b25" stroke="none" stroke-width="1.5" />
+  <text x="245" y="225" font-size="14" fill="#c23b25" font-weight="700">인형</text>
+  <circle cx="170" cy="208" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="170" y="213.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="138" cy="148" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="138" y="153.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="234" cy="88" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="234" y="93.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <circle cx="298" cy="58" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="298" y="63.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <circle cx="298" cy="208" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="298" y="213.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>옆에서 본 다섯 가지 렌즈와 유리판</title>
+  <g transform="translate(56 80)"><path d="M0 -62 Q30 0 0 62 Q-30 0 0 -62 Z" fill="#cfe8f3" stroke="#3a7ca5" stroke-width="2.5" stroke-linejoin="round" /></g>
+  <circle cx="56" cy="168" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="56" y="173.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <g transform="translate(148 80)"><path d="M-20 -62 H20 Q-2 0 20 62 H-20 Q2 0 -20 -62 Z" fill="#cfe8f3" stroke="#3a7ca5" stroke-width="2.5" stroke-linejoin="round" /></g>
+  <circle cx="148" cy="168" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="148" y="173.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <g transform="translate(240 80)"><path d="M-10 -62 Q36 0 -10 62 Z" fill="#cfe8f3" stroke="#3a7ca5" stroke-width="2.5" stroke-linejoin="round" /></g>
+  <circle cx="240" cy="168" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="240" y="173.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <g transform="translate(332 80)"><path d="M-16 -62 H22 Q0 0 22 62 H-16 Z" fill="#cfe8f3" stroke="#3a7ca5" stroke-width="2.5" stroke-linejoin="round" /></g>
+  <circle cx="332" cy="168" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="332" y="173.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <g transform="translate(424 80)"><path d="M-10 -62 H10 V62 H-10 Z" fill="#cfe8f3" stroke="#3a7ca5" stroke-width="2.5" stroke-linejoin="round" /></g>
+  <circle cx="424" cy="168" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="424" y="173.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 238" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물 표면에서 일부는 반사되고 일부는 굴절하는 빛</title>
+  <rect x="40" y="116" width="400" height="116" rx="0" fill="#d3ebf7" stroke="none" stroke-width="1.5"/>
+  <path d="M40 116 L440 116" stroke="#4a8db5" stroke-width="2" fill="none" />
+  <text x="54" y="104" font-size="15" fill="#666" font-weight="700">공기</text>
+  <text x="54" y="138" font-size="15" fill="#2f6f96" font-weight="700">물</text>
+  <path d="M120.825 16 L240 116" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M153.598 43.5 L177.945 63.9293" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M186.4 71.0 L173.7 69.0 L182.2 58.9 Z" fill="#b4500a"/>
+  <path d="M240 116 L347.599 25.7135" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M356.8 18.0 L352.2 31.2 L343.0 20.2 Z" fill="#b4500a"/>
+  <path d="M240 116 L306.365 210.19" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M313.3 220.0 L300.5 214.3 L312.3 206.0 Z" fill="#b4500a"/>
+  <path d="M240 10 L240 228" stroke="#888" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M240.0 72.0 A44 44 0 0 0 206.3 87.7" fill="none" stroke="#c23b25" stroke-width="2" stroke-linejoin="round" />
+  <text x="214" y="62" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">50°</text>
+  <path d="M240.0 66.0 A50 50 0 0 1 278.3 83.9" fill="none" stroke="#2557c2" stroke-width="2" stroke-linejoin="round" />
+  <text x="264" y="58" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">㉠</text>
+  <path d="M240.0 170.0 A54 54 0 0 0 271.1 160.1" fill="none" stroke="#2557c2" stroke-width="2" stroke-linejoin="round" />
+  <text x="258" y="188" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">㉡</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>유리판을 지나는 빛</title>
+  <rect x="60" y="84" width="360" height="80" rx="0" fill="#cfe8f3" stroke="#5b8aa3" stroke-width="1.5"/>
+  <text x="72" y="130" font-size="15" fill="#3a6a82" font-weight="700">유리</text>
+  <text x="72" y="34" font-size="15" fill="#666" font-weight="700">공기</text>
+  <text x="72" y="222" font-size="15" fill="#666" font-weight="700">공기</text>
+  <path d="M114.427 8 L205 84" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M139.334 28.9 L155.816 42.7293" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M164.2 49.8 L151.6 47.8 L160.1 37.7 Z" fill="#b4500a"/>
+  <path d="M205 84 L252.52 164" stroke="#b4500a" stroke-width="3" fill="none" />
+  <path d="M252.52 164 L321.983 222.287" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M331.2 230.0 L317.4 227.8 L326.6 216.8 Z" fill="#b4500a"/>
+  <path d="M205 14 L205 164" stroke="#888" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M252.52 84 L252.52 236" stroke="#888" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M205.0 44.0 A40 40 0 0 0 174.4 58.3" fill="none" stroke="#2557c2" stroke-width="2" stroke-linejoin="round" />
+  <text x="188" y="38" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">㉠</text>
+  <path d="M205.0 130.0 A46 46 0 0 0 228.5 123.5" fill="none" stroke="#2557c2" stroke-width="2" stroke-linejoin="round" />
+  <text x="220" y="148" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">㉡</text>
+  <path d="M252.5 200.0 A36 36 0 0 0 280.1 187.1" fill="none" stroke="#2557c2" stroke-width="2" stroke-linejoin="round" />
+  <text x="274.52" y="217" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">㉢</text>
+</svg>

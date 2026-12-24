@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 242" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 가지 색 조명이 비추는 무대 바닥 (위에서 본 그림)</title>
+  <rect x="8" y="8" width="464" height="226" rx="6" fill="#22252b" stroke="#111" stroke-width="1.5"/>
+  <circle cx="200" cy="92" r="66" fill="none" stroke="#ff5a4d" stroke-width="3" />
+  <circle cx="284" cy="92" r="66" fill="none" stroke="#3ddc5a" stroke-width="3" />
+  <circle cx="242" cy="156" r="66" fill="none" stroke="#5c8dff" stroke-width="3" />
+  <text x="128" y="40" font-size="14" fill="#ff8a80" font-weight="700" text-anchor="end">빨간색 빛</text>
+  <text x="356" y="40" font-size="14" fill="#7be08f" font-weight="700">초록색 빛</text>
+  <text x="318" y="200" font-size="14" fill="#9dbbff" font-weight="700">파란색 빛</text>
+  <circle cx="242" cy="64" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="242" y="69.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="283" cy="134" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="283" y="139.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="201" cy="134" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="201" y="139.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <circle cx="242" cy="110" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="242" y="115.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <circle cx="318" cy="80" r="12" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="318" y="85.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

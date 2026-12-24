@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>파동의 모습과 다섯 가지 거리 A~E</title>
+  <path d="M30 116 L440 116" stroke="#777" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+  <path d="M40.0 116.0 L44.2 107.9 L48.4 99.9 L52.7 92.4 L56.9 85.4 L61.1 79.2 L65.3 73.9 L69.6 69.7 L73.8 66.5 L78.0 64.6 L82.2 64.0 L86.4 64.6 L90.7 66.5 L94.9 69.7 L99.1 73.9 L103.3 79.2 L107.6 85.4 L111.8 92.4 L116.0 99.9 L120.2 107.9 L124.4 116.0 L128.7 124.1 L132.9 132.1 L137.1 139.6 L141.3 146.6 L145.6 152.8 L149.8 158.1 L154.0 162.3 L158.2 165.5 L162.4 167.4 L166.7 168.0 L170.9 167.4 L175.1 165.5 L179.3 162.3 L183.6 158.1 L187.8 152.8 L192.0 146.6 L196.2 139.6 L200.4 132.1 L204.7 124.1 L208.9 116.0 L213.1 107.9 L217.3 99.9 L221.6 92.4 L225.8 85.4 L230.0 79.2 L234.2 73.9 L238.4 69.7 L242.7 66.5 L246.9 64.6 L251.1 64.0 L255.3 64.6 L259.6 66.5 L263.8 69.7 L268.0 73.9 L272.2 79.2 L276.4 85.4 L280.7 92.4 L284.9 99.9 L289.1 107.9 L293.3 116.0 L297.6 124.1 L301.8 132.1 L306.0 139.6 L310.2 146.6 L314.4 152.8 L318.7 158.1 L322.9 162.3 L327.1 165.5 L331.3 167.4 L335.6 168.0 L339.8 167.4 L344.0 165.5 L348.2 162.3 L352.4 158.1 L356.7 152.8 L360.9 146.6 L365.1 139.6 L369.3 132.1 L373.6 124.1 L377.8 116.0 L382.0 107.9 L386.2 99.9 L390.4 92.4 L394.7 85.4 L398.9 79.2 L403.1 73.9 L407.3 69.7 L411.6 66.5 L415.8 64.6 L420.0 64.0" fill="none" stroke="#2557c2" stroke-width="3" stroke-linejoin="round" />
+  <path d="M82.2222 64 L82.2222 28" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M251.111 64 L251.111 28" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M166.667 168 L166.667 206" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M82.2222 64 L82.2222 206" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M420 64 L458 64" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M335.556 168 L458 168" stroke="#bbb" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+  <path d="M82.2222 90 L82.2222 73" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M82.2 65.0 L87.0 73.0 L77.4 73.0 Z" fill="#c23b25"/><path d="M82.2222 90 L82.2222 107" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M82.2 115.0 L77.4 107.0 L87.0 107.0 Z" fill="#c23b25"/>
+  <text x="70.2222" y="96" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <path d="M450 116 L450 73" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M450.0 65.0 L454.8 73.0 L445.2 73.0 Z" fill="#c23b25"/><path d="M450 116 L450 159" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M450.0 167.0 L445.2 159.0 L454.8 159.0 Z" fill="#c23b25"/>
+  <text x="464" y="122" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">B</text>
+  <path d="M124.444 198 L90.2222 198" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M82.2 198.0 L90.2 193.2 L90.2 202.8 Z" fill="#c23b25"/><path d="M124.444 198 L158.667 198" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M166.7 198.0 L158.7 202.8 L158.7 193.2 Z" fill="#c23b25"/>
+  <text x="124.444" y="192" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">C</text>
+  <path d="M166.667 36 L90.2222 36" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M82.2 36.0 L90.2 31.2 L90.2 40.8 Z" fill="#c23b25"/><path d="M166.667 36 L243.111 36" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M251.1 36.0 L243.1 40.8 L243.1 31.2 Z" fill="#c23b25"/>
+  <text x="166.667" y="30" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">D</text>
+  <path d="M251.111 116 L216.889 116" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M208.9 116.0 L216.9 111.2 L216.9 120.8 Z" fill="#c23b25"/><path d="M251.111 116 L285.333 116" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M293.3 116.0 L285.3 120.8 L285.3 111.2 Z" fill="#c23b25"/>
+  <text x="251.111" y="110" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">E</text>
+</svg>

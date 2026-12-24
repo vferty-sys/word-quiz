@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 196" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물체가 반사하고 흡수하는 빛</title>
+  <rect x="20" y="8" width="440" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 44 L460 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 80 L460 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 116 L460 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 152 L460 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 188 L460 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M220 8 L220 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M340 8 L340 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="60" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물체</text>
+  <text x="160" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">빨간색 빛</text>
+  <text x="280" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">초록색 빛</text>
+  <text x="400" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">파란색 빛</text>
+  <text x="60" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="160" y="67.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="280" y="67.4" font-size="15" fill="#222" text-anchor="middle">흡수</text>
+  <text x="400" y="67.4" font-size="15" fill="#222" text-anchor="middle">흡수</text>
+  <text x="60" y="103.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="160" y="103.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="280" y="103.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="400" y="103.4" font-size="15" fill="#222" text-anchor="middle">흡수</text>
+  <text x="60" y="139.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="160" y="139.4" font-size="15" fill="#222" text-anchor="middle">흡수</text>
+  <text x="280" y="139.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="400" y="139.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="60" y="175.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="160" y="175.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="280" y="175.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+  <text x="400" y="175.4" font-size="15" fill="#222" text-anchor="middle">반사</text>
+</svg>
