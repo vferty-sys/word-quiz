@@ -15,8 +15,8 @@
     "title": "물질의 특성"
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-24). 첫 번째 AI 검토를 받고 부모님이 정한 2건을 고침. 두 번째 AI 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, AI 두 곳 검토 (2026-12-24). 첫 번째 검토에서 부모님이 정한 2건을 고쳤고, Gemini는 문제 없음."
   },
   "questions": [
     {
