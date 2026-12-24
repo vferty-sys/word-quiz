@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 228" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>토양의 단면 (문제)</title>
+  <rect x="150" y="34" width="180" height="34" rx="0" fill="#5d4330" stroke="none" stroke-width="1.5"/>
+  <rect x="150" y="68" width="180" height="44" rx="0" fill="#c98d52" stroke="none" stroke-width="1.5"/>
+  <rect x="150" y="112" width="180" height="46" rx="0" fill="#c8bda6" stroke="none" stroke-width="1.5"/>
+  <rect x="150" y="158" width="180" height="58" rx="0" fill="#a9adb3" stroke="none" stroke-width="1.5"/>
+  <path d="M155 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M178 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M201 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M224 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M247 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M270 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M293 120 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M166 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M189 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M212 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M235 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M258 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M281 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M304 134 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M177 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M200 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M223 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M246 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M269 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M292 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M157 148 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M213 162 l12 14 l-5 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M285 164 l-9 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="150" y="34" width="180" height="182" rx="0" fill="none" stroke="#444" stroke-width="2"/>
+  <path d="M176 34 q-3 -9 -7 -11 M176 34 q0 -9 1 -14 M176 34 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M210 34 q-3 -9 -7 -11 M210 34 q0 -9 1 -14 M210 34 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M246 34 q-3 -9 -7 -11 M246 34 q0 -9 1 -14 M246 34 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M280 34 q-3 -9 -7 -11 M280 34 q0 -9 1 -14 M280 34 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M310 34 q-3 -9 -7 -11 M310 34 q0 -9 1 -14 M310 34 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="362" cy="51" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="362" y="56.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text><path d="M332 51 L348 51" stroke="#b4500a" stroke-width="1.6" fill="none" />
+  <circle cx="362" cy="90" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="362" y="95.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text><path d="M332 90 L348 90" stroke="#b4500a" stroke-width="1.6" fill="none" />
+  <circle cx="362" cy="135" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="362" y="140.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text><path d="M332 135 L348 135" stroke="#b4500a" stroke-width="1.6" fill="none" />
+  <circle cx="362" cy="187" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="362" y="192.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text><path d="M332 187 L348 187" stroke="#b4500a" stroke-width="1.6" fill="none" />
+</svg>

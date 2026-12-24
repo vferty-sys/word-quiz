@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 218" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>암석이 풍화되어 토양이 만들어지는 과정</title>
+  <rect x="10" y="52" width="98" height="138" rx="0" fill="#a9adb3" stroke="none" stroke-width="1.5"/>
+  <path d="M44.3 56 l12 14 l-5 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M83.5 58 l-9 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="10" y="52" width="98" height="138" rx="0" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="59" y="20" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">①</text>
+  <path d="M111 120 L120 120" stroke="#333" stroke-width="2.6" fill="none" /><path d="M128.0 120.0 L120.0 124.8 L120.0 115.2 Z" fill="#333"/>
+  <rect x="130" y="52" width="98" height="44" rx="0" fill="#c8bda6" stroke="none" stroke-width="1.5"/>
+  <rect x="130" y="96" width="98" height="94" rx="0" fill="#a9adb3" stroke="none" stroke-width="1.5"/>
+  <path d="M135 60 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M158 60 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M181 60 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M204 60 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M146 74 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M169 74 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M192 74 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M139 74 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M164.3 100 l12 14 l-5 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M203.5 102 l-9 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="130" y="52" width="98" height="138" rx="0" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="179" y="20" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">②</text>
+  <path d="M231 120 L240 120" stroke="#333" stroke-width="2.6" fill="none" /><path d="M248.0 120.0 L240.0 124.8 L240.0 115.2 Z" fill="#333"/>
+  <rect x="250" y="52" width="98" height="24" rx="0" fill="#5d4330" stroke="none" stroke-width="1.5"/>
+  <rect x="250" y="76" width="98" height="44" rx="0" fill="#c8bda6" stroke="none" stroke-width="1.5"/>
+  <rect x="250" y="120" width="98" height="70" rx="0" fill="#a9adb3" stroke="none" stroke-width="1.5"/>
+  <path d="M255 84 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M278 84 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M301 84 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M324 84 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M266 98 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M289 98 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M312 98 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M259 98 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M284.3 124 l12 14 l-5 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M323.5 126 l-9 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="250" y="52" width="98" height="138" rx="0" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="299" y="20" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">③</text>
+  <path d="M351 120 L360 120" stroke="#333" stroke-width="2.6" fill="none" /><path d="M368.0 120.0 L360.0 124.8 L360.0 115.2 Z" fill="#333"/>
+  <rect x="370" y="52" width="98" height="24" rx="0" fill="#5d4330" stroke="none" stroke-width="1.5"/>
+  <rect x="370" y="76" width="98" height="34" rx="0" fill="#c98d52" stroke="none" stroke-width="1.5"/>
+  <rect x="370" y="110" width="98" height="36" rx="0" fill="#c8bda6" stroke="none" stroke-width="1.5"/>
+  <rect x="370" y="146" width="98" height="44" rx="0" fill="#a9adb3" stroke="none" stroke-width="1.5"/>
+  <path d="M375 118 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M398 118 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M421 118 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M444 118 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M386 132 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M409 132 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M432 132 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M379 132 l7 -4 l7 4 l-3 7 h-8 z" fill="#9b9fa5" stroke="#666" stroke-width="1" stroke-linejoin="round" />
+  <path d="M404.3 150 l12 14 l-5 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M443.5 152 l-9 12" fill="none" stroke="#6d7177" stroke-width="1.5" stroke-linejoin="round" />
+  <rect x="370" y="52" width="98" height="138" rx="0" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="419" y="20" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">④</text>
+  <path d="M270 52 q-3 -9 -7 -11 M270 52 q0 -9 1 -14 M270 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M298 52 q-3 -9 -7 -11 M298 52 q0 -9 1 -14 M298 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M328 52 q-3 -9 -7 -11 M328 52 q0 -9 1 -14 M328 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M390 52 q-3 -9 -7 -11 M390 52 q0 -9 1 -14 M390 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M418 52 q-3 -9 -7 -11 M418 52 q0 -9 1 -14 M418 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M448 52 q-3 -9 -7 -11 M448 52 q0 -9 1 -14 M448 52 q3 -8 8 -10" fill="none" stroke="#2f8a4c" stroke-width="2.2" stroke-linejoin="round" />
+  <text x="59" y="208" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">단단한 암석</text>
+  <text x="179" y="208" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">잘게 부서짐</text>
+  <text x="299" y="208" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">겉에 흙이 생김</text>
+  <text x="419" y="208" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">아래에 층이 생김</text>
+  <text x="419" y="69" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">표토</text>
+  <text x="419" y="98" font-size="14" fill="#222" font-weight="700" text-anchor="middle">심토</text>
+  <rect x="396" y="118" width="46" height="18" rx="4" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="419" y="132" font-size="13" fill="#222" font-weight="700" text-anchor="middle">모질물</text>
+  <rect x="394" y="162" width="50" height="19" rx="4" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="419" y="176" font-size="14" fill="#222" font-weight="700" text-anchor="middle">기반암</text>
+</svg>

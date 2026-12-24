@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 204" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>풍화가 일어나는 여러 가지 모습</title>
+  <path d="M12 56 l23.76 -14 l66 -4 l42.24 12 V150 H12 Z" fill="#b9bcc0" stroke="#555" stroke-width="2" stroke-linejoin="round" />
+  <path d="M60 43 L77 122 L94 41 Z" fill="#d8f1ff" stroke="#4a90c2" stroke-width="2" stroke-linejoin="round" />
+  <path d="M70 60 l8 5 M74 74 l7 4 M88 56 l-7 6" fill="none" stroke="#7fb8da" stroke-width="1.6" stroke-linejoin="round" />
+  <path d="M56 82 L35 82" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M26.0 82.0 L35.0 76.6 L35.0 87.4 Z" fill="#c23b25"/>
+  <path d="M98 82 L121 82" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M130.0 82.0 L121.0 87.4 L121.0 76.6 Z" fill="#c23b25"/>
+  <rect x="241.72" y="30.32" width="6.56" height="19.68" rx="0" fill="#8a5a34" stroke="#5a3a20" stroke-width="1.2"/><circle cx="245" cy="20.48" r="13.94" fill="#4caf50" stroke="#2f7a34" stroke-width="1.5"/><circle cx="235.16" cy="27.86" r="9.02" fill="#4caf50" stroke="none" stroke-width="1.5"/><circle cx="254.84" cy="27.86" r="9.02" fill="#4caf50" stroke="none" stroke-width="1.5"/>
+  <path d="M180 66 l23.76 -14 l66 -4 l42.24 12 V150 H180 Z" fill="#b9bcc0" stroke="#555" stroke-width="2" stroke-linejoin="round" />
+  <path d="M232 50 L245 110 L258 50 Z" fill="#6b5a45" stroke="#444" stroke-width="1.4" stroke-linejoin="round" />
+  <path d="M243 48 q-2 22 -10 34 M245 48 q0 30 2 56 M247 48 q4 20 10 30" fill="none" stroke="#8a5a34" stroke-width="4" stroke-linejoin="round" />
+  <path d="M226 92 L205 92" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M196.0 92.0 L205.0 86.6 L205.0 97.4 Z" fill="#c23b25"/>
+  <path d="M264 92 L287 92" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M296.0 92.0 L287.0 97.4 L287.0 86.6 Z" fill="#c23b25"/>
+  <rect x="348" y="40" width="132" height="110" rx="0" fill="#d9d2bf" stroke="#555" stroke-width="2"/>
+  <path d="M366 104 q14 -44 52 -40 q42 4 46 40 q2 34 -48 34 q-50 0 -50 -34 z" fill="#4a4237" stroke="#333" stroke-width="2" stroke-linejoin="round" />
+  <path d="M392 70 l5 20 l5 -20 z" fill="#e9e3d2" stroke="#8a7f66" stroke-width="1.2" stroke-linejoin="round" /><path d="M408 67 l5 14 l5 -14 z" fill="#e9e3d2" stroke="#8a7f66" stroke-width="1.2" stroke-linejoin="round" /><path d="M424 70 l5 22 l5 -22 z" fill="#e9e3d2" stroke="#8a7f66" stroke-width="1.2" stroke-linejoin="round" /><path d="M440 76 l5 14 l5 -14 z" fill="#e9e3d2" stroke="#8a7f66" stroke-width="1.2" stroke-linejoin="round" />
+  <path d="M378 40 q4 12 -1 24" fill="none" stroke="#3f8fc9" stroke-width="2.6" stroke-linejoin="round" /><path d="M404 40 q4 12 -1 24" fill="none" stroke="#3f8fc9" stroke-width="2.6" stroke-linejoin="round" /><path d="M432 40 q4 12 -1 24" fill="none" stroke="#3f8fc9" stroke-width="2.6" stroke-linejoin="round" /><path d="M458 40 q4 12 -1 24" fill="none" stroke="#3f8fc9" stroke-width="2.6" stroke-linejoin="round" />
+  <text x="414" y="128" font-size="13" fill="#fff" font-weight="700" text-anchor="middle">석회 동굴</text>
+  <text x="78" y="176" font-size="14" fill="#222" font-weight="700" text-anchor="middle">틈의 물이 얼면서</text>
+  <text x="78" y="195" font-size="14" fill="#222" font-weight="700" text-anchor="middle">틈을 벌려요</text>
+  <text x="246" y="176" font-size="14" fill="#222" font-weight="700" text-anchor="middle">뿌리가 자라면서</text>
+  <text x="246" y="195" font-size="14" fill="#222" font-weight="700" text-anchor="middle">틈을 벌려요</text>
+  <text x="414" y="176" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지하수가</text>
+  <text x="414" y="195" font-size="14" fill="#222" font-weight="700" text-anchor="middle">석회암을 녹여요</text>
+</svg>

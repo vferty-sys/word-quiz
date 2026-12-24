@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>바위에서 일어나는 풍화 (문제)</title>
+  <path d="M40 56 l23.76 -14 l66 -4 l42.24 12 V150 H40 Z" fill="#b9bcc0" stroke="#555" stroke-width="2" stroke-linejoin="round" />
+  <path d="M88 43 L105 122 L122 41 Z" fill="#d8f1ff" stroke="#4a90c2" stroke-width="2" stroke-linejoin="round" />
+  <path d="M98 60 l8 5 M102 74 l7 4 M116 56 l-7 6" fill="none" stroke="#7fb8da" stroke-width="1.6" stroke-linejoin="round" />
+  <path d="M84 82 L63 82" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M54.0 82.0 L63.0 76.6 L63.0 87.4 Z" fill="#c23b25"/>
+  <path d="M126 82 L149 82" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M158.0 82.0 L149.0 87.4 L149.0 76.6 Z" fill="#c23b25"/>
+  <rect x="289.72" y="30.32" width="6.56" height="19.68" rx="0" fill="#8a5a34" stroke="#5a3a20" stroke-width="1.2"/><circle cx="293" cy="20.48" r="13.94" fill="#4caf50" stroke="#2f7a34" stroke-width="1.5"/><circle cx="283.16" cy="27.86" r="9.02" fill="#4caf50" stroke="none" stroke-width="1.5"/><circle cx="302.84" cy="27.86" r="9.02" fill="#4caf50" stroke="none" stroke-width="1.5"/>
+  <path d="M228 66 l23.76 -14 l66 -4 l42.24 12 V150 H228 Z" fill="#b9bcc0" stroke="#555" stroke-width="2" stroke-linejoin="round" />
+  <path d="M280 50 L293 110 L306 50 Z" fill="#6b5a45" stroke="#444" stroke-width="1.4" stroke-linejoin="round" />
+  <path d="M291 48 q-2 22 -10 34 M293 48 q0 30 2 56 M295 48 q4 20 10 30" fill="none" stroke="#8a5a34" stroke-width="4" stroke-linejoin="round" />
+  <path d="M274 92 L253 92" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M244.0 92.0 L253.0 86.6 L253.0 97.4 Z" fill="#c23b25"/>
+  <path d="M312 92 L335 92" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M344.0 92.0 L335.0 97.4 L335.0 86.6 Z" fill="#c23b25"/>
+  <text x="105" y="34" font-size="14" fill="#1d5f8a" font-weight="700" text-anchor="middle">얼음</text>
+  <text x="106" y="178" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="294" y="178" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+</svg>

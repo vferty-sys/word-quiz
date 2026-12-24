@@ -113,15 +113,22 @@ window.SCIENCE_BANK = {
       "textbookPages": null,
       "lessons": [
        {
-        "id": "s2-2-1-l1",
+        "id": "s2-2-1-l3",
         "order": 1,
+        "title": "지구계의 구성 요소",
+        "file": "s2-2-1-l3.json",
+        "status": "review"
+       },
+       {
+        "id": "s2-2-1-l1",
+        "order": 2,
         "title": "지구 내부 구조",
         "file": "s2-2-1-l1.json",
         "status": "ready"
        },
        {
         "id": "s2-2-1-l2",
-        "order": 2,
+        "order": 3,
         "title": "광물과 광물 구별",
         "file": "s2-2-1-l2.json",
         "status": "ready"
@@ -155,6 +162,13 @@ window.SCIENCE_BANK = {
         "title": "암석의 순환",
         "file": "s2-2-2-l3.json",
         "status": "ready"
+       },
+       {
+        "id": "s2-2-2-l4",
+        "order": 4,
+        "title": "풍화와 토양, 암석의 쓰임",
+        "file": "s2-2-2-l4.json",
+        "status": "review"
        }
       ]
      },
@@ -3406,7 +3420,7 @@ window.SCIENCE_BANK = {
     "order": 1,
     "title": "지권의 구성"
    },
-   "order": 1,
+   "order": 2,
    "title": "지구 내부 구조",
    "goals": [
     "지구 내부가 지각, 맨틀, 외핵, 내핵으로 이루어져 있음을 안다.",
@@ -3860,7 +3874,7 @@ window.SCIENCE_BANK = {
     "order": 1,
     "title": "지권의 구성"
    },
-   "order": 2,
+   "order": 3,
    "title": "광물과 광물 구별",
    "goals": [
     "암석이 광물로 이루어져 있고, 주요 조암 광물이 무엇인지 안다.",
@@ -4760,7 +4774,7 @@ window.SCIENCE_BANK = {
    },
    "review": {
     "status": "reviewed",
-    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침: OX 2."
+    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침: OX 2. 2026-12-24 카드 2에 이암을 더함 (부모님 결정: 고시에 있는데 빠진 것 채우기). 이 부분은 검토 전."
    },
    "cards": [
     {
@@ -4820,7 +4834,7 @@ window.SCIENCE_BANK = {
         ],
         [
          "진흙",
-         "셰일"
+         "이암, 셰일"
         ],
         [
          "석회 물질 (조개껍데기, 산호 등)",
@@ -4855,8 +4869,8 @@ window.SCIENCE_BANK = {
       {
        "type": "tip",
        "kind": "암기",
-       "title": "큰 것부터 역·사·셰",
-       "text": "알갱이가 큰 순서로 **자갈→역암, 모래→사암, 진흙→셰일**이에요. 응**회**암의 '회'는 재 회(灰)라서 **화산재**가 굳은 암석이에요."
+       "title": "큰 것부터 역·사·이",
+       "text": "알갱이가 큰 순서로 **자갈→역암, 모래→사암, 진흙→이암**이에요. 진흙이 굳은 암석 가운데 **얇게 쪼개지는 것**은 셰일이라고 해요. 응**회**암의 '회'는 재 회(灰)라서 **화산재**가 굳은 암석이에요."
       },
       {
        "type": "mistake",
@@ -5234,7 +5248,7 @@ window.SCIENCE_BANK = {
    },
    "review": {
     "status": "reviewed",
-    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침: 5지선다 3 <보기>."
+    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침: 5지선다 3 <보기>. 2026-12-24 카드 3 표에 이암을 더함 (부모님 결정: 고시에 있는데 빠진 것 채우기). 이 부분은 검토 전."
    },
    "cards": [
     {
@@ -5385,7 +5399,7 @@ window.SCIENCE_BANK = {
         [
          "예",
          "현무암, 유문암, 반려암, 화강암",
-         "역암, 사암, 셰일, 석회암, 응회암, 암염",
+         "역암, 사암, 이암, 셰일, 석회암, 응회암, 암염",
          "편암, 편마암, 규암, 대리암"
         ]
        ]
