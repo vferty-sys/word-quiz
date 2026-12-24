@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>유리 그릇 속에서 울리는 시계 (문제)</title>
+  <path d="M150 178 V84 a70 66 0 0 1 140 0 V178" fill="#eaf5fc" stroke="#4a7fa5" stroke-width="3" stroke-linejoin="round" fill-opacity=".6"/>
+  <rect x="128" y="178" width="184" height="12" rx="3" fill="#8a8f96" stroke="#333" stroke-width="1.8"/>
+  <circle cx="220" cy="130" r="26" fill="#fff" stroke="#c23b25" stroke-width="5"/><circle cx="203" cy="103" r="9" fill="#ffd54a" stroke="#8a6a00" stroke-width="1.6"/><circle cx="237" cy="103" r="9" fill="#ffd54a" stroke="#8a6a00" stroke-width="1.6"/><path d="M220 130 L220 115" stroke="#333" stroke-width="3" fill="none" /><path d="M220 130 L230 135" stroke="#333" stroke-width="3" fill="none" /><path d="M203 152 L197 162" stroke="#c23b25" stroke-width="5" fill="none" /><path d="M237 152 L243 162" stroke="#c23b25" stroke-width="5" fill="none" /><path d="M184 96 q-7 8 0 16" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" /><path d="M177 96 q-7 8 0 16" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" /><path d="M256 96 q7 8 0 16" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" /><path d="M263 96 q7 8 0 16" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round" />
+  <path d="M280 190 V206 H366" fill="none" stroke="#555" stroke-width="7" stroke-linejoin="round" />
+  <rect x="366" y="184" width="86" height="40" rx="6" fill="#dfe3e8" stroke="#333" stroke-width="2"/>
+  <text x="409" y="209" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진공 펌프</text>
+  <path d="M306 206 L342 206" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M350.0 206.0 L342.0 210.8 L342.0 201.2 Z" fill="#fff"/>
+  <text x="322" y="168" font-size="14" fill="#b4500a" font-weight="700">공기를 빼요</text>
+  <text x="138" y="60" font-size="14" fill="#4a7fa5" font-weight="700" text-anchor="end">유리 그릇</text>
+  <text x="138" y="134" font-size="14" fill="#222" font-weight="700" text-anchor="end">울리는 시계</text>
+</svg>

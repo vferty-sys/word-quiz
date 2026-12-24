@@ -236,16 +236,16 @@ window.SCIENCE_BANK = {
        {
         "id": "s2-3-2-l1",
         "order": 1,
-        "title": "파동의 종류와 표현",
-        "file": null,
-        "status": "planned"
+        "title": "파동의 발생과 표현",
+        "file": "s2-3-2-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-3-2-l2",
         "order": 2,
         "title": "소리의 세 요소",
-        "file": null,
-        "status": "planned"
+        "file": "s2-3-2-l2.json",
+        "status": "review"
        }
       ]
      }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>북소리가 귀까지 전달되는 과정</title>
+  <path d="M26 88 v52 a40 12 0 0 0 80 0 v-52" fill="#c9583f" stroke="#5a2a1c" stroke-width="2.2" stroke-linejoin="round" /><ellipse cx="66" cy="88" rx="40" ry="12" fill="#f6ead2" stroke="#5a2a1c" stroke-width="2.2"/><path d="M72 84 L100 44" stroke="#8a5a34" stroke-width="5" fill="none" /><circle cx="71" cy="83" r="6" fill="#8a5a34"/>
+  <path d="M132 66 Q148 88 132 110" fill="none" stroke="#2557c2" stroke-width="3.6" stroke-linejoin="round" />
+  <path d="M166 59 Q184 88 166 117" fill="none" stroke="#2557c2" stroke-width="3.25" stroke-linejoin="round" />
+  <path d="M200 52 Q220 88 200 124" fill="none" stroke="#2557c2" stroke-width="2.9" stroke-linejoin="round" />
+  <path d="M234 45 Q256 88 234 131" fill="none" stroke="#2557c2" stroke-width="2.55" stroke-linejoin="round" />
+  <path d="M268 38 Q292 88 268 138" fill="none" stroke="#2557c2" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M302 31 Q328 88 302 145" fill="none" stroke="#2557c2" stroke-width="1.85" stroke-linejoin="round" />
+  <path d="M404 92 c-22 -30 26 -52 32 -18 c3 18 -12 22 -13 36 c-1 14 -18 14 -20 2" fill="#ffe0c2" stroke="#8a5a34" stroke-width="2.4" stroke-linejoin="round" /><path d="M412 90 c-8 -14 12 -24 16 -8 c1 8 -8 8 -8 16" fill="none" stroke="#8a5a34" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M150 24 L341 24" stroke="#555" stroke-width="2" fill="none" /><path d="M350.0 24.0 L341.0 29.4 L341.0 18.6 Z" fill="#555"/>
+  <text x="66" y="172" font-size="14" fill="#222" font-weight="700" text-anchor="middle">북의 가죽이 진동</text>
+  <text x="240" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">공기가 차례로 진동</text>
+  <text x="420" y="172" font-size="14" fill="#222" font-weight="700" text-anchor="middle">귀에 도착</text>
+  <text x="240" y="16" font-size="13" fill="#555" font-weight="700" text-anchor="middle">소리가 전달되는 방향</text>
+</svg>
