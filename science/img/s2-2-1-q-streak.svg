@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 265" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>조흔판과 조흔색 (문제)</title>
+  <rect x="30" y="120" width="420" height="110" rx="6" fill="#fbf7ef" stroke="#333" stroke-width="2"/>
+  <path d="M70 52 L96 40 L120 46 L124 70 L100 86 L74 80 Z" fill="#e3c04a" stroke="#7a6420" stroke-width="1.5"/>
+  <path d="M80 140 L120 200" stroke="#d4a017" stroke-width="9" stroke-linecap="round"/>
+  <path d="M98 92 L98 128" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="100" y="222" font-size="13" fill="#333" text-anchor="middle">줄: 노란색</text>
+  <text x="52" y="60" font-size="15" font-weight="700" fill="#b4500a">A</text>
+  <path d="M210 52 L236 40 L260 46 L264 70 L240 86 L214 80 Z" fill="#e3c04a" stroke="#7a6420" stroke-width="1.5"/>
+  <path d="M220 140 L260 200" stroke="#1e1e1e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M238 92 L238 128" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="240" y="222" font-size="13" fill="#333" text-anchor="middle">줄: 검은색</text>
+  <text x="192" y="60" font-size="15" font-weight="700" fill="#b4500a">B</text>
+  <path d="M350 52 L376 40 L400 46 L404 70 L380 86 L354 80 Z" fill="#e3c04a" stroke="#7a6420" stroke-width="1.5"/>
+  <path d="M360 140 L400 200" stroke="#3b4a2c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M378 92 L378 128" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="380" y="222" font-size="13" fill="#333" text-anchor="middle">줄: 녹흑색</text>
+  <text x="332" y="60" font-size="15" font-weight="700" fill="#b4500a">C</text>
+  <text x="30" y="252" font-size="12" fill="#333">겉보기 색이 노란 광물 A, B, C를 조흔판에 긁은 모습</text>
+</svg>

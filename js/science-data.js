@@ -116,15 +116,15 @@ window.SCIENCE_BANK = {
         "id": "s2-2-1-l1",
         "order": 1,
         "title": "지구 내부 구조",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-1-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-2-1-l2",
         "order": 2,
         "title": "광물과 광물 구별",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-1-l2.json",
+        "status": "review"
        }
       ]
      },

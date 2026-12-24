@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>대륙 지각과 해양 지각</title>
+  <rect x="20" y="150" width="440" height="120" fill="#f4b183"/>
+  <path d="M20 80 L120 80 L160 44 L200 80 L260 80 L300 120 L460 120 L460 160 L300 160 L260 200 L20 200 Z" fill="#a1887f" stroke="#333" stroke-width="1.5"/>
+  <path d="M300 92 L460 92 L460 120 L300 120 L260 80 Z" fill="#9fd3f0"/>
+  <path d="M260 80 L300 120" stroke="#333" stroke-width="1.5"/>
+  <path d="M20 200 L260 200 L300 160 L460 160" stroke="#c23b25" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/>
+  <text x="70" y="150" font-size="15" fill="#333" font-weight="700">대륙 지각</text>
+  <text x="70" y="170" font-size="12" fill="#333">두꺼워요 (평균 약 35 km)</text>
+  <text x="330" y="145" font-size="14" fill="#333" font-weight="700">해양 지각</text>
+  <text x="330" y="108" font-size="12" fill="#2557c2">바다</text>
+  <text x="310" y="184" font-size="12" fill="#333">얇아요 (약 5 km)</text>
+  <text x="120" y="238" font-size="15" fill="#333" font-weight="700">맨틀</text>
+  <text x="250" y="238" font-size="13" fill="#c23b25" font-weight="700">모호면: 지각과 맨틀의 경계</text>
+  <path d="M300 226 L280 182" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="20" y="26" font-size="13" fill="#333">대륙</text><text x="380" y="26" font-size="13" fill="#333">해양</text>
+  <text x="20" y="292" font-size="12" fill="#b4500a">※ 실제 두께 비율과 다르게 그렸어요</text>
+</svg>

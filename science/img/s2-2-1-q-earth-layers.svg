@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 305" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>지구 내부 구조 (문제)</title>
+  <path d="M20 262 A200 200 0 0 1 420 262 Z" fill="#8d6e63" stroke="#333" stroke-width="1.5"/>
+  <path d="M26 262 A194 194 0 0 1 414 262 Z" fill="#f4b183" stroke="#333" stroke-width="1.5"/>
+  <path d="M111 262 A109 109 0 0 1 329 262 Z" fill="#e8794f" stroke="#333" stroke-width="1.5"/>
+  <path d="M179 262 A41 41 0 0 1 261 262 Z" fill="#ffd54a" stroke="#333" stroke-width="1.5"/>
+  <path d="M15 262 H425" stroke="#333" stroke-width="2"/>
+  <path d="M20 262 V268" stroke="#333" stroke-width="1.5"/>
+  <text x="20" y="282" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <path d="M111 262 V268" stroke="#333" stroke-width="1.5"/>
+  <text x="111" y="282" font-size="12" fill="#333" text-anchor="middle">2900</text>
+  <path d="M179 262 V268" stroke="#333" stroke-width="1.5"/>
+  <text x="179" y="282" font-size="12" fill="#333" text-anchor="middle">5100</text>
+  <path d="M220 262 V268" stroke="#333" stroke-width="1.5"/>
+  <text x="220" y="282" font-size="12" fill="#333" text-anchor="middle">6400</text>
+  <text x="20" y="298" font-size="12" fill="#333">깊이(km)</text>
+  <path d="M432 53 L312.016 88.9423" stroke="#777" stroke-width="1.5" fill="none"/><circle cx="312.016" cy="88.9423" r="2.5" fill="#333"/>
+  <text x="438" y="58" font-size="15" font-weight="700" fill="#b4500a">A</text>
+  <path d="M432 107 L326.066 155.934" stroke="#777" stroke-width="1.5" fill="none"/><circle cx="326.066" cy="155.934" r="2.5" fill="#333"/>
+  <text x="438" y="112" font-size="15" font-weight="700" fill="#b4500a">B</text>
+  <path d="M432 165 L277.453 213.791" stroke="#777" stroke-width="1.5" fill="none"/><circle cx="277.453" cy="213.791" r="2.5" fill="#333"/>
+  <text x="438" y="170" font-size="15" font-weight="700" fill="#b4500a">C</text>
+  <path d="M432 217 L227.524 241.327" stroke="#777" stroke-width="1.5" fill="none"/><circle cx="227.524" cy="241.327" r="2.5" fill="#333"/>
+  <text x="438" y="222" font-size="15" font-weight="700" fill="#b4500a">D</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광물 구별하기</title>
+  <rect x="20" y="16" width="160" height="34" rx="8" fill="#fff" stroke="#e3c04a" stroke-width="3"/>
+  <text x="100" y="38" font-size="14" fill="#333" font-weight="700" text-anchor="middle">노란색 광물</text>
+  <path d="M100 50 V68" stroke="#555" stroke-width="2"/><path d="M94 62 L100 70 L106 62" stroke="#555" stroke-width="2" fill="none"/>
+  <text x="100" y="88" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">조흔색을 봐요</text>
+  <rect x="20" y="104" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="30" y="130" font-size="12" fill="#333">노란색</text>
+  <text x="170" y="131" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 금</text>
+  <rect x="20" y="156" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="30" y="182" font-size="12" fill="#333">검은색</text>
+  <text x="170" y="183" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 황철석</text>
+  <rect x="20" y="208" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="30" y="234" font-size="12" fill="#333">녹흑색</text>
+  <text x="170" y="235" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 황동석</text>
+  <rect x="200" y="16" width="160" height="34" rx="8" fill="#fff" stroke="#333" stroke-width="3"/>
+  <text x="280" y="38" font-size="14" fill="#333" font-weight="700" text-anchor="middle">검은색 광물</text>
+  <path d="M280 50 V68" stroke="#555" stroke-width="2"/><path d="M274 62 L280 70 L286 62" stroke="#555" stroke-width="2" fill="none"/>
+  <text x="280" y="88" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">자석·조흔색을 봐요</text>
+  <rect x="200" y="104" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="210" y="130" font-size="12" fill="#333">클립이 붙어요</text>
+  <text x="350" y="131" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 자철석</text>
+  <rect x="200" y="156" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="210" y="182" font-size="12" fill="#333">조흔색 적갈색</text>
+  <text x="350" y="183" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 적철석</text>
+  <rect x="380" y="16" width="160" height="34" rx="8" fill="#fff" stroke="#bbb" stroke-width="3"/>
+  <text x="460" y="38" font-size="14" fill="#333" font-weight="700" text-anchor="middle">흰색·무색 광물</text>
+  <path d="M460 50 V68" stroke="#555" stroke-width="2"/><path d="M454 62 L460 70 L466 62" stroke="#555" stroke-width="2" fill="none"/>
+  <text x="460" y="88" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">염산·굳기를 봐요</text>
+  <rect x="380" y="104" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="390" y="130" font-size="12" fill="#333">염산에 거품</text>
+  <text x="530" y="131" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 방해석</text>
+  <rect x="380" y="156" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
+  <text x="390" y="182" font-size="12" fill="#333">방해석을 긁어요</text>
+  <text x="530" y="183" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 석영</text>
+</svg>

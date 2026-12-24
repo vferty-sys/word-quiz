@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 275" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>화강암을 이루는 광물</title>
+  <rect x="30" y="30" width="250" height="210" rx="10" fill="#ececec" stroke="#333" stroke-width="2"/>
+  <path d="M40 40 L110 40 L120 90 L70 110 L40 90 Z" fill="#f3c9c0" stroke="#888" stroke-width="1"/>
+  <path d="M110 40 L190 40 L180 80 L120 90 Z" fill="#f7f2ea" stroke="#888" stroke-width="1"/>
+  <path d="M190 40 L270 40 L270 95 L215 100 L180 80 Z" fill="#d9dde3" stroke="#888" stroke-width="1"/>
+  <path d="M70 110 L120 90 L140 130 L95 150 Z" fill="#222" stroke="#888" stroke-width="1"/>
+  <path d="M120 90 L180 80 L215 100 L200 140 L140 130 Z" fill="#d9dde3" stroke="#888" stroke-width="1"/>
+  <path d="M215 100 L270 95 L270 160 L230 165 L200 140 Z" fill="#f3c9c0" stroke="#888" stroke-width="1"/>
+  <path d="M40 90 L70 110 L95 150 L60 180 L40 170 Z" fill="#f7f2ea" stroke="#888" stroke-width="1"/>
+  <path d="M95 150 L140 130 L160 180 L120 210 L80 195 Z" fill="#d9dde3" stroke="#888" stroke-width="1"/>
+  <path d="M200 140 L230 165 L215 200 L175 190 L160 180 L140 130 Z" fill="#222" stroke="#888" stroke-width="1"/>
+  <path d="M40 170 L60 180 L80 195 L70 230 L40 230 Z" fill="#f3c9c0" stroke="#888" stroke-width="1"/>
+  <path d="M80 195 L120 210 L130 230 L70 230 Z" fill="#f7f2ea" stroke="#888" stroke-width="1"/>
+  <path d="M120 210 L160 180 L175 190 L190 230 L130 230 Z" fill="#f3c9c0" stroke="#888" stroke-width="1"/>
+  <path d="M175 190 L215 200 L230 165 L270 160 L270 230 L190 230 Z" fill="#d9dde3" stroke="#888" stroke-width="1"/>
+  <path d="M300 62 L230 70" stroke="#777" stroke-width="1.5" fill="none"/><text x="306" y="58" font-size="15" fill="#333" font-weight="700">석영</text><text x="306" y="76" font-size="12" fill="#333">무색·흰색, 유리처럼 반짝여요</text>
+  <path d="M300 122 L250 130" stroke="#777" stroke-width="1.5" fill="none"/><text x="306" y="118" font-size="15" fill="#333" font-weight="700">장석</text><text x="306" y="136" font-size="12" fill="#333">흰색·분홍색, 가장 많아요</text>
+  <path d="M300 182 L205 175" stroke="#777" stroke-width="1.5" fill="none"/><text x="306" y="178" font-size="15" fill="#333" font-weight="700">흑운모</text><text x="306" y="196" font-size="12" fill="#333">검은색, 얇은 판처럼 쪼개져요</text>
+  <text x="30" y="262" font-size="13" fill="#333">화강암 조각을 크게 본 모습 (모식도)</text>
+</svg>
