@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>판의 경계 세 가지</title>
+  <text x="94" y="20" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">멀어지는 경계</text>
+  <path d="M12 60 L36 30 H96 L74 60 Z" fill="#cdb48b" stroke="#333"/><rect x="12" y="60" width="62" height="34" fill="#a98a5f" stroke="#333"/><path d="M102 60 L120 30 H184 L164 60 Z" fill="#cdb48b" stroke="#333"/><path d="M102 60 H164 V94 H102 Z" fill="#a98a5f" stroke="#333"/><path d="M74 94 L74 60 L96 30 H120 L102 60 V94 Z" fill="#e8794f"/><path d="M74 92 H102 L96 122 H80 Z" fill="#e8794f"/><path d="M56 77 L29 77" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M20.0 77.0 L29.0 71.6 L29.0 82.4 Z" fill="#c23b25"/><path d="M120 77 L147 77" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M156.0 77.0 L147.0 82.4 L147.0 71.6 Z" fill="#c23b25"/>
+  <text x="90" y="150" font-size="13" fill="#333" text-anchor="middle">판과 판이 서로</text>
+  <text x="90" y="168" font-size="13" fill="#333" text-anchor="middle">멀어져요</text>
+  <text x="280" y="20" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">모이는 경계</text>
+  <path d="M198 60 L222 30 H298 L276 60 Z" fill="#9dbfd6" stroke="#333"/><path d="M198 60 H276 L330 128 L302 128 L260 94 H198 Z" fill="#7898ad" stroke="#333"/><path d="M276 60 L298 30 H370 L350 60 Z" fill="#cdb48b" stroke="#333"/><path d="M276 60 H350 V94 H303 Z" fill="#a98a5f" stroke="#333"/><path d="M210 77 L239 77" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M248.0 77.0 L239.0 82.4 L239.0 71.6 Z" fill="#c23b25"/><path d="M344 77 L319 77" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M310.0 77.0 L319.0 71.6 L319.0 82.4 Z" fill="#c23b25"/>
+  <text x="276" y="150" font-size="13" fill="#333" text-anchor="middle">판과 판이 서로</text>
+  <text x="276" y="168" font-size="13" fill="#333" text-anchor="middle">부딪치거나 파고들어요</text>
+  <text x="466" y="20" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">어긋나는 경계</text>
+  <path d="M384 60 L408 30 H556 L536 60 Z" fill="#cdb48b" stroke="#333"/><rect x="384" y="60" width="152" height="34" fill="#a98a5f" stroke="#333"/><path d="M460 94 V60 L482 30" fill="none" stroke="#c23b25" stroke-width="2.5"/><path d="M424 56 L436.301 40.9656" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M442.0 34.0 L440.5 44.4 L432.1 37.5 Z" fill="#c23b25"/><path d="M518 34 L505.699 49.0344" stroke="#c23b25" stroke-width="3" fill="none"/><path d="M500.0 56.0 L501.5 45.6 L509.9 52.5 Z" fill="#c23b25"/>
+  <text x="462" y="150" font-size="13" fill="#333" text-anchor="middle">판과 판이 서로</text>
+  <text x="462" y="168" font-size="13" fill="#333" text-anchor="middle">스쳐 지나가요</text>
+</svg>

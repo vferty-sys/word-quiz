@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 292" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>판의 구조</title>
+  <rect x="30" y="150" width="380" height="130" fill="#f0a577"/>
+  <path d="M30 40 H205 C222 42 236 62 250 66 H410 V160 H30 Z" fill="#c98a5e"/>
+  <path d="M30 40 H205 C222 42 236 62 250 66 H410 V80 H262 C240 82 222 102 200 104 H30 Z" fill="#b9a98d" stroke="#333" stroke-width="1.2"/>
+  <path d="M218 48 H410 V66 H250 C238 63 228 54 218 48 Z" fill="#a9d3ee"/>
+  <path d="M30 160 H410" stroke="#c23b25" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <path d="M30 40 V280 H410 V48" fill="none" stroke="#333" stroke-width="1.5"/>
+  <text x="115" y="78" font-size="14" fill="#333" font-weight="700" text-anchor="middle">대륙 지각</text>
+  <text x="335" y="77.5" font-size="11.5" fill="#333" font-weight="700" text-anchor="middle">해양 지각</text>
+  <text x="330" y="61" font-size="12" fill="#2557c2" font-weight="700" text-anchor="middle">바다</text>
+  <text x="220" y="135" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">맨틀의 윗부분 (단단해요)</text>
+  <text x="220" y="205" font-size="14" fill="#333" font-weight="700" text-anchor="middle">그 아래의 맨틀</text>
+  <text x="220" y="225" font-size="13" fill="#333" text-anchor="middle">아주 천천히 움직여요</text>
+  <path d="M120 255 L69 255" stroke="#8a3a14" stroke-width="3" fill="none"/><path d="M60.0 255.0 L69.0 249.6 L69.0 260.4 Z" fill="#8a3a14"/>
+  <path d="M320 255 L371 255" stroke="#8a3a14" stroke-width="3" fill="none"/><path d="M380.0 255.0 L371.0 260.4 L371.0 249.6 Z" fill="#8a3a14"/>
+  <path d="M418 42 H430 V158 H418" fill="none" stroke="#c23b25" stroke-width="2.5"/>
+  <text x="440" y="92" font-size="22" fill="#c23b25" font-weight="700">판</text>
+  <text x="440" y="112" font-size="13" fill="#333">두께 약 100 km</text>
+  <text x="440" y="130" font-size="12" fill="#333">지각 + 맨틀 윗부분</text>
+</svg>

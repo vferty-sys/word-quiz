@@ -169,22 +169,22 @@ window.SCIENCE_BANK = {
         "id": "s2-2-3-l1",
         "order": 1,
         "title": "대륙 이동설과 증거",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-3-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-2-3-l2",
         "order": 2,
         "title": "판과 판의 경계",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-3-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-2-3-l3",
         "order": 3,
         "title": "화산대와 지진대",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-3-l3.json",
+        "status": "review"
        }
       ]
      }

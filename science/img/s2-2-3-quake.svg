@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 238" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>규모와 진도</title>
+  <rect x="10" y="10" width="500" height="190" fill="#f4efe3" stroke="#999"/>
+  <circle cx="120" cy="105" r="24" fill="none" stroke="#c23b25" stroke-opacity="0.9" stroke-width="2"/>
+  <circle cx="120" cy="105" r="43" fill="none" stroke="#c23b25" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="120" cy="105" r="62" fill="none" stroke="#c23b25" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M120 91l4 10h11l-9 7 3.5 11-9.5-7-9.5 7 3.5-11-9-7h11z" fill="#c23b25"/>
+  <text x="120" y="142" font-size="13" fill="#c23b25" font-weight="700" text-anchor="middle" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">지진이 일어난 곳</text>
+  <g fill="#6b7f95" stroke="#333" stroke-width="1"><rect x="196" y="90" width="14" height="28"/><rect x="212" y="78" width="14" height="40"/><rect x="228" y="96" width="14" height="22"/></g>
+  <g fill="#6b7f95" stroke="#333" stroke-width="1"><rect x="420" y="90" width="14" height="28"/><rect x="436" y="78" width="14" height="40"/><rect x="452" y="96" width="14" height="22"/></g>
+  <path d="M120 178 L219 178" stroke="#555" stroke-width="1.5" fill="none"/>
+  <path d="M120 190 L443 190" stroke="#555" stroke-width="1.5" fill="none"/>
+  <text x="170" y="173" font-size="12" fill="#333" text-anchor="middle">20 km</text>
+  <text x="330" y="185" font-size="12" fill="#333" text-anchor="middle">200 km</text>
+  <text x="500" y="28" font-size="12" fill="#b4500a" text-anchor="end">※ 거리의 비율은 실제와 달라요</text>
+  <text x="219" y="66" font-size="14" fill="#333" font-weight="700" text-anchor="middle">가까운 곳</text>
+  <text x="443" y="66" font-size="14" fill="#333" font-weight="700" text-anchor="middle">먼 곳</text>
+  <text x="219" y="138" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">진도가 커요</text>
+  <text x="443" y="138" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">진도가 작아요</text>
+  <text x="260" y="226" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">규모는 이 지진에서 하나뿐이고, 진도는 곳마다 달라요</text>
+</svg>
