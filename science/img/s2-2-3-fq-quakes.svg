@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 124" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>한 도시에서 느낀 두 지진</title>
+  <rect x="14" y="10" width="450" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M14 10 L464 10" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 44 L464 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 78 L464 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 112 L464 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 10 L14 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M84 10 L84 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M174 10 L174 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M344 10 L344 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M464 10 L464 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="49" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지진</text>
+  <text x="129" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">규모</text>
+  <text x="259" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">도시까지의 거리</text>
+  <text x="404" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">도시의 진도</text>
+  <text x="49" y="66.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="129" y="66.4" font-size="15" fill="#222" text-anchor="middle">6.2</text>
+  <text x="259" y="66.4" font-size="15" fill="#222" text-anchor="middle">180 km</text>
+  <text x="404" y="66.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+  <text x="49" y="100.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="129" y="100.4" font-size="15" fill="#222" text-anchor="middle">5.1</text>
+  <text x="259" y="100.4" font-size="15" fill="#222" text-anchor="middle">12 km</text>
+  <text x="404" y="100.4" font-size="15" fill="#222" text-anchor="middle">5</text>
+</svg>

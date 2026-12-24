@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 242" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>암석의 순환 과정 A~E</title>
+  <rect x="194" y="10" width="92" height="36" rx="9" fill="#f6edd8" stroke="#444" stroke-width="1.8"/>
+  <text x="240" y="33.5" font-size="16" fill="#222" font-weight="700" text-anchor="middle">퇴적물</text>
+  <rect x="30" y="86" width="92" height="36" rx="9" fill="#eef4ff" stroke="#444" stroke-width="1.8"/>
+  <text x="76" y="109.5" font-size="16" fill="#222" font-weight="700" text-anchor="middle">화성암</text>
+  <rect x="358" y="86" width="92" height="36" rx="9" fill="#eef4ff" stroke="#444" stroke-width="1.8"/>
+  <text x="404" y="109.5" font-size="16" fill="#222" font-weight="700" text-anchor="middle">퇴적암</text>
+  <rect x="84" y="194" width="92" height="36" rx="9" fill="#ffe3d6" stroke="#444" stroke-width="1.8"/>
+  <text x="130" y="217.5" font-size="16" fill="#222" font-weight="700" text-anchor="middle">마그마</text>
+  <rect x="304" y="194" width="92" height="36" rx="9" fill="#eef4ff" stroke="#444" stroke-width="1.8"/>
+  <text x="350" y="217.5" font-size="16" fill="#222" font-weight="700" text-anchor="middle">변성암</text>
+  <path d="M118 192 L92.5518 136.014" stroke="#666" stroke-width="3" fill="none" /><path d="M88.0 126.0 L98.6 133.3 L86.5 138.7 Z" fill="#666"/>
+  <circle cx="78" cy="162" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="78" y="167.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M112 84 L180.212 49.0195" stroke="#666" stroke-width="3" fill="none" /><path d="M190.0 44.0 L183.2 54.9 L177.2 43.1 Z" fill="#666"/>
+  <circle cx="132" cy="46" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="132" y="51.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M290 44 L358.212 78.9805" stroke="#666" stroke-width="3" fill="none" /><path d="M368.0 84.0 L355.2 84.9 L361.2 73.1 Z" fill="#666"/>
+  <circle cx="348" cy="46" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="348" y="51.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <path d="M392 126 L366.552 181.986" stroke="#666" stroke-width="3" fill="none" /><path d="M362.0 192.0 L360.5 179.3 L372.6 184.7 Z" fill="#666"/>
+  <circle cx="402" cy="162" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="402" y="167.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <path d="M302 212 L191 212" stroke="#666" stroke-width="3" fill="none" /><path d="M180.0 212.0 L191.0 205.4 L191.0 218.6 Z" fill="#666"/>
+  <circle cx="240" cy="192" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="240" y="197.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

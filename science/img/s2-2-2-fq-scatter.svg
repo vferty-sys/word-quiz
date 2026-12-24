@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>화성암 A~D의 밝은색 광물 비율과 알갱이 크기</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M138 220 V50"/><path d="M216 220 V50"/><path d="M294 220 V50"/><path d="M372 220 V50"/><path d="M450 220 V50"/><path d="M60 191.667 H450"/><path d="M60 163.333 H450"/><path d="M60 135 H450"/><path d="M60 106.667 H450"/><path d="M60 78.3333 H450"/><path d="M60 50 H450"/></g>
+  <path d="M60 220 H464 M60 220 V40" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="60" y="237" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="138" y="237" font-size="12" fill="#333" text-anchor="middle">20</text>
+  <text x="216" y="237" font-size="12" fill="#333" text-anchor="middle">40</text>
+  <text x="294" y="237" font-size="12" fill="#333" text-anchor="middle">60</text>
+  <text x="372" y="237" font-size="12" fill="#333" text-anchor="middle">80</text>
+  <text x="450" y="237" font-size="12" fill="#333" text-anchor="middle">100</text>
+  <text x="52" y="195.667" font-size="12" fill="#333" text-anchor="end">1</text>
+  <text x="52" y="167.333" font-size="12" fill="#333" text-anchor="end">2</text>
+  <text x="52" y="139" font-size="12" fill="#333" text-anchor="end">3</text>
+  <text x="52" y="110.667" font-size="12" fill="#333" text-anchor="end">4</text>
+  <text x="52" y="82.3333" font-size="12" fill="#333" text-anchor="end">5</text>
+  <text x="52" y="54" font-size="12" fill="#333" text-anchor="end">6</text>
+  <text x="464" y="256" font-size="13" fill="#333" text-anchor="end">밝은색 광물의 비율(%)</text>
+  <text x="8" y="34" font-size="13" fill="#333">알갱이의 크기(mm)</text>
+  <circle cx="157.5" cy="78.3333" r="6" fill="#c23b25"/>
+  <text x="174.5" y="84.3333" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="391.5" cy="89.6667" r="6" fill="#c23b25"/>
+  <text x="408.5" y="95.6667" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="145.8" cy="205.833" r="6" fill="#c23b25"/>
+  <text x="162.8" y="211.833" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <circle cx="403.2" cy="205.833" r="6" fill="#c23b25"/>
+  <text x="420.2" y="211.833" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+</svg>

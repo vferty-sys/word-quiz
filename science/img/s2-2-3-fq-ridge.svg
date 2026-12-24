@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 판이 멀어지는 바다 밑의 단면</title>
+  <rect x="10" y="40" width="480" height="80" rx="0" fill="#cfe6f4" stroke="none" stroke-width="1.5"/>
+  <path d="M10 122 L200 118 L236 104 L250 116 L264 104 L300 118 L490 122 V166 L300 162 L262 150 L250 132 L238 150 L200 162 L10 166 Z" fill="#a9a39b" stroke="#333" stroke-width="2" stroke-linejoin="round" />
+  <path d="M10 166 L200 162 L238 150 L250 116 L262 150 L300 162 L490 166 V220 H10 Z" fill="#f0b48a" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <path d="M250 214 V128" fill="none" stroke="#c23b25" stroke-width="6" stroke-linejoin="round" />
+  <path d="M250 118 l-9 14 h18 z" fill="#c23b25" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <path d="M196 190 L104 190" stroke="#444" stroke-width="5" fill="none" /><path d="M90.0 190.0 L104.0 181.6 L104.0 198.4 Z" fill="#444"/>
+  <path d="M304 190 L396 190" stroke="#444" stroke-width="5" fill="none" /><path d="M410.0 190.0 L396.0 198.4 L396.0 181.6 Z" fill="#444"/>
+  <text x="170" y="72" font-size="15" fill="#1d3f8f" font-weight="700" text-anchor="middle">바다</text>
+  <text x="262" y="208" font-size="13" fill="#c23b25" font-weight="700">마그마</text>
+  <path d="M84 122 L84 104" stroke="#444" stroke-width="1.5" fill="none" />
+  <circle cx="84" cy="92" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="84" y="97.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <path d="M268 106 L268 88" stroke="#444" stroke-width="1.5" fill="none" />
+  <circle cx="268" cy="76" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="268" y="81.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M416 122 L416 104" stroke="#444" stroke-width="1.5" fill="none" />
+  <circle cx="416" cy="92" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="416" y="97.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M470 122 L470 104" stroke="#444" stroke-width="1.5" fill="none" />
+  <circle cx="470" cy="92" r="13" fill="#fff" stroke="#b4500a" stroke-width="2"/><text x="470" y="97.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+</svg>

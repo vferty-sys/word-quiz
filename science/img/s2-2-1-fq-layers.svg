@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 196" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>지구 내부 네 층의 특징</title>
+  <rect x="20" y="12" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 12 L460 12" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 46 L460 46" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 80 L460 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 114 L460 114" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 148 L460 148" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 182 L460 182" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 12 L20 182" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M80 12 L80 182" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 12 L170 182" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 12 L460 182" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="50" y="34.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">층</text>
+  <text x="125" y="34.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">상태</text>
+  <text x="315" y="34.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">특징</text>
+  <text x="50" y="68.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="125" y="68.4" font-size="15" fill="#222" text-anchor="middle">고체</text>
+  <text x="315" y="68.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="50" y="102.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="125" y="102.4" font-size="15" fill="#222" text-anchor="middle">액체</text>
+  <text x="315" y="102.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="50" y="136.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="125" y="136.4" font-size="15" fill="#222" text-anchor="middle">고체</text>
+  <text x="315" y="136.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="50" y="170.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="125" y="170.4" font-size="15" fill="#222" text-anchor="middle">고체</text>
+  <text x="315" y="170.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="182" y="68.4" font-size="14" fill="#222">주로 철과 니켈이고, 온도가 가장 높다</text>
+  <text x="182" y="102.4" font-size="14" fill="#222">주로 철과 니켈이다</text>
+  <text x="182" y="136.4" font-size="14" fill="#222">부피가 가장 크다</text>
+  <text x="182" y="170.4" font-size="14" fill="#222">두께가 가장 얇다</text>
+</svg>

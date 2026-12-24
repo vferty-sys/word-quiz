@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>판 A, B, C가 움직이는 방향과 빠르기</title>
+  <rect x="20" y="40" width="176" height="130" rx="0" fill="#f3e3c3" stroke="#555" stroke-width="1.5"/>
+  <text x="108" y="76" font-size="17" fill="#222" font-weight="700" text-anchor="middle">판 A</text>
+  <path d="M82 112 L120 112" stroke="#c23b25" stroke-width="5" fill="none" /><path d="M134.0 112.0 L120.0 120.4 L120.0 103.6 Z" fill="#c23b25"/>
+  <text x="108" y="146" font-size="14" fill="#333" font-weight="700" text-anchor="middle">1년에 2 cm</text>
+  <rect x="196" y="40" width="176" height="130" rx="0" fill="#d5e6f5" stroke="#555" stroke-width="1.5"/>
+  <text x="284" y="76" font-size="17" fill="#222" font-weight="700" text-anchor="middle">판 B</text>
+  <path d="M219 112 L335 112" stroke="#c23b25" stroke-width="5" fill="none" /><path d="M349.0 112.0 L335.0 120.4 L335.0 103.6 Z" fill="#c23b25"/>
+  <text x="284" y="146" font-size="14" fill="#333" font-weight="700" text-anchor="middle">1년에 5 cm</text>
+  <rect x="372" y="40" width="176" height="130" rx="0" fill="#dcecd6" stroke="#555" stroke-width="1.5"/>
+  <text x="460" y="76" font-size="17" fill="#222" font-weight="700" text-anchor="middle">판 C</text>
+  <path d="M447 112 L459 112" stroke="#c23b25" stroke-width="5" fill="none" /><path d="M473.0 112.0 L459.0 120.4 L459.0 103.6 Z" fill="#c23b25"/>
+  <text x="460" y="146" font-size="14" fill="#333" font-weight="700" text-anchor="middle">1년에 1 cm</text>
+  <path d="M196 40 L196 170" stroke="#222" stroke-width="4" fill="none" />
+  <path d="M372 40 L372 170" stroke="#222" stroke-width="4" fill="none" />
+  <text x="196" y="28" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="372" y="28" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="20" y="196" font-size="13" fill="#333">서쪽</text>
+  <text x="548" y="196" font-size="13" fill="#333" text-anchor="end">동쪽</text>
+</svg>

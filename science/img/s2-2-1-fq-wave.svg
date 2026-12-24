@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>어떤 행성에서 깊이에 따른 지진파의 빠르기</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M138 220 V50"/><path d="M216 220 V50"/><path d="M294 220 V50"/><path d="M372 220 V50"/><path d="M450 220 V50"/><path d="M60 191.667 H450"/><path d="M60 163.333 H450"/><path d="M60 135 H450"/><path d="M60 106.667 H450"/><path d="M60 78.3333 H450"/><path d="M60 50 H450"/></g>
+  <path d="M60 220 H464 M60 220 V40" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="60" y="237" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="138" y="237" font-size="12" fill="#333" text-anchor="middle">1000</text>
+  <text x="216" y="237" font-size="12" fill="#333" text-anchor="middle">2000</text>
+  <text x="294" y="237" font-size="12" fill="#333" text-anchor="middle">3000</text>
+  <text x="372" y="237" font-size="12" fill="#333" text-anchor="middle">4000</text>
+  <text x="450" y="237" font-size="12" fill="#333" text-anchor="middle">5000</text>
+  <text x="52" y="195.667" font-size="12" fill="#333" text-anchor="end">2</text>
+  <text x="52" y="167.333" font-size="12" fill="#333" text-anchor="end">4</text>
+  <text x="52" y="139" font-size="12" fill="#333" text-anchor="end">6</text>
+  <text x="52" y="110.667" font-size="12" fill="#333" text-anchor="end">8</text>
+  <text x="52" y="82.3333" font-size="12" fill="#333" text-anchor="end">10</text>
+  <text x="52" y="54" font-size="12" fill="#333" text-anchor="end">12</text>
+  <text x="464" y="256" font-size="13" fill="#333" text-anchor="end">깊이(km)</text>
+  <text x="8" y="34" font-size="13" fill="#333">지진파의 빠르기(km/s)</text>
+  <path d="M60.0 154.8 L138.0 140.7 L138.0 101.0 L294.0 69.8 L294.0 129.3 L450.0 109.5" fill="none" stroke="#c23b25" stroke-width="4" stroke-linejoin="round" />
+</svg>

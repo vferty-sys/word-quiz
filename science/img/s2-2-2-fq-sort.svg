@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 238" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>암석 네 개를 나누는 순서도</title>
+  <rect x="110" y="8" width="260" height="34" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="30" font-size="14" fill="#222" font-weight="700" text-anchor="middle">화강암, 현무암, 셰일, 편마암</text>
+  <path d="M240 42 L240 53" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 62.0 L234.6 53.0 L245.4 53.0 Z" fill="#555"/>
+  <rect x="116" y="62" width="248" height="36" rx="18" fill="#fff7e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="240" y="85.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">마그마가 식어서 굳었는가?</text>
+  <path d="M180 98 L137.717 123.37" stroke="#555" stroke-width="2.5" fill="none" /><path d="M130.0 128.0 L134.9 118.7 L140.5 128.0 Z" fill="#555"/>
+  <path d="M300 98 L342.283 123.37" stroke="#555" stroke-width="2.5" fill="none" /><path d="M350.0 128.0 L339.5 128.0 L345.1 118.7 Z" fill="#555"/>
+  <text x="138" y="112" font-size="14" fill="#333" font-weight="700" text-anchor="end">예</text>
+  <text x="344" y="112" font-size="14" fill="#333" font-weight="700">아니요</text>
+  <rect x="24" y="128" width="200" height="36" rx="18" fill="#fff7e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="124" y="151.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">알갱이가 큰가?</text>
+  <rect x="256" y="128" width="200" height="36" rx="18" fill="#fff7e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="356" y="151.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">엽리가 있는가?</text>
+  <path d="M70 164 L70 185" stroke="#555" stroke-width="2.5" fill="none" /><path d="M70.0 194.0 L64.6 185.0 L75.4 185.0 Z" fill="#555"/>
+  <text x="78" y="183" font-size="14" fill="#333" font-weight="700">예</text>
+  <rect x="42" y="194" width="56" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="70" y="216" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M178 164 L178 185" stroke="#555" stroke-width="2.5" fill="none" /><path d="M178.0 194.0 L172.6 185.0 L183.4 185.0 Z" fill="#555"/>
+  <text x="186" y="183" font-size="14" fill="#333" font-weight="700">아니요</text>
+  <rect x="150" y="194" width="56" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="178" y="216" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M302 164 L302 185" stroke="#555" stroke-width="2.5" fill="none" /><path d="M302.0 194.0 L296.6 185.0 L307.4 185.0 Z" fill="#555"/>
+  <text x="310" y="183" font-size="14" fill="#333" font-weight="700">예</text>
+  <rect x="274" y="194" width="56" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="302" y="216" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <path d="M410 164 L410 185" stroke="#555" stroke-width="2.5" fill="none" /><path d="M410.0 194.0 L404.6 185.0 L415.4 185.0 Z" fill="#555"/>
+  <text x="418" y="183" font-size="14" fill="#333" font-weight="700">아니요</text>
+  <rect x="382" y="194" width="56" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="410" y="216" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+</svg>

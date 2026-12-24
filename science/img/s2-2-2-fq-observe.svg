@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>암석 다섯 개를 관찰한 결과</title>
+  <rect x="10" y="10" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 10 L470 10" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 44 L470 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 78 L470 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 112 L470 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 146 L470 146" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 180 L470 180" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 214 L470 214" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 10 L10 214" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 10 L70 214" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 10 L470 214" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">암석</text>
+  <text x="270" y="32.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">관찰한 결과</text>
+  <text x="40" y="66.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="270" y="66.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="40" y="100.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="270" y="100.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="40" y="134.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="270" y="134.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="40" y="168.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="270" y="168.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="40" y="202.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="270" y="202.4" font-size="15" fill="#222" text-anchor="middle"></text>
+  <text x="82" y="66.4" font-size="14" fill="#222">밝은색의 큰 알갱이들이 서로 맞물려 있다</text>
+  <text x="82" y="100.4" font-size="14" fill="#222">둥근 자갈이 모래, 진흙과 함께 굳어 있다</text>
+  <text x="82" y="134.4" font-size="14" fill="#222">조개 화석이 있고, 묽은 염산에 거품이 생긴다</text>
+  <text x="82" y="168.4" font-size="14" fill="#222">색이 어둡고 알갱이가 아주 작으며 구멍이 많다</text>
+  <text x="82" y="202.4" font-size="14" fill="#222">납작한 알갱이가 나란히 늘어서 줄무늬를 이룬다</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광물 세 개를 구별하는 순서도</title>
+  <rect x="120" y="10" width="240" height="34" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="32" font-size="14" fill="#222" font-weight="700" text-anchor="middle">자철석, 석영, 방해석</text>
+  <path d="M240 44 L240 59" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 68.0 L234.6 59.0 L245.4 59.0 Z" fill="#555"/>
+  <rect x="180" y="68" width="120" height="36" rx="18" fill="#fff7e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="240" y="91.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">질문 (가)</text>
+  <path d="M180 86 L121 86" stroke="#555" stroke-width="2.5" fill="none" /><path d="M112.0 86.0 L121.0 80.6 L121.0 91.4 Z" fill="#555"/>
+  <text x="146" y="78" font-size="14" fill="#333" font-weight="700" text-anchor="middle">예</text>
+  <path d="M240 104 L240 127" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 136.0 L234.6 127.0 L245.4 127.0 Z" fill="#555"/>
+  <text x="250" y="125" font-size="14" fill="#333" font-weight="700">아니요</text>
+  <rect x="20" y="69" width="92" height="34" rx="8" fill="#e6f1e8" stroke="#555" stroke-width="1.5"/>
+  <text x="66" y="91" font-size="14" fill="#222" font-weight="700" text-anchor="middle">자철석</text>
+  <rect x="180" y="136" width="120" height="36" rx="18" fill="#fff7e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="240" y="159.5" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">질문 (나)</text>
+  <path d="M180 154 L121 154" stroke="#555" stroke-width="2.5" fill="none" /><path d="M112.0 154.0 L121.0 148.6 L121.0 159.4 Z" fill="#555"/>
+  <text x="146" y="146" font-size="14" fill="#333" font-weight="700" text-anchor="middle">예</text>
+  <path d="M300 154 L363 154" stroke="#555" stroke-width="2.5" fill="none" /><path d="M372.0 154.0 L363.0 159.4 L363.0 148.6 Z" fill="#555"/>
+  <text x="336" y="146" font-size="14" fill="#333" font-weight="700" text-anchor="middle">아니요</text>
+  <rect x="20" y="137" width="92" height="34" rx="8" fill="#e6f1e8" stroke="#555" stroke-width="1.5"/>
+  <text x="66" y="159" font-size="14" fill="#222" font-weight="700" text-anchor="middle">방해석</text>
+  <rect x="372" y="137" width="92" height="34" rx="8" fill="#e6f1e8" stroke="#555" stroke-width="1.5"/>
+  <text x="418" y="159" font-size="14" fill="#222" font-weight="700" text-anchor="middle">석영</text>
+</svg>
