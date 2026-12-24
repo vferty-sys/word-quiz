@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>소금, 모래, 톱밥 혼합물의 분리</title>
+  <rect x="140" y="10" width="200" height="34" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="32" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소금 + 모래 + 톱밥</text>
+  <path d="M240 44 L240 57" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 66.0 L234.6 57.0 L245.4 57.0 Z" fill="#555"/>
+  <rect x="96" y="66" width="288" height="32" rx="6" fill="#fff7e6" stroke="#b4500a" stroke-width="1.5"/>
+  <text x="240" y="87" font-size="14" fill="#333" font-weight="700" text-anchor="middle">(가) 물에 넣고 저은 뒤 떠오른 것을 건진다</text>
+  <path d="M384 82 L405 82" stroke="#555" stroke-width="2.5" fill="none" /><path d="M414.0 82.0 L405.0 87.4 L405.0 76.6 Z" fill="#555"/>
+  <rect x="416" y="65" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="442" y="87" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M240 98 L240 111" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 120.0 L234.6 111.0 L245.4 111.0 Z" fill="#555"/>
+  <rect x="96" y="120" width="288" height="32" rx="6" fill="#fff7e6" stroke="#b4500a" stroke-width="1.5"/>
+  <text x="240" y="141" font-size="14" fill="#333" font-weight="700" text-anchor="middle">(나) 남은 것을 거름종이로 거른다</text>
+  <path d="M384 136 L405 136" stroke="#555" stroke-width="2.5" fill="none" /><path d="M414.0 136.0 L405.0 141.4 L405.0 130.6 Z" fill="#555"/>
+  <rect x="416" y="119" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="442" y="141" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M240 152 L240 165" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 174.0 L234.6 165.0 L245.4 165.0 Z" fill="#555"/>
+  <rect x="96" y="174" width="288" height="32" rx="6" fill="#fff7e6" stroke="#b4500a" stroke-width="1.5"/>
+  <text x="240" y="195" font-size="14" fill="#333" font-weight="700" text-anchor="middle">(다) 거른 액체의 물을 증발시킨다</text>
+  <path d="M384 190 L405 190" stroke="#555" stroke-width="2.5" fill="none" /><path d="M414.0 190.0 L405.0 195.4 L405.0 184.6 Z" fill="#555"/>
+  <rect x="416" y="173" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="442" y="195" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="442" y="26" font-size="12.5" fill="#333" text-anchor="middle">얻는 물질</text>
+</svg>

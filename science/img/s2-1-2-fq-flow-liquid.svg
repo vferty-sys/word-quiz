@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 308" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물, 소금, 식용유, 에탄올 혼합물의 분리</title>
+  <rect x="110" y="10" width="260" height="34" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="32" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물 + 소금 + 식용유 + 에탄올</text>
+  <path d="M240 44 L240 57" stroke="#555" stroke-width="2.5" fill="none" /><path d="M240.0 66.0 L234.6 57.0 L245.4 57.0 Z" fill="#555"/>
+  <rect x="150" y="66" width="180" height="32" rx="6" fill="#fff7e6" stroke="#b4500a" stroke-width="1.5"/>
+  <text x="240" y="87" font-size="14" fill="#333" font-weight="700" text-anchor="middle">(가) 분별 깔때기</text>
+  <path d="M190 98 L118.427 124.84" stroke="#555" stroke-width="2.5" fill="none" /><path d="M110.0 128.0 L116.5 119.8 L120.3 129.9 Z" fill="#555"/>
+  <path d="M290 98 L322.8 122.6" stroke="#555" stroke-width="2.5" fill="none" /><path d="M330.0 128.0 L319.6 126.9 L326.0 118.3 Z" fill="#555"/>
+  <rect x="50" y="128" width="100" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="100" y="150" font-size="14" fill="#222" font-weight="700" text-anchor="middle">식용유</text>
+  <rect x="230" y="128" width="220" height="34" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.5"/>
+  <text x="340" y="150" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물 + 소금 + 에탄올</text>
+  <path d="M340 162 L340 173" stroke="#555" stroke-width="2.5" fill="none" /><path d="M340.0 182.0 L334.6 173.0 L345.4 173.0 Z" fill="#555"/>
+  <rect x="250" y="182" width="180" height="32" rx="6" fill="#fff7e6" stroke="#b4500a" stroke-width="1.5"/>
+  <text x="340" y="203" font-size="14" fill="#333" font-weight="700" text-anchor="middle">(나) 증류</text>
+  <path d="M290 214 L158.774 243.995" stroke="#555" stroke-width="2.5" fill="none" /><path d="M150.0 246.0 L157.6 238.7 L160.0 249.3 Z" fill="#555"/>
+  <path d="M340 214 L307.028 240.378" stroke="#555" stroke-width="2.5" fill="none" /><path d="M300.0 246.0 L303.7 236.2 L310.4 244.6 Z" fill="#555"/>
+  <path d="M390 214 L418.358 239.927" stroke="#555" stroke-width="2.5" fill="none" /><path d="M425.0 246.0 L414.7 243.9 L422.0 235.9 Z" fill="#555"/>
+  <rect x="84" y="246" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="110" y="268" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="110" y="298" font-size="12.5" fill="#333" text-anchor="middle">먼저 끓어 나옴</text>
+  <rect x="264" y="246" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="290" y="268" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="290" y="298" font-size="12.5" fill="#333" text-anchor="middle">나중에 끓어 나옴</text>
+  <rect x="399" y="246" width="52" height="34" rx="8" fill="#ffe3d6" stroke="#555" stroke-width="1.5"/>
+  <text x="425" y="268" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="425" y="298" font-size="12.5" fill="#333" text-anchor="middle">플라스크에 남음</text>
+</svg>

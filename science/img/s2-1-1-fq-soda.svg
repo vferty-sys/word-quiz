@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 234" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>탄산음료가 든 시험관 네 개</title>
+  <rect x="24" y="92" width="200" height="108" rx="0" fill="#cfe8f7" stroke="none" stroke-width="1.5"/>
+  <path d="M24 70 V200 H224 V70" fill="none" stroke="#333" stroke-width="2.5"/>
+  <text x="124" y="222" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">5 ℃ 얼음물</text>
+  <path d="M64 104 V166 A15 15 0 0 0 94 166 V104 Z" fill="#fff3c9"/>
+  <path d="M64 44 V166 A15 15 0 0 0 94 166 V44" fill="none" stroke="#333" stroke-width="2"/>
+  <text x="79" y="24" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <path d="M150 104 V166 A15 15 0 0 0 180 166 V104 Z" fill="#fff3c9"/>
+  <path d="M150 44 V166 A15 15 0 0 0 180 166 V44" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="147" y="34" width="36" height="18" rx="3" fill="#8a5a3c" stroke="#333" stroke-width="1.5"/>
+  <text x="165" y="24" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <rect x="256" y="92" width="200" height="108" rx="0" fill="#f7d9cf" stroke="none" stroke-width="1.5"/>
+  <path d="M256 70 V200 H456 V70" fill="none" stroke="#333" stroke-width="2.5"/>
+  <text x="356" y="222" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">50 ℃ 물</text>
+  <path d="M296 104 V166 A15 15 0 0 0 326 166 V104 Z" fill="#fff3c9"/>
+  <path d="M296 44 V166 A15 15 0 0 0 326 166 V44" fill="none" stroke="#333" stroke-width="2"/>
+  <text x="311" y="24" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <path d="M382 104 V166 A15 15 0 0 0 412 166 V104 Z" fill="#fff3c9"/>
+  <path d="M382 44 V166 A15 15 0 0 0 412 166 V44" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="379" y="34" width="36" height="18" rx="3" fill="#8a5a3c" stroke="#333" stroke-width="1.5"/>
+  <text x="397" y="24" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+</svg>

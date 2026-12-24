@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>다섯 시료의 질량, 부피, 녹는점</title>
+  <rect x="20" y="14" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 14 L460 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 48 L460 48" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 82 L460 82" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 116 L460 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 150 L460 150" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 184 L460 184" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 218 L460 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 14 L20 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 14 L100 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M220 14 L220 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M340 14 L340 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 14 L460 218" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="60" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시료</text>
+  <text x="160" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">질량(g)</text>
+  <text x="280" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">부피(cm³)</text>
+  <text x="400" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">녹는점(℃)</text>
+  <text x="60" y="70.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="160" y="70.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="280" y="70.4" font-size="15" fill="#222" text-anchor="middle">20</text>
+  <text x="400" y="70.4" font-size="15" fill="#222" text-anchor="middle">53</text>
+  <text x="60" y="104.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="160" y="104.4" font-size="15" fill="#222" text-anchor="middle">24</text>
+  <text x="280" y="104.4" font-size="15" fill="#222" text-anchor="middle">30</text>
+  <text x="400" y="104.4" font-size="15" fill="#222" text-anchor="middle">53</text>
+  <text x="60" y="138.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="160" y="138.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="280" y="138.4" font-size="15" fill="#222" text-anchor="middle">20</text>
+  <text x="400" y="138.4" font-size="15" fill="#222" text-anchor="middle">80</text>
+  <text x="60" y="172.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="160" y="172.4" font-size="15" fill="#222" text-anchor="middle">30</text>
+  <text x="280" y="172.4" font-size="15" fill="#222" text-anchor="middle">25</text>
+  <text x="400" y="172.4" font-size="15" fill="#222" text-anchor="middle">53</text>
+  <text x="60" y="206.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="160" y="206.4" font-size="15" fill="#222" text-anchor="middle">24</text>
+  <text x="280" y="206.4" font-size="15" fill="#222" text-anchor="middle">20</text>
+  <text x="400" y="206.4" font-size="15" fill="#222" text-anchor="middle">80</text>
+</svg>

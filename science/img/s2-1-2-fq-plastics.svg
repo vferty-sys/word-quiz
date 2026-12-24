@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>플라스틱 조각 A, B, C를 세 액체에 넣은 모습</title>
+  <rect x="16" y="70" width="124" height="120" rx="0" fill="#eef7e8" stroke="none" stroke-width="1.5"/>
+  <path d="M16 46 V190 H140 V46" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M16 70 L140 70" stroke="#2557c2" stroke-width="1.5" fill="none" />
+  <text x="78" y="212" font-size="14" fill="#222" font-weight="700" text-anchor="middle">에탄올</text>
+  <text x="78" y="230" font-size="12.5" fill="#333" text-anchor="middle">0.79 g/cm³</text>
+  <rect x="28" y="164" width="27" height="24" rx="3" fill="#f3b5a7" stroke="#333" stroke-width="1.5"/>
+  <text x="41.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <rect x="64" y="164" width="27" height="24" rx="3" fill="#bcd9a8" stroke="#333" stroke-width="1.5"/>
+  <text x="77.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <rect x="100" y="164" width="27" height="24" rx="3" fill="#c9c4ee" stroke="#333" stroke-width="1.5"/>
+  <text x="113.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <rect x="178" y="70" width="124" height="120" rx="0" fill="#d8ecf8" stroke="none" stroke-width="1.5"/>
+  <path d="M178 46 V190 H302 V46" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M178 70 L302 70" stroke="#2557c2" stroke-width="1.5" fill="none" />
+  <text x="240" y="212" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물</text>
+  <text x="240" y="230" font-size="12.5" fill="#333" text-anchor="middle">1.0 g/cm³</text>
+  <rect x="190" y="58" width="27" height="24" rx="3" fill="#f3b5a7" stroke="#333" stroke-width="1.5"/>
+  <text x="203.5" y="75.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <rect x="226" y="164" width="27" height="24" rx="3" fill="#bcd9a8" stroke="#333" stroke-width="1.5"/>
+  <text x="239.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <rect x="262" y="164" width="27" height="24" rx="3" fill="#c9c4ee" stroke="#333" stroke-width="1.5"/>
+  <text x="275.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <rect x="340" y="70" width="124" height="120" rx="0" fill="#c3dcef" stroke="none" stroke-width="1.5"/>
+  <path d="M340 46 V190 H464 V46" fill="none" stroke="#333" stroke-width="2.5"/>
+  <path d="M340 70 L464 70" stroke="#2557c2" stroke-width="1.5" fill="none" />
+  <text x="402" y="212" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진한 소금물</text>
+  <text x="402" y="230" font-size="12.5" fill="#333" text-anchor="middle">1.2 g/cm³</text>
+  <rect x="352" y="58" width="27" height="24" rx="3" fill="#f3b5a7" stroke="#333" stroke-width="1.5"/>
+  <text x="365.5" y="75.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <rect x="388" y="58" width="27" height="24" rx="3" fill="#bcd9a8" stroke="#333" stroke-width="1.5"/>
+  <text x="401.5" y="75.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <rect x="424" y="164" width="27" height="24" rx="3" fill="#c9c4ee" stroke="#333" stroke-width="1.5"/>
+  <text x="437.5" y="181.5" font-size="15" fill="#222" font-weight="700" text-anchor="middle">C</text>
+</svg>

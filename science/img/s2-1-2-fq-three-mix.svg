@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>액체 A, B, C 혼합물의 가열 곡선</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M60 133.455 H450"/><path d="M60 99.4545 H450"/><path d="M60 65.4545 H450"/></g>
+  <path d="M60 220 H464 M60 220 V40" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="52" y="224" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="52" y="137.455" font-size="12" fill="#333" text-anchor="end">56</text>
+  <text x="52" y="103.455" font-size="12" fill="#333" text-anchor="end">78</text>
+  <text x="52" y="69.4545" font-size="12" fill="#333" text-anchor="end">100</text>
+  <text x="464" y="240" font-size="13" fill="#333" text-anchor="end">가열 시간</text>
+  <text x="8" y="34" font-size="13" fill="#333">온도(℃)</text>
+  <path d="M111.0 220 V50 M180.0 220 V50 M219.0 220 V50 M294.0 220 V50 M336.0 220 V50" stroke="#ccc" stroke-dasharray="3 3" fill="none"/>
+  <path d="M60.0 196.8 L111.0 136.5 L180.0 128.8 L219.0 102.5 L294.0 94.8 L336.0 65.5 L438.0 65.5" fill="none" stroke="#c23b25" stroke-width="4" stroke-linejoin="round" />
+  <text x="85.5" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="145.5" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="199.5" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="256.5" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="315" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="387" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(바)</text>
+</svg>

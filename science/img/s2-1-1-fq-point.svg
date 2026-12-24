@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>고체 X의 용해도 곡선과 용액 P</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M156.476 230 V40"/><path d="M246.952 230 V40"/><path d="M337.429 230 V40"/><path d="M427.905 230 V40"/><path d="M66 203.793 H446"/><path d="M66 177.586 H446"/><path d="M66 151.379 H446"/><path d="M66 125.172 H446"/><path d="M66 98.9655 H446"/><path d="M66 72.7586 H446"/><path d="M66 46.5517 H446"/></g>
+  <path d="M66 230 H460 M66 230 V30" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="66" y="247" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="156.476" y="247" font-size="12" fill="#333" text-anchor="middle">20</text>
+  <text x="246.952" y="247" font-size="12" fill="#333" text-anchor="middle">40</text>
+  <text x="337.429" y="247" font-size="12" fill="#333" text-anchor="middle">60</text>
+  <text x="427.905" y="247" font-size="12" fill="#333" text-anchor="middle">80</text>
+  <text x="58" y="207.793" font-size="12" fill="#333" text-anchor="end">20</text>
+  <text x="58" y="181.586" font-size="12" fill="#333" text-anchor="end">40</text>
+  <text x="58" y="155.379" font-size="12" fill="#333" text-anchor="end">60</text>
+  <text x="58" y="129.172" font-size="12" fill="#333" text-anchor="end">80</text>
+  <text x="58" y="102.966" font-size="12" fill="#333" text-anchor="end">100</text>
+  <text x="58" y="76.7586" font-size="12" fill="#333" text-anchor="end">120</text>
+  <text x="58" y="50.5517" font-size="12" fill="#333" text-anchor="end">140</text>
+  <text x="460" y="266" font-size="13" fill="#333" text-anchor="end">온도(℃)</text>
+  <text x="8" y="24" font-size="13" fill="#333">용해도(g/물 100 g)</text>
+  <path d="M66.0 214.3 C81.1 212.1 126.3 207.3 156.5 201.2 C186.6 195.1 216.8 190.3 247.0 177.6 C277.1 164.9 307.3 147.0 337.4 125.2 C367.6 103.3 412.8 59.7 427.9 46.6" fill="none" stroke="#c23b25" stroke-width="4"/>
+  <path d="M247.0 177.6 L337.4 177.6" fill="none" stroke="#b4500a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <circle cx="337.429" cy="177.586" r="6" fill="#b4500a"/>
+  <text x="355.524" y="173.655" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">P</text>
+  <text x="396.238" y="62.2759" font-size="17" fill="#c23b25" font-weight="700" text-anchor="end">X</text>
+</svg>

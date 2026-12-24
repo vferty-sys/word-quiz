@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 246" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>고체 X를 가열했다가 식힐 때의 온도 변화</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M60 129.9 H450"/></g>
+  <path d="M60 220 H464 M60 220 V40" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="52" y="224" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="52" y="133.9" font-size="12" fill="#333" text-anchor="end">53</text>
+  <text x="52" y="54" font-size="12" fill="#333" text-anchor="end">100</text>
+  <text x="464" y="240" font-size="13" fill="#333" text-anchor="end">시간</text>
+  <text x="8" y="34" font-size="13" fill="#333">온도(℃)</text>
+  <path d="M120.0 220 V60 M186.0 220 V60 M246.0 220 V60 M306.0 220 V60 M372.0 220 V60" stroke="#ccc" stroke-dasharray="3 3" fill="none"/>
+  <path d="M60.0 186.0 L120.0 129.9 L186.0 129.9 L246.0 63.6 L306.0 129.9 L372.0 129.9 L438.0 186.0" fill="none" stroke="#c23b25" stroke-width="4" stroke-linejoin="round" />
+  <text x="90" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="153" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="216" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="276" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="339" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="405" y="212" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(바)</text>
+  <text x="153" y="46" font-size="14" fill="#555" font-weight="700" text-anchor="middle">가열</text>
+  <path d="M126 52 L171 52" stroke="#555" stroke-width="2.5" fill="none" /><path d="M180.0 52.0 L171.0 57.4 L171.0 46.6 Z" fill="#555"/>
+  <text x="339" y="46" font-size="14" fill="#555" font-weight="700" text-anchor="middle">냉각</text>
+  <path d="M312 52 L357 52" stroke="#555" stroke-width="2.5" fill="none" /><path d="M366.0 52.0 L357.0 57.4 L357.0 46.6 Z" fill="#555"/>
+</svg>
