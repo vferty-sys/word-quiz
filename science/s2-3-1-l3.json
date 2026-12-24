@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-24). Gemini·GPT 과학 내용 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침."
   },
   "cards": [
     {

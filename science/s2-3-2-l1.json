@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-24). Gemini·GPT 과학 내용 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침."
   },
   "cards": [
     {
@@ -436,13 +436,13 @@
     {
       "type": "short",
       "instruction": "빈칸에 알맞은 수를 쓰세요.",
-      "text": "기타 줄이 한 번 진동하는 데 0.01초가 걸렸다. 이 줄의 진동수는 ___ Hz이다.",
+      "text": "물결의 첫 번째 마루부터 세 번째 마루까지의 거리가 12 cm이다. 이 물결의 파장은 ___ cm이다.",
       "answers": [
-        "100",
-        "100Hz"
+        "6",
+        "6cm"
       ],
-      "explanation": "0.01초에 한 번이니 1초에는 100번 진동해요. 그래서 진동수는 100 Hz예요.",
-      "cardRef": "s2-3-2-l1-c4",
+      "explanation": "첫 번째 마루에서 세 번째 마루까지는 파장이 두 개 들어 있어요. 12 ÷ 2 = 6이라 6 cm예요.",
+      "cardRef": "s2-3-2-l1-c3",
       "star": true,
       "id": "s2-3-2-l1-sa02"
     },
