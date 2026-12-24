@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-24). Gemini·GPT 과학 내용 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성 (2026-12-24). Gemini·GPT 검토(2026-12-24) 뒤 부모님이 정한 것만 고침: OX 2."
   },
   "cards": [
     {
@@ -417,9 +417,9 @@
     {
       "type": "ox",
       "instruction": "맞으면 O, 틀리면 X를 고르세요.",
-      "text": "역암은 사암보다 큰 알갱이로 이루어져 있다.",
+      "text": "바닷물이 증발하고 남은 소금이 굳으면 암염이 된다.",
       "answer": true,
-      "explanation": "역암은 자갈, 사암은 모래가 굳은 암석이라 역암의 알갱이가 더 커요.",
+      "explanation": "암염은 소금이 쌓여 굳은 퇴적암이에요.",
       "cardRef": "s2-2-2-l2-c2",
       "star": false,
       "id": "s2-2-2-l2-ox02"

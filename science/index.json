@@ -136,21 +136,21 @@
               "order": 1,
               "title": "화성암",
               "file": "s2-2-2-l1.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-2-2-l2",
               "order": 2,
               "title": "퇴적암과 변성암",
               "file": "s2-2-2-l2.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-2-2-l3",
               "order": 3,
               "title": "암석의 순환",
               "file": "s2-2-2-l3.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         },
