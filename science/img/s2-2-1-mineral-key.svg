@@ -31,6 +31,6 @@
   <text x="390" y="130" font-size="12" fill="#333">염산에 거품</text>
   <text x="530" y="131" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 방해석</text>
   <rect x="380" y="156" width="160" height="42" rx="6" fill="#f6f6f6" stroke="#999"/>
-  <text x="390" y="182" font-size="12" fill="#333">방해석을 긁어요</text>
+  <text x="390" y="182" font-size="12" fill="#333">방해석에 흠집</text>
   <text x="530" y="183" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">→ 석영</text>
 </svg>

@@ -113,14 +113,14 @@
               "order": 1,
               "title": "지구 내부 구조",
               "file": "s2-2-1-l1.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-2-1-l2",
               "order": 2,
               "title": "광물과 광물 구별",
               "file": "s2-2-1-l2.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         },
