@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 275" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>퇴적암의 특징: 층리와 화석</title>
+  <path d="M30 30 C120 25 230 36 330 30 V78 C230 84 120 73 30 78 Z" fill="#d8bd8f" stroke="#6b5a45" stroke-width="1"/>
+  <path d="M30 78 C120 73 230 84 330 78 V118 C230 124 120 113 30 118 Z" fill="#a58a63" stroke="#6b5a45" stroke-width="1"/>
+  <path d="M30 118 C120 113 230 124 330 118 V172 C230 178 120 167 30 172 Z" fill="#e6d3ab" stroke="#6b5a45" stroke-width="1"/>
+  <path d="M30 172 C120 167 230 178 330 172 V212 C230 218 120 207 30 212 Z" fill="#8f7a5c" stroke="#6b5a45" stroke-width="1"/>
+  <path d="M30 212 C120 207 230 218 330 212 V250 C230 256 120 245 30 250 Z" fill="#cdb083" stroke="#6b5a45" stroke-width="1"/>
+  <g stroke="#5a4632" stroke-width="1.5" fill="#f5ead2"><path d="M196 158 C172 152 176 126 200 126 C224 126 228 152 204 158 Z"/><path fill="none" d="M200 157 V127 M200 157 L186 131 M200 157 L214 131 M200 157 L179 142 M200 157 L221 142"/></g>
+  <path d="M330 100 L372 78" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="378" y="72" font-size="16" fill="#c23b25" font-weight="700">층리</text>
+  <text x="378" y="91" font-size="13" fill="#333">나란한 줄무늬.</text>
+  <text x="378" y="108" font-size="13" fill="#333">알갱이 크기나 색이 다른</text>
+  <text x="378" y="125" font-size="13" fill="#333">퇴적물이 층층이 쌓여 생겨요</text>
+  <path d="M222 146 L372 178" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="378" y="178" font-size="16" fill="#c23b25" font-weight="700">화석</text>
+  <text x="378" y="197" font-size="13" fill="#333">옛날에 살았던 생물의</text>
+  <text x="378" y="214" font-size="13" fill="#333">몸이나 흔적</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>화성암이 만들어지는 곳 (문제)</title>
+  <rect x="0" y="0" width="560" height="300" fill="#fff"/>
+  <path d="M0 130 H150 L235 52 H265 L350 130 H560 V300 H0 Z" fill="#d9c3a5" stroke="#333" stroke-width="1.5"/>
+  <path d="M242 52 V205 H258 V52 Z" fill="#e8794f"/>
+  <path d="M150 235 C160 190 210 198 250 200 C300 196 345 195 352 238 C350 280 290 285 250 283 C200 285 150 280 150 235 Z" fill="#e8794f" stroke="#a33d1e" stroke-width="1.5"/>
+  <path d="M236 53 C250 45 256 45 264 53 L338 121 C342 128 330 130 322 122 L262 66 Z" fill="#c23b25"/>
+  <circle cx="395" cy="98" r="17" fill="#fff" stroke="#b4500a" stroke-width="2"/>
+  <text x="395" y="104" font-size="17" font-weight="700" fill="#b4500a" text-anchor="middle">A</text>
+  <path d="M379 101 L331 113" stroke="#777" stroke-width="1.5" fill="none"/>
+  <circle cx="430" cy="240" r="17" fill="#fff" stroke="#b4500a" stroke-width="2"/>
+  <text x="430" y="246" font-size="17" font-weight="700" fill="#b4500a" text-anchor="middle">B</text>
+  <path d="M413 240 L340 240" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="26" y="122" font-size="13" fill="#333">지표</text>
+  <text x="26" y="280" font-size="13" fill="#333">땅속 깊은 곳</text>
+  <text x="250" y="245" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">마그마</text>
+</svg>

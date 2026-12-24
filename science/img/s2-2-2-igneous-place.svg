@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>화성암이 만들어지는 곳</title>
+  <rect x="0" y="0" width="560" height="300" fill="#fff"/>
+  <path d="M0 130 H150 L235 52 H265 L350 130 H560 V300 H0 Z" fill="#d9c3a5" stroke="#333" stroke-width="1.5"/>
+  <path d="M242 52 V205 H258 V52 Z" fill="#e8794f"/>
+  <path d="M150 235 C160 190 210 198 250 200 C300 196 345 195 352 238 C350 280 290 285 250 283 C200 285 150 280 150 235 Z" fill="#e8794f" stroke="#a33d1e" stroke-width="1.5"/>
+  <path d="M236 53 C250 45 256 45 264 53 L338 121 C342 128 330 130 322 122 L262 66 Z" fill="#c23b25"/>
+  <path d="M331 113 L378 78" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="384" y="74" font-size="16" fill="#c23b25" font-weight="700">화산암</text>
+  <text x="384" y="93" font-size="13" fill="#333">지표 부근에서 빨리 식어요</text>
+  <text x="384" y="110" font-size="13" fill="#2557c2" font-weight="700">→ 알갱이가 작아요</text>
+  <path d="M340 240 L378 226" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="384" y="224" font-size="16" fill="#c23b25" font-weight="700">심성암</text>
+  <text x="384" y="243" font-size="13" fill="#333">땅속 깊은 곳에서</text>
+  <text x="384" y="260" font-size="13" fill="#333">천천히 식어요</text>
+  <text x="384" y="277" font-size="13" fill="#2557c2" font-weight="700">→ 알갱이가 커요</text>
+  <text x="250" y="245" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">마그마</text>
+  <text x="150" y="60" font-size="14" fill="#c23b25" font-weight="700">용암</text>
+  <path d="M180 56 L244 60" stroke="#777" stroke-width="1.5" fill="none"/>
+  <text x="26" y="122" font-size="13" fill="#333">지표</text>
+  <text x="26" y="280" font-size="13" fill="#333">땅속 깊은 곳</text>
+</svg>

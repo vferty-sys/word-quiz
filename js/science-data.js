@@ -139,22 +139,22 @@ window.SCIENCE_BANK = {
         "id": "s2-2-2-l1",
         "order": 1,
         "title": "화성암",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-2-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-2-2-l2",
         "order": 2,
         "title": "퇴적암과 변성암",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-2-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-2-2-l3",
         "order": 3,
         "title": "암석의 순환",
-        "file": null,
-        "status": "planned"
+        "file": "s2-2-2-l3.json",
+        "status": "review"
        }
       ]
      },
