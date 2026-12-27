@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물 분자가 여러 개 있는 그림</title>
+  <rect x="110" y="10" width="260" height="140" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <circle cx="171.851" cy="63.3831" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="139.723" cy="57.7181" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="158" cy="48" r="18" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="221.723" cy="32.2819" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="253.851" cy="26.6169" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="240" cy="42" r="18" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="327.754" cy="77.1927" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="299.501" cy="60.8809" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="320" cy="58" r="18" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="183.031" cy="92.4454" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="213.687" cy="103.603" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="194" cy="110" r="18" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="308.312" cy="124.744" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="275.688" cy="124.744" r="12.96" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="292" cy="112" r="18" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+</svg>

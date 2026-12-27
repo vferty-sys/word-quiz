@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물의 화학식 H₂O의 뜻</title>
+  <text x="60" y="118" font-size="92" font-weight="700"><tspan fill="#2557c2">H</tspan></text>
+  <text x="124" y="136" font-size="50" font-weight="700" fill="#c23b25">2</text>
+  <text x="156" y="118" font-size="92" font-weight="700" fill="#2f8a4c">O</text>
+  <path d="M92 46 L92 30" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="92" y="24" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">수소</text>
+  <path d="M192 46 L192 30" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="192" y="24" font-size="16" fill="#2f8a4c" font-weight="700" text-anchor="middle">산소</text>
+  <path d="M138 142 L138 158" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="138" y="175" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">수소 원자의 수</text>
+  <text x="238" y="175" font-size="13" fill="#444">산소는 1개라 숫자를 쓰지 않아요</text>
+  <circle cx="408.248" cy="102.32" r="28.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="335.752" cy="102.32" r="28.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="372" cy="74" r="40" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="372" y="87.2" font-size="38" fill="#fff" font-weight="700" text-anchor="middle">O</text><text x="416.129" y="116.477" font-size="22.4" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="327.871" y="116.477" font-size="22.4" fill="#222" font-weight="700" text-anchor="middle">H</text>
+  <text x="372" y="150" font-size="15" fill="#222" font-weight="700" text-anchor="middle">물 알갱이 하나</text>
+</svg>

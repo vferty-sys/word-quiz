@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 168" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 분자 (가), (나), (다)의 모형</title>
+  <rect x="10" y="34" width="144" height="92" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="82" y="25" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <rect x="168" y="34" width="144" height="92" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="240" y="25" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <rect x="326" y="34" width="144" height="92" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="398" y="25" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <circle cx="62.32" cy="80" r="24" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><text x="62.32" y="87.92" font-size="22.8" fill="#fff" font-weight="700" text-anchor="middle">N</text><circle cx="101.68" cy="80" r="24" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><text x="101.68" y="87.92" font-size="22.8" fill="#fff" font-weight="700" text-anchor="middle">N</text>
+  <circle cx="264.942" cy="86.4" r="16.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="240" cy="100.8" r="16.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="215.058" cy="86.4" r="16.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="240" cy="72" r="24" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><text x="240" y="79.92" font-size="22.8" fill="#fff" font-weight="700" text-anchor="middle">N</text><text x="271.177" y="94" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="240" y="112" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="208.823" y="94" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text>
+  <circle cx="415.819" cy="97.8191" r="14.7" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="380.181" cy="97.8191" r="14.7" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="380.181" cy="62.1809" r="14.7" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="415.819" cy="62.1809" r="14.7" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="398" cy="80" r="21" fill="#555b66" stroke="#2c3038" stroke-width="1.8" /><text x="398" y="86.93" font-size="19.95" fill="#fff" font-weight="700" text-anchor="middle">C</text><text x="419.086" y="106.086" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="376.914" y="106.086" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="376.914" y="63.9141" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text><text x="419.086" y="63.9141" font-size="13" fill="#222" font-weight="700" text-anchor="middle">H</text>
+  <circle cx="140" cy="150" r="10" fill="#ffffff" stroke="#555" stroke-width="1.8" /><text x="140" y="153.3" font-size="9.5" fill="#222" font-weight="700" text-anchor="middle">H</text>
+  <text x="156" y="156" font-size="15" fill="#333">수소</text>
+  <circle cx="222" cy="150" r="10" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><text x="222" y="153.3" font-size="9.5" fill="#fff" font-weight="700" text-anchor="middle">N</text>
+  <text x="238" y="156" font-size="15" fill="#333">질소</text>
+  <circle cx="304" cy="150" r="10" fill="#555b66" stroke="#2c3038" stroke-width="1.8" /><text x="304" y="153.3" font-size="9.5" fill="#fff" font-weight="700" text-anchor="middle">C</text>
+  <text x="320" y="156" font-size="15" fill="#333">탄소</text>
+</svg>

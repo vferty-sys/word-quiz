@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 126" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 원자의 원자핵 전하량과 전자 수</title>
+  <rect x="50" y="8" width="380" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 44 L430 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 80 L430 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 116 L430 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M150 8 L150 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M300 8 L300 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">원자</text>
+  <text x="225" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">원자핵의 전하량</text>
+  <text x="365" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전자 수</text>
+  <text x="100" y="67.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="225" y="67.76" font-size="16" fill="#222" text-anchor="middle">+4</text>
+  <text x="365" y="67.76" font-size="16" fill="#222" text-anchor="middle">㉠</text>
+  <text x="100" y="103.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="225" y="103.76" font-size="16" fill="#222" text-anchor="middle">㉡</text>
+  <text x="365" y="103.76" font-size="16" fill="#222" text-anchor="middle">9개</text>
+</svg>

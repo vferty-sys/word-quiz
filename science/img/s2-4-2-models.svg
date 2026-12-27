@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 194" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>수소, 헬륨, 리튬, 탄소의 원자 모형</title>
+  <circle cx="62" cy="66" r="52" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="62" cy="66" r="17" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="62" y="72" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+1</text>
+  <circle cx="62" cy="27.52" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M58.75 27.52 L65.25 27.52" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="62" y="142" font-size="16" fill="#222" font-weight="700" text-anchor="middle">수소</text>
+  <text x="62" y="164" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">양성자 1개</text>
+  <text x="62" y="184" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">전자 1개</text>
+  <circle cx="181" cy="66" r="52" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="181" cy="66" r="17" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="181" y="72" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+2</text>
+  <circle cx="181" cy="27.52" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M177.75 27.52 L184.25 27.52" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="181" cy="104.48" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M177.75 104.48 L184.25 104.48" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="181" y="142" font-size="16" fill="#222" font-weight="700" text-anchor="middle">헬륨</text>
+  <text x="181" y="164" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">양성자 2개</text>
+  <text x="181" y="184" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">전자 2개</text>
+  <circle cx="300" cy="66" r="52" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="300" cy="66" r="17" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="300" y="72" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+3</text>
+  <circle cx="300" cy="27.52" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M296.75 27.52 L303.25 27.52" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="333.325" cy="85.24" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M330.075 85.24 L336.575 85.24" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="266.675" cy="85.24" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M263.425 85.24 L269.925 85.24" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="300" y="142" font-size="16" fill="#222" font-weight="700" text-anchor="middle">리튬</text>
+  <text x="300" y="164" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">양성자 3개</text>
+  <text x="300" y="184" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">전자 3개</text>
+  <circle cx="419" cy="66" r="52" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="419" cy="66" r="17" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="419" y="72" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+6</text>
+  <circle cx="419" cy="27.52" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M415.75 27.52 L422.25 27.52" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="452.325" cy="46.76" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M449.075 46.76 L455.575 46.76" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="452.325" cy="85.24" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M449.075 85.24 L455.575 85.24" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="419" cy="104.48" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M415.75 104.48 L422.25 104.48" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="385.675" cy="85.24" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M382.425 85.24 L388.925 85.24" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="385.675" cy="46.76" r="6.5" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M382.425 46.76 L388.925 46.76" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="419" y="142" font-size="16" fill="#222" font-weight="700" text-anchor="middle">탄소</text>
+  <text x="419" y="164" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">양성자 6개</text>
+  <text x="419" y="184" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">전자 6개</text>
+</svg>

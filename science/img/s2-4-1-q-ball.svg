@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>어떤 물질의 알갱이 하나를 나타낸 모형</title>
+  <circle cx="119" cy="74" r="34" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="221" cy="74" r="34" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="170" cy="74" r="34" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="330" cy="48" r="14" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <text x="354" y="54" font-size="16" fill="#333">탄소 원자</text>
+  <circle cx="330" cy="98" r="14" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <text x="354" y="104" font-size="16" fill="#333">산소 원자</text>
+</svg>

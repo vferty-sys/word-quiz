@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 162" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 입자의 양성자 수와 전자 수</title>
+  <rect x="70" y="8" width="340" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M70 8 L410 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 44 L410 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 80 L410 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 116 L410 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 152 L410 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M290 8 L290 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M410 8 L410 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="120" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">입자</text>
+  <text x="230" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">양성자 수</text>
+  <text x="350" y="31.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전자 수</text>
+  <text x="120" y="67.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="230" y="67.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+  <text x="350" y="67.76" font-size="16" fill="#222" text-anchor="middle">10</text>
+  <text x="120" y="103.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="230" y="103.76" font-size="16" fill="#222" text-anchor="middle">11</text>
+  <text x="350" y="103.76" font-size="16" fill="#222" text-anchor="middle">11</text>
+  <text x="120" y="139.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="230" y="139.76" font-size="16" fill="#222" text-anchor="middle">12</text>
+  <text x="350" y="139.76" font-size="16" fill="#222" text-anchor="middle">10</text>
+</svg>

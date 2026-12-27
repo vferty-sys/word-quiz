@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 174" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>화학식으로 원소와 화합물을 나눈 그림</title>
+  <rect x="12" y="38" width="216" height="126" rx="10" fill="#eef4ff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="252" y="38" width="216" height="126" rx="10" fill="#eaf6ec" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="120" y="27" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">원소 기호가 한 종류 → 원소</text>
+  <text x="360" y="27" font-size="15" fill="#2f8a4c" font-weight="700" text-anchor="middle">두 종류 이상 → 화합물</text>
+  <text x="66" y="78" font-size="22" fill="#222" font-weight="700" text-anchor="middle">O₂</text>
+  <text x="66" y="96" font-size="13" fill="#444" text-anchor="middle">산소</text>
+  <text x="174" y="78" font-size="22" fill="#222" font-weight="700" text-anchor="middle">O₃</text>
+  <text x="174" y="96" font-size="13" fill="#444" text-anchor="middle">오존</text>
+  <text x="66" y="138" font-size="22" fill="#222" font-weight="700" text-anchor="middle">Fe</text>
+  <text x="66" y="156" font-size="13" fill="#444" text-anchor="middle">철</text>
+  <text x="174" y="138" font-size="22" fill="#222" font-weight="700" text-anchor="middle">He</text>
+  <text x="174" y="156" font-size="13" fill="#444" text-anchor="middle">헬륨</text>
+  <text x="306" y="78" font-size="22" fill="#222" font-weight="700" text-anchor="middle">H₂O</text>
+  <text x="306" y="96" font-size="13" fill="#444" text-anchor="middle">물</text>
+  <text x="414" y="78" font-size="22" fill="#222" font-weight="700" text-anchor="middle">CO₂</text>
+  <text x="414" y="96" font-size="13" fill="#444" text-anchor="middle">이산화 탄소</text>
+  <text x="306" y="138" font-size="22" fill="#222" font-weight="700" text-anchor="middle">NaCl</text>
+  <text x="306" y="156" font-size="13" fill="#444" text-anchor="middle">염화 나트륨</text>
+  <text x="414" y="138" font-size="22" fill="#222" font-weight="700" text-anchor="middle">CH₄</text>
+  <text x="414" y="156" font-size="13" fill="#444" text-anchor="middle">메테인</text>
+</svg>

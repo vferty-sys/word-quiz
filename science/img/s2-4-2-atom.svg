@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>헬륨 원자의 구조</title>
+  <circle cx="128" cy="104" r="92" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="132.4" cy="99.6" r="6.05" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" /><circle cx="123.6" cy="108.4" r="6.05" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" /><circle cx="123.6" cy="99.6" r="6.05" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M120.575 99.6 L126.625 99.6" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M123.6 96.575 L123.6 102.625" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="132.4" cy="108.4" r="6.05" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M129.375 108.4 L135.425 108.4" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M132.4 105.375 L132.4 111.425" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="68" cy="62" r="9" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M63.5 62 L72.5 62" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="186" cy="150" r="9" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M181.5 150 L190.5 150" stroke="#fff" stroke-width="2.4" fill="none" />
+  <path d="M137 91 L292 34 M137 117 L292 154" fill="none" stroke="#bbb" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <circle cx="326" cy="94" r="62" fill="#fff8ea" stroke="#e0c48a" stroke-width="1.6" />
+  <circle cx="348" cy="74" r="23" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" />
+  <circle cx="306" cy="116" r="23" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" />
+  <circle cx="306" cy="74" r="23" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M294.5 74 L317.5 74" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M306 62.5 L306 85.5" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="348" cy="116" r="23" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M336.5 116 L359.5 116" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M348 104.5 L348 127.5" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="24" y="24" font-size="15" fill="#2557c2" font-weight="700">전자 (−)</text>
+  <path d="M60 30 L64 52" stroke="#888" stroke-width="1.3" fill="none" />
+  <text x="326" y="24" font-size="16" fill="#222" font-weight="700" text-anchor="middle">원자핵</text>
+  <path d="M362 66 L396 46" stroke="#888" stroke-width="1.3" fill="none" />
+  <text x="400" y="44" font-size="15" fill="#555" font-weight="700">중성자</text>
+  <text x="400" y="61" font-size="13" fill="#555">(전하 없음)</text>
+  <path d="M368 124 L396 134" stroke="#888" stroke-width="1.3" fill="none" />
+  <text x="400" y="134" font-size="15" fill="#c23b25" font-weight="700">양성자</text>
+  <text x="400" y="152" font-size="15" fill="#c23b25" font-weight="700">(+)</text>
+  <text x="326" y="178" font-size="13" fill="#666" text-anchor="middle">크게 본 모습</text>
+</svg>

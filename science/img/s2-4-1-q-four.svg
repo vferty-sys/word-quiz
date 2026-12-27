@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 128" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 물질의 화학식 표</title>
+  <rect x="20" y="8" width="440" height="54" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 62 L460 62" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 116 L460 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M108 8 L108 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M196 8 L196 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M284 8 L284 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M372 8 L372 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="64" y="42.2" font-size="19" fill="#222" font-weight="700" text-anchor="middle">물질</text>
+  <text x="152" y="42.2" font-size="19" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="240" y="42.2" font-size="19" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="328" y="42.2" font-size="19" fill="#222" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="416" y="42.2" font-size="19" fill="#222" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="64" y="96.2" font-size="20" fill="#b4500a" font-weight="700" text-anchor="middle">화학식</text>
+  <text x="152" y="96.2" font-size="20" fill="#222" text-anchor="middle">O₃</text>
+  <text x="240" y="96.2" font-size="20" fill="#222" text-anchor="middle">CO₂</text>
+  <text x="328" y="96.2" font-size="20" fill="#222" text-anchor="middle">NH₃</text>
+  <text x="416" y="96.2" font-size="20" fill="#222" text-anchor="middle">Cu</text>
+</svg>

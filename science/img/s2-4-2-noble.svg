@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 204" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>헬륨, 네온, 아르곤의 쓰임</title>
+  <rect x="10" y="10" width="146" height="140" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="167" y="10" width="146" height="140" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="324" y="10" width="146" height="140" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <path d="M83 26 Q112 26 112 58 Q112 86 83 96 Q54 86 54 58 Q54 26 83 26 Z" fill="#f28b82" stroke="#9c2f27" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M83 96 l-5 8 h10 Z" fill="#f28b82" stroke="#9c2f27" stroke-width="1.4" stroke-linejoin="round" />
+  <path d="M83 104 Q90 116 81 126 Q76 134 84 142" fill="none" stroke="#777" stroke-width="1.6" stroke-linejoin="round" />
+  <rect x="184" y="40" width="112" height="60" rx="8" fill="#2a2d36" stroke="#111" stroke-width="1.6"/>
+  <text x="240" y="79" font-size="28" fill="#ff7a59" font-weight="700" text-anchor="middle">NEON</text>
+  <path d="M204 40 L204 22" stroke="#555" stroke-width="2" fill="none" />
+  <path d="M276 40 L276 22" stroke="#555" stroke-width="2" fill="none" />
+  <circle cx="397" cy="58" r="34" fill="#fff6cf" stroke="#8a7a3a" stroke-width="1.8" />
+  <path d="M386 88 L388 104 H406 L408 88" fill="#fff6cf" stroke="#8a7a3a" stroke-width="1.8" stroke-linejoin="round" />
+  <rect x="386" y="104" width="22" height="22" rx="3" fill="#b9bec8" stroke="#666" stroke-width="1.5"/>
+  <path d="M390 104 V66 L394 56 L397 66 L400 56 L404 66 V104" fill="none" stroke="#b4500a" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="83" y="174" font-size="16" fill="#222" font-weight="700" text-anchor="middle">헬륨 (He)</text>
+  <text x="240" y="174" font-size="16" fill="#222" font-weight="700" text-anchor="middle">네온 (Ne)</text>
+  <text x="397" y="174" font-size="16" fill="#222" font-weight="700" text-anchor="middle">아르곤 (Ar)</text>
+  <text x="83" y="194" font-size="14" fill="#444" text-anchor="middle">풍선, 비행선</text>
+  <text x="240" y="194" font-size="14" fill="#444" text-anchor="middle">네온사인</text>
+  <text x="397" y="194" font-size="14" fill="#444" text-anchor="middle">전구 속 기체</text>
+</svg>

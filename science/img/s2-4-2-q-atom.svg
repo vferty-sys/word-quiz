@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>헬륨 원자의 모형과 입자 A, B, C</title>
+  <circle cx="128" cy="104" r="92" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="132.4" cy="99.6" r="6.05" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" /><circle cx="123.6" cy="108.4" r="6.05" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" /><circle cx="123.6" cy="99.6" r="6.05" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M120.575 99.6 L126.625 99.6" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M123.6 96.575 L123.6 102.625" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="132.4" cy="108.4" r="6.05" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M129.375 108.4 L135.425 108.4" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M132.4 105.375 L132.4 111.425" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="68" cy="62" r="9" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M63.5 62 L72.5 62" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="186" cy="150" r="9" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M181.5 150 L190.5 150" stroke="#fff" stroke-width="2.4" fill="none" />
+  <path d="M137 91 L292 34 M137 117 L292 154" fill="none" stroke="#bbb" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <circle cx="326" cy="94" r="62" fill="#fff8ea" stroke="#e0c48a" stroke-width="1.6" />
+  <circle cx="348" cy="74" r="23" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" />
+  <circle cx="306" cy="116" r="23" fill="#c9ced6" stroke="#7b828e" stroke-width="1.4" />
+  <circle cx="306" cy="74" r="23" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M294.5 74 L317.5 74" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M306 62.5 L306 85.5" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="348" cy="116" r="23" fill="#e2574c" stroke="#9c2f27" stroke-width="1.4" /><path d="M336.5 116 L359.5 116" stroke="#fff" stroke-width="2.4" fill="none" /><path d="M348 104.5 L348 127.5" stroke="#fff" stroke-width="2.4" fill="none" />
+  <circle cx="34" cy="28" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="34" y="33.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M44 38 L61 55" stroke="#888" stroke-width="1.3" fill="none" />
+  <path d="M368 124 L409 138" stroke="#888" stroke-width="1.3" fill="none" />
+  <circle cx="421" cy="142" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="421" y="147.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M362 66 L409 46" stroke="#888" stroke-width="1.3" fill="none" />
+  <circle cx="421" cy="42" r="13" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="421" y="47.5" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="326" y="178" font-size="13" fill="#666" text-anchor="middle">가운데를 크게 본 모습</text>
+</svg>

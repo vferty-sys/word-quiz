@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 174" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>산소 분자를 원자로 나눈 그림</title>
+  <rect x="10" y="10" width="220" height="134" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="250" y="10" width="220" height="134" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <circle cx="95.4" cy="60" r="30" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="95.4" y="69.9" font-size="28.5" fill="#fff" font-weight="700" text-anchor="middle">O</text><circle cx="144.6" cy="60" r="30" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="144.6" y="69.9" font-size="28.5" fill="#fff" font-weight="700" text-anchor="middle">O</text>
+  <text x="120" y="122" font-size="16" fill="#222" font-weight="700" text-anchor="middle">산소 분자</text>
+  
+  <circle cx="312" cy="60" r="30" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="312" y="69.9" font-size="28.5" fill="#fff" font-weight="700" text-anchor="middle">O</text>
+  <circle cx="410" cy="60" r="30" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="410" y="69.9" font-size="28.5" fill="#fff" font-weight="700" text-anchor="middle">O</text>
+  <text x="360" y="122" font-size="16" fill="#222" font-weight="700" text-anchor="middle">산소 원자로 나누면</text>
+  <text x="120" y="164" font-size="13" fill="#2f8a4c" font-weight="700" text-anchor="middle">숨 쉬는 데 필요한 산소의 성질이 있어요</text>
+  <text x="360" y="164" font-size="13" fill="#c23b25" font-weight="700" text-anchor="middle">산소의 성질을 잃어요</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 174" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 물질 (가), (나), (다)를 알갱이 모형으로 나타낸 그림</title>
+  <rect x="10" y="34" width="144" height="130" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="168" y="34" width="144" height="130" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="326" y="34" width="144" height="130" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="82" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="240" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="398" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <circle cx="35.9829" cy="60.3541" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="56.0171" cy="67.6459" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="103.834" cy="76.8521" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="120.166" cy="63.1479" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="41.7032" cy="130.759" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="62.2968" cy="125.241" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="109.148" cy="121.834" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="122.852" cy="138.166" r="13" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="187.5" cy="64" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="220.5" cy="64" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="204" cy="64" r="11" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="257.5" cy="84" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="290.5" cy="84" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="274" cy="84" r="11" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="191.5" cy="110" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="224.5" cy="110" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="208" cy="110" r="11" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="255.5" cy="138" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="288.5" cy="138" r="11" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="272" cy="138" r="11" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="350.495" cy="59.4532" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="369.505" cy="64.5468" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="431.08" cy="107.478" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="440.92" cy="124.522" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="348.753" cy="141.365" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" /><circle cx="367.247" cy="134.635" r="12" fill="#4b7bd6" stroke="#2b529c" stroke-width="1.8" />
+  <circle cx="421.478" cy="61.08" r="12" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="438.522" cy="70.92" r="12" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="383.478" cy="108.92" r="12" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="400.522" cy="99.08" r="12" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+</svg>

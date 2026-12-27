@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>리튬 원자가 전기적으로 중성인 까닭</title>
+  <circle cx="110" cy="100" r="84" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="110" cy="100" r="17" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="110" y="106" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+3</text>
+  <circle cx="110" cy="37.84" r="10" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M105 37.84 L115 37.84" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="163.832" cy="131.08" r="10" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M158.832 131.08 L168.832 131.08" stroke="#fff" stroke-width="2.4" fill="none" /><circle cx="56.1679" cy="131.08" r="10" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M51.1679 131.08 L61.1679 131.08" stroke="#fff" stroke-width="2.4" fill="none" />
+  <text x="110" y="206" font-size="16" fill="#222" font-weight="700" text-anchor="middle">리튬 원자</text>
+  <text x="226" y="62" font-size="15" fill="#333">원자핵의 전하량</text>
+  <text x="392" y="62" font-size="18" fill="#c23b25" font-weight="700" text-anchor="middle">+3</text>
+  <text x="226" y="100" font-size="15" fill="#333">전자 3개의 전하량</text>
+  <text x="392" y="100" font-size="18" fill="#2557c2" font-weight="700" text-anchor="middle">−3</text>
+  <path d="M222 116 L440 116" stroke="#555" stroke-width="1.6" fill="none" />
+  <text x="226" y="142" font-size="15" fill="#222" font-weight="700">모두 더하면</text>
+  <text x="392" y="142" font-size="20" fill="#222" font-weight="700" text-anchor="middle">0</text>
+  <text x="226" y="176" font-size="15" fill="#2f8a4c" font-weight="700">→ 전기를 띠지 않아요 (중성)</text>
+</svg>

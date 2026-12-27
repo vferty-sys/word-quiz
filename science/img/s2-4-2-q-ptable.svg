@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>원소 A~E의 자리를 나타낸 주기율표</title>
+  <rect x="48" y="30" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="422" y="30" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="48" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="100" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="162" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="214" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="266" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="318" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="370" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="422" y="80" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="48" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="100" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="162" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="214" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="266" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="318" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="370" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="422" y="130" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="48" y="180" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <rect x="100" y="180" width="49" height="47" rx="4" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+  <text x="72.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">1족</text>
+  <text x="124.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">2족</text>
+  <text x="186.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">13족</text>
+  <text x="238.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">14족</text>
+  <text x="290.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">15족</text>
+  <text x="342.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">16족</text>
+  <text x="394.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">17족</text>
+  <text x="446.5" y="22" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">18족</text>
+  <text x="40" y="59" font-size="13" fill="#2557c2" font-weight="700" text-anchor="end">1주기</text>
+  <text x="40" y="109" font-size="13" fill="#2557c2" font-weight="700" text-anchor="end">2주기</text>
+  <text x="40" y="159" font-size="13" fill="#2557c2" font-weight="700" text-anchor="end">3주기</text>
+  <text x="40" y="209" font-size="13" fill="#2557c2" font-weight="700" text-anchor="end">4주기</text>
+  <circle cx="72.5" cy="103.5" r="14" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="72.5" y="109" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="72.5" cy="153.5" r="14" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="72.5" y="159" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="394.5" cy="153.5" r="14" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="394.5" y="159" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <circle cx="446.5" cy="53.5" r="14" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="446.5" y="59" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <circle cx="238.5" cy="103.5" r="14" fill="#fff" stroke="#b4500a" stroke-width="2" /><text x="238.5" y="109" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

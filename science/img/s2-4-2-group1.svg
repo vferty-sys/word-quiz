@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 182" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>리튬, 나트륨, 칼륨을 물에 넣은 모습</title>
+  <path d="M32 40 V134 Q32 148 46 148 H122 Q136 148 136 134 V40" fill="#ffffff" stroke="#555" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="33.5" y="76" width="101" height="60" rx="0" fill="#cfe8f3" stroke="none" stroke-width="1.5"/>
+  <path d="M33.5 136 Q34 146.5 46 146.5 H122 Q134 146.5 134.5 136 Z" fill="#cfe8f3" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <path d="M33 76 L135 76" stroke="#5b9cc0" stroke-width="2" fill="none" />
+  <rect x="71" y="66" width="26" height="18" rx="5" fill="#b9bec8" stroke="#6d7380" stroke-width="1.4"/>
+  <circle cx="60" cy="62" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="66" cy="48" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="104" cy="58" r="4.5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="110" cy="42" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="86" cy="50" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="80" cy="32" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="96" cy="28" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" />
+  <text x="84" y="116" font-size="14" fill="#2f6f96" text-anchor="middle">물</text>
+  <text x="84" y="172" font-size="16" fill="#222" font-weight="700" text-anchor="middle">리튬 (Li)</text>
+  <path d="M188 40 V134 Q188 148 202 148 H278 Q292 148 292 134 V40" fill="#ffffff" stroke="#555" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="189.5" y="76" width="101" height="60" rx="0" fill="#cfe8f3" stroke="none" stroke-width="1.5"/>
+  <path d="M189.5 136 Q190 146.5 202 146.5 H278 Q290 146.5 290.5 136 Z" fill="#cfe8f3" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <path d="M189 76 L291 76" stroke="#5b9cc0" stroke-width="2" fill="none" />
+  <rect x="227" y="66" width="26" height="18" rx="5" fill="#b9bec8" stroke="#6d7380" stroke-width="1.4"/>
+  <circle cx="216" cy="62" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="222" cy="48" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="260" cy="58" r="4.5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="266" cy="42" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="242" cy="50" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="236" cy="32" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="252" cy="28" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" />
+  <text x="240" y="116" font-size="14" fill="#2f6f96" text-anchor="middle">물</text>
+  <text x="240" y="172" font-size="16" fill="#222" font-weight="700" text-anchor="middle">나트륨 (Na)</text>
+  <path d="M344 40 V134 Q344 148 358 148 H434 Q448 148 448 134 V40" fill="#ffffff" stroke="#555" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="345.5" y="76" width="101" height="60" rx="0" fill="#cfe8f3" stroke="none" stroke-width="1.5"/>
+  <path d="M345.5 136 Q346 146.5 358 146.5 H434 Q446 146.5 446.5 136 Z" fill="#cfe8f3" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <path d="M345 76 L447 76" stroke="#5b9cc0" stroke-width="2" fill="none" />
+  <rect x="383" y="66" width="26" height="18" rx="5" fill="#b9bec8" stroke="#6d7380" stroke-width="1.4"/>
+  <circle cx="372" cy="62" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="378" cy="48" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="416" cy="58" r="4.5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="422" cy="42" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="398" cy="50" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="392" cy="32" r="5" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" /><circle cx="408" cy="28" r="4" fill="#fff" stroke="#5b9cc0" stroke-width="1.2" />
+  <text x="396" y="116" font-size="14" fill="#2f6f96" text-anchor="middle">물</text>
+  <text x="396" y="172" font-size="16" fill="#222" font-weight="700" text-anchor="middle">칼륨 (K)</text>
+  <text x="240" y="16" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">모두 같은 기체가 생겨요</text>
+</svg>

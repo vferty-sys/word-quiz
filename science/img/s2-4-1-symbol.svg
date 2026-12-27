@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 186" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>원소 이름의 글자로 원소 기호를 만드는 방법</title>
+  <rect x="10" y="10" width="460" height="38" rx="6" fill="#f7faff" stroke="#c6cfdd" stroke-width="1"/>
+  <text x="28" y="36" font-size="16" fill="#222" font-weight="700">탄소</text>
+  <text x="120" y="36" font-size="19"><tspan fill="#c23b25" font-weight="700">C</tspan><tspan fill="#888" font-weight="400">a</tspan><tspan fill="#888" font-weight="400">r</tspan><tspan fill="#888" font-weight="400">b</tspan><tspan fill="#888" font-weight="400">o</tspan><tspan fill="#888" font-weight="400">n</tspan></text>
+  <path d="M268 30 L309 30" stroke="#777" stroke-width="2" fill="none" /><path d="M318.0 30.0 L309.0 35.4 L309.0 24.6 Z" fill="#777"/>
+  <text x="350" y="38" font-size="24" font-weight="700"><tspan fill="#c23b25">C</tspan><tspan fill="#2557c2"></tspan></text>
+  <rect x="10" y="54" width="460" height="38" rx="6" fill="#fff" stroke="#c6cfdd" stroke-width="1"/>
+  <text x="28" y="80" font-size="16" fill="#222" font-weight="700">칼슘</text>
+  <text x="120" y="80" font-size="19"><tspan fill="#c23b25" font-weight="700">C</tspan><tspan fill="#2557c2" font-weight="700">a</tspan><tspan fill="#888" font-weight="400">l</tspan><tspan fill="#888" font-weight="400">c</tspan><tspan fill="#888" font-weight="400">i</tspan><tspan fill="#888" font-weight="400">u</tspan><tspan fill="#888" font-weight="400">m</tspan></text>
+  <path d="M268 74 L309 74" stroke="#777" stroke-width="2" fill="none" /><path d="M318.0 74.0 L309.0 79.4 L309.0 68.6 Z" fill="#777"/>
+  <text x="350" y="82" font-size="24" font-weight="700"><tspan fill="#c23b25">C</tspan><tspan fill="#2557c2">a</tspan></text>
+  <rect x="10" y="98" width="460" height="38" rx="6" fill="#f7faff" stroke="#c6cfdd" stroke-width="1"/>
+  <text x="28" y="124" font-size="16" fill="#222" font-weight="700">염소</text>
+  <text x="120" y="124" font-size="19"><tspan fill="#c23b25" font-weight="700">C</tspan><tspan fill="#888" font-weight="400">h</tspan><tspan fill="#2557c2" font-weight="700">l</tspan><tspan fill="#888" font-weight="400">o</tspan><tspan fill="#888" font-weight="400">r</tspan><tspan fill="#888" font-weight="400">i</tspan><tspan fill="#888" font-weight="400">n</tspan><tspan fill="#888" font-weight="400">e</tspan></text>
+  <path d="M268 118 L309 118" stroke="#777" stroke-width="2" fill="none" /><path d="M318.0 118.0 L309.0 123.4 L309.0 112.6 Z" fill="#777"/>
+  <text x="350" y="126" font-size="24" font-weight="700"><tspan fill="#c23b25">C</tspan><tspan fill="#2557c2">l</tspan></text>
+  <rect x="10" y="142" width="460" height="38" rx="6" fill="#fff" stroke="#c6cfdd" stroke-width="1"/>
+  <text x="28" y="168" font-size="16" fill="#222" font-weight="700">구리</text>
+  <text x="120" y="168" font-size="19"><tspan fill="#c23b25" font-weight="700">C</tspan><tspan fill="#2557c2" font-weight="700">u</tspan><tspan fill="#888" font-weight="400">p</tspan><tspan fill="#888" font-weight="400">r</tspan><tspan fill="#888" font-weight="400">u</tspan><tspan fill="#888" font-weight="400">m</tspan></text>
+  <path d="M268 162 L309 162" stroke="#777" stroke-width="2" fill="none" /><path d="M318.0 162.0 L309.0 167.4 L309.0 156.6 Z" fill="#777"/>
+  <text x="350" y="170" font-size="24" font-weight="700"><tspan fill="#c23b25">C</tspan><tspan fill="#2557c2">u</tspan></text>
+</svg>

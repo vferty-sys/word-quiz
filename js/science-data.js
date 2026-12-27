@@ -282,15 +282,15 @@ window.SCIENCE_BANK = {
         "id": "s2-4-1-l1",
         "order": 1,
         "title": "원소와 화합물",
-        "file": null,
-        "status": "planned"
+        "file": "s2-4-1-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-4-1-l2",
         "order": 2,
-        "title": "원소 기호와 원소 확인(불꽃 반응)",
-        "file": null,
-        "status": "planned"
+        "title": "원소 기호와 화학식",
+        "file": "s2-4-1-l2.json",
+        "status": "review"
        }
       ]
      },
@@ -305,22 +305,29 @@ window.SCIENCE_BANK = {
         "id": "s2-4-2-l1",
         "order": 1,
         "title": "원자와 원자 모형",
-        "file": null,
-        "status": "planned"
+        "file": "s2-4-2-l1.json",
+        "status": "review"
+       },
+       {
+        "id": "s2-4-2-l4",
+        "order": 2,
+        "title": "주기율표와 원소의 성질",
+        "file": "s2-4-2-l4.json",
+        "status": "review"
        },
        {
         "id": "s2-4-2-l2",
-        "order": 2,
+        "order": 3,
         "title": "분자와 화학식",
-        "file": null,
-        "status": "planned"
+        "file": "s2-4-2-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-4-2-l3",
-        "order": 3,
+        "order": 4,
         "title": "이온과 이온식",
-        "file": null,
-        "status": "planned"
+        "file": "s2-4-2-l3.json",
+        "status": "review"
        }
       ]
      }

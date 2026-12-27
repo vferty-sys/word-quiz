@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>마그네슘 이온 Mg²⁺를 읽는 방법</title>
+  <text x="66" y="104" font-size="76" font-weight="700" fill="#222">Mg</text>
+  <text x="184" y="66" font-size="40" font-weight="700"><tspan fill="#b4500a">2</tspan><tspan fill="#c23b25">+</tspan></text>
+  <path d="M120 114 L120 130" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="120" y="148" font-size="15" fill="#222" font-weight="700" text-anchor="middle">원소 기호</text>
+  <path d="M236 42 L262 40" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="268" y="44" font-size="15" fill="#b4500a" font-weight="700">잃거나 얻은 전자 수: 2개</text>
+  <text x="268" y="66" font-size="13" fill="#555">(1개면 숫자를 쓰지 않아요)</text>
+  <path d="M236 62 L262 94" stroke="#888" stroke-width="1.4" fill="none" />
+  <text x="268" y="100" font-size="15" fill="#c23b25" font-weight="700">전하의 종류: (+)</text>
+  <text x="268" y="122" font-size="13" fill="#555">전자를 잃었으면 +, 얻었으면 −</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 178" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐를 때 색깔을 띤 두 이온이 움직이는 방향</title>
+  <rect x="96" y="50" width="288" height="70" rx="6" fill="#fbfbf6" stroke="#777" stroke-width="2"/>
+  <rect x="84" y="42" width="16" height="86" rx="2" fill="#8b919c" stroke="#444" stroke-width="1.6"/>
+  <rect x="380" y="42" width="16" height="86" rx="2" fill="#8b919c" stroke="#444" stroke-width="1.6"/>
+  <path d="M92 128 V158 H214" fill="none" stroke="#333" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M388 128 V158 H266" fill="none" stroke="#333" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="214" y="146" width="52" height="24" rx="4" fill="#f4d06f" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="163" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전지</text>
+  <text x="44" y="92" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">(+)극</text>
+  <text x="436" y="92" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">(−)극</text>
+  <path d="M226 60 V110 M254 60 V110" fill="none" stroke="#bbb" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <text x="240" y="38" font-size="13" fill="#444" text-anchor="middle">두 용액을 떨어뜨린 곳</text>
+  <ellipse cx="162" cy="85" rx="26" ry="20" fill="#9c4fb5" opacity="0.75"/>
+  <ellipse cx="318" cy="85" rx="26" ry="20" fill="#3f8fe0" opacity="0.75"/>
+  <path d="M224 85 L203 85" stroke="#7a2f94" stroke-width="2.6" fill="none" /><path d="M194.0 85.0 L203.0 79.6 L203.0 90.4 Z" fill="#7a2f94"/>
+  <path d="M256 85 L277 85" stroke="#1f62b0" stroke-width="2.6" fill="none" /><path d="M286.0 85.0 L277.0 90.4 L277.0 79.6 Z" fill="#1f62b0"/>
+  <text x="162" y="134" font-size="14" fill="#7a2f94" font-weight="700" text-anchor="middle">보라색: 음이온</text>
+  <text x="318" y="134" font-size="14" fill="#1f62b0" font-weight="700" text-anchor="middle">파란색: 양이온</text>
+</svg>

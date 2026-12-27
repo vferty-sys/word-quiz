@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 162" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>일산화 탄소와 이산화 탄소의 분자 모형</title>
+  <rect x="10" y="34" width="220" height="96" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <rect x="250" y="34" width="220" height="96" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <text x="120" y="25" font-size="15" fill="#222" font-weight="700" text-anchor="middle">일산화 탄소</text>
+  <text x="360" y="25" font-size="15" fill="#222" font-weight="700" text-anchor="middle">이산화 탄소</text>
+  <circle cx="100.32" cy="72" r="24" fill="#555b66" stroke="#2c3038" stroke-width="1.8" /><text x="100.32" y="79.92" font-size="22.8" fill="#fff" font-weight="700" text-anchor="middle">C</text><circle cx="139.68" cy="72" r="24" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="139.68" y="79.92" font-size="22.8" fill="#fff" font-weight="700" text-anchor="middle">O</text>
+  <circle cx="327" cy="72" r="22" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="327" y="79.26" font-size="20.9" fill="#fff" font-weight="700" text-anchor="middle">O</text><circle cx="393" cy="72" r="22" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><text x="393" y="79.26" font-size="20.9" fill="#fff" font-weight="700" text-anchor="middle">O</text><circle cx="360" cy="72" r="22" fill="#555b66" stroke="#2c3038" stroke-width="1.8" /><text x="360" y="79.26" font-size="20.9" fill="#fff" font-weight="700" text-anchor="middle">C</text>
+  <text x="120" y="120" font-size="19" fill="#222" font-weight="700" text-anchor="middle">CO</text>
+  <text x="360" y="120" font-size="19" fill="#222" font-weight="700" text-anchor="middle">CO₂</text>
+  <text x="120" y="152" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">들이마시면 아주 위험해요</text>
+  <text x="360" y="152" font-size="14" fill="#2f8a4c" font-weight="700" text-anchor="middle">탄산음료에 들어 있어요</text>
+</svg>
