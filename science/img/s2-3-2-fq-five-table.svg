@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 234" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>다섯 소리의 진동수와 진폭</title>
+  <rect x="60" y="8" width="360" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M60 8 L420 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 44 L420 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 80 L420 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 116 L420 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 152 L420 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 188 L420 188" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 224 L420 224" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 8 L60 224" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M160 8 L160 224" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M290 8 L290 224" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M420 8 L420 224" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="110" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소리</text>
+  <text x="225" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진동수</text>
+  <text x="355" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">진폭</text>
+  <text x="110" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="225" y="67.4" font-size="15" fill="#222" text-anchor="middle">350 Hz</text>
+  <text x="355" y="67.4" font-size="15" fill="#222" text-anchor="middle">1칸</text>
+  <text x="110" y="103.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="225" y="103.4" font-size="15" fill="#222" text-anchor="middle">120 Hz</text>
+  <text x="355" y="103.4" font-size="15" fill="#222" text-anchor="middle">4칸</text>
+  <text x="110" y="139.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="225" y="139.4" font-size="15" fill="#222" text-anchor="middle">600 Hz</text>
+  <text x="355" y="139.4" font-size="15" fill="#222" text-anchor="middle">2칸</text>
+  <text x="110" y="175.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="225" y="175.4" font-size="15" fill="#222" text-anchor="middle">200 Hz</text>
+  <text x="355" y="175.4" font-size="15" fill="#222" text-anchor="middle">1칸</text>
+  <text x="110" y="211.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="225" y="211.4" font-size="15" fill="#222" text-anchor="middle">500 Hz</text>
+  <text x="355" y="211.4" font-size="15" fill="#222" text-anchor="middle">5칸</text>
+</svg>
