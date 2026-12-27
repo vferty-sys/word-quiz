@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 124" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전등과 검정말 사이의 거리와 1분 동안 생긴 기포 수</title>
+  <rect x="20" y="10" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 10 L460 10" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 44 L460 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 78 L460 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 10 L20 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 10 L170 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M240 10 L240 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 10 L310 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 10 L380 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 10 L460 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="95" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">거리(cm)</text>
+  <text x="205" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">10</text>
+  <text x="275" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="345" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">30</text>
+  <text x="420" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">40</text>
+  <text x="95" y="66.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">기포 수(개)</text>
+  <text x="205" y="66.76" font-size="16" fill="#222" text-anchor="middle">40</text>
+  <text x="275" y="66.76" font-size="16" fill="#222" text-anchor="middle">28</text>
+  <text x="345" y="66.76" font-size="16" fill="#222" text-anchor="middle">15</text>
+  <text x="420" y="66.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+  <text x="240" y="104" font-size="14" fill="#555" text-anchor="middle">전등의 밝기와 물의 온도는 같게 했다</text>
+</svg>

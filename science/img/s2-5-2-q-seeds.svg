@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>보온병에 넣은 콩의 온도 변화</title>
+  <rect x="50" y="10" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 10 L430 10" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 44 L430 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 78 L430 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 112 L430 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 10 L50 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M210 10 L210 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 10 L320 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 10 L430 112" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="130" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">보온병</text>
+  <text x="265" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">처음</text>
+  <text x="375" y="32.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">하루 뒤</text>
+  <text x="130" y="66.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(가) 싹이 트는 콩</text>
+  <text x="265" y="66.76" font-size="16" fill="#222" text-anchor="middle">20 ℃</text>
+  <text x="375" y="66.76" font-size="16" fill="#222" text-anchor="middle">27 ℃</text>
+  <text x="130" y="100.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(나) 삶은 콩</text>
+  <text x="265" y="100.76" font-size="16" fill="#222" text-anchor="middle">20 ℃</text>
+  <text x="375" y="100.76" font-size="16" fill="#222" text-anchor="middle">20 ℃</text>
+  <text x="240" y="140" font-size="14" fill="#555" text-anchor="middle">두 보온병의 콩의 양과 처음 온도는 같게 했다</text>
+</svg>

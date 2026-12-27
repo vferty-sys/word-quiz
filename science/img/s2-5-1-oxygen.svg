@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>검정말에서 나온 기체를 모아 확인하는 실험</title>
+  <circle cx="40" cy="44" r="17" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/>
+  <path d="M61 44 L68 44" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M54.8492 58.8492 L59.799 63.799" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M40 65 L40 72" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M25.1508 58.8492 L20.201 63.799" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M19 44 L12 44" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M25.1508 29.1508 L20.201 24.201" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M40 23 L40 16" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M54.8492 29.1508 L59.799 24.201" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M64 66 L96.6269 88.8388" stroke="#d99a00" stroke-width="3" fill="none" /><path d="M104.0 94.0 L93.5 93.3 L99.7 84.4 Z" fill="#d99a00"/>
+  <rect x="118" y="70" width="124" height="108" rx="4" fill="#e8f3ff" stroke="none" stroke-width="0"/>
+  <path d="M118 56 V180 H242 V56" fill="none" stroke="#555" stroke-width="2.2" />
+  <path d="M164 174 V128" fill="none" stroke="#2f7d3d" stroke-width="3" />
+  <ellipse cx="156" cy="164.1" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 156 164.1)"/>
+  <ellipse cx="172" cy="164.1" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 172 164.1)"/>
+  <ellipse cx="156" cy="152.6" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 156 152.6)"/>
+  <ellipse cx="172" cy="152.6" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 172 152.6)"/>
+  <ellipse cx="156" cy="141.1" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 156 141.1)"/>
+  <ellipse cx="172" cy="141.1" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 172 141.1)"/>
+  <ellipse cx="156" cy="129.6" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 156 129.6)"/>
+  <ellipse cx="172" cy="129.6" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 172 129.6)"/>
+  <path d="M194 174 V124" fill="none" stroke="#2f7d3d" stroke-width="3" />
+  <ellipse cx="186" cy="163.5" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 186 163.5)"/>
+  <ellipse cx="202" cy="163.5" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 202 163.5)"/>
+  <ellipse cx="186" cy="151" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 186 151)"/>
+  <ellipse cx="202" cy="151" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 202 151)"/>
+  <ellipse cx="186" cy="138.5" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 186 138.5)"/>
+  <ellipse cx="202" cy="138.5" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 202 138.5)"/>
+  <ellipse cx="186" cy="126" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 186 126)"/>
+  <ellipse cx="202" cy="126" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 202 126)"/>
+  <path d="M138 150 L172 112 V96 M222 150 L188 112 V96" fill="none" stroke="#555" stroke-width="1.8" />
+  <path d="M167 124 V34 A13 13 0 0 1 193 34 V124" fill="none" stroke="#555" stroke-width="2" />
+  <rect x="168" y="34" width="24" height="30" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+  <path d="M168 64 L192 64" stroke="#2f7fd0" stroke-width="1.6" fill="none" />
+  <circle cx="177" cy="78" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <circle cx="184" cy="90" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <circle cx="178" cy="104" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <circle cx="183" cy="118" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <circle cx="172" cy="134" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <circle cx="189" cy="140" r="3" fill="#fff" stroke="#2f7fd0" stroke-width="1.2"/>
+  <text x="204" y="42" font-size="14" fill="#2557c2" font-weight="700">모인 기체</text>
+  <text x="118" y="198" font-size="14" fill="#333">검정말</text>
+  <path d="M258 110 L287 110" stroke="#555" stroke-width="2.5" fill="none" /><path d="M296.0 110.0 L287.0 115.4 L287.0 104.6 Z" fill="#555"/>
+  <path d="M340 70 V160 A18 18 0 0 0 376 160 V70" fill="#f6fbff" stroke="#555" stroke-width="2" />
+  <path d="M430 30 L364 112" stroke="#8a5a34" stroke-width="4" fill="none" />
+  <circle cx="361" cy="116" r="6" fill="#ff7a2a" stroke="#c23b25" stroke-width="2"/>
+  <path d="M361 108 C350 92 366 88 362 74 C376 88 374 100 366 110 Z" fill="#ffb03a" stroke="#e2641c" stroke-width="1.4" />
+  <text x="376" y="198" font-size="14" fill="#222" text-anchor="middle">향불이 다시 타오름</text>
+</svg>

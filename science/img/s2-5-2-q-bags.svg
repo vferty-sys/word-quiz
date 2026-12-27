@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>시금치를 넣은 봉지와 빈 봉지</title>
+  <path d="M36 120 C22 84 30 54 64 38 L88 38 C122 54 130 84 116 120 Z" fill="#f4f9ff" stroke="#7a828e" stroke-width="1.8" />
+  <rect x="63" y="30" width="26" height="10" rx="3" fill="#c23b25" stroke="#7d2418" stroke-width="1.2"/>
+  <g transform="translate(62 88) rotate(-30)">
+  <path d="M-24 0 C-12 -15.84 12 -15.84 24 0 C12 15.84 -12 15.84 -24 0 Z" fill="#4f9e58" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-24 0 H22.08" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.8 0 L-4.8 -6.48 M-10.8 0 L-4.8 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.4 0 L3.6 -6.48 M-2.4 0 L3.6 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6 0 L12 -6.48 M6 0 L12 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(92 92) rotate(24)">
+  <path d="M-24 0 C-12 -15.84 12 -15.84 24 0 C12 15.84 -12 15.84 -24 0 Z" fill="#4f9e58" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-24 0 H22.08" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.8 0 L-4.8 -6.48 M-10.8 0 L-4.8 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.4 0 L3.6 -6.48 M-2.4 0 L3.6 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6 0 L12 -6.48 M6 0 L12 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(76 106) rotate(0)">
+  <path d="M-25 0 C-12.5 -14.52 12.5 -14.52 25 0 C12.5 14.52 -12.5 14.52 -25 0 Z" fill="#62ad68" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-25 0 H23" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-11.25 0 L-5 -5.94 M-11.25 0 L-5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.5 0 L3.75 -5.94 M-2.5 0 L3.75 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.25 0 L12.5 -5.94 M6.25 0 L12.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <text x="76" y="140" font-size="14" fill="#222" text-anchor="middle">(가)</text>
+  <path d="M186 120 C172 84 180 54 214 38 L238 38 C272 54 280 84 266 120 Z" fill="#f4f9ff" stroke="#7a828e" stroke-width="1.8" />
+  <rect x="213" y="30" width="26" height="10" rx="3" fill="#c23b25" stroke="#7d2418" stroke-width="1.2"/>
+  <text x="226" y="140" font-size="14" fill="#222" text-anchor="middle">(나)</text>
+  <path d="M296 82 L329 82" stroke="#555" stroke-width="2.5" fill="none" /><path d="M338.0 82.0 L329.0 87.4 L329.0 76.6 Z" fill="#555"/>
+  <rect x="374" y="62" width="60" height="60" rx="0" fill="#eaf6ff" stroke="none" stroke-width="0"/>
+  <path d="M374 40 V122 H434 V40" fill="none" stroke="#555" stroke-width="2" />
+  <text x="404" y="144" font-size="14" fill="#222" text-anchor="middle">석회수</text>
+  <text x="150" y="168" font-size="14" fill="#444" text-anchor="middle">입구를 묶어 어두운 곳에 하루 둔 봉지</text>
+</svg>

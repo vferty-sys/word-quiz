@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>온도와 광합성량</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"></g>
+  <path d="M70 178 H424 M70 178 V38" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="70" y="195" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="138" y="195" font-size="12" fill="#333" text-anchor="middle">10</text>
+  <text x="206" y="195" font-size="12" fill="#333" text-anchor="middle">20</text>
+  <text x="274" y="195" font-size="12" fill="#333" text-anchor="middle">30</text>
+  <text x="342" y="195" font-size="12" fill="#333" text-anchor="middle">40</text>
+  <text x="410" y="195" font-size="12" fill="#333" text-anchor="middle">50</text>
+  <text x="424" y="214" font-size="13" fill="#333" text-anchor="end">온도(℃)</text>
+  <text x="8" y="32" font-size="13" fill="#333">광합성량</text>
+  <path d="M70.0 170.2 C81.3 166.7 115.3 158.5 138.0 149.4 C160.7 140.3 183.3 127.3 206.0 115.6 C228.7 103.9 254.7 87.9 274.0 79.2 C293.3 70.5 310.3 64.9 321.6 63.6 C332.9 62.3 334.1 61.4 342.0 71.4 C349.9 81.4 361.3 108.2 369.2 123.4 C377.1 138.6 382.8 153.7 389.6 162.4 C396.4 171.1 406.6 173.2 410.0 175.4" fill="none" stroke="#2f8a4c" stroke-width="4"/>
+  <text x="185.6" y="92.2" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">점점 늘어남</text>
+  <text x="366.48" y="94.8" font-size="14" fill="#b4500a" font-weight="700">크게 줄어듦</text>
+</svg>

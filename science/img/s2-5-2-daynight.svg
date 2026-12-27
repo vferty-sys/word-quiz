@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>낮과 밤에 식물이 흡수하고 내보내는 기체</title>
+  <rect x="10" y="30" width="224" height="186" rx="10" fill="#eaf5ff" stroke="#7a828e" stroke-width="1.6"/>
+  <rect x="11" y="186" width="222" height="29" rx="0" fill="#e3cbb0" stroke="none" stroke-width="0"/>
+  <circle cx="202" cy="60" r="13" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/>
+  <path d="M219 60 L226 60" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M214.021 72.0208 L218.971 76.9706" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M202 77 L202 84" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M189.979 72.0208 L185.029 76.9706" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M185 60 L178 60" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M189.979 47.9792 L185.029 43.0294" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M202 43 L202 36" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M214.021 47.9792 L218.971 43.0294" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M122 188 C124.85 150 119.15 112 122 75.9" fill="none" stroke="#2f7d3d" stroke-width="4.75" />
+  <g transform="translate(89.7 146.2) rotate(20)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(154.3 129.1) rotate(-20)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(91.6 102.5) rotate(24)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(150.5 85.4) rotate(-28)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <text x="18" y="78" font-size="14" fill="#c23b25" font-weight="700">이산화 탄소</text>
+  <path d="M22 90 L59 90" stroke="#c23b25" stroke-width="3.4" fill="none" /><path d="M68.0 90.0 L59.0 95.4 L59.0 84.6 Z" fill="#c23b25"/>
+  <text x="226" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="end">산소</text>
+  <path d="M176 152 L213 152" stroke="#2557c2" stroke-width="3.4" fill="none" /><path d="M222.0 152.0 L213.0 157.4 L213.0 146.6 Z" fill="#2557c2"/>
+  <rect x="246" y="30" width="224" height="186" rx="10" fill="#2f3a55" stroke="#7a828e" stroke-width="1.6"/>
+  <rect x="247" y="186" width="222" height="29" rx="0" fill="#6b4a30" stroke="none" stroke-width="0"/>
+  <path d="M442.8 46 A16 16 0 1 0 454 67.6 A13.6 13.6 0 0 1 442.8 46 Z" fill="#f4d06f" stroke="#b8892a" stroke-width="1.6" />
+  <path d="M358 188 C360.85 150 355.15 112 358 75.9" fill="none" stroke="#2f7d3d" stroke-width="4.75" />
+  <g transform="translate(325.7 146.2) rotate(20)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#6fae76" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(390.3 129.1) rotate(-20)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#6fae76" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(327.6 102.5) rotate(24)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#6fae76" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(386.5 85.4) rotate(-28)">
+  <path d="M-27.55 0 C-13.775 -17.556 13.775 -17.556 27.55 0 C13.775 17.556 -13.775 17.556 -27.55 0 Z" fill="#6fae76" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-27.55 0 H25.346" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-12.3975 0 L-5.51 -7.182 M-12.3975 0 L-5.51 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.755 0 L4.1325 -7.182 M-2.755 0 L4.1325 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.8875 0 L13.775 -7.182 M6.8875 0 L13.775 7.182" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <text x="254" y="78" font-size="14" fill="#bcd4ff" font-weight="700">산소</text>
+  <path d="M258 90 L295 90" stroke="#bcd4ff" stroke-width="3.4" fill="none" /><path d="M304.0 90.0 L295.0 95.4 L295.0 84.6 Z" fill="#bcd4ff"/>
+  <text x="462" y="172" font-size="14" fill="#ffd0c8" font-weight="700" text-anchor="end">이산화 탄소</text>
+  <path d="M412 152 L449 152" stroke="#ffd0c8" stroke-width="3.4" fill="none" /><path d="M458.0 152.0 L449.0 157.4 L449.0 146.6 Z" fill="#ffd0c8"/>
+  <text x="122" y="21" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">낮 (빛이 강할 때)</text>
+  <text x="358" y="21" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">밤</text>
+</svg>

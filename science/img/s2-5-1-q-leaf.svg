@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>잎의 단면과 A~D</title>
+  <rect x="24" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="74" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="124" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="174" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="224" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="274" y="26" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="26" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="31" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="42" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="31" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="42" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="31" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="51" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="56" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="67" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="56" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="67" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="56" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="76" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="81" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="92" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="81" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="92" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="81" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="101" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="106" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="117" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="106" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="117" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="106" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="126" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="131" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="142" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="131" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="142" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="131" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="151" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="156" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="167" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="156" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="167" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="156" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="176" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="181" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="192" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="181" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="192" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="181" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="201" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="206" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="217" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="206" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="217" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="206" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="226" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="231" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="242" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="231" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="242" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="231" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="251" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="256" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="267" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="256" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="267" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="256" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="276" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="281" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="292" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="281" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="292" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="281" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <rect x="301" y="46" width="21" height="54" rx="8" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="306" cy="56" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="317" cy="65" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="306" cy="74" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="317" cy="83" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="306" cy="92" r="3.2" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="44" cy="120" rx="19" ry="12" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="35" cy="118" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="44" cy="125" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="52" cy="117" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="84" cy="134" rx="17" ry="13" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="75" cy="132" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="84" cy="139" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="92" cy="131" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="52" cy="150" rx="20" ry="11" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="43" cy="148" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="52" cy="155" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="60" cy="147" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="126" cy="116" rx="15" ry="10" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="117" cy="114" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="126" cy="121" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="134" cy="113" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="232" cy="118" rx="17" ry="12" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="223" cy="116" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="232" cy="123" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="240" cy="115" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="272" cy="134" rx="18" ry="13" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="263" cy="132" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="272" cy="139" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="280" cy="131" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="306" cy="116" rx="16" ry="12" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="297" cy="114" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="306" cy="121" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="314" cy="113" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="304" cy="152" rx="18" ry="11" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="295" cy="150" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="304" cy="157" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="312" cy="149" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="96" cy="158" rx="15" ry="9" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="87" cy="156" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="96" cy="163" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="104" cy="155" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="246" cy="154" rx="13" ry="9" fill="#cdebc4" stroke="#5b9a5b" stroke-width="1.3"/>
+  <circle cx="237" cy="152" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="246" cy="159" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <circle cx="254" cy="151" r="3" fill="#2f7d3d" stroke="#2f7d3d" stroke-width="0.5"/>
+  <ellipse cx="178" cy="134" rx="32" ry="27" fill="#fff" stroke="#7a828e" stroke-width="1.8"/>
+  <path d="M146.500 130 A32 27 0 0 1 209.500 130 Z" fill="#bcd9f7" stroke="#4b78ad" stroke-width="1.4" />
+  <path d="M146.500 138 A32 27 0 0 0 209.500 138 Z" fill="#f7cfa8" stroke="#b4702a" stroke-width="1.4" />
+  <circle cx="164" cy="121" r="4.5" fill="#fff" stroke="#4b78ad" stroke-width="1.3"/>
+  <circle cx="178" cy="121" r="4.5" fill="#fff" stroke="#4b78ad" stroke-width="1.3"/>
+  <circle cx="192" cy="121" r="4.5" fill="#fff" stroke="#4b78ad" stroke-width="1.3"/>
+  <circle cx="168" cy="148" r="3.6" fill="#fff" stroke="#b4702a" stroke-width="1.3"/>
+  <circle cx="180" cy="148" r="3.6" fill="#fff" stroke="#b4702a" stroke-width="1.3"/>
+  <circle cx="192" cy="148" r="3.6" fill="#fff" stroke="#b4702a" stroke-width="1.3"/>
+  <rect x="24" y="170" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="124" y="170" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="174" y="170" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="274" y="170" width="50" height="18" rx="4" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.4"/>
+  <rect x="74" y="170" width="9" height="18" rx="3" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.3"/>
+  <rect x="115" y="170" width="9" height="18" rx="3" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.3"/>
+  <ellipse cx="89" cy="179" rx="6" ry="10" fill="#7cc47c" stroke="#2f7d3d" stroke-width="1.5"/>
+  <ellipse cx="109" cy="179" rx="6" ry="10" fill="#7cc47c" stroke="#2f7d3d" stroke-width="1.5"/>
+  <rect x="224" y="170" width="9" height="18" rx="3" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.3"/>
+  <rect x="265" y="170" width="9" height="18" rx="3" fill="#f3f7e6" stroke="#7a9a5a" stroke-width="1.3"/>
+  <ellipse cx="239" cy="179" rx="6" ry="10" fill="#7cc47c" stroke="#2f7d3d" stroke-width="1.5"/>
+  <ellipse cx="259" cy="179" rx="6" ry="10" fill="#7cc47c" stroke="#2f7d3d" stroke-width="1.5"/>
+  <path d="M318 35 L338 34" stroke="#444" stroke-width="1.3" fill="none" />
+  <circle cx="318" cy="35" r="2.4" fill="#444" stroke="#444" stroke-width="0.5"/>
+  <text x="344" y="39" font-size="15" fill="#222" font-weight="700">A</text>
+  <path d="M314 72 L338 72" stroke="#444" stroke-width="1.3" fill="none" />
+  <circle cx="314" cy="72" r="2.4" fill="#444" stroke="#444" stroke-width="0.5"/>
+  <text x="344" y="77" font-size="15" fill="#222" font-weight="700">B</text>
+  <path d="M208 134 L338 130" stroke="#444" stroke-width="1.3" fill="none" />
+  <circle cx="208" cy="134" r="2.4" fill="#444" stroke="#444" stroke-width="0.5"/>
+  <text x="344" y="135" font-size="15" fill="#222" font-weight="700">C</text>
+  <path d="M249 182 L338 190" stroke="#444" stroke-width="1.3" fill="none" />
+  <circle cx="249" cy="182" r="2.4" fill="#444" stroke="#444" stroke-width="0.5"/>
+  <text x="344" y="195" font-size="15" fill="#222" font-weight="700">D</text>
+</svg>

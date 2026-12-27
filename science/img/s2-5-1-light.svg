@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>빛의 세기와 광합성량</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"></g>
+  <path d="M70 178 H424 M70 178 V38" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="424" y="198" font-size="13" fill="#333" text-anchor="end">빛의 세기</text>
+  <text x="8" y="32" font-size="13" fill="#333">광합성량</text>
+  <path d="M70.0 178.0 C78.5 170.8 104.0 147.9 121.0 135.1 C138.0 122.3 155.0 110.2 172.0 101.3 C189.0 92.4 206.0 86.1 223.0 81.8 C240.0 77.5 254.2 76.6 274.0 75.3 C293.8 74.0 321.6 74.2 342.0 74.0 C362.4 73.8 387.3 74.0 396.4 74.0" fill="none" stroke="#2f8a4c" stroke-width="4"/>
+  <path d="M260.4 178 L260.4 76.6" stroke="#999" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+  <text x="188.8" y="139" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">점점 늘어남</text>
+  <text x="335.2" y="62.3" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">더 늘지 않음</text>
+</svg>

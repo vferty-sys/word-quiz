@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광합성으로 만든 양분의 이용</title>
+  <rect x="20" y="87" width="120" height="34" rx="10" fill="#dff3df" stroke="#2f7d3d" stroke-width="1.8"/>
+  <text x="80" y="109.76" font-size="16" fill="#222" font-weight="700" text-anchor="middle">광합성 산물</text>
+  <path d="M144 83.6 L183.746 42.4718" stroke="#555" stroke-width="2.6" fill="none" /><path d="M190.0 36.0 L187.6 46.2 L179.9 38.7 Z" fill="#555"/>
+  <rect x="194" y="19" width="96" height="34" rx="10" fill="#fff7d6" stroke="#d99a00" stroke-width="1.8"/>
+  <text x="242" y="41.76" font-size="16" fill="#222" font-weight="700" text-anchor="middle">호흡</text>
+  <text x="298" y="41" font-size="13" fill="#333">생활에 쓸 에너지를 얻어요</text>
+  <path d="M144 104 L181 104" stroke="#555" stroke-width="2.6" fill="none" /><path d="M190.0 104.0 L181.0 109.4 L181.0 98.6 Z" fill="#555"/>
+  <rect x="194" y="87" width="96" height="34" rx="10" fill="#dff3df" stroke="#2f7d3d" stroke-width="1.8"/>
+  <text x="242" y="109.76" font-size="16" fill="#222" font-weight="700" text-anchor="middle">몸 만들기</text>
+  <text x="298" y="109" font-size="13" fill="#333">세포벽 등을 만들어 자라요</text>
+  <path d="M144 124.4 L183.746 165.528" stroke="#555" stroke-width="2.6" fill="none" /><path d="M190.0 172.0 L179.9 169.3 L187.6 161.8 Z" fill="#555"/>
+  <rect x="194" y="155" width="96" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="242" y="177.76" font-size="16" fill="#222" font-weight="700" text-anchor="middle">저장</text>
+  <text x="298" y="177" font-size="13" fill="#333">열매·씨·뿌리·줄기에 모아 둬요</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 164" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 식물이 양분을 저장하는 기관과 물질</title>
+  <rect x="40" y="8" width="400" height="30" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 38 L440 38" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 68 L440 68" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 98 L440 98" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 128 L440 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 158 L440 158" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 158" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M150 8 L150 158" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M300 8 L300 158" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 158" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="95" y="28.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">식물</text>
+  <text x="225" y="28.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">저장하는 기관</text>
+  <text x="370" y="28.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">주로 저장하는 물질</text>
+  <text x="95" y="58.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">감자</text>
+  <text x="225" y="58.4" font-size="15" fill="#222" text-anchor="middle">줄기</text>
+  <text x="370" y="58.4" font-size="15" fill="#222" text-anchor="middle">녹말</text>
+  <text x="95" y="88.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">고구마</text>
+  <text x="225" y="88.4" font-size="15" fill="#222" text-anchor="middle">(가)</text>
+  <text x="370" y="88.4" font-size="15" fill="#222" text-anchor="middle">녹말</text>
+  <text x="95" y="118.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">콩</text>
+  <text x="225" y="118.4" font-size="15" fill="#222" text-anchor="middle">씨</text>
+  <text x="370" y="118.4" font-size="15" fill="#222" text-anchor="middle">(나)</text>
+  <text x="95" y="148.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">땅콩</text>
+  <text x="225" y="148.4" font-size="15" fill="#222" text-anchor="middle">씨</text>
+  <text x="370" y="148.4" font-size="15" fill="#222" text-anchor="middle">(다)</text>
+</svg>

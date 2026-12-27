@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 176" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>잎에서 녹말을 확인하는 실험</title>
+  <g transform="translate(76 84) rotate(0)">
+  <path d="M-62 0 C-31 -46.2 31 -46.2 62 0 C31 46.2 -31 46.2 -62 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-62 0 H57.04" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-27.9 0 L-12.4 -18.9 M-27.9 0 L-12.4 18.9" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-6.2 0 L9.3 -18.9 M-6.2 0 L9.3 18.9" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M15.5 0 L31 -18.9 M15.5 0 L31 18.9" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <rect x="58" y="44" width="36" height="80" rx="3" fill="#c4cad3" stroke="#7a828e" stroke-width="1.6"/>
+  <text x="76" y="146" font-size="13" fill="#222" text-anchor="middle">일부를 가리고</text>
+  <text x="76" y="164" font-size="13" fill="#222" text-anchor="middle">햇빛을 비춤</text>
+  <path d="M146 84 L163 84" stroke="#555" stroke-width="2.5" fill="none" /><path d="M172.0 84.0 L163.0 89.4 L163.0 78.6 Z" fill="#555"/>
+  <rect x="182" y="52" width="100" height="76" rx="6" fill="#eef4ff" stroke="#555" stroke-width="1.8"/>
+  <rect x="204" y="70" width="56" height="54" rx="4" fill="#fbf6d8" stroke="#777" stroke-width="1.4"/>
+  <g transform="translate(232 98) rotate(0)">
+  <path d="M-23 0 C-11.5 -15.84 11.5 -15.84 23 0 C11.5 15.84 -11.5 15.84 -23 0 Z" fill="#e9ecc0" stroke="#2f7d3d" stroke-width="1.8" />
+  </g>
+  <text x="232" y="146" font-size="13" fill="#222" text-anchor="middle">에탄올에 넣고</text>
+  <text x="232" y="164" font-size="13" fill="#222" text-anchor="middle">물중탕</text>
+  <path d="M290 84 L307 84" stroke="#555" stroke-width="2.5" fill="none" /><path d="M316.0 84.0 L307.0 89.4 L307.0 78.6 Z" fill="#555"/>
+  <g transform="translate(394 84) rotate(0)">
+  <path d="M-65 0 C-32.5 -48.84 32.5 -48.84 65 0 C32.5 48.84 -32.5 48.84 -65 0 Z" fill="#4b57a3" stroke="#2f7d3d" stroke-width="1.8" />
+  </g>
+  <clipPath id="lf"><path d="M329 84 C361.5 35.2 426.5 35.2 459 84 C426.5 132.8 361.5 132.8 329 84 Z"/></clipPath>
+  <rect x="376" y="36" width="36" height="96" fill="#e9d9a6" clip-path="url(#lf)"/>
+  <text x="394" y="146" font-size="13" fill="#222" text-anchor="middle">아이오딘-아이오딘화 칼륨</text>
+  <text x="394" y="164" font-size="13" fill="#222" text-anchor="middle">용액을 떨어뜨림</text>
+  <text x="330" y="24" font-size="14" fill="#3a4590" font-weight="700">청람색</text>
+  <path d="M352 30 L355.01 51.0704" stroke="#3a4590" stroke-width="2" fill="none" /><path d="M356.0 58.0 L350.9 51.7 L359.2 50.5 Z" fill="#3a4590"/>
+  <text x="408" y="24" font-size="14" fill="#8a6d00" font-weight="700">변화 없음</text>
+  <path d="M424 30 L405.378 45.5187" stroke="#8a6d00" stroke-width="2" fill="none" /><path d="M400.0 50.0 L402.7 42.3 L408.1 48.7 Z" fill="#8a6d00"/>
+</svg>

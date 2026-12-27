@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광합성과 호흡의 관계</title>
+  <ellipse cx="104" cy="104" rx="78" ry="40" fill="#dff3df" stroke="#2f7d3d" stroke-width="2.2"/>
+  <ellipse cx="376" cy="104" rx="78" ry="40" fill="#fff0e0" stroke="#b4500a" stroke-width="2.2"/>
+  <text x="104" y="111" font-size="19" fill="#2f7d3d" font-weight="700" text-anchor="middle">광합성</text>
+  <text x="376" y="111" font-size="19" fill="#b4500a" font-weight="700" text-anchor="middle">호흡</text>
+  <path d="M150 66 C200 26 280 26 326 62" fill="none" stroke="#b4500a" stroke-width="3" />
+  <path d="M318 54 L323.636 59.636" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M330.0 66.0 L319.8 63.5 L327.5 55.8 Z" fill="#b4500a"/>
+  <text x="240" y="24" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">포도당 + 산소</text>
+  <path d="M330 144 C280 182 200 182 154 146" fill="none" stroke="#2557c2" stroke-width="3" />
+  <path d="M162 154 L156.364 148.364" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M150.0 142.0 L160.2 144.5 L152.5 152.2 Z" fill="#2557c2"/>
+  <text x="240" y="198" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">이산화 탄소 + 물</text>
+  <text x="104" y="32" font-size="14" fill="#a86f00" font-weight="700" text-anchor="middle">빛에너지</text>
+  <path d="M104 38 L104 51" stroke="#d99a00" stroke-width="3" fill="none" /><path d="M104.0 60.0 L98.6 51.0 L109.4 51.0 Z" fill="#d99a00"/>
+  <path d="M376 146 L376 159" stroke="#d99a00" stroke-width="3" fill="none" /><path d="M376.0 168.0 L370.6 159.0 L381.4 159.0 Z" fill="#d99a00"/>
+  <text x="376" y="188" font-size="14" fill="#a86f00" font-weight="700" text-anchor="middle">생활에 쓰는 에너지</text>
+</svg>

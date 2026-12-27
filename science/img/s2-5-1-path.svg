@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 238" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광합성에 필요한 물질이 들어오는 길</title>
+  <rect x="10" y="176" width="460" height="56" rx="0" fill="#e3cbb0" stroke="none" stroke-width="0"/>
+  <path d="M10 176 L470 176" stroke="#8a5a34" stroke-width="2.4" fill="none" />
+  <path d="M240 176 C243.45 130 236.55 84 240 40.3" fill="none" stroke="#2f7d3d" stroke-width="5.75" />
+  <g transform="translate(200.9 125.4) rotate(20)">
+  <path d="M-33.35 0 C-16.675 -21.252 16.675 -21.252 33.35 0 C16.675 21.252 -16.675 21.252 -33.35 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-33.35 0 H30.682" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-15.0075 0 L-6.67 -8.694 M-15.0075 0 L-6.67 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.335 0 L5.0025 -8.694 M-3.335 0 L5.0025 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M8.3375 0 L16.675 -8.694 M8.3375 0 L16.675 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(279.1 104.7) rotate(-20)">
+  <path d="M-33.35 0 C-16.675 -21.252 16.675 -21.252 33.35 0 C16.675 21.252 -16.675 21.252 -33.35 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-33.35 0 H30.682" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-15.0075 0 L-6.67 -8.694 M-15.0075 0 L-6.67 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.335 0 L5.0025 -8.694 M-3.335 0 L5.0025 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M8.3375 0 L16.675 -8.694 M8.3375 0 L16.675 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(203.2 72.5) rotate(24)">
+  <path d="M-33.35 0 C-16.675 -21.252 16.675 -21.252 33.35 0 C16.675 21.252 -16.675 21.252 -33.35 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-33.35 0 H30.682" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-15.0075 0 L-6.67 -8.694 M-15.0075 0 L-6.67 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.335 0 L5.0025 -8.694 M-3.335 0 L5.0025 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M8.3375 0 L16.675 -8.694 M8.3375 0 L16.675 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(274.5 51.8) rotate(-28)">
+  <path d="M-33.35 0 C-16.675 -21.252 16.675 -21.252 33.35 0 C16.675 21.252 -16.675 21.252 -33.35 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-33.35 0 H30.682" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-15.0075 0 L-6.67 -8.694 M-15.0075 0 L-6.67 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.335 0 L5.0025 -8.694 M-3.335 0 L5.0025 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M8.3375 0 L16.675 -8.694 M8.3375 0 L16.675 8.694" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <path d="M240 176 C228.27 192.1 208.72 196.7 200.9 215.1" fill="none" stroke="#a3764a" stroke-width="2.99" />
+  <path d="M240 176 C235.17 192.1 227.12 196.7 223.9 224.3" fill="none" stroke="#a3764a" stroke-width="2.99" />
+  <path d="M240 176 C244.14 192.1 251.04 196.7 253.8 224.3" fill="none" stroke="#a3764a" stroke-width="2.99" />
+  <path d="M240 176 C251.73 192.1 271.28 196.7 279.1 212.8" fill="none" stroke="#a3764a" stroke-width="2.99" />
+  <path d="M246 214 V60" fill="none" stroke="#2f7fd0" stroke-width="3" stroke-dasharray="7 5"/>
+  <path d="M246 70 L246 59" stroke="#2f7fd0" stroke-width="3" fill="none" /><path d="M246.0 50.0 L251.4 59.0 L240.6 59.0 Z" fill="#2f7fd0"/>
+  <path d="M150 214 L197.14 205.582" stroke="#2f7fd0" stroke-width="3" fill="none" /><path d="M206.0 204.0 L198.1 210.9 L196.2 200.3 Z" fill="#2f7fd0"/>
+  <text x="70" y="220" font-size="15" fill="#2f7fd0" font-weight="700">물 (뿌리로)</text>
+  <text x="26" y="66" font-size="15" fill="#c23b25" font-weight="700">이산화 탄소</text>
+  <text x="26" y="84" font-size="13" fill="#c23b25">(기공으로 들어옴)</text>
+  <path d="M134 70 L163.193 76.1459" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M172.0 78.0 L162.1 81.4 L164.3 70.9 Z" fill="#c23b25"/>
+  <path d="M312 54 L343.38 44.5861" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M352.0 42.0 L344.9 49.8 L341.8 39.4 Z" fill="#2557c2"/>
+  <text x="358" y="40" font-size="15" fill="#2557c2" font-weight="700">산소</text>
+  <text x="358" y="58" font-size="13" fill="#2557c2">(기공으로 나감)</text>
+  <text x="300" y="158" font-size="13" fill="#2f7fd0">물관을 따라 올라감</text>
+  <path d="M296 154 L250 146" stroke="#888" stroke-width="1.2" fill="none" />
+  <circle cx="446" cy="100" r="13" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/>
+  <path d="M463 100 L470 100" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M458.021 112.021 L462.971 116.971" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M446 117 L446 124" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M433.979 112.021 L429.029 116.971" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M429 100 L422 100" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M433.979 87.9792 L429.029 83.0294" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M446 83 L446 76" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M458.021 87.9792 L462.971 83.0294" stroke="#d99a00" stroke-width="2.4" fill="none" />
+</svg>

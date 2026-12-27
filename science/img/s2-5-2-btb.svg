@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>초록색 BTB 용액으로 광합성과 호흡을 비교하는 실험</title>
+  <path d="M61 73.6 V153 A23 23 0 0 0 107 153 V73.6 Z" fill="#63b56a" stroke="none" stroke-width="0" />
+  <path d="M61 48 V153 A23 23 0 0 0 107 153 V48" fill="none" stroke="#555" stroke-width="2" />
+  <rect x="58" y="37" width="52" height="13" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <text x="84" y="26" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="84" y="202" font-size="14" fill="#222" text-anchor="middle">검정말 없음</text>
+  <text x="84" y="224" font-size="15" fill="#2f7d3d" font-weight="700" text-anchor="middle">초록색 그대로</text>
+  <path d="M217 73.6 V153 A23 23 0 0 0 263 153 V73.6 Z" fill="#4f8fe0" stroke="none" stroke-width="0" />
+  <path d="M217 48 V153 A23 23 0 0 0 263 153 V48" fill="none" stroke="#555" stroke-width="2" />
+  <rect x="214" y="37" width="52" height="13" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M240 168 V90" fill="none" stroke="#2f7d3d" stroke-width="3" />
+  <ellipse cx="232" cy="157.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 157.2)"/>
+  <ellipse cx="248" cy="157.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 157.2)"/>
+  <ellipse cx="232" cy="144.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 144.2)"/>
+  <ellipse cx="248" cy="144.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 144.2)"/>
+  <ellipse cx="232" cy="131.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 131.2)"/>
+  <ellipse cx="248" cy="131.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 131.2)"/>
+  <ellipse cx="232" cy="118.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 118.2)"/>
+  <ellipse cx="248" cy="118.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 118.2)"/>
+  <ellipse cx="232" cy="105.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 105.2)"/>
+  <ellipse cx="248" cy="105.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 105.2)"/>
+  <ellipse cx="232" cy="92.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 232 92.2)"/>
+  <ellipse cx="248" cy="92.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 248 92.2)"/>
+  <text x="240" y="26" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="240" y="202" font-size="14" fill="#222" text-anchor="middle">검정말</text>
+  <text x="240" y="224" font-size="15" fill="#2f7fd0" font-weight="700" text-anchor="middle">파란색</text>
+  <path d="M373 73.6 V153 A23 23 0 0 0 419 153 V73.6 Z" fill="#f3d64a" stroke="none" stroke-width="0" />
+  <path d="M373 48 V153 A23 23 0 0 0 419 153 V48" fill="none" stroke="#555" stroke-width="2" />
+  <rect x="370" y="37" width="52" height="13" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M396 168 V90" fill="none" stroke="#2f7d3d" stroke-width="3" />
+  <ellipse cx="388" cy="157.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 157.2)"/>
+  <ellipse cx="404" cy="157.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 157.2)"/>
+  <ellipse cx="388" cy="144.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 144.2)"/>
+  <ellipse cx="404" cy="144.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 144.2)"/>
+  <ellipse cx="388" cy="131.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 131.2)"/>
+  <ellipse cx="404" cy="131.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 131.2)"/>
+  <ellipse cx="388" cy="118.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 118.2)"/>
+  <ellipse cx="404" cy="118.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 118.2)"/>
+  <ellipse cx="388" cy="105.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 105.2)"/>
+  <ellipse cx="404" cy="105.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 105.2)"/>
+  <ellipse cx="388" cy="92.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 388 92.2)"/>
+  <ellipse cx="404" cy="92.2" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 404 92.2)"/>
+  <path d="M430 60 q18 6 22 0 V176 q-8 -6 -22 0 Z" fill="#c4cad3" stroke="#7a828e" stroke-width="1.6" />
+  <path d="M436 84 L446 80" stroke="#e9edf2" stroke-width="2" fill="none" />
+  <path d="M436 116 L446 112" stroke="#e9edf2" stroke-width="2" fill="none" />
+  <text x="396" y="26" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="396" y="202" font-size="13" fill="#222" text-anchor="middle">검정말 + 포일(벗긴 뒤)</text>
+  <text x="396" y="224" font-size="15" fill="#8a6d00" font-weight="700" text-anchor="middle">노란색</text>
+</svg>

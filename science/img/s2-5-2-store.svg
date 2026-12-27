@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>식물이 양분을 저장하는 곳과 저장하는 물질</title>
+  <ellipse cx="84" cy="44" rx="30" ry="21" fill="#dcb574" stroke="#8a5a34" stroke-width="1.8" transform="rotate(-8 84 44)"/>
+  <circle cx="70" cy="40" r="1.8" fill="#8a5a34" stroke="#8a5a34" stroke-width="0.5"/>
+  <circle cx="86" cy="51" r="1.8" fill="#8a5a34" stroke="#8a5a34" stroke-width="0.5"/>
+  <circle cx="96" cy="37" r="1.8" fill="#8a5a34" stroke="#8a5a34" stroke-width="0.5"/>
+  <circle cx="80" cy="34" r="1.8" fill="#8a5a34" stroke="#8a5a34" stroke-width="0.5"/>
+  <text x="84" y="88" font-size="14" fill="#222" text-anchor="middle">감자(줄기)</text>
+  <text x="84" y="107" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">녹말</text>
+  <path d="M204 50 C222 18 260 20 276 40 C260 64 226 70 204 50 Z" fill="#b5546a" stroke="#6f2a3c" stroke-width="1.8" />
+  <path d="M228 36 L242 34" stroke="#6f2a3c" stroke-width="1.2" fill="none" />
+  <path d="M244 52 L258 48" stroke="#6f2a3c" stroke-width="1.2" fill="none" />
+  <text x="240" y="88" font-size="14" fill="#222" text-anchor="middle">고구마(뿌리)</text>
+  <text x="240" y="107" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">녹말</text>
+  <path d="M370 70 C382 36 400 22 424 36" fill="none" stroke="#a88a2a" stroke-width="2.2" />
+  <ellipse cx="382" cy="44" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(40 382 44)"/>
+  <ellipse cx="390" cy="30" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(20 390 30)"/>
+  <ellipse cx="400" cy="36" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(60 400 36)"/>
+  <ellipse cx="404" cy="22" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2"/>
+  <ellipse cx="412" cy="36" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(70 412 36)"/>
+  <ellipse cx="420" cy="30" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(30 420 30)"/>
+  <ellipse cx="424" cy="46" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(80 424 46)"/>
+  <ellipse cx="386" cy="54" rx="7" ry="3.8" fill="#ecd27a" stroke="#a07c1e" stroke-width="1.2" transform="rotate(70 386 54)"/>
+  <text x="396" y="88" font-size="14" fill="#222" text-anchor="middle">벼(씨)</text>
+  <text x="396" y="107" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">녹말</text>
+  <path d="M46 164 C64 132 104 132 122 158 C102 176 66 180 46 164 Z" fill="#a9cf7a" stroke="#4f7a2a" stroke-width="1.8" />
+  <circle cx="66" cy="157" r="8.5" fill="#d8e8a0" stroke="#4f7a2a" stroke-width="1.3"/>
+  <circle cx="85" cy="154" r="8.5" fill="#d8e8a0" stroke="#4f7a2a" stroke-width="1.3"/>
+  <circle cx="104" cy="155" r="8.5" fill="#d8e8a0" stroke="#4f7a2a" stroke-width="1.3"/>
+  <text x="84" y="200" font-size="14" fill="#222" text-anchor="middle">콩(씨)</text>
+  <text x="84" y="219" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">단백질</text>
+  <path d="M240 145 C250 134 278 136 276 156 C278 176 250 178 240 167 C230 178 202 176 204 156 C202 136 230 134 240 145 Z" fill="#e0b878" stroke="#8a5a34" stroke-width="1.8" />
+  <path d="M212 151 h14 M214 163 h14 M252 150 h14 M254 162 h14" fill="none" stroke="#a87a44" stroke-width="1.3" />
+  <text x="240" y="200" font-size="14" fill="#222" text-anchor="middle">땅콩(씨)</text>
+  <text x="240" y="219" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">지방</text>
+  <path d="M396 138 v-10" fill="none" stroke="#5b7a3a" stroke-width="2.6" />
+  <circle cx="382" cy="144" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <circle cx="396" cy="142" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <circle cx="410" cy="144" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <circle cx="389" cy="156" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <circle cx="403" cy="156" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <circle cx="396" cy="169" r="7.5" fill="#8a5ab0" stroke="#4e2a70" stroke-width="1.2"/>
+  <text x="396" y="200" font-size="14" fill="#222" text-anchor="middle">포도(열매)</text>
+  <text x="396" y="219" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">포도당</text>
+</svg>

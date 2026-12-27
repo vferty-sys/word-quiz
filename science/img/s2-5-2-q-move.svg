@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>감자의 잎에서 만든 양분이 저장되기까지의 과정</title>
+  <path d="M100 176 C103.3 132 96.7 88 100 46.2" fill="none" stroke="#2f7d3d" stroke-width="5.5" />
+  <g transform="translate(62.6 127.6) rotate(20)">
+  <path d="M-31.9 0 C-15.95 -20.328 15.95 -20.328 31.9 0 C15.95 20.328 -15.95 20.328 -31.9 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-31.9 0 H29.348" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-14.355 0 L-6.38 -8.316 M-14.355 0 L-6.38 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.19 0 L4.785 -8.316 M-3.19 0 L4.785 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M7.975 0 L15.95 -8.316 M7.975 0 L15.95 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(137.4 107.8) rotate(-20)">
+  <path d="M-31.9 0 C-15.95 -20.328 15.95 -20.328 31.9 0 C15.95 20.328 -15.95 20.328 -31.9 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-31.9 0 H29.348" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-14.355 0 L-6.38 -8.316 M-14.355 0 L-6.38 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.19 0 L4.785 -8.316 M-3.19 0 L4.785 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M7.975 0 L15.95 -8.316 M7.975 0 L15.95 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(64.8 77) rotate(24)">
+  <path d="M-31.9 0 C-15.95 -20.328 15.95 -20.328 31.9 0 C15.95 20.328 -15.95 20.328 -31.9 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-31.9 0 H29.348" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-14.355 0 L-6.38 -8.316 M-14.355 0 L-6.38 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.19 0 L4.785 -8.316 M-3.19 0 L4.785 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M7.975 0 L15.95 -8.316 M7.975 0 L15.95 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(133 57.2) rotate(-28)">
+  <path d="M-31.9 0 C-15.95 -20.328 15.95 -20.328 31.9 0 C15.95 20.328 -15.95 20.328 -31.9 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-31.9 0 H29.348" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-14.355 0 L-6.38 -8.316 M-14.355 0 L-6.38 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-3.19 0 L4.785 -8.316 M-3.19 0 L4.785 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M7.975 0 L15.95 -8.316 M7.975 0 L15.95 8.316" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <path d="M100 176 v26" fill="none" stroke="#a3764a" stroke-width="4" />
+  <ellipse cx="100" cy="214" rx="26" ry="14" fill="#dcb574" stroke="#8a5a34" stroke-width="1.8"/>
+  <rect x="10" y="184" width="180" height="3" rx="0" fill="#8a5a34" stroke="none" stroke-width="0"/>
+  <rect x="270" y="27" width="60" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="300" y="49.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="338" y="50" font-size="14" fill="#333">낮에 잎에 잠시 저장</text>
+  <path d="M300 64 L300 87" stroke="#555" stroke-width="2.6" fill="none" /><path d="M300.0 96.0 L294.6 87.0 L305.4 87.0 Z" fill="#555"/>
+  <rect x="270" y="99" width="60" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="300" y="121.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="338" y="122" font-size="14" fill="#333">체관을 따라 이동</text>
+  <path d="M300 136 L300 159" stroke="#555" stroke-width="2.6" fill="none" /><path d="M300.0 168.0 L294.6 159.0 L305.4 159.0 Z" fill="#555"/>
+  <rect x="270" y="171" width="60" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="300" y="193.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <text x="338" y="194" font-size="14" fill="#333">감자에 저장</text>
+  <path d="M146 60 L262 46" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M104 140 L262 118" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M128 212 L262 190" stroke="#888" stroke-width="1.2" fill="none" />
+</svg>

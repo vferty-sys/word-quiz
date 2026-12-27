@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>시금치의 호흡을 확인하는 실험</title>
+  <rect x="14" y="26" width="134" height="134" rx="8" fill="#3c4048" stroke="#222" stroke-width="1.6"/>
+  <path d="M41 128 C27 92 35 62 69 46 L93 46 C127 62 135 92 121 128 Z" fill="#f4f9ff" stroke="#7a828e" stroke-width="1.8" />
+  <rect x="68" y="38" width="26" height="10" rx="3" fill="#c23b25" stroke="#7d2418" stroke-width="1.2"/>
+  <g transform="translate(67 96) rotate(-30)">
+  <path d="M-24 0 C-12 -15.84 12 -15.84 24 0 C12 15.84 -12 15.84 -24 0 Z" fill="#4f9e58" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-24 0 H22.08" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.8 0 L-4.8 -6.48 M-10.8 0 L-4.8 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.4 0 L3.6 -6.48 M-2.4 0 L3.6 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6 0 L12 -6.48 M6 0 L12 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(97 100) rotate(24)">
+  <path d="M-24 0 C-12 -15.84 12 -15.84 24 0 C12 15.84 -12 15.84 -24 0 Z" fill="#4f9e58" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-24 0 H22.08" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.8 0 L-4.8 -6.48 M-10.8 0 L-4.8 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.4 0 L3.6 -6.48 M-2.4 0 L3.6 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6 0 L12 -6.48 M6 0 L12 6.48" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(81 114) rotate(0)">
+  <path d="M-25 0 C-12.5 -14.52 12.5 -14.52 25 0 C12.5 14.52 -12.5 14.52 -25 0 Z" fill="#62ad68" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-25 0 H23" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-11.25 0 L-5 -5.94 M-11.25 0 L-5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.5 0 L3.75 -5.94 M-2.5 0 L3.75 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M6.25 0 L12.5 -5.94 M6.25 0 L12.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <text x="81" y="148" font-size="14" fill="#222" text-anchor="middle"></text>
+  <text x="81" y="180" font-size="14" fill="#222" text-anchor="middle">시금치를 넣고</text>
+  <text x="81" y="198" font-size="14" fill="#222" text-anchor="middle">어두운 곳에 하루</text>
+  <path d="M158 92 L191 92" stroke="#555" stroke-width="2.5" fill="none" /><path d="M200.0 92.0 L191.0 97.4 L191.0 86.6 Z" fill="#555"/>
+  <text x="236" y="82" font-size="14" fill="#222" text-anchor="middle">봉지 속</text>
+  <text x="236" y="102" font-size="14" fill="#222" text-anchor="middle">기체를</text>
+  <text x="236" y="122" font-size="14" fill="#222" text-anchor="middle">석회수에</text>
+  <path d="M274 92 L303 92" stroke="#555" stroke-width="2.5" fill="none" /><path d="M312.0 92.0 L303.0 97.4 L303.0 86.6 Z" fill="#555"/>
+  <rect x="346" y="74" width="60" height="60" rx="0" fill="#e7e2d6" stroke="none" stroke-width="0"/>
+  <circle cx="356" cy="86" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="368" cy="98" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="382" cy="88" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="394" cy="102" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="360" cy="114" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="376" cy="122" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="390" cy="118" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="372" cy="110" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <circle cx="398" cy="86" r="2" fill="#bfb6a2" stroke="#bfb6a2" stroke-width="0.5"/>
+  <path d="M346 52 V134 H406 V52" fill="none" stroke="#555" stroke-width="2" />
+  <text x="376" y="156" font-size="14" fill="#222" text-anchor="middle">뿌옇게 흐려짐</text>
+</svg>

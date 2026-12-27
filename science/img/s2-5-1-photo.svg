@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>식물의 잎에서 일어나는 광합성</title>
+  <circle cx="56" cy="44" r="17" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/>
+  <path d="M77 44 L84 44" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M70.8492 58.8492 L75.799 63.799" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M56 65 L56 72" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M41.1508 58.8492 L36.201 63.799" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M35 44 L28 44" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M41.1508 29.1508 L36.201 24.201" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M56 23 L56 16" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M70.8492 29.1508 L75.799 24.201" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <text x="56" y="90" font-size="15" fill="#a86f00" font-weight="700" text-anchor="middle">빛에너지</text>
+  <path d="M84 60 L149.907 92.0628" stroke="#d99a00" stroke-width="3" fill="none" /><path d="M158.0 96.0 L147.5 96.9 L152.3 87.2 Z" fill="#d99a00"/>
+  <g transform="translate(240 118) rotate(0)">
+  <path d="M-100 0 C-50 -63.36 50 -63.36 100 0 C50 63.36 -50 63.36 -100 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-100 0 H92" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-45 0 L-20 -25.92 M-45 0 L-20 25.92" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-10 0 L15 -25.92 M-10 0 L15 25.92" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M25 0 L50 -25.92 M25 0 L50 25.92" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <rect x="196" y="100" width="92" height="36" rx="10" fill="#ffffff" stroke="#2f7d3d" stroke-width="1.6"/>
+  <text x="242" y="124" font-size="17" fill="#2f7d3d" font-weight="700" text-anchor="middle">엽록체</text>
+  <text x="18" y="142" font-size="15" fill="#c23b25" font-weight="700">이산화 탄소</text>
+  <path d="M104 137 L137.294 128.28" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M146.0 126.0 L138.7 133.5 L135.9 123.1 Z" fill="#c23b25"/>
+  <text x="66" y="190" font-size="15" fill="#2f7fd0" font-weight="700">물</text>
+  <path d="M88 184 L157.529 159.041" stroke="#2f7fd0" stroke-width="3" fill="none" /><path d="M166.0 156.0 L159.4 164.1 L155.7 154.0 Z" fill="#2f7fd0"/>
+  <path d="M328 104 L373.776 83.6552" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M382.0 80.0 L376.0 88.6 L371.6 78.7 Z" fill="#b4500a"/>
+  <text x="388" y="82" font-size="15" fill="#b4500a" font-weight="700">포도당</text>
+  <path d="M328 134 L373.776 154.345" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M382.0 158.0 L371.6 159.3 L376.0 149.4 Z" fill="#2557c2"/>
+  <text x="388" y="166" font-size="15" fill="#2557c2" font-weight="700">산소</text>
+</svg>
