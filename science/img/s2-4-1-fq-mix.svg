@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>통 속에 들어 있는 두 종류의 알갱이 모형</title>
+  <rect x="20" y="10" width="270" height="150" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <circle cx="77.8794" cy="59.8794" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="54.1206" cy="59.8794" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="54.1206" cy="36.1206" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="77.8794" cy="36.1206" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="66" cy="48" r="14" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="237.879" cy="67.8794" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="214.121" cy="67.8794" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="214.121" cy="44.1206" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="237.879" cy="44.1206" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="226" cy="56" r="14" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="151.879" cy="129.879" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="128.121" cy="129.879" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="128.121" cy="106.121" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="151.879" cy="106.121" r="9.8" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="140" cy="118" r="14" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <circle cx="133.983" cy="44.3541" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="154.017" cy="51.6459" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="46.7682" cy="123.33" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="65.2318" cy="112.67" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="222.67" cy="116.768" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="233.33" cy="135.232" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="330" cy="46" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" />
+  <text x="350" y="52" font-size="15" fill="#333">수소 원자</text>
+  <circle cx="330" cy="86" r="12" fill="#555b66" stroke="#2c3038" stroke-width="1.8" />
+  <text x="350" y="92" font-size="15" fill="#333">탄소 원자</text>
+  <circle cx="330" cy="126" r="12" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <text x="350" y="132" font-size="15" fill="#333">산소 원자</text>
+</svg>

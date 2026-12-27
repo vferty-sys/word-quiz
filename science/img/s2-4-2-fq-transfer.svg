@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>나트륨 원자에서 염소 원자로 전자가 옮겨 가는 모습</title>
+  <circle cx="118" cy="84" r="62" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="118" cy="84" r="20" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="118" y="90" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+11</text>
+  <circle cx="362" cy="84" r="66" fill="#e6f1fb" stroke="#9dbfe0" stroke-width="1.6" />
+  <circle cx="362" cy="84" r="20" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6" />
+  <text x="362" y="90" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+17</text>
+  <circle cx="240" cy="84" r="9" fill="#3f73d8" stroke="#234a99" stroke-width="1.4" /><path d="M235.5 84 L244.5 84" stroke="#fff" stroke-width="2.4" fill="none" />
+  <path d="M184 84 H224" fill="none" stroke="#2557c2" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M254 84 L281 84" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M290.0 84.0 L281.0 89.4 L281.0 78.6 Z" fill="#2557c2"/>
+  <text x="240" y="62" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">전자 1개</text>
+  <text x="118" y="172" font-size="16" fill="#222" font-weight="700" text-anchor="middle">나트륨 원자</text>
+  <text x="362" y="172" font-size="16" fill="#222" font-weight="700" text-anchor="middle">염소 원자</text>
+</svg>

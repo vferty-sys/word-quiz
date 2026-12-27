@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>통 속에 들어 있는 여러 분자의 모형</title>
+  <rect x="20" y="10" width="270" height="150" rx="10" fill="#f7faff" stroke="#9aa7bd" stroke-width="1.5"/>
+  <circle cx="49.524" cy="40.915" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="66.476" cy="47.085" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" />
+  <circle cx="248.915" cy="53.524" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="255.085" cy="70.476" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" />
+  <circle cx="83.524" cy="131.085" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="100.476" cy="124.915" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" />
+  <circle cx="140.058" cy="78.26" r="14" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" /><circle cx="159.942" cy="89.74" r="14" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="154.687" cy="47.9121" r="10.08" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="129.313" cy="47.9121" r="10.08" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="142" cy="38" r="14" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="199.313" cy="114.088" r="10.08" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="224.687" cy="114.088" r="10.08" fill="#ffffff" stroke="#555" stroke-width="1.8" /><circle cx="212" cy="124" r="14" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <circle cx="330" cy="62" r="11" fill="#ffffff" stroke="#555" stroke-width="1.8" />
+  <text x="350" y="68" font-size="15" fill="#333">수소 원자</text>
+  <circle cx="330" cy="106" r="13" fill="#e2574c" stroke="#9c2f27" stroke-width="1.8" />
+  <text x="350" y="112" font-size="15" fill="#333">산소 원자</text>
+</svg>

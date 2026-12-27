@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 164" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>아홉 가지 물질을 세 묶음으로 나눈 표</title>
+  <rect x="20" y="8" width="440" height="37" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 45 L460 45" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 82 L460 82" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 119 L460 119" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 156 L460 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M160 8 L160 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M360 8 L360 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 156" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="90" y="32.26" font-size="15" fill="#222" font-weight="700" text-anchor="middle">구분</text>
+  <text x="210" y="32.26" font-size="15" fill="#222" font-weight="700" text-anchor="middle"></text>
+  <text x="310" y="32.26" font-size="15" fill="#222" font-weight="700" text-anchor="middle">물질</text>
+  <text x="410" y="32.26" font-size="15" fill="#222" font-weight="700" text-anchor="middle"></text>
+  <text x="90" y="69.26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">원소</text>
+  <text x="210" y="69.26" font-size="16" fill="#222" text-anchor="middle">철</text>
+  <text x="310" y="69.26" font-size="16" fill="#222" text-anchor="middle">질소</text>
+  <text x="410" y="69.26" font-size="16" fill="#222" text-anchor="middle">암모니아</text>
+  <text x="90" y="106.26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">화합물</text>
+  <text x="210" y="106.26" font-size="16" fill="#222" text-anchor="middle">물</text>
+  <text x="310" y="106.26" font-size="16" fill="#222" text-anchor="middle">메테인</text>
+  <text x="410" y="106.26" font-size="16" fill="#222" text-anchor="middle">이산화 탄소</text>
+  <text x="90" y="143.26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">혼합물</text>
+  <text x="210" y="143.26" font-size="16" fill="#222" text-anchor="middle">공기</text>
+  <text x="310" y="143.26" font-size="16" fill="#222" text-anchor="middle">바닷물</text>
+  <text x="410" y="143.26" font-size="16" fill="#222" text-anchor="middle">오존</text>
+</svg>

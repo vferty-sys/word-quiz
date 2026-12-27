@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 154" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>생활 속 물질에 든 성분의 화학식 표</title>
+  <rect x="60" y="8" width="360" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M60 8 L420 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 42 L420 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 76 L420 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 110 L420 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 144 L420 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 8 L60 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M270 8 L270 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M420 8 L420 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="165" y="30.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">쓰는 곳</text>
+  <text x="345" y="30.76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">성분의 화학식</text>
+  <text x="165" y="64.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">충치 예방 치약</text>
+  <text x="345" y="64.76" font-size="16" fill="#222" text-anchor="middle">NaF</text>
+  <text x="165" y="98.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">습기 제거제</text>
+  <text x="345" y="98.76" font-size="16" fill="#222" text-anchor="middle">CaCl₂</text>
+  <text x="165" y="132.76" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">베이킹 소다</text>
+  <text x="345" y="132.76" font-size="16" fill="#222" text-anchor="middle">NaHCO₃</text>
+</svg>

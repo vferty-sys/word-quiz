@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 168" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류를 흘렸을 때 파란색이 움직인 방향</title>
+  <rect x="96" y="40" width="288" height="70" rx="6" fill="#fbfbf6" stroke="#777" stroke-width="2"/>
+  <rect x="84" y="32" width="16" height="86" rx="2" fill="#8b919c" stroke="#444" stroke-width="1.6"/>
+  <rect x="380" y="32" width="16" height="86" rx="2" fill="#8b919c" stroke="#444" stroke-width="1.6"/>
+  <path d="M92 118 V148 H214" fill="none" stroke="#333" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M388 118 V148 H266" fill="none" stroke="#333" stroke-width="2.4" stroke-linejoin="round" />
+  <rect x="214" y="136" width="52" height="24" rx="4" fill="#f4d06f" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="153" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전지</text>
+  <text x="48" y="82" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="432" y="82" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <path d="M240 46 V104" fill="none" stroke="#bbb" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <text x="240" y="26" font-size="13" fill="#444" text-anchor="middle">용액을 떨어뜨린 곳</text>
+  <ellipse cx="164" cy="75" rx="26" ry="20" fill="#3f8fe0" opacity="0.75"/>
+  <path d="M232 75 L205 75" stroke="#1f62b0" stroke-width="2.6" fill="none" /><path d="M196.0 75.0 L205.0 69.6 L205.0 80.4 Z" fill="#1f62b0"/>
+  <text x="164" y="130" font-size="13" fill="#1f62b0" font-weight="700" text-anchor="middle">파란색</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 원소 A~D의 성질을 정리한 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 178 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M220 8 L220 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">원소</text>
+  <text x="145" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">실온에서의 상태</text>
+  <text x="345" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">성질</text>
+  <text x="40" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="145" y="64.4" font-size="15" fill="#222" text-anchor="middle">고체 (3주기)</text>
+  <text x="345" y="64.4" font-size="15" fill="#222" text-anchor="middle">물과 반응해 수소 기체를 만듦</text>
+  <text x="40" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="145" y="98.4" font-size="15" fill="#222" text-anchor="middle">기체 (2주기)</text>
+  <text x="345" y="98.4" font-size="15" fill="#222" text-anchor="middle">다른 물질과 거의 반응하지 않음</text>
+  <text x="40" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="145" y="132.4" font-size="15" fill="#222" text-anchor="middle">고체 (4주기)</text>
+  <text x="345" y="132.4" font-size="15" fill="#222" text-anchor="middle">물과 반응해 수소 기체를 만듦</text>
+  <text x="40" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="145" y="166.4" font-size="15" fill="#222" text-anchor="middle">기체 (1주기)</text>
+  <text x="345" y="166.4" font-size="15" fill="#222" text-anchor="middle">불꽃을 대면 '퍽' 소리를 내며 탐</text>
+</svg>

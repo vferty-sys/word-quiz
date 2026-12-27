@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 152" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>철 가루와 황 가루로 만든 (가)와 (나)를 비교한 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M150 8 L150 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle"></text>
+  <text x="230" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="390" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="80" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">만든 방법</text>
+  <text x="230" y="64.4" font-size="15" fill="#222" text-anchor="middle">섞기만 함</text>
+  <text x="390" y="64.4" font-size="15" fill="#222" text-anchor="middle">섞은 뒤 가열함</text>
+  <text x="80" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">색깔</text>
+  <text x="230" y="98.4" font-size="15" fill="#222" text-anchor="middle">회색과 노란색</text>
+  <text x="390" y="98.4" font-size="15" fill="#222" text-anchor="middle">검은색</text>
+  <text x="80" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">자석을 대면</text>
+  <text x="230" y="132.4" font-size="15" fill="#222" text-anchor="middle">철 가루만 붙음</text>
+  <text x="390" y="132.4" font-size="15" fill="#222" text-anchor="middle">붙지 않음</text>
+</svg>
