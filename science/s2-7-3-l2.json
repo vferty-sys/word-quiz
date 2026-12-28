@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-28). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -287,7 +287,7 @@
       ],
       "answer": 2,
       "fixedOrder": true,
-      "explanation": "AB는 전류가 뒤에서 앞으로 흘러 위쪽으로, CD는 앞에서 뒤로 흘러 아래쪽으로 힘을 받아요. ㄷ: 힘이 서로 반대라서 코일이 돌아요.",
+      "explanation": "카드 그림과 전류가 반대라서 힘도 반대예요. AB는 뒤에서 앞으로 흘러 위쪽, CD는 앞에서 뒤로 흘러 아래쪽으로 힘을 받아요. ㄷ: 힘이 서로 반대라서 코일이 돌아요.",
       "cardRef": "s2-7-3-l2-c3",
       "star": true
     },
