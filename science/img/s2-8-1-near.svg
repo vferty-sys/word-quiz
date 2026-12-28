@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 266" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>별까지의 거리와 시차</title>
+  <ellipse cx="130" cy="214" rx="78" ry="17" fill="none" stroke="#7d8aa5" stroke-width="1.6"/>
+  <circle cx="130" cy="214" r="15" fill="#ffb300" opacity=".28"/>
+  <circle cx="130" cy="214" r="10" fill="#ffc93c" stroke="#c77f00" stroke-width="1.4"/>
+  <path d="M52 214 L130 128" stroke="#c23b25" stroke-width="1.8" fill="none" />
+  <path d="M208 214 L130 128" stroke="#2557c2" stroke-width="1.8" fill="none" />
+  <path d="M150.2 150.2 A30 30 0 0 1 109.8 150.2" fill="none" stroke="#b4500a" stroke-width="2.8" />
+  <path d="M130.0 117.0 L132.9 124.0 L140.5 124.6 L134.7 129.5 L136.5 136.9 L130.0 132.9 L123.5 136.9 L125.3 129.5 L119.5 124.6 L127.1 124.0 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <circle cx="52" cy="214" r="8" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M47.2 212.4 q2.4 -4.8 6.4 -2.4 q0.8 4.8 -2.4 5.6 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <circle cx="208" cy="214" r="8" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M203.2 212.4 q2.4 -4.8 6.4 -2.4 q0.8 4.8 -2.4 5.6 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="130" y="110" font-size="15" fill="#7a5a00" font-weight="700" text-anchor="middle">가까운 별</text>
+  <text x="130" y="254" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시차가 크다</text>
+  <ellipse cx="350" cy="214" rx="78" ry="17" fill="none" stroke="#7d8aa5" stroke-width="1.6"/>
+  <circle cx="350" cy="214" r="15" fill="#ffb300" opacity=".28"/>
+  <circle cx="350" cy="214" r="10" fill="#ffc93c" stroke="#c77f00" stroke-width="1.4"/>
+  <path d="M272 214 L350 62" stroke="#c23b25" stroke-width="1.8" fill="none" />
+  <path d="M428 214 L350 62" stroke="#2557c2" stroke-width="1.8" fill="none" />
+  <path d="M363.7 88.7 A30 30 0 0 1 336.3 88.7" fill="none" stroke="#b4500a" stroke-width="2.8" />
+  <path d="M350.0 51.0 L352.9 58.0 L360.5 58.6 L354.7 63.5 L356.5 70.9 L350.0 67.0 L343.5 70.9 L345.3 63.5 L339.5 58.6 L347.1 58.0 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <circle cx="272" cy="214" r="8" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M267.2 212.4 q2.4 -4.8 6.4 -2.4 q0.8 4.8 -2.4 5.6 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <circle cx="428" cy="214" r="8" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M423.2 212.4 q2.4 -4.8 6.4 -2.4 q0.8 4.8 -2.4 5.6 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="350" y="44" font-size="15" fill="#7a5a00" font-weight="700" text-anchor="middle">먼 별</text>
+  <text x="350" y="254" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시차가 작다</text>
+  <path d="M240 24 L240 258" stroke="#ccc" stroke-width="1.2" fill="none" />
+</svg>

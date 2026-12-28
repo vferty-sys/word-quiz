@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>절대 등급의 뜻</title>
+  <circle cx="38" cy="70" r="14" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M29.6 67.2 q4.2 -8.4 11.2 -4.2 q1.4 8.4 -4.2 9.8 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="38" y="106" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지구</text>
+  <path d="M56 70 L452 70" stroke="#999" stroke-width="1.4" fill="none" />
+  <path d="M250 22 L250 116" stroke="#2f8a4c" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <text x="250" y="16" font-size="15" fill="#2f8a4c" font-weight="700" text-anchor="middle">10 pc</text>
+  <path d="M130.0 61.0 L132.4 66.7 L138.6 67.2 L133.9 71.3 L135.3 77.3 L130.0 74.0 L124.7 77.3 L126.1 71.3 L121.4 67.2 L127.6 66.7 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="130" y="50" font-size="14" fill="#7a5a00" font-weight="700" text-anchor="middle">가까운 별</text>
+  <path d="M400.0 56.0 L403.7 64.9 L413.3 65.7 L406.0 71.9 L408.2 81.3 L400.0 76.3 L391.8 81.3 L394.0 71.9 L386.7 65.7 L396.3 64.9 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="400" y="50" font-size="14" fill="#7a5a00" font-weight="700" text-anchor="middle">먼 별</text>
+  <path d="M142 88 L229 88" stroke="#c23b25" stroke-width="2.2" fill="none" /><path d="M238.0 88.0 L229.0 93.4 L229.0 82.6 Z" fill="#c23b25"/>
+  <path d="M384 88 L271 88" stroke="#2557c2" stroke-width="2.2" fill="none" /><path d="M262.0 88.0 L271.0 82.6 L271.0 93.4 Z" fill="#2557c2"/>
+  <text x="190" y="108" font-size="13" fill="#c23b25" font-weight="700" text-anchor="middle">멀어지면 어두워짐</text>
+  <text x="330" y="108" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">가까워지면 밝아짐</text>
+  <text x="240" y="138" font-size="14" fill="#222" font-weight="700" text-anchor="middle">절대 등급: 모든 별을 10 pc에 옮겨 놓고 견준다</text>
+</svg>

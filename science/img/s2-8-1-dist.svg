@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>거리에 따른 빛의 밝기</title>
+  <path d="M40 80 L327.82 51.92" stroke="#e0a800" stroke-width="1.2" fill="none" />
+  <path d="M40 80 L327.82 129.92" stroke="#e0a800" stroke-width="1.2" fill="none" />
+  <path d="M40 80 L376.18 30.08" stroke="#e0a800" stroke-width="1.2" fill="none" />
+  <path d="M40 80 L376.18 108.08" stroke="#e0a800" stroke-width="1.2" fill="none" />
+  <circle cx="40" cy="80" r="13" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M30.9 70.9 L49.1 89.1 M49.1 70.9 L30.9 89.1" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M135.9 70.6 L152.1 63.4 L152.1 89.4 L135.9 96.6 Z" fill="#fff3c4" stroke="#8a6500" stroke-width="1.8" />
+  <text x="144" y="156" font-size="14" fill="#222" font-weight="700" text-anchor="middle">거리 1배</text>
+  <text x="144" y="177" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">밝기 1</text>
+  <path d="M231.9 61.3 L264.1 46.7 L264.1 98.7 L231.9 113.3 Z" fill="#fff3c4" stroke="#8a6500" stroke-width="1.8" />
+  <path d="M248.0 54.0 L248.0 106.0 M231.9 87.3 L264.1 72.7" fill="none" stroke="#8a6500" stroke-width="1.2" />
+  <text x="248" y="156" font-size="14" fill="#222" font-weight="700" text-anchor="middle">거리 2배</text>
+  <text x="248" y="177" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">밝기 1/4</text>
+  <path d="M327.8 51.9 L376.2 30.1 L376.2 108.1 L327.8 129.9 Z" fill="#fff3c4" stroke="#8a6500" stroke-width="1.8" />
+  <path d="M343.9 44.6 L343.9 122.6 M327.8 77.9 L376.2 56.1" fill="none" stroke="#8a6500" stroke-width="1.2" />
+  <path d="M360.1 37.4 L360.1 115.4 M327.8 103.9 L376.2 82.1" fill="none" stroke="#8a6500" stroke-width="1.2" />
+  <text x="352" y="156" font-size="14" fill="#222" font-weight="700" text-anchor="middle">거리 3배</text>
+  <text x="352" y="177" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">밝기 1/9</text>
+</svg>

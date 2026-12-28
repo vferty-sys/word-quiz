@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 104" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전구에서 떨어진 거리와 빛의 밝기</title>
+  <rect x="20" y="14" width="440" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 14 L460 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 52 L460 52" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 90 L460 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 14 L20 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M180 14 L180 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M250 14 L250 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 14 L320 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M390 14 L390 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 14 L460 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">거리(cm)</text>
+  <text x="215" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">10</text>
+  <text x="285" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="355" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">30</text>
+  <text x="425" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">40</text>
+  <text x="100" y="76.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">빛의 밝기(상댓값)</text>
+  <text x="215" y="76.4" font-size="15" fill="#222" text-anchor="middle">144</text>
+  <text x="285" y="76.4" font-size="15" fill="#222" text-anchor="middle">36</text>
+  <text x="355" y="76.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="425" y="76.4" font-size="15" fill="#222" text-anchor="middle">㉠</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 116" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>지구에서 별 A, B, C까지의 거리</title>
+  <circle cx="36" cy="66" r="13" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M28.2 63.4 q3.9 -7.8 10.4 -3.9 q1.3 7.8 -3.9 9.1 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="36" y="100" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지구</text>
+  <path d="M52 66 L456 66" stroke="#999" stroke-width="1.4" fill="none" />
+  <path d="M144.0 55.0 L146.9 62.0 L154.5 62.6 L148.7 67.5 L150.5 74.9 L144.0 71.0 L137.5 74.9 L139.3 67.5 L133.5 62.6 L141.1 62.0 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="144" y="44" font-size="17" fill="#7a5a00" font-weight="700" text-anchor="middle">A</text>
+  <text x="144" y="98" font-size="14" fill="#222" font-weight="700" text-anchor="middle">5 pc</text>
+  <path d="M244.0 55.0 L246.9 62.0 L254.5 62.6 L248.7 67.5 L250.5 74.9 L244.0 71.0 L237.5 74.9 L239.3 67.5 L233.5 62.6 L241.1 62.0 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="244" y="44" font-size="17" fill="#7a5a00" font-weight="700" text-anchor="middle">B</text>
+  <text x="244" y="98" font-size="14" fill="#222" font-weight="700" text-anchor="middle">10 pc</text>
+  <path d="M444.0 55.0 L446.9 62.0 L454.5 62.6 L448.7 67.5 L450.5 74.9 L444.0 71.0 L437.5 74.9 L439.3 67.5 L433.5 62.6 L441.1 62.0 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="444" y="44" font-size="17" fill="#7a5a00" font-weight="700" text-anchor="middle">C</text>
+  <text x="444" y="98" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20 pc</text>
+</svg>

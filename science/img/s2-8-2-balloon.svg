@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>풍선 모형으로 나타낸 우주의 팽창</title>
+  <circle cx="100" cy="118" r="46" fill="#ffd9d2" stroke="#c23b25" stroke-width="2"/>
+  <path d="M100 164 l-5 9 h10 Z" fill="#ffb9ad" stroke="#c23b25" stroke-width="1.6" />
+  <path d="M100 173 q8 9 -2 18" fill="none" stroke="#999" stroke-width="1.4" />
+  <path d="M79.3 101.9 L117.48 95" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M117.48 95 L105.52 140.08" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M79.3 101.9 L105.52 140.08" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <ellipse cx="79.3" cy="101.9" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 79.3 101.9)"/>
+  <circle cx="79.3" cy="101.9" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <ellipse cx="117.5" cy="95.0" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 117.5 95.0)"/>
+  <circle cx="117.5" cy="95" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <ellipse cx="105.5" cy="140.1" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 105.5 140.1)"/>
+  <circle cx="105.5" cy="140.1" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <path d="M172 118 L223 118" stroke="#555" stroke-width="3" fill="none" /><path d="M232.0 118.0 L223.0 123.4 L223.0 112.6 Z" fill="#555"/>
+  <text x="202" y="106" font-size="13" fill="#222" font-weight="700" text-anchor="middle">풍선을 분다</text>
+  <circle cx="344" cy="112" r="96" fill="#ffd9d2" stroke="#c23b25" stroke-width="2"/>
+  <path d="M344 208 l-5 9 h10 Z" fill="#ffb9ad" stroke="#c23b25" stroke-width="1.6" />
+  <path d="M344 217 q8 9 -2 18" fill="none" stroke="#999" stroke-width="1.4" />
+  <path d="M300.8 78.4 L380.48 64" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M380.48 64 L355.52 158.08" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M300.8 78.4 L355.52 158.08" stroke="#8a5a50" stroke-width="1.2" fill="none" stroke-dasharray="6 5"/>
+  <ellipse cx="300.8" cy="78.4" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 300.8 78.4)"/>
+  <circle cx="300.8" cy="78.4" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <ellipse cx="380.5" cy="64.0" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 380.5 64.0)"/>
+  <circle cx="380.5" cy="64" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <ellipse cx="355.5" cy="158.1" rx="9" ry="4.05" fill="#8fb0ff" stroke="#33415f" stroke-width="1" transform="rotate(-20 355.5 158.1)"/>
+  <circle cx="355.5" cy="158.1" r="2.52" fill="#ffe3a3" stroke="none" stroke-width="0"/>
+  <text x="100" y="212" font-size="13" fill="#222" font-weight="700" text-anchor="middle">풍선 표면: 우주</text>
+  <text x="100" y="230" font-size="13" fill="#222" font-weight="700" text-anchor="middle">스티커: 은하</text>
+</svg>

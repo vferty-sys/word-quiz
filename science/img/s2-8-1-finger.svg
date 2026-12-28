@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 눈으로 번갈아 볼 때 연필이 보이는 위치</title>
+  <rect x="70" y="24" width="340" height="28" rx="4" fill="#eef4ff" stroke="#667" stroke-width="1.6"/>
+  <text x="100" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">1</text>
+  <text x="140" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">2</text>
+  <text x="180" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">3</text>
+  <text x="220" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">4</text>
+  <text x="260" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">5</text>
+  <text x="300" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">6</text>
+  <text x="340" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">7</text>
+  <text x="380" y="43" font-size="14" fill="#555" font-weight="700" text-anchor="middle">8</text>
+  <path d="M180 186 L296.923 52" stroke="#c23b25" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M300 186 L183.077 52" stroke="#2557c2" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <rect x="236" y="104" width="8" height="44" rx="2" fill="#f0b429" stroke="#7a5a00" stroke-width="1.4"/>
+  <path d="M236 104 L240 92 L244 104 Z" fill="#f6d9a8" stroke="#7a5a00" stroke-width="1.2" />
+  <ellipse cx="180" cy="196" rx="17" ry="10" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <circle cx="180" cy="196" r="5.5" fill="#333" stroke="none" stroke-width="0"/>
+  <text x="180" y="224" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">왼쪽 눈</text>
+  <ellipse cx="300" cy="196" rx="17" ry="10" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <circle cx="300" cy="196" r="5.5" fill="#333" stroke="none" stroke-width="0"/>
+  <text x="300" y="224" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">오른쪽 눈</text>
+  <text x="268" y="104" font-size="14" fill="#7a5a00" font-weight="700">연필</text>
+  <path d="M260.7 144.9 A34 34 0 0 1 219.3 144.9" fill="none" stroke="#b4500a" stroke-width="2.6" />
+  <text x="240" y="172" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">시차</text>
+  <circle cx="296.923" cy="38" r="13" fill="none" stroke="#c23b25" stroke-width="2.2"/>
+  <circle cx="183.077" cy="38" r="13" fill="none" stroke="#2557c2" stroke-width="2.2"/>
+</svg>

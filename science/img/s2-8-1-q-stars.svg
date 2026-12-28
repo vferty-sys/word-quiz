@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 별의 겉보기 등급, 절대 등급, 색</title>
+  <rect x="50" y="14" width="380" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 14 L430 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 52 L430 52" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 90 L430 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 128 L430 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 166 L430 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 14 L50 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M190 14 L190 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M270 14 L270 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 14 L350 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 14 L430 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="120" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="230" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="310" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="390" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <text x="120" y="76.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">겉보기 등급</text>
+  <text x="230" y="76.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="310" y="76.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="390" y="76.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+  <text x="120" y="114.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">절대 등급</text>
+  <text x="230" y="114.4" font-size="15" fill="#222" text-anchor="middle">−7</text>
+  <text x="310" y="114.4" font-size="15" fill="#222" text-anchor="middle">1</text>
+  <text x="390" y="114.4" font-size="15" fill="#222" text-anchor="middle">−4</text>
+  <text x="120" y="152.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">색</text>
+  <text x="230" y="152.4" font-size="15" fill="#222" text-anchor="middle">청백색</text>
+  <text x="310" y="152.4" font-size="15" fill="#222" text-anchor="middle">흰색</text>
+  <text x="390" y="152.4" font-size="15" fill="#222" text-anchor="middle">붉은색</text>
+</svg>

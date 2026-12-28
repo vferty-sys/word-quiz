@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 142" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>풍선을 불기 전과 분 뒤의 스티커 사이의 거리</title>
+  <rect x="40" y="14" width="400" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 14 L440 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 52 L440 52" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 90 L440 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 128 L440 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 14 L40 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M200 14 L200 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 14 L280 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M360 14 L360 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 14 L440 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="120" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">스티커 사이</text>
+  <text x="240" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">A~B</text>
+  <text x="320" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">B~C</text>
+  <text x="400" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">A~C</text>
+  <text x="120" y="76.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">불기 전(cm)</text>
+  <text x="240" y="76.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+  <text x="320" y="76.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+  <text x="400" y="76.4" font-size="15" fill="#222" text-anchor="middle">4</text>
+  <text x="120" y="114.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">분 뒤(cm)</text>
+  <text x="240" y="114.4" font-size="15" fill="#222" text-anchor="middle">4</text>
+  <text x="320" y="114.4" font-size="15" fill="#222" text-anchor="middle">6</text>
+  <text x="400" y="114.4" font-size="15" fill="#222" text-anchor="middle">㉠</text>
+</svg>

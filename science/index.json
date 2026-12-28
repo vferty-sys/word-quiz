@@ -589,22 +589,22 @@
               "id": "s2-8-1-l1",
               "order": 1,
               "title": "별까지의 거리(연주 시차)",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-1-l1.json",
+              "status": "review"
             },
             {
               "id": "s2-8-1-l2",
               "order": 2,
               "title": "별의 밝기와 등급",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-1-l2.json",
+              "status": "review"
             },
             {
               "id": "s2-8-1-l3",
               "order": 3,
               "title": "별의 색과 표면 온도",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-1-l3.json",
+              "status": "review"
             }
           ]
         },
@@ -619,22 +619,22 @@
               "id": "s2-8-2-l1",
               "order": 1,
               "title": "우리은하와 성단·성운",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-2-l1.json",
+              "status": "review"
             },
             {
               "id": "s2-8-2-l2",
               "order": 2,
               "title": "팽창하는 우주",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-2-l2.json",
+              "status": "review"
             },
             {
               "id": "s2-8-2-l3",
               "order": 3,
               "title": "우주 탐사",
-              "file": null,
-              "status": "planned"
+              "file": "s2-8-2-l3.json",
+              "status": "review"
             }
           ]
         }

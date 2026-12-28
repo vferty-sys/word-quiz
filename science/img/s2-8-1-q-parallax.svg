@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>6개월 간격으로 지구에서 본 별 S</title>
+  <rect x="20" y="10" width="440" height="42" rx="8" fill="#0f1a33" stroke="#33415f" stroke-width="1.4"/>
+  <circle cx="292.8" cy="38.7" r="1.2" fill="#fff" opacity="0.92"/>
+  <circle cx="343.2" cy="44.5" r="0.6" fill="#fff" opacity="0.68"/>
+  <circle cx="430.6" cy="35.8" r="1.2" fill="#fff" opacity="0.51"/>
+  <circle cx="226.7" cy="22.9" r="1.0" fill="#fff" opacity="0.74"/>
+  <circle cx="30.6" cy="21.9" r="0.8" fill="#fff" opacity="0.91"/>
+  <circle cx="354.3" cy="20.1" r="1.2" fill="#fff" opacity="0.52"/>
+  <circle cx="290.5" cy="19.1" r="0.6" fill="#fff" opacity="0.89"/>
+  <circle cx="115.1" cy="21.9" r="1.3" fill="#fff" opacity="0.89"/>
+  <circle cx="149.4" cy="45.8" r="1.0" fill="#fff" opacity="0.79"/>
+  <circle cx="113.1" cy="45.1" r="1.1" fill="#fff" opacity="0.93"/>
+  <circle cx="409.3" cy="24.6" r="0.9" fill="#fff" opacity="0.53"/>
+  <circle cx="87.7" cy="17.1" r="0.8" fill="#fff" opacity="0.75"/>
+  <circle cx="26.5" cy="36.7" r="0.8" fill="#fff" opacity="0.60"/>
+  <circle cx="377.0" cy="30.4" r="0.8" fill="#fff" opacity="0.69"/>
+  <circle cx="328.0" cy="16.8" r="1.3" fill="#fff" opacity="0.46"/>
+  <circle cx="347.4" cy="42.0" r="0.6" fill="#fff" opacity="0.84"/>
+  <circle cx="182.5" cy="33.5" r="0.6" fill="#fff" opacity="0.47"/>
+  <circle cx="102.8" cy="45.6" r="0.7" fill="#fff" opacity="0.83"/>
+  <circle cx="424.8" cy="45.1" r="0.8" fill="#fff" opacity="0.63"/>
+  <circle cx="250.6" cy="39.8" r="0.7" fill="#fff" opacity="0.82"/>
+  <circle cx="367.8" cy="42.5" r="0.6" fill="#fff" opacity="0.92"/>
+  <circle cx="64.2" cy="25.9" r="1.0" fill="#fff" opacity="0.91"/>
+  <circle cx="171.2" cy="44.6" r="1.0" fill="#fff" opacity="0.61"/>
+  <circle cx="161.2" cy="20.7" r="0.7" fill="#fff" opacity="0.52"/>
+  <circle cx="321.3" cy="46.9" r="0.7" fill="#fff" opacity="0.47"/>
+  <circle cx="449.3" cy="32.1" r="0.9" fill="#fff" opacity="0.57"/>
+  <circle cx="280.4" cy="41.4" r="0.9" fill="#fff" opacity="0.66"/>
+  <circle cx="49.0" cy="44.3" r="0.6" fill="#fff" opacity="0.70"/>
+  <circle cx="385.5" cy="19.2" r="1.1" fill="#fff" opacity="0.92"/>
+  <circle cx="296.1" cy="40.2" r="0.7" fill="#fff" opacity="0.67"/>
+  <circle cx="89.2" cy="42.0" r="0.8" fill="#fff" opacity="0.68"/>
+  <circle cx="454.7" cy="42.3" r="1.3" fill="#fff" opacity="0.68"/>
+  <circle cx="234.9" cy="38.3" r="0.9" fill="#fff" opacity="0.60"/>
+  <circle cx="198.6" cy="19.7" r="0.9" fill="#fff" opacity="0.94"/>
+  <circle cx="437.7" cy="35.1" r="0.9" fill="#fff" opacity="0.62"/>
+  <circle cx="63.3" cy="23.7" r="1.1" fill="#fff" opacity="0.88"/>
+  <circle cx="180.4" cy="40.2" r="1.1" fill="#fff" opacity="0.80"/>
+  <circle cx="310.5" cy="39.3" r="0.9" fill="#fff" opacity="0.80"/>
+  <circle cx="145.8" cy="30.5" r="1.1" fill="#fff" opacity="0.80"/>
+  <circle cx="151.4" cy="45.3" r="1.1" fill="#fff" opacity="0.74"/>
+  <circle cx="30.0" cy="32.5" r="0.8" fill="#fff" opacity="0.79"/>
+  <circle cx="224.1" cy="41.1" r="1.1" fill="#fff" opacity="0.85"/>
+  <circle cx="174.6" cy="35.6" r="1.1" fill="#fff" opacity="0.86"/>
+  <circle cx="175.5" cy="42.0" r="1.2" fill="#fff" opacity="0.79"/>
+  <circle cx="444.7" cy="45.6" r="1.0" fill="#fff" opacity="0.71"/>
+  <circle cx="96.5" cy="41.8" r="1.3" fill="#fff" opacity="0.69"/>
+  <path d="M128 214 L240 122" stroke="#c23b25" stroke-width="1.8" fill="none" />
+  <path d="M240 122 L344.696 36" stroke="#c23b25" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M352 214 L240 122" stroke="#2557c2" stroke-width="1.8" fill="none" />
+  <path d="M240 122 L135.304 36" stroke="#2557c2" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <ellipse cx="240" cy="214" rx="112" ry="24" fill="none" stroke="#7d8aa5" stroke-width="1.6"/>
+  <circle cx="240" cy="214" r="19.5" fill="#ffb300" opacity=".28"/>
+  <circle cx="240" cy="214" r="13" fill="#ffc93c" stroke="#c77f00" stroke-width="1.4"/>
+  <path d="M344.7 25.0 L347.1 30.7 L353.3 31.2 L348.5 35.3 L350.0 41.3 L344.7 38.0 L339.4 41.3 L340.8 35.3 L336.1 31.2 L342.3 30.7 Z" fill="#ffb3a8" stroke="#fff" stroke-width="1.2"/>
+  <path d="M135.3 25.0 L137.7 30.7 L143.9 31.2 L139.2 35.3 L140.6 41.3 L135.3 38.0 L130.0 41.3 L131.5 35.3 L126.7 31.2 L132.9 30.7 Z" fill="#a9c4ff" stroke="#fff" stroke-width="1.2"/>
+  <path d="M240.0 110.0 L243.2 117.6 L251.4 118.3 L245.1 123.7 L247.1 131.7 L240.0 127.4 L232.9 131.7 L234.9 123.7 L228.6 118.3 L236.8 117.6 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <circle cx="128" cy="214" r="10" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M122 212 q3 -6 8 -3 q1 6 -3 7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <circle cx="352" cy="214" r="10" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M346 212 q3 -6 8 -3 q1 6 -3 7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <path d="M266.3 143.6 A34 34 0 0 1 213.7 143.6" fill="none" stroke="#b4500a" stroke-width="2.6" />
+  <text x="240" y="176" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">0.4″</text>
+  <text x="258" y="116" font-size="15" fill="#7a5a00" font-weight="700">별 S</text>
+  <text x="114" y="242" font-size="16" fill="#222" font-weight="700" text-anchor="middle">E₁</text>
+  <text x="366" y="242" font-size="16" fill="#222" font-weight="700" text-anchor="middle">E₂</text>
+  <text x="240" y="258" font-size="13" fill="#7a5a00" font-weight="700" text-anchor="middle">태양</text>
+</svg>

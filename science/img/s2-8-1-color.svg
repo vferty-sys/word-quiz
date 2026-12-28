@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>별의 색과 표면 온도</title>
+  <rect x="14" y="40" width="452" height="66" rx="8" fill="#0f1a33" stroke="#33415f" stroke-width="1.4"/>
+  <circle cx="123.3" cy="50.8" r="0.9" fill="#fff" opacity="0.53"/>
+  <circle cx="48.4" cy="67.5" r="1.2" fill="#fff" opacity="0.85"/>
+  <circle cx="357.2" cy="57.4" r="1.0" fill="#fff" opacity="0.59"/>
+  <circle cx="95.3" cy="50.9" r="0.8" fill="#fff" opacity="0.91"/>
+  <circle cx="385.4" cy="90.2" r="1.2" fill="#fff" opacity="0.55"/>
+  <circle cx="156.0" cy="80.1" r="1.1" fill="#fff" opacity="0.88"/>
+  <circle cx="408.0" cy="49.9" r="1.0" fill="#fff" opacity="0.79"/>
+  <circle cx="242.6" cy="55.0" r="0.9" fill="#fff" opacity="0.49"/>
+  <circle cx="432.1" cy="93.5" r="1.0" fill="#fff" opacity="0.60"/>
+  <circle cx="420.7" cy="77.1" r="1.2" fill="#fff" opacity="0.87"/>
+  <circle cx="243.7" cy="68.2" r="1.0" fill="#fff" opacity="0.67"/>
+  <circle cx="90.3" cy="62.1" r="1.2" fill="#fff" opacity="0.47"/>
+  <circle cx="39.5" cy="80.1" r="0.8" fill="#fff" opacity="0.72"/>
+  <circle cx="227.3" cy="64.2" r="1.3" fill="#fff" opacity="0.55"/>
+  <circle cx="48" cy="73" r="25.5" fill="#5b8dff" opacity="0.22"/>
+  <circle cx="48" cy="73" r="15" fill="#5b8dff"/>
+  <text x="48" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">파란색</text>
+  <circle cx="112" cy="73" r="25.5" fill="#a9c6ff" opacity="0.22"/>
+  <circle cx="112" cy="73" r="15" fill="#a9c6ff"/>
+  <text x="112" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">청백색</text>
+  <circle cx="176" cy="73" r="25.5" fill="#ffffff" opacity="0.22"/>
+  <circle cx="176" cy="73" r="15" fill="#ffffff"/>
+  <text x="176" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">흰색</text>
+  <circle cx="240" cy="73" r="25.5" fill="#fff6cf" opacity="0.22"/>
+  <circle cx="240" cy="73" r="15" fill="#fff6cf"/>
+  <text x="240" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">황백색</text>
+  <circle cx="304" cy="73" r="25.5" fill="#ffe04d" opacity="0.22"/>
+  <circle cx="304" cy="73" r="15" fill="#ffe04d"/>
+  <text x="304" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">노란색</text>
+  <circle cx="368" cy="73" r="25.5" fill="#ff9d3c" opacity="0.22"/>
+  <circle cx="368" cy="73" r="15" fill="#ff9d3c"/>
+  <text x="368" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">주황색</text>
+  <circle cx="432" cy="73" r="25.5" fill="#ff5a3c" opacity="0.22"/>
+  <circle cx="432" cy="73" r="15" fill="#ff5a3c"/>
+  <text x="432" y="128" font-size="14" fill="#222" font-weight="700" text-anchor="middle">붉은색</text>
+  <path d="M400 20 L89 20" stroke="#c23b25" stroke-width="2.4" fill="none" /><path d="M80.0 20.0 L89.0 14.6 L89.0 25.4 Z" fill="#c23b25"/>
+  <rect x="150" y="8" width="180" height="24" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="240" y="25" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">표면 온도가 높다</text>
+</svg>

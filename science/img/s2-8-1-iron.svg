@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 104" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>달군 쇠막대의 온도와 색</title>
+  <rect x="30" y="40" width="120" height="26" rx="4" fill="#e0452b" stroke="#7a1f12" stroke-width="1.8"/>
+  <text x="90" y="92" font-size="15" fill="#222" font-weight="700" text-anchor="middle">붉은색</text>
+  <rect x="180" y="40" width="120" height="26" rx="4" fill="#ffc93c" stroke="#8a6500" stroke-width="1.8"/>
+  <text x="240" y="92" font-size="15" fill="#222" font-weight="700" text-anchor="middle">노란색</text>
+  <rect x="330" y="40" width="120" height="26" rx="4" fill="#fffdf2" stroke="#777" stroke-width="1.8"/>
+  <text x="390" y="92" font-size="15" fill="#222" font-weight="700" text-anchor="middle">흰색</text>
+  <path d="M60 20 L411 20" stroke="#c23b25" stroke-width="2.4" fill="none" /><path d="M420.0 20.0 L411.0 25.4 L411.0 14.6 Z" fill="#c23b25"/>
+  <rect x="140" y="8" width="200" height="24" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="240" y="25" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">쇠막대의 온도가 높다</text>
+</svg>

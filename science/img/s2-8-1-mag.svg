@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>별의 등급과 밝기</title>
+  <rect x="14" y="40" width="452" height="72" rx="8" fill="#0f1a33" stroke="#33415f" stroke-width="1.4"/>
+  <circle cx="223.6" cy="68.1" r="0.7" fill="#fff" opacity="0.88"/>
+  <circle cx="21.8" cy="76.2" r="1.2" fill="#fff" opacity="0.49"/>
+  <circle cx="264.0" cy="83.2" r="0.6" fill="#fff" opacity="0.64"/>
+  <circle cx="329.9" cy="73.0" r="1.1" fill="#fff" opacity="0.53"/>
+  <circle cx="124.2" cy="51.9" r="1.0" fill="#fff" opacity="0.91"/>
+  <circle cx="280.0" cy="93.0" r="0.9" fill="#fff" opacity="0.82"/>
+  <circle cx="63.9" cy="63.1" r="1.1" fill="#fff" opacity="0.81"/>
+  <circle cx="205.4" cy="50.4" r="0.8" fill="#fff" opacity="0.55"/>
+  <circle cx="143.3" cy="95.2" r="0.7" fill="#fff" opacity="0.89"/>
+  <circle cx="407.7" cy="48.4" r="0.9" fill="#fff" opacity="0.70"/>
+  <circle cx="29.4" cy="71.3" r="1.2" fill="#fff" opacity="0.51"/>
+  <circle cx="282.8" cy="52.5" r="1.0" fill="#fff" opacity="0.90"/>
+  <circle cx="108.7" cy="45.5" r="0.7" fill="#fff" opacity="0.72"/>
+  <circle cx="26.7" cy="50.3" r="0.9" fill="#fff" opacity="0.91"/>
+  <circle cx="204.7" cy="69.7" r="1.0" fill="#fff" opacity="0.50"/>
+  <circle cx="275.3" cy="55.7" r="1.0" fill="#fff" opacity="0.93"/>
+  <circle cx="42.9" cy="79.4" r="1.0" fill="#fff" opacity="0.52"/>
+  <circle cx="137.6" cy="106.7" r="1.3" fill="#fff" opacity="0.51"/>
+  <circle cx="330.8" cy="104.0" r="0.8" fill="#fff" opacity="0.76"/>
+  <circle cx="38.0" cy="67.7" r="1.1" fill="#fff" opacity="0.75"/>
+  <circle cx="361.4" cy="50.4" r="0.8" fill="#fff" opacity="0.88"/>
+  <circle cx="277.2" cy="73.0" r="0.9" fill="#fff" opacity="0.94"/>
+  <circle cx="272.9" cy="46.1" r="1.2" fill="#fff" opacity="0.61"/>
+  <circle cx="210.6" cy="58.2" r="0.9" fill="#fff" opacity="0.61"/>
+  <circle cx="58.3" cy="84.0" r="0.7" fill="#fff" opacity="0.84"/>
+  <circle cx="30.2" cy="93.4" r="1.2" fill="#fff" opacity="0.70"/>
+  <circle cx="58" cy="76" r="25.5" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="58" cy="76" r="15" fill="#fff2b8"/>
+  <text x="58" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">1등급</text>
+  <circle cx="131" cy="76" r="17.8931" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="131" cy="76" r="10.5254" fill="#fff2b8"/>
+  <text x="131" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">2등급</text>
+  <circle cx="204" cy="76" r="12.5555" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="204" cy="76" r="7.38557" fill="#fff2b8"/>
+  <text x="204" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">3등급</text>
+  <circle cx="277" cy="76" r="8.81006" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="277" cy="76" r="5.18239" fill="#fff2b8"/>
+  <text x="277" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">4등급</text>
+  <circle cx="350" cy="76" r="6.18195" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="350" cy="76" r="3.63644" fill="#fff2b8"/>
+  <text x="350" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">5등급</text>
+  <circle cx="423" cy="76" r="4.33782" fill="#fff2b8" opacity="0.25"/>
+  <circle cx="423" cy="76" r="2.55166" fill="#fff2b8"/>
+  <text x="423" y="134" font-size="15" fill="#222" font-weight="700" text-anchor="middle">6등급</text>
+  <path d="M420 24 L69 24" stroke="#c23b25" stroke-width="2.4" fill="none" /><path d="M60.0 24.0 L69.0 18.6 L69.0 29.4 Z" fill="#c23b25"/>
+  <rect x="178" y="12" width="124" height="22" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="240" y="28" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">밝다</text>
+  <path d="M94.5 154 L66 154" stroke="#b4500a" stroke-width="1.8" fill="none" /><path d="M58.0 154.0 L66.0 149.2 L66.0 158.8 Z" fill="#b4500a"/>
+  <path d="M94.5 154 L123 154" stroke="#b4500a" stroke-width="1.8" fill="none" /><path d="M131.0 154.0 L123.0 158.8 L123.0 149.2 Z" fill="#b4500a"/>
+  <text x="94.5" y="172" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">약 2.5배</text>
+  <path d="M58 190 L58 200" stroke="#2557c2" stroke-width="2" fill="none" />
+  <path d="M423 190 L423 200" stroke="#2557c2" stroke-width="2" fill="none" />
+  <path d="M58 195 L423 195" stroke="#2557c2" stroke-width="2" fill="none" />
+  <rect x="140" y="184" width="200" height="22" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="240" y="200" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">5등급 차이: 약 100배</text>
+</svg>

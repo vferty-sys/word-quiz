@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 146" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>우주 탐사의 역사</title>
+  <path d="M24 74 L457 74" stroke="#555" stroke-width="2.6" fill="none" /><path d="M466.0 74.0 L457.0 79.4 L457.0 68.6 Z" fill="#555"/>
+  <circle cx="56" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="56" y="60" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">1957</text>
+  <text x="56" y="24" font-size="13" fill="#222" font-weight="700" text-anchor="middle">스푸트니크</text>
+  <text x="56" y="41" font-size="13" fill="#222" font-weight="700" text-anchor="middle">1호</text>
+  <circle cx="130" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="130" y="98" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">1969</text>
+  <text x="130" y="116" font-size="13" fill="#222" font-weight="700" text-anchor="middle">아폴로 11호</text>
+  <text x="130" y="133" font-size="13" fill="#222" font-weight="700" text-anchor="middle">달 착륙</text>
+  <circle cx="204" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="204" y="60" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">1977</text>
+  <text x="204" y="24" font-size="13" fill="#222" font-weight="700" text-anchor="middle">보이저</text>
+  <text x="204" y="41" font-size="13" fill="#222" font-weight="700" text-anchor="middle">1호·2호</text>
+  <circle cx="278" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="278" y="98" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">1990</text>
+  <text x="278" y="116" font-size="13" fill="#222" font-weight="700" text-anchor="middle">허블 우주</text>
+  <text x="278" y="133" font-size="13" fill="#222" font-weight="700" text-anchor="middle">망원경</text>
+  <circle cx="352" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="352" y="60" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">2021</text>
+  <text x="352" y="24" font-size="13" fill="#222" font-weight="700" text-anchor="middle">제임스 웹</text>
+  <text x="352" y="41" font-size="13" fill="#222" font-weight="700" text-anchor="middle">우주 망원경</text>
+  <circle cx="426" cy="74" r="6" fill="#ffd54a" stroke="#8a6500" stroke-width="1.6"/>
+  <text x="426" y="98" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">2022</text>
+  <text x="426" y="116" font-size="13" fill="#222" font-weight="700" text-anchor="middle">누리호·</text>
+  <text x="426" y="133" font-size="13" fill="#222" font-weight="700" text-anchor="middle">다누리</text>
+</svg>
