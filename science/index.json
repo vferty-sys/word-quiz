@@ -347,21 +347,21 @@
               "order": 1,
               "title": "광합성의 재료와 산물",
               "file": "s2-5-1-l1.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-5-1-l2",
               "order": 2,
               "title": "광합성에 영향을 주는 조건",
               "file": "s2-5-1-l2.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-5-1-l3",
               "order": 3,
               "title": "잎의 구조와 기체의 출입",
               "file": "s2-5-1-l3.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         },
@@ -377,21 +377,21 @@
               "order": 1,
               "title": "식물의 호흡",
               "file": "s2-5-2-l1.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-5-2-l2",
               "order": 2,
               "title": "광합성과 호흡 비교",
               "file": "s2-5-2-l2.json",
-              "status": "review"
+              "status": "ready"
             },
             {
               "id": "s2-5-2-l3",
               "order": 3,
               "title": "양분의 이동과 저장",
               "file": "s2-5-2-l3.json",
-              "status": "review"
+              "status": "ready"
             }
           ]
         }

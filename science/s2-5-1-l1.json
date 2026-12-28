@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-27). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -345,7 +345,7 @@
       "text": "",
       "figure": {
         "src": "science/img/s2-5-1-q-leafhalf.svg",
-        "alt": "잎의 오른쪽 일부를 포일로 가리고 햇빛을 비춘 뒤 탈색했다. 탈색한 잎에서 A는 가리지 않은 부분, B는 가린 부분이다"
+        "alt": "잎의 오른쪽 일부를 포일로 가리고 햇빛을 비춘 뒤 탈색했다. 탈색한 잎에서 A는 가리지 않은 부분, B는 포일로 가렸던 부분이다"
       },
       "statements": [
         "ㄱ. A는 청람색으로 변한다.",

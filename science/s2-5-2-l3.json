@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-27). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -439,7 +439,7 @@
       "id": "s2-5-2-l3-sa03",
       "type": "short",
       "instruction": "빈칸에 알맞은 말을 쓰세요.",
-      "text": "식물은 저장해 둔 양분을 ___ 과정에서 산소로 분해하여 생활에 필요한 에너지를 얻는다.",
+      "text": "식물은 ___ 과정에서 산소를 이용해 저장해 둔 양분을 분해하고, 생활에 필요한 에너지를 얻는다.",
       "answers": [
         "호흡",
         "호흡 과정"

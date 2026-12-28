@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-27). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -38,7 +38,7 @@
         {
           "type": "key",
           "star": true,
-          "text": "**식물의 호흡**: ==포도당을 산소로 분해하여 생활에 필요한 에너지를 얻는 과정==이에요."
+          "text": "**식물의 호흡**: ==산소를 이용해 포도당을 분해하여 생활에 필요한 에너지를 얻는 과정==이에요."
         },
         {
           "type": "formula",
