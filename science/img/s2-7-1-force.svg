@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전하 사이에 작용하는 힘</title>
+  <path d="M70 24 L170 24" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M100 24 L74 120" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="74" cy="134" r="19" fill="#f6f1e4" stroke="#555" stroke-width="1.6"/>
+  <circle cx="74" cy="134" r="9" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M69.05 134 H78.95 M74 129.05 V138.95" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M50 134 L25 134" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M16.0 134.0 L25.0 128.6 L25.0 139.4 Z" fill="#c23b25"/>
+  <path d="M140 24 L166 120" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="166" cy="134" r="19" fill="#f6f1e4" stroke="#555" stroke-width="1.6"/>
+  <circle cx="166" cy="134" r="9" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M161.05 134 H170.95 M166 129.05 V138.95" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M190 134 L215 134" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M224.0 134.0 L215.0 139.4 L215.0 128.6 Z" fill="#c23b25"/>
+  <path d="M244 24 L468 24" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M274 24 L300 120" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="300" cy="134" r="19" fill="#f6f1e4" stroke="#555" stroke-width="1.6"/>
+  <circle cx="300" cy="134" r="9" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M295.05 134 H304.95 M300 129.05 V138.95" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M322 134 L333 134" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M342.0 134.0 L333.0 139.4 L333.0 128.6 Z" fill="#c23b25"/>
+  <path d="M438 24 L412 120" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="412" cy="134" r="19" fill="#f6f1e4" stroke="#555" stroke-width="1.6"/>
+  <circle cx="412" cy="134" r="9" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M407.05 134 H416.95" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M390 134 L379 134" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M370.0 134.0 L379.0 128.6 L379.0 139.4 Z" fill="#c23b25"/>
+  <text x="120" y="186" font-size="14" fill="#222" font-weight="700" text-anchor="middle">같은 종류의 전하</text>
+  <text x="120" y="205" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">서로 밀어낸다 (척력)</text>
+  <text x="356" y="186" font-size="14" fill="#222" font-weight="700" text-anchor="middle">다른 종류의 전하</text>
+  <text x="356" y="205" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">서로 끌어당긴다 (인력)</text>
+</svg>

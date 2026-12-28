@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전기 에너지의 전환</title>
+  <rect x="18" y="88" width="116" height="44" rx="10" fill="#fff7d6" stroke="#d99a00" stroke-width="1.8"/>
+  <text x="76" y="115.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전기 에너지</text>
+  <path d="M136 89 L189.793 32.5172" stroke="#d99a00" stroke-width="2.6" fill="none" /><path d="M196.0 26.0 L193.7 36.2 L185.9 28.8 Z" fill="#d99a00"/>
+  <rect x="199" y="10" width="110" height="32" rx="10" fill="#fffbe6" stroke="#d99a00" stroke-width="1.8"/>
+  <text x="254" y="31.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">빛에너지</text>
+  <text x="318" y="31" font-size="14" fill="#333">전등, 텔레비전</text>
+  <path d="M136 99.5 L188.031 72.1835" stroke="#c23b25" stroke-width="2.6" fill="none" /><path d="M196.0 68.0 L190.5 77.0 L185.5 67.4 Z" fill="#c23b25"/>
+  <rect x="199" y="52" width="110" height="32" rx="10" fill="#fdecea" stroke="#c23b25" stroke-width="1.8"/>
+  <text x="254" y="73.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">열에너지</text>
+  <text x="318" y="73" font-size="14" fill="#333">전기다리미, 전기밥솥</text>
+  <path d="M136 110 L187 110" stroke="#2f8a4c" stroke-width="2.6" fill="none" /><path d="M196.0 110.0 L187.0 115.4 L187.0 104.6 Z" fill="#2f8a4c"/>
+  <rect x="199" y="94" width="110" height="32" rx="10" fill="#eaf6ee" stroke="#2f8a4c" stroke-width="1.8"/>
+  <text x="254" y="115.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">운동 에너지</text>
+  <text x="318" y="115" font-size="14" fill="#333">선풍기, 세탁기</text>
+  <path d="M136 120.5 L188.031 147.816" stroke="#7a4fb0" stroke-width="2.6" fill="none" /><path d="M196.0 152.0 L185.5 152.6 L190.5 143.0 Z" fill="#7a4fb0"/>
+  <rect x="199" y="136" width="110" height="32" rx="10" fill="#f3ecfb" stroke="#7a4fb0" stroke-width="1.8"/>
+  <text x="254" y="157.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소리 에너지</text>
+  <text x="318" y="157" font-size="14" fill="#333">스피커</text>
+  <path d="M136 131 L189.793 187.483" stroke="#2557c2" stroke-width="2.6" fill="none" /><path d="M196.0 194.0 L185.9 191.2 L193.7 183.8 Z" fill="#2557c2"/>
+  <rect x="199" y="178" width="110" height="32" rx="10" fill="#e9f0ff" stroke="#2557c2" stroke-width="1.8"/>
+  <text x="254" y="199.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">화학 에너지</text>
+  <text x="318" y="199" font-size="14" fill="#333">배터리 충전</text>
+</svg>

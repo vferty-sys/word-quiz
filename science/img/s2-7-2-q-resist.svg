@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 172" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>같은 물질로 만든 도선 A, B, C</title>
+  <path d="M70 27 H160 A4.68 9 0 0 1 160 45 H70 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="70" cy="36" rx="4.68" ry="9" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <text x="53.32" y="42" font-size="17" fill="#b4500a" font-weight="700" text-anchor="end">A</text>
+  <path d="M70 77 H250 A4.68 9 0 0 1 250 95 H70 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="70" cy="86" rx="4.68" ry="9" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <text x="53.32" y="92" font-size="17" fill="#b4500a" font-weight="700" text-anchor="end">B</text>
+  <path d="M70 124 H160 A9.36 18 0 0 1 160 160 H70 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="70" cy="142" rx="9.36" ry="18" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <text x="48.64" y="148" font-size="17" fill="#b4500a" font-weight="700" text-anchor="end">C</text>
+  <text x="270" y="41" font-size="14" fill="#333">길이 10 cm, 가늘다</text>
+  <text x="270" y="91" font-size="14" fill="#333">길이 20 cm, 가늘다</text>
+  <text x="270" y="147" font-size="14" fill="#333">길이 10 cm, 굵다</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 256" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>저항에 걸리는 전압과 전류의 관계</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M164.286 210 V50"/><path d="M258.571 210 V50"/><path d="M352.857 210 V50"/><path d="M70 162.941 H400"/><path d="M70 115.882 H400"/><path d="M70 68.8235 H400"/></g>
+  <path d="M70 210 H414 M70 210 V40" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="164.286" y="227" font-size="12" fill="#333" text-anchor="middle">2</text>
+  <text x="258.571" y="227" font-size="12" fill="#333" text-anchor="middle">4</text>
+  <text x="352.857" y="227" font-size="12" fill="#333" text-anchor="middle">6</text>
+  <text x="62" y="166.941" font-size="12" fill="#333" text-anchor="end">1</text>
+  <text x="62" y="119.882" font-size="12" fill="#333" text-anchor="end">2</text>
+  <text x="62" y="72.8235" font-size="12" fill="#333" text-anchor="end">3</text>
+  <text x="414" y="246" font-size="13" fill="#333" text-anchor="end">전압(V)</text>
+  <text x="8" y="34" font-size="13" fill="#333">전류(A)</text>
+  <path d="M70.0 210.0 L381.1 54.7" fill="none" stroke="#c23b25" stroke-width="3.5" stroke-linejoin="round" />
+  <text x="389.143" y="58.7059" font-size="15" fill="#c23b25" font-weight="700">2 Ω</text>
+  <circle cx="164.286" cy="162.941" r="4.5" fill="#c23b25"/>
+  <circle cx="258.571" cy="115.882" r="4.5" fill="#c23b25"/>
+  <circle cx="352.857" cy="68.8235" r="4.5" fill="#c23b25"/>
+  <path d="M70.0 210.0 L381.1 158.2" fill="none" stroke="#2557c2" stroke-width="3.5" stroke-linejoin="round" />
+  <text x="389.143" y="162.235" font-size="15" fill="#2557c2" font-weight="700">6 Ω</text>
+  <circle cx="164.286" cy="194.314" r="4.5" fill="#2557c2"/>
+  <circle cx="258.571" cy="178.627" r="4.5" fill="#2557c2"/>
+  <circle cx="352.857" cy="162.941" r="4.5" fill="#2557c2"/>
+</svg>

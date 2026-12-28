@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐르는 코일과 양쪽 끝의 점 A, B</title>
+  <path d="M186 62 L193.5 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M201.5 62 L209 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M217 62 L224.5 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M232.5 62 L240 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M248 62 L255.5 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M263.5 62 L271 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M279 62 L286.5 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M294.5 62 L302 122" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M178 122 C174 102 180 78 186 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M193.5 122 C189.5 102 195.5 78 201.5 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M209 122 C205 102 211 78 217 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M224.5 122 C220.5 102 226.5 78 232.5 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M240 122 C236 102 242 78 248 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M255.5 122 C251.5 102 257.5 78 263.5 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M271 122 C267 102 273 78 279 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M286.5 122 C282.5 102 288.5 78 294.5 62" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M193.5 101 L188.5 87 L201.5 87 Z" fill="#7a1f12"/>
+  <path d="M224.5 101 L219.5 87 L232.5 87 Z" fill="#7a1f12"/>
+  <path d="M255.5 101 L250.5 87 L263.5 87 Z" fill="#7a1f12"/>
+  <path d="M286.5 101 L281.5 87 L294.5 87 Z" fill="#7a1f12"/>
+  <path d="M178 122 V190 H302 V122" fill="none" stroke="#444" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="235" y="186" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M245 173 L245 207" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M235 181 L235 199" stroke="#222" stroke-width="5" fill="none" />
+  <text x="258" y="182" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="221" y="182" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="120" cy="92" r="14" fill="#fff" stroke="#444" stroke-width="1.8"/>
+  <text x="120" y="98" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="360" cy="92" r="14" fill="#fff" stroke="#444" stroke-width="1.8"/>
+  <text x="360" y="98" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+</svg>

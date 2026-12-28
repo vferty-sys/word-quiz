@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐르는 도선 속 전자의 이동</title>
+  <rect x="60" y="34" width="360" height="62" rx="0" fill="#f1f3f6" stroke="#667" stroke-width="1.8"/>
+  <ellipse cx="60" cy="65" rx="10" ry="31" fill="#e3e7ec" stroke="#667" stroke-width="1.8"/>
+  <ellipse cx="420" cy="65" rx="10" ry="31" fill="#dfe4ea" stroke="#667" stroke-width="1.8"/>
+  <text x="28" y="72" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="452" y="72" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="240" y="25" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전류가 흐르는 도선 속</text>
+  <circle cx="100" cy="51" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="100" cy="79" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="170" cy="51" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="170" cy="79" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="240" cy="51" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="240" cy="79" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="310" cy="51" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="310" cy="79" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="380" cy="51" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <circle cx="380" cy="79" r="9" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <path d="M139 48 L151 48" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M157.0 48.0 L151.0 51.6 L151.0 44.4 Z" fill="#2557c2"/>
+  <circle cx="132" cy="48" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M128.425 48 H135.575" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M211 64 L223 64" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M229.0 64.0 L223.0 67.6 L223.0 60.4 Z" fill="#2557c2"/>
+  <circle cx="204" cy="64" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M200.425 64 H207.575" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M281 46 L293 46" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M299.0 46.0 L293.0 49.6 L293.0 42.4 Z" fill="#2557c2"/>
+  <circle cx="274" cy="46" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M270.425 46 H277.575" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M351 66 L363 66" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M369.0 66.0 L363.0 69.6 L363.0 62.4 Z" fill="#2557c2"/>
+  <circle cx="344" cy="66" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M340.425 66 H347.575" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M143 80 L155 80" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M161.0 80.0 L155.0 83.6 L155.0 76.4 Z" fill="#2557c2"/>
+  <circle cx="136" cy="80" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M132.425 80 H139.575" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M283 82 L295 82" stroke="#2557c2" stroke-width="2" fill="none" /><path d="M301.0 82.0 L295.0 85.6 L295.0 78.4 Z" fill="#2557c2"/>
+  <circle cx="276" cy="82" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M272.425 82 H279.575" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="150" cy="122" r="8" fill="#c9ccd2" stroke="#8b9098" stroke-width="1.2"/>
+  <text x="164" y="127" font-size="14" fill="#333">원자</text>
+  <circle cx="250" cy="122" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M246.15 122 H253.85" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="263" y="127" font-size="14" fill="#333">전자</text>
+</svg>

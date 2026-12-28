@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 248" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>(−)전하로 대전된 검전기에 대전체를 가까이 했을 때</title>
+  <path d="M64 104 V118 C64 126 28 128 28 146 V204 C28 212 30 214 38 214 H122 C130 214 132 212 132 204 V146 C132 128 96 126 96 118 V104 Z" fill="#f4f9ff" stroke="#7f93a8" stroke-width="1.8" />
+  <rect x="65" y="100" width="30" height="14" rx="2" fill="#b98a5a" stroke="#6d4a2a" stroke-width="1.2"/>
+  <path d="M80 70 L80 146" stroke="#8b95a3" stroke-width="5" fill="none" />
+  <rect x="42" y="64" width="76" height="11" rx="5" fill="#d5dbe3" stroke="#667" stroke-width="1.6"/>
+  <path d="M80 146 L62.899 192.985" stroke="#d9a400" stroke-width="6" fill="none" />
+  <path d="M80 146 L97.101 192.985" stroke="#d9a400" stroke-width="6" fill="none" />
+  <circle cx="56" cy="70" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M52.15 70 H59.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="104" cy="70" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M100.15 70 H107.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="62.5944" cy="169.842" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M59.0194 169.842 H66.1694" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="55.754" cy="188.635" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M52.179 188.635 H59.329" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="97.4056" cy="169.842" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M93.8306 169.842 H100.981" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="104.246" cy="188.635" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M100.671 188.635 H107.821" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M224 104 V118 C224 126 188 128 188 146 V204 C188 212 190 214 198 214 H282 C290 214 292 212 292 204 V146 C292 128 256 126 256 118 V104 Z" fill="#f4f9ff" stroke="#7f93a8" stroke-width="1.8" />
+  <rect x="225" y="100" width="30" height="14" rx="2" fill="#b98a5a" stroke="#6d4a2a" stroke-width="1.2"/>
+  <path d="M240 70 L240 146" stroke="#8b95a3" stroke-width="5" fill="none" />
+  <rect x="202" y="64" width="76" height="11" rx="5" fill="#d5dbe3" stroke="#667" stroke-width="1.6"/>
+  <path d="M240 146 L206.543 183.157" stroke="#d9a400" stroke-width="6" fill="none" />
+  <path d="M240 146 L273.457 183.157" stroke="#d9a400" stroke-width="6" fill="none" />
+  <circle cx="213.599" cy="164.436" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M210.024 164.436 H217.174" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="200.216" cy="179.299" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M196.641 179.299 H203.791" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="266.401" cy="164.436" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M262.826 164.436 H269.976" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="279.784" cy="179.299" r="6.5" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M276.209 179.299 H283.359" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M384 104 V118 C384 126 348 128 348 146 V204 C348 212 350 214 358 214 H442 C450 214 452 212 452 204 V146 C452 128 416 126 416 118 V104 Z" fill="#f4f9ff" stroke="#7f93a8" stroke-width="1.8" />
+  <rect x="385" y="100" width="30" height="14" rx="2" fill="#b98a5a" stroke="#6d4a2a" stroke-width="1.2"/>
+  <path d="M400 70 L400 146" stroke="#8b95a3" stroke-width="5" fill="none" />
+  <rect x="362" y="64" width="76" height="11" rx="5" fill="#d5dbe3" stroke="#667" stroke-width="1.6"/>
+  <path d="M400 146 L393.907 195.627" stroke="#d9a400" stroke-width="6" fill="none" />
+  <path d="M400 146 L406.093 195.627" stroke="#d9a400" stroke-width="6" fill="none" />
+  <circle cx="376" cy="70" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M372.15 70 H379.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="400" cy="70" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M396.15 70 H403.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="424" cy="70" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M420.15 70 H427.85" fill="none" stroke="#fff" stroke-width="2" />
+  <rect x="180" y="20" width="120" height="28" rx="14" fill="#cfe6d6" stroke="#5a6b5f" stroke-width="1.6"/>
+  <circle cx="200" cy="34" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M195.6 34 H204.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="226.667" cy="34" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M222.267 34 H231.067" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="253.333" cy="34" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M248.933 34 H257.733" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="280" cy="34" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M275.6 34 H284.4" fill="none" stroke="#fff" stroke-width="2" />
+  <rect x="340" y="20" width="120" height="28" rx="14" fill="#fbe3d3" stroke="#5a6b5f" stroke-width="1.6"/>
+  <circle cx="360" cy="34" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M355.6 34 H364.4 M360 29.6 V38.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="386.667" cy="34" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M382.267 34 H391.067 M386.667 29.6 V38.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="413.333" cy="34" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M408.933 34 H417.733 M413.333 29.6 V38.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="440" cy="34" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M435.6 34 H444.4 M440 29.6 V38.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="80" y="236" font-size="13" fill="#222" font-weight="700" text-anchor="middle">(−)로 대전된 검전기</text>
+  <text x="240" y="236" font-size="13" fill="#222" font-weight="700" text-anchor="middle">(−)대전체: 더 벌어짐</text>
+  <text x="400" y="236" font-size="13" fill="#222" font-weight="700" text-anchor="middle">(+)대전체: 오므라듦</text>
+</svg>

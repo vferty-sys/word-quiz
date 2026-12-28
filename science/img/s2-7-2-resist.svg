@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 172" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>도선의 길이, 굵기와 저항</title>
+  <text x="120" y="26" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">길이</text>
+  <text x="360" y="26" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">굵기 (단면적)</text>
+  <path d="M240 14 L240 168" stroke="#ccc" stroke-width="1.2" fill="none" />
+  <path d="M40 47 H110 A5.72 11 0 0 1 110 69 H40 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="40" cy="58" rx="5.72" ry="11" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <path d="M40 107 H200 A5.72 11 0 0 1 200 129 H40 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="40" cy="118" rx="5.72" ry="11" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <path d="M290 51 H420 A3.64 7 0 0 1 420 65 H290 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="290" cy="58" rx="3.64" ry="7" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <path d="M290 98 H420 A10.4 20 0 0 1 420 138 H290 Z" fill="#e0a878" stroke="#7a4a2a" stroke-width="1.6" />
+  <ellipse cx="290" cy="118" rx="10.4" ry="20" fill="#f0c8a0" stroke="#7a4a2a" stroke-width="1.6"/>
+  <text x="76" y="88" font-size="13" fill="#222" text-anchor="middle">짧다: 저항이 작다</text>
+  <text x="120" y="156" font-size="13" fill="#c23b25" font-weight="700" text-anchor="middle">길다: 저항이 크다</text>
+  <text x="355" y="84" font-size="13" fill="#c23b25" font-weight="700" text-anchor="middle">가늘다: 저항이 크다</text>
+  <text x="355" y="160" font-size="13" fill="#222" text-anchor="middle">굵다: 저항이 작다</text>
+</svg>

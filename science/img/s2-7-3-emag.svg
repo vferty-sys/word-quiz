@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>감은 수가 다른 전자석</title>
+  <path d="M100.5 38 L103.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M111.5 38 L114.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M122.5 38 L125.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M133.5 38 L136.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M144.5 38 L147.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <rect x="78.5" y="47" width="85" height="26" rx="3" fill="#b9bfc8" stroke="#667" stroke-width="1.6"/>
+  <path d="M92.5 82 C88.5 70 94.5 46 100.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M103.5 82 C99.5 70 105.5 46 111.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M114.5 82 C110.5 70 116.5 46 122.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M125.5 82 C121.5 70 127.5 46 133.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M136.5 82 C132.5 70 138.5 46 144.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M63.5 94 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M72.5 97 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <text x="120" y="158" font-size="14" fill="#222" font-weight="700" text-anchor="middle">감은 수가 적다</text>
+  <text x="120" y="177" font-size="13" fill="#222" text-anchor="middle">클립이 적게 붙는다</text>
+  <path d="M297.5 38 L300.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M308.5 38 L311.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M319.5 38 L322.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M330.5 38 L333.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M341.5 38 L344.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M352.5 38 L355.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M363.5 38 L366.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M374.5 38 L377.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M385.5 38 L388.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M396.5 38 L399.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M407.5 38 L410.5 82" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <rect x="275.5" y="47" width="151" height="26" rx="3" fill="#b9bfc8" stroke="#667" stroke-width="1.6"/>
+  <path d="M289.5 82 C285.5 70 291.5 46 297.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M300.5 82 C296.5 70 302.5 46 308.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M311.5 82 C307.5 70 313.5 46 319.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M322.5 82 C318.5 70 324.5 46 330.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M333.5 82 C329.5 70 335.5 46 341.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M344.5 82 C340.5 70 346.5 46 352.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M355.5 82 C351.5 70 357.5 46 363.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M366.5 82 C362.5 70 368.5 46 374.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M377.5 82 C373.5 70 379.5 46 385.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M388.5 82 C384.5 70 390.5 46 396.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M399.5 82 C395.5 70 401.5 46 407.5 38" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M260.5 94 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M269.5 97 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M278.5 100 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M260.5 111 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M269.5 114 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M278.5 117 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M260.5 128 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <path d="M269.5 131 v-8 a4 4 0 0 1 8 0 v10 a5 5 0 0 1 -10 0 v-9" fill="none" stroke="#5b6676" stroke-width="1.6" />
+  <text x="350" y="158" font-size="14" fill="#222" font-weight="700" text-anchor="middle">감은 수가 많다</text>
+  <text x="350" y="177" font-size="13" fill="#222" text-anchor="middle">클립이 많이 붙는다</text>
+  <text x="240" y="20" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">전류의 세기는 같다</text>
+</svg>

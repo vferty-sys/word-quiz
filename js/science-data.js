@@ -509,15 +509,15 @@ window.SCIENCE_BANK = {
         "id": "s2-7-1-l1",
         "order": 1,
         "title": "마찰 전기",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-1-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-7-1-l2",
         "order": 2,
         "title": "정전기 유도와 검전기",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-1-l2.json",
+        "status": "review"
        }
       ]
      },
@@ -532,22 +532,22 @@ window.SCIENCE_BANK = {
         "id": "s2-7-2-l1",
         "order": 1,
         "title": "전류·전압·저항(옴의 법칙)",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-2-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-7-2-l2",
         "order": 2,
         "title": "저항의 직렬·병렬 연결",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-2-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-7-2-l3",
         "order": 3,
         "title": "전기 에너지와 전력",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-2-l3.json",
+        "status": "review"
        }
       ]
      },
@@ -562,15 +562,15 @@ window.SCIENCE_BANK = {
         "id": "s2-7-3-l1",
         "order": 1,
         "title": "자기장과 전류가 만드는 자기장",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-3-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-7-3-l2",
         "order": 2,
         "title": "자기장 속 전류가 받는 힘과 전동기",
-        "file": null,
-        "status": "planned"
+        "file": "s2-7-3-l2.json",
+        "status": "review"
        }
       ]
      }

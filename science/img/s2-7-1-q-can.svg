@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>(−)대전체를 알루미늄 캔의 왼쪽에 가까이 한 모습</title>
+  <circle cx="300" cy="80" r="46" fill="#d5dbe3" stroke="#667" stroke-width="2"/>
+  <ellipse cx="300" cy="80" rx="33.12" ry="33.12" fill="none" stroke="#98a2ae" stroke-width="1.2"/>
+  <text x="268" y="87" font-size="19" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="332" y="87" font-size="19" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <rect x="64" y="65" width="150" height="30" rx="14" fill="#cfe6d6" stroke="#5a6b5f" stroke-width="1.6"/>
+  <circle cx="84" cy="80" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M79.6 80 H88.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="120.667" cy="80" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M116.267 80 H125.067" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="157.333" cy="80" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M152.933 80 H161.733" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="194" cy="80" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M189.6 80 H198.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="139" y="56" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(−)대전체</text>
+  <path d="M40 127 L440 127" stroke="#777" stroke-width="3" fill="none" />
+  <text x="300" y="148" font-size="14" fill="#222" font-weight="700" text-anchor="middle">알루미늄 캔</text>
+</svg>

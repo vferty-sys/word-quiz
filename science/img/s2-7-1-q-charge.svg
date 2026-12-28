@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 196" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물체 (가), (나), (다) 속의 전하</title>
+  <rect x="30" y="34" width="110" height="150" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="63" cy="69" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 69 H67.4 M63 64.6 V73.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="89" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 89 H67.4 M63 84.6 V93.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="109" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 109 H67.4 M63 104.6 V113.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="129" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 129 H67.4 M63 124.6 V133.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="149" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 149 H67.4 M63 144.6 V153.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="69" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 69 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="89" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 89 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="109" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 109 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="85" y="22" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <rect x="185" y="34" width="110" height="150" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="218" cy="69" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 69 H222.4 M218 64.6 V73.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="89" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 89 H222.4 M218 84.6 V93.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="109" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 109 H222.4 M218 104.6 V113.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="129" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 129 H222.4 M218 124.6 V133.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="149" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 149 H222.4 M218 144.6 V153.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="69" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 69 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="89" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 89 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="109" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 109 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="129" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 129 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="149" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 149 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="240" y="22" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <rect x="340" y="34" width="110" height="150" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="373" cy="49" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 49 H377.4 M373 44.6 V53.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="69" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 69 H377.4 M373 64.6 V73.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="89" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 89 H377.4 M373 84.6 V93.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="109" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 109 H377.4 M373 104.6 V113.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="129" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 129 H377.4 M373 124.6 V133.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="49" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 49 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="69" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 69 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="89" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 89 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="109" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 109 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="129" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 129 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="149" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 149 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="169" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 169 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="395" y="22" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 178" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전기 기구의 정격 전압과 소비 전력</title>
+  <rect x="30" y="14" width="420" height="37" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 14 L450 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 51 L450 51" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 88 L450 88" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 125 L450 125" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 162 L450 162" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 14 L30 162" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M190 14 L190 162" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 14 L320 162" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 14 L450 162" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="110" y="37.9" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전기 기구</text>
+  <text x="255" y="37.9" font-size="14" fill="#222" font-weight="700" text-anchor="middle">정격 전압</text>
+  <text x="385" y="37.9" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소비 전력</text>
+  <text x="110" y="74.9" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">LED 전등</text>
+  <text x="255" y="74.9" font-size="15" fill="#222" text-anchor="middle">220 V</text>
+  <text x="385" y="74.9" font-size="15" fill="#222" text-anchor="middle">20 W</text>
+  <text x="110" y="111.9" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">선풍기</text>
+  <text x="255" y="111.9" font-size="15" fill="#222" text-anchor="middle">220 V</text>
+  <text x="385" y="111.9" font-size="15" fill="#222" text-anchor="middle">50 W</text>
+  <text x="110" y="148.9" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">전기다리미</text>
+  <text x="255" y="148.9" font-size="15" fill="#222" text-anchor="middle">220 V</text>
+  <text x="385" y="148.9" font-size="15" fill="#222" text-anchor="middle">1200 W</text>
+</svg>

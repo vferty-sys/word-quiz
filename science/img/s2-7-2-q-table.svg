@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 104" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>어떤 저항에 걸린 전압과 흐른 전류</title>
+  <rect x="20" y="14" width="440" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 14 L460 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 52 L460 52" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 90 L460 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 14 L20 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M140 14 L140 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M220 14 L220 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M300 14 L300 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 14 L380 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 14 L460 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전압(V)</text>
+  <text x="180" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">2</text>
+  <text x="260" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">4</text>
+  <text x="340" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">6</text>
+  <text x="420" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">8</text>
+  <text x="80" y="76.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">전류(A)</text>
+  <text x="180" y="76.4" font-size="15" fill="#222" text-anchor="middle">0.2</text>
+  <text x="260" y="76.4" font-size="15" fill="#222" text-anchor="middle">0.4</text>
+  <text x="340" y="76.4" font-size="15" fill="#222" text-anchor="middle">0.6</text>
+  <text x="420" y="76.4" font-size="15" fill="#222" text-anchor="middle">㉠</text>
+</svg>

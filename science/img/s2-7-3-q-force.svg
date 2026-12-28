@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 자극 사이에 놓인 도선에 흐르는 전류</title>
+  <path d="M180 176 l62 -38 h120 l-62 38 Z" fill="#7aa2e0" stroke="#555" stroke-width="1.5" />
+  <path d="M300 176 l62 -38 v34 l-62 38 Z" fill="#7aa2e0" stroke="#555" stroke-width="1.5" />
+  <rect x="180" y="176" width="120" height="34" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="200" font-size="19" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M205.9 148.9 L336.1 69.1" fill="none" stroke="#7a4a2a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205.9 148.9 L336.1 69.1" fill="none" stroke="#e0a878" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218.3 141.3 L247.827 123.203" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M255.5 118.5 L250.6 127.8 L245.0 118.6 Z" fill="#c23b25"/>
+  <path d="M298.9 91.9 L319.127 79.5031" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M326.8 74.8 L321.9 84.1 L316.3 74.9 Z" fill="#c23b25"/>
+  <path d="M180 50 l62 -38 h120 l-62 38 Z" fill="#e27268" stroke="#555" stroke-width="1.5" />
+  <path d="M300 50 l62 -38 v34 l-62 38 Z" fill="#e27268" stroke="#555" stroke-width="1.5" />
+  <rect x="180" y="50" width="120" height="34" rx="0" fill="#e27268" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="74" font-size="19" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <path d="M228 128 L149 128" stroke="#7a1f9a" stroke-width="3.2" fill="none" /><path d="M140.0 128.0 L149.0 122.6 L149.0 133.4 Z" fill="#7a1f9a"/>
+  <path d="M252 128 L359 128" stroke="#7a1f9a" stroke-width="3.2" fill="none" /><path d="M368.0 128.0 L359.0 133.4 L359.0 122.6 Z" fill="#7a1f9a"/>
+  <text x="126" y="134" font-size="18" fill="#7a1f9a" font-weight="700" text-anchor="middle">㉠</text>
+  <text x="382" y="134" font-size="18" fill="#7a1f9a" font-weight="700" text-anchor="middle">㉡</text>
+  <text x="198.9" y="156.9" font-size="14" fill="#222" font-weight="700" text-anchor="end">앞</text>
+  <text x="342.1" y="67.1" font-size="14" fill="#222" font-weight="700">뒤</text>
+  <text x="342.1" y="87.1" font-size="14" fill="#c23b25" font-weight="700">전류</text>
+</svg>

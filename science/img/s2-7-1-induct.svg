@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>(−)대전체를 금속 막대에 가까이 했을 때</title>
+  <rect x="40" y="62" width="230" height="52" rx="8" fill="#d5dbe3" stroke="#667" stroke-width="1.8"/>
+  <text x="155" y="48" font-size="14" fill="#222" font-weight="700" text-anchor="middle">금속 막대</text>
+  <rect x="300" y="73" width="130" height="30" rx="14" fill="#cfe6d6" stroke="#5a6b5f" stroke-width="1.6"/>
+  <circle cx="320" cy="88" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M315.6 88 H324.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="350" cy="88" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M345.6 88 H354.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="380" cy="88" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M375.6 88 H384.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="410" cy="88" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M405.6 88 H414.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="365" y="64" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(−)대전체</text>
+  <circle cx="60" cy="76" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M55.6 76 H64.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="82" cy="76" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M77.6 76 H86.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="228" cy="76" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M223.6 76 H232.4 M228 71.6 V80.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="250" cy="76" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M245.6 76 H254.4 M250 71.6 V80.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="60" cy="100" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M55.6 100 H64.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="82" cy="100" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M77.6 100 H86.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="228" cy="100" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M223.6 100 H232.4 M228 95.6 V104.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="250" cy="100" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M245.6 100 H254.4 M250 95.6 V104.4" fill="none" stroke="#fff" stroke-width="2" />
+  <path d="M196 88 L125 88" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M116.0 88.0 L125.0 82.6 L125.0 93.4 Z" fill="#2557c2"/>
+  <text x="156" y="80" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">전자</text>
+  <text x="66" y="136" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">먼 쪽: (−)</text>
+  <text x="238" y="136" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">가까운 쪽: (+)</text>
+</svg>

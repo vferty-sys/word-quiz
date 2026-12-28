@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐르는 코일 주위의 자기장</title>
+  <path d="M165.0 96.0 L157.0 96.0 L149.0 96.0 L141.0 96.0 L133.0 96.0 L125.0 96.0 L117.0 96.0 L109.0 96.0 L101.0 96.0 L93.0 96.0 L85.0 96.0 L77.0 96.0 L69.0 96.0 L61.0 96.0 L53.0 96.0 L45.0 96.0 L37.0 96.0 L29.0 96.0 L21.0 96.0 L13.0 96.0 L7.0 96.0" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M79.0 96.0 L90.0 91.0 L90.0 101.0 Z" fill="#4a8f5c"/>
+  <path d="M315.0 96.0 L323.0 96.0 L331.0 96.0 L339.0 96.0 L347.0 96.0 L355.0 96.0 L363.0 96.0 L371.0 96.0 L379.0 96.0 L387.0 96.0 L395.0 96.0 L403.0 96.0 L411.0 96.0 L419.0 96.0 L427.0 96.0 L435.0 96.0 L443.0 96.0 L451.0 96.0 L459.0 96.0 L467.0 96.0 L473.0 96.0" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M389.0 96.0 L400.0 91.0 L400.0 101.0 Z" fill="#4a8f5c"/>
+  <path d="M167.1 90.2 L161.0 85.0 L155.0 79.8 L149.0 74.5 L143.1 69.1 L137.2 63.6 L131.5 58.0 L125.9 52.4 L120.4 46.6 L115.0 40.7 L109.7 34.7 L104.5 28.6 L99.4 22.4 L94.5 16.0 L89.7 9.6 L86.2 4.8" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M119.0 45.1 L130.2 49.6 L122.9 56.5 Z" fill="#4a8f5c"/>
+  <path d="M312.9 90.2 L319.0 85.0 L325.0 79.8 L331.0 74.5 L336.9 69.1 L342.8 63.6 L348.5 58.0 L354.1 52.4 L359.6 46.6 L365.0 40.7 L370.3 34.7 L375.5 28.6 L380.6 22.4 L385.5 16.0 L390.3 9.6 L393.8 4.8" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M352.8 53.8 L356.7 42.4 L364.0 49.3 Z" fill="#4a8f5c"/>
+  <path d="M167.1 101.8 L161.0 107.0 L155.0 112.2 L149.0 117.5 L143.1 122.9 L137.2 128.4 L131.5 134.0 L125.9 139.6 L120.4 145.4 L115.0 151.3 L109.7 157.3 L104.5 163.4 L99.4 169.6 L94.5 176.0 L89.7 182.4 L85.1 188.9 L85.1 188.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M119.0 146.9 L122.9 135.5 L130.2 142.4 Z" fill="#4a8f5c"/>
+  <path d="M312.9 101.8 L319.0 107.0 L325.0 112.2 L331.0 117.5 L336.9 122.9 L342.8 128.4 L348.5 134.0 L354.1 139.6 L359.6 145.4 L365.0 151.3 L370.3 157.3 L375.5 163.4 L380.6 169.6 L385.5 176.0 L390.3 182.4 L394.9 188.9 L394.9 188.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M352.8 138.2 L364.0 142.7 L356.7 149.6 Z" fill="#4a8f5c"/>
+  <path d="M172.4 87.1 L171.1 79.2 L170.0 71.3 L169.0 63.4 L168.3 55.4 L167.9 47.4 L167.9 39.4 L168.3 31.4 L169.1 23.5 L170.4 15.6 L172.3 7.8 L172.8 5.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M167.8 39.4 L172.9 50.4 L162.9 50.5 Z" fill="#4a8f5c"/>
+  <path d="M307.6 87.1 L308.9 79.2 L310.0 71.3 L311.0 63.4 L311.7 55.4 L312.1 47.4 L312.1 39.4 L311.7 31.4 L310.9 23.5 L309.6 15.6 L307.7 7.8 L307.2 5.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M312.0 51.4 L307.2 40.4 L317.2 40.5 Z" fill="#4a8f5c"/>
+  <path d="M172.4 104.9 L171.1 112.8 L170.0 120.7 L169.0 128.6 L168.3 136.6 L167.9 144.6 L167.9 152.6 L168.3 160.6 L169.1 168.5 L170.4 176.4 L172.3 184.2 L174.0 189.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M167.9 154.6 L162.9 143.6 L172.9 143.6 Z" fill="#4a8f5c"/>
+  <path d="M307.6 104.9 L308.9 112.8 L310.0 120.7 L311.0 128.6 L311.7 136.6 L312.1 144.6 L312.1 152.6 L311.7 160.6 L310.9 168.5 L309.6 176.4 L307.7 184.2 L306.0 189.9" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M312.1 142.6 L317.1 153.6 L307.1 153.6 Z" fill="#4a8f5c"/>
+  <path d="M178.5 88.2 L182.6 81.3 L186.8 74.5 L191.3 67.9 L196.1 61.5 L201.3 55.5 L207.1 49.9 L213.4 45.0 L220.3 41.0 L227.8 38.1 L235.6 36.4 L243.6 36.2 L251.5 37.3 L259.0 39.9 L266.1 43.6 L272.6 48.2 L278.5 53.6 L283.8 59.6 L288.7 66.0 L293.1 72.6 L297.2 79.5 L301.0 86.5 L302.0 88.3" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M247.6 36.2 L236.5 41.0 L236.6 31.0 Z" fill="#4a8f5c"/>
+  <path d="M178.5 103.8 L182.6 110.7 L186.8 117.5 L191.3 124.1 L196.1 130.5 L201.3 136.5 L207.1 142.1 L213.4 147.0 L220.3 151.0 L227.8 153.9 L235.6 155.6 L243.6 155.8 L251.5 154.7 L259.0 152.1 L266.1 148.4 L272.6 143.8 L278.5 138.4 L283.8 132.4 L288.7 126.0 L293.1 119.4 L297.2 112.5 L301.0 105.5 L302.0 103.7" fill="none" stroke="#4a8f5c" stroke-width="1.7" />
+  <path d="M247.6 155.8 L236.6 161.0 L236.5 151.0 Z" fill="#4a8f5c"/>
+  <path d="M302 96 L178 96" stroke="#4a8f5c" stroke-width="1.8" fill="none" />
+  <path d="M186 66 L193.5 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M201.5 66 L209 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M217 66 L224.5 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M232.5 66 L240 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M248 66 L255.5 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M263.5 66 L271 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M279 66 L286.5 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M294.5 66 L302 126" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M178 126 C174 106 180 82 186 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M193.5 126 C189.5 106 195.5 82 201.5 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M209 126 C205 106 211 82 217 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M224.5 126 C220.5 106 226.5 82 232.5 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M240 126 C236 106 242 82 248 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M255.5 126 C251.5 106 257.5 82 263.5 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M271 126 C267 106 273 82 279 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M286.5 126 C282.5 106 288.5 82 294.5 66" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M195.5 87 L187.5 101 L200.5 101 Z" fill="#7a1f12"/>
+  <path d="M226.5 87 L218.5 101 L231.5 101 Z" fill="#7a1f12"/>
+  <path d="M257.5 87 L249.5 101 L262.5 101 Z" fill="#7a1f12"/>
+  <path d="M288.5 87 L280.5 101 L293.5 101 Z" fill="#7a1f12"/>
+  <path d="M178 126 V214 H302 V126" fill="none" stroke="#444" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="235" y="210" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 197 L235 231" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 205 L245 223" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="206" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="206" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <rect x="138" y="60" width="26" height="26" rx="6" fill="#fff" stroke="none" stroke-width="0"/>
+  <rect x="316" y="60" width="26" height="26" rx="6" fill="#fff" stroke="none" stroke-width="0"/>
+  <text x="151" y="81" font-size="22" fill="#c23b25" font-weight="700" text-anchor="middle">N</text>
+  <text x="329" y="81" font-size="22" fill="#2557c2" font-weight="700" text-anchor="middle">S</text>
+  <path d="M160 200 L160 165" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M160.0 156.0 L165.4 165.0 L154.6 165.0 Z" fill="#c23b25"/>
+  <text x="150" y="184" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">전류</text>
+</svg>

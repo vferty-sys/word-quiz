@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 저항을 직렬로 연결한 회로</title>
+  <path d="M80 70 H400 V176 H80 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="235" y="172" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 159 L235 193" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 167 L245 185" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="168" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="168" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <rect x="138" y="56" width="64" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="170" y="75" font-size="13" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <rect x="278" y="56" width="64" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="310" y="75" font-size="13" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="240" y="212" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전체 6 V</text>
+  <path d="M128 50 V40 H212 V50" fill="none" stroke="#2557c2" stroke-width="1.6" />
+  <text x="170" y="32" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">2 V</text>
+  <path d="M268 50 V40 H352 V50" fill="none" stroke="#2557c2" stroke-width="1.6" />
+  <text x="310" y="32" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">㉠</text>
+  <text x="240" y="126" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">A에 흐르는 전류: 1 A</text>
+</svg>

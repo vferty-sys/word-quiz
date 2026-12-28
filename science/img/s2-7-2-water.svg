@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물의 흐름과 전기 회로 견주기</title>
+  <path d="M44 60 V96 H196 V60" fill="none" stroke="#667" stroke-width="2" />
+  <path d="M45 70 H195 V95 H45 Z" fill="#bfe0fb" stroke="none" stroke-width="0" />
+  <path d="M44 176 V214 H196 V176" fill="none" stroke="#667" stroke-width="2" />
+  <path d="M45 186 H195 V213 H45 Z" fill="#bfe0fb" stroke="none" stroke-width="0" />
+  <path d="M62 205 V46 H84 V64" fill="none" stroke="#5a7d99" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 205 V46 H84 V64" fill="none" stroke="#8cc4f2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 92 V140" fill="none" stroke="#5a7d99" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 92 V140" fill="none" stroke="#8cc4f2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M173 142 V184 M179 142 V184" fill="none" stroke="#8cc4f2" stroke-width="3" />
+  <circle cx="62" cy="140" r="17" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text x="62" y="146" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">펌프</text>
+  <circle cx="152" cy="152" r="20" fill="#f0e2cc" stroke="#7a5a34" stroke-width="2"/>
+  <path d="M152 132 V172 M132 152 H172 M138 138 L166 166 M166 138 L138 166" fill="none" stroke="#7a5a34" stroke-width="1.6" />
+  <path d="M108 98 L108 173" stroke="#555" stroke-width="1.8" fill="none" /><path d="M108.0 180.0 L103.8 173.0 L112.2 173.0 Z" fill="#555"/>
+  <path d="M108 180 L108 105" stroke="#555" stroke-width="1.8" fill="none" /><path d="M108.0 98.0 L112.2 105.0 L103.8 105.0 Z" fill="#555"/>
+  <path d="M90 58 L141 58" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M150.0 58.0 L141.0 63.4 L141.0 52.6 Z" fill="#2557c2"/>
+  <text x="120" y="48" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">물의 흐름</text>
+  <text x="114" y="122" font-size="17" fill="#222" font-weight="700"></text>
+  <text x="152" y="200" font-size="13" fill="#7a5a34" font-weight="700" text-anchor="middle">물레방아</text>
+  <text x="20" y="26" font-size="14" fill="#b4500a" font-weight="700">물의 흐름 모형</text>
+  <text x="270" y="26" font-size="14" fill="#b4500a" font-weight="700">전기 회로</text>
+  <text x="113" y="116" font-size="12.5" fill="#222" font-weight="700">높이 차</text>
+  <path d="M280 64 H440 V196 H280 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="275" y="125" width="10" height="10" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M263 125 L297 125" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M271 135 L289 135" stroke="#222" stroke-width="5" fill="none" />
+  <circle cx="440" cy="130" r="15" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M429.5 119.5 L450.5 140.5 M450.5 119.5 L429.5 140.5" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M330 48 L381 48" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M390.0 48.0 L381.0 53.4 L381.0 42.6 Z" fill="#c23b25"/>
+  <text x="302" y="135" font-size="14" fill="#b4500a" font-weight="700">전지</text>
+  <text x="360" y="38" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">전류</text>
+  <text x="418" y="135" font-size="14" fill="#7a5a34" font-weight="700" text-anchor="end">전구</text>
+  <text x="302" y="155" font-size="14" fill="#222" font-weight="700">(전압)</text>
+</svg>

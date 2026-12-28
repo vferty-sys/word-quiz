@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전동기의 구조와 코일 ABCD</title>
+  <g transform="translate(0,-68)">
+  <rect x="24" y="92" width="66" height="84" rx="0" fill="#e27268" stroke="#555" stroke-width="1.6"/>
+  <text x="57" y="141" font-size="22" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <rect x="390" y="92" width="66" height="84" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.6"/>
+  <text x="423" y="141" font-size="22" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M96 104 L125 104" stroke="#8fbf9b" stroke-width="2" fill="none" /><path d="M134.0 104.0 L125.0 109.4 L125.0 98.6 Z" fill="#8fbf9b"/>
+  <path d="M96 166 L125 166" stroke="#8fbf9b" stroke-width="2" fill="none" /><path d="M134.0 166.0 L125.0 171.4 L125.0 160.6 Z" fill="#8fbf9b"/>
+  <text x="96" y="94" font-size="13" fill="#2f7a45" font-weight="700">자기장</text>
+  <path d="M336 166 L375 166" stroke="#8fbf9b" stroke-width="2" fill="none" /><path d="M384.0 166.0 L375.0 171.4 L375.0 160.6 Z" fill="#8fbf9b"/>
+  <path d="M216 156 H160 L230 110 H360 L290 156 H234" fill="none" stroke="#7a4a2a" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 156 H160 L230 110 H360 L290 156 H234" fill="none" stroke="#e0a878" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 156 V178" fill="none" stroke="#7a4a2a" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 156 V178" fill="none" stroke="#e0a878" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 156 V178" fill="none" stroke="#7a4a2a" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 156 V178" fill="none" stroke="#e0a878" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 196 A15 15 0 0 1 222 178 V212 A15 15 0 0 1 210 196 Z" fill="#d9a400" stroke="#6d5200" stroke-width="1.4" />
+  <path d="M240 196 A15 15 0 0 0 228 178 V212 A15 15 0 0 0 240 196 Z" fill="#d9a400" stroke="#6d5200" stroke-width="1.4" />
+  <rect x="198" y="188" width="11" height="16" rx="0" fill="#555" stroke="none" stroke-width="0"/>
+  <rect x="241" y="188" width="11" height="16" rx="0" fill="#555" stroke="none" stroke-width="0"/>
+  <path d="M198 196 H176 V232 H274 V196 H252" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="220" y="228" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M230 215 L230 249" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M220 223 L220 241" stroke="#222" stroke-width="5" fill="none" />
+  <text x="243" y="224" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="206" y="224" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <path d="M212.5 121.5 L185.021 139.557" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M177.5 144.5 L182.1 135.0 L188.0 144.1 Z" fill="#c23b25"/>
+  <path d="M307.5 144.5 L334.979 126.443" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M342.5 121.5 L337.9 131.0 L332.0 121.9 Z" fill="#c23b25"/>
+  <path d="M314.5 110 L291 110" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M282.0 110.0 L291.0 104.6 L291.0 115.4 Z" fill="#c23b25"/>
+  <text x="147" y="164" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="224" y="100" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="368" y="100" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="304" y="164" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="258" y="186" font-size="13" fill="#6d5200" font-weight="700">정류자</text>
+  </g>
+</svg>

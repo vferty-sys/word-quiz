@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류의 방향과 전자의 이동 방향</title>
+  <path d="M120 60 H360 V180 H120 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="235" y="176" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 163 L235 197" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 171 L245 189" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="172" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="172" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="240" cy="60" r="15" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M229.5 49.5 L250.5 70.5 M250.5 49.5 L229.5 70.5" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M100 150 L100 101" stroke="#c23b25" stroke-width="3.4" fill="none" /><path d="M100.0 92.0 L105.4 101.0 L94.6 101.0 Z" fill="#c23b25"/>
+  <path d="M150 40 L197 40" stroke="#c23b25" stroke-width="3.4" fill="none" /><path d="M206.0 40.0 L197.0 45.4 L197.0 34.6 Z" fill="#c23b25"/>
+  <path d="M380 92 L380 141" stroke="#c23b25" stroke-width="3.4" fill="none" /><path d="M380.0 150.0 L374.6 141.0 L385.4 141.0 Z" fill="#c23b25"/>
+  <text x="88" y="126" font-size="15" fill="#c23b25" font-weight="700" text-anchor="end">전류</text>
+  <path d="M140 92 L140 141" stroke="#2557c2" stroke-width="3.4" fill="none" /><path d="M140.0 150.0 L134.6 141.0 L145.4 141.0 Z" fill="#2557c2"/>
+  <path d="M206 80 L159 80" stroke="#2557c2" stroke-width="3.4" fill="none" /><path d="M150.0 80.0 L159.0 74.6 L159.0 85.4 Z" fill="#2557c2"/>
+  <path d="M340 150 L340 101" stroke="#2557c2" stroke-width="3.4" fill="none" /><path d="M340.0 92.0 L345.4 101.0 L334.6 101.0 Z" fill="#2557c2"/>
+  <text x="150" y="126" font-size="15" fill="#2557c2" font-weight="700">전자</text>
+  <text x="240" y="218" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전지</text>
+  <text x="240" y="30" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전구</text>
+</svg>

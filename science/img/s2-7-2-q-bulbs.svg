@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>같은 전구 A~D를 연결한 회로 (가)와 (나)</title>
+  <path d="M30 70 H210 V170 H30 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="115" y="166" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M115 153 L115 187" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M125 161 L125 179" stroke="#222" stroke-width="5" fill="none" />
+  <text x="102" y="162" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="139" y="162" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="84" cy="70" r="16" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M72.8 58.8 L95.2 81.2 M95.2 58.8 L72.8 81.2" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="84" y="47" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="156" cy="70" r="16" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M144.8 58.8 L167.2 81.2 M167.2 58.8 L144.8 81.2" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="156" y="47" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="120" y="214" font-size="16" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <path d="M270 110 V170 H450 V110" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M270 110 V46 H450 V110 M270 110 H450" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="270" cy="110" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="450" cy="110" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <rect x="355" y="166" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M355 153 L355 187" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M365 161 L365 179" stroke="#222" stroke-width="5" fill="none" />
+  <text x="342" y="162" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="379" y="162" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="360" cy="46" r="16" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M348.8 34.8 L371.2 57.2 M371.2 34.8 L348.8 57.2" fill="none" stroke="#444" stroke-width="1.6" />
+  <circle cx="360" cy="110" r="16" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M348.8 98.8 L371.2 121.2 M371.2 98.8 L348.8 121.2" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="386" y="38" font-size="15" fill="#b4500a" font-weight="700">C</text>
+  <text x="386" y="102" font-size="15" fill="#b4500a" font-weight="700">D</text>
+  <text x="360" y="214" font-size="16" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+</svg>

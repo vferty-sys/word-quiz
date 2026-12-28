@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전자석 실험 결과</title>
+  <rect x="20" y="14" width="440" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 14 L460 14" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 52 L460 52" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 90 L460 90" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 128 L460 128" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 166 L460 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 14 L20 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 14 L110 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M230 14 L230 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M340 14 L340 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 14 L460 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="65" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전자석</text>
+  <text x="170" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전류의 세기</text>
+  <text x="285" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">감은 수</text>
+  <text x="400" y="38.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">붙은 클립 수</text>
+  <text x="65" y="76.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="170" y="76.4" font-size="15" fill="#222" text-anchor="middle">1 A</text>
+  <text x="285" y="76.4" font-size="15" fill="#222" text-anchor="middle">50회</text>
+  <text x="400" y="76.4" font-size="15" fill="#222" text-anchor="middle">4개</text>
+  <text x="65" y="114.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="170" y="114.4" font-size="15" fill="#222" text-anchor="middle">2 A</text>
+  <text x="285" y="114.4" font-size="15" fill="#222" text-anchor="middle">50회</text>
+  <text x="400" y="114.4" font-size="15" fill="#222" text-anchor="middle">8개</text>
+  <text x="65" y="152.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="170" y="152.4" font-size="15" fill="#222" text-anchor="middle">2 A</text>
+  <text x="285" y="152.4" font-size="15" fill="#222" text-anchor="middle">100회</text>
+  <text x="400" y="152.4" font-size="15" fill="#222" text-anchor="middle">16개</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>(−)대전체 쪽으로 끌려오는 알루미늄 캔</title>
+  <circle cx="170" cy="90" r="46" fill="#d5dbe3" stroke="#667" stroke-width="2"/>
+  <ellipse cx="170" cy="90" rx="33.12" ry="33.12" fill="none" stroke="#98a2ae" stroke-width="1.2"/>
+  <circle cx="136" cy="72" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M132.15 72 H139.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="204" cy="72" r="7" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M200.15 72 H207.85 M204 68.15 V75.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="136" cy="90" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M132.15 90 H139.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="204" cy="90" r="7" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M200.15 90 H207.85 M204 86.15 V93.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="136" cy="108" r="7" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M132.15 108 H139.85" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="204" cy="108" r="7" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M200.15 108 H207.85 M204 104.15 V111.85" fill="none" stroke="#fff" stroke-width="2" />
+  <rect x="262" y="75" width="150" height="30" rx="14" fill="#cfe6d6" stroke="#5a6b5f" stroke-width="1.6"/>
+  <circle cx="282" cy="90" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M277.6 90 H286.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="318.667" cy="90" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M314.267 90 H323.067" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="355.333" cy="90" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M350.933 90 H359.733" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="392" cy="90" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M387.6 90 H396.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="337" y="66" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(−)대전체</text>
+  <path d="M40 137 L440 137" stroke="#777" stroke-width="3" fill="none" />
+  <path d="M150 26 L205 26" stroke="#c23b25" stroke-width="3.4" fill="none" /><path d="M214.0 26.0 L205.0 31.4 L205.0 20.6 Z" fill="#c23b25"/>
+  <text x="108" y="31" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">끌려온다</text>
+  <text x="170" y="158" font-size="14" fill="#222" font-weight="700" text-anchor="middle">알루미늄 캔</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류계와 전압계의 연결</title>
+  <path d="M100 90 H380 V196 H100 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M176 90 V40 H304 V90" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="176" cy="90" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="304" cy="90" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <rect x="235" y="192" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 179 L235 213" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 187 L245 205" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="188" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="188" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="240" cy="90" r="15" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M229.5 79.5 L250.5 100.5 M250.5 79.5 L229.5 100.5" fill="none" stroke="#444" stroke-width="1.6" />
+  <rect x="362" y="126" width="36" height="34" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M380 125 L380 128" stroke="#444" stroke-width="2.2" fill="none" />
+  <path d="M380 158 L380 161" stroke="#444" stroke-width="2.2" fill="none" />
+  <circle cx="380" cy="143" r="16" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <text x="380" y="149" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="240" cy="40" r="16" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <text x="240" y="46" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">V</text>
+  <text x="404" y="140" font-size="14" fill="#c23b25" font-weight="700">전류계</text>
+  <text x="404" y="158" font-size="14" fill="#c23b25" font-weight="700">직렬</text>
+  <text x="264" y="34" font-size="14" fill="#2557c2" font-weight="700">전압계: 병렬</text>
+</svg>

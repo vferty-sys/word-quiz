@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>저항의 직렬연결</title>
+  <path d="M80 70 H400 V176 H80 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="235" y="172" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 159 L235 193" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 167 L245 185" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="168" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="168" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <rect x="138" y="56" width="64" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="170" y="75" font-size="13" fill="#222" font-weight="700" text-anchor="middle">1 Ω</text>
+  <rect x="278" y="56" width="64" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="310" y="75" font-size="13" fill="#222" font-weight="700" text-anchor="middle">2 Ω</text>
+  <text x="240" y="212" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전체 9 V</text>
+  <path d="M128 50 V40 H212 V50" fill="none" stroke="#2557c2" stroke-width="1.6" />
+  <text x="170" y="32" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">3 V</text>
+  <path d="M268 50 V40 H352 V50" fill="none" stroke="#2557c2" stroke-width="1.6" />
+  <text x="310" y="32" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">6 V</text>
+  <path d="M62 146 L62 109" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M62.0 100.0 L67.4 109.0 L56.6 109.0 Z" fill="#c23b25"/>
+  <path d="M222 88 L249 88" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M258.0 88.0 L249.0 93.4 L249.0 82.6 Z" fill="#c23b25"/>
+  <path d="M418 100 L418 137" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M418.0 146.0 L412.6 137.0 L423.4 137.0 Z" fill="#c23b25"/>
+  <text x="52" y="128" font-size="15" fill="#c23b25" font-weight="700" text-anchor="end">3 A</text>
+  <text x="240" y="108" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">3 A</text>
+  <text x="428" y="128" font-size="15" fill="#c23b25" font-weight="700">3 A</text>
+</svg>

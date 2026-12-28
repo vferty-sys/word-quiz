@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 204" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물체가 전기를 띠는 까닭</title>
+  <rect x="30" y="36" width="110" height="136" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="63" cy="72.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 72.5 H67.4 M63 68.1 V76.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="93.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 93.5 H67.4 M63 89.1 V97.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="114.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 114.5 H67.4 M63 110.1 V118.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="63" cy="135.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M58.6 135.5 H67.4 M63 131.1 V139.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="72.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 72.5 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="93.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 93.5 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="114.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 114.5 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="107" cy="135.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M102.6 135.5 H111.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="85" y="27" font-size="14" fill="#222" font-weight="700" text-anchor="middle">중성</text>
+  <text x="85" y="192" font-size="13" fill="#222" text-anchor="middle">(+)와 (−)의 양이 같다</text>
+  <rect x="185" y="36" width="110" height="136" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="218" cy="72.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 72.5 H222.4 M218 68.1 V76.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="93.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 93.5 H222.4 M218 89.1 V97.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="114.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 114.5 H222.4 M218 110.1 V118.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="218" cy="135.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M213.6 135.5 H222.4 M218 131.1 V139.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="72.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 72.5 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="262" cy="93.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M257.6 93.5 H266.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="240" y="27" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(+)전기를 띤다</text>
+  <text x="240" y="192" font-size="13" fill="#222" text-anchor="middle">전자를 잃었다</text>
+  <rect x="340" y="36" width="110" height="136" rx="12" fill="#f3efe6" stroke="#6b5b45" stroke-width="1.6"/>
+  <circle cx="373" cy="51.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 51.5 H377.4 M373 47.1 V55.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="72.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 72.5 H377.4 M373 68.1 V76.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="93.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 93.5 H377.4 M373 89.1 V97.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="373" cy="114.5" r="8" fill="#d9534a" stroke="none" stroke-width="0"/>
+  <path d="M368.6 114.5 H377.4 M373 110.1 V118.9" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="51.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 51.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="72.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 72.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="93.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 93.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="114.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 114.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="135.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 135.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <circle cx="417" cy="156.5" r="8" fill="#3b6fc9" stroke="none" stroke-width="0"/>
+  <path d="M412.6 156.5 H421.4" fill="none" stroke="#fff" stroke-width="2" />
+  <text x="395" y="27" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(−)전기를 띤다</text>
+  <text x="395" y="192" font-size="13" fill="#222" text-anchor="middle">전자를 얻었다</text>
+</svg>

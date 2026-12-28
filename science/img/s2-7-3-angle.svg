@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 176" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류와 자기장이 이루는 각과 힘의 크기</title>
+  <rect x="20" y="40" width="22" height="76" rx="0" fill="#e27268" stroke="#555" stroke-width="1.5"/>
+  <rect x="118" y="40" width="22" height="76" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.5"/>
+  <text x="31" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <text x="129" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M47 50 L106 50" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M113.0 50.0 L106.0 54.2 L106.0 45.8 Z" fill="#8fbf9b"/>
+  <path d="M47 66 L106 66" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M113.0 66.0 L106.0 70.2 L106.0 61.8 Z" fill="#8fbf9b"/>
+  <path d="M47 90 L106 90" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M113.0 90.0 L106.0 94.2 L106.0 85.8 Z" fill="#8fbf9b"/>
+  <path d="M47 106 L106 106" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M113.0 106.0 L106.0 110.2 L106.0 101.8 Z" fill="#8fbf9b"/>
+  <path d="M80 118 V38" fill="none" stroke="#7a4a2a" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 118 V38" fill="none" stroke="#e0a878" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 98 L80 60" stroke="#c23b25" stroke-width="2.8" fill="none" /><path d="M80.0 52.0 L84.8 60.0 L75.2 60.0 Z" fill="#c23b25"/>
+  <rect x="180" y="40" width="22" height="76" rx="0" fill="#e27268" stroke="#555" stroke-width="1.5"/>
+  <rect x="278" y="40" width="22" height="76" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.5"/>
+  <text x="191" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <text x="289" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M207 50 L266 50" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M273.0 50.0 L266.0 54.2 L266.0 45.8 Z" fill="#8fbf9b"/>
+  <path d="M207 66 L266 66" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M273.0 66.0 L266.0 70.2 L266.0 61.8 Z" fill="#8fbf9b"/>
+  <path d="M207 90 L266 90" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M273.0 90.0 L266.0 94.2 L266.0 85.8 Z" fill="#8fbf9b"/>
+  <path d="M207 106 L266 106" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M273.0 106.0 L266.0 110.2 L266.0 101.8 Z" fill="#8fbf9b"/>
+  <path d="M218 106 L262 50" fill="none" stroke="#7a4a2a" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 106 L262 50" fill="none" stroke="#e0a878" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 96 L251.043 64.2791" stroke="#c23b25" stroke-width="2.8" fill="none" /><path d="M256.0 58.0 L254.8 67.3 L247.3 61.3 Z" fill="#c23b25"/>
+  <rect x="340" y="40" width="22" height="76" rx="0" fill="#e27268" stroke="#555" stroke-width="1.5"/>
+  <rect x="438" y="40" width="22" height="76" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.5"/>
+  <text x="351" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <text x="449" y="84" font-size="16" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M367 50 L426 50" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M433.0 50.0 L426.0 54.2 L426.0 45.8 Z" fill="#8fbf9b"/>
+  <path d="M367 66 L426 66" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M433.0 66.0 L426.0 70.2 L426.0 61.8 Z" fill="#8fbf9b"/>
+  <path d="M367 90 L426 90" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M433.0 90.0 L426.0 94.2 L426.0 85.8 Z" fill="#8fbf9b"/>
+  <path d="M367 106 L426 106" stroke="#8fbf9b" stroke-width="1.6" fill="none" /><path d="M433.0 106.0 L426.0 110.2 L426.0 101.8 Z" fill="#8fbf9b"/>
+  <path d="M368 78 H432" fill="none" stroke="#7a4a2a" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M368 78 H432" fill="none" stroke="#e0a878" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M378 78 L418 78" stroke="#c23b25" stroke-width="2.8" fill="none" /><path d="M426.0 78.0 L418.0 82.8 L418.0 73.2 Z" fill="#c23b25"/>
+  <path d="M136 17 L159 17" stroke="#8fbf9b" stroke-width="2" fill="none" /><path d="M166.0 17.0 L159.0 21.2 L159.0 12.8 Z" fill="#8fbf9b"/>
+  <text x="172" y="22" font-size="14" fill="#2f7a45" font-weight="700">자기장</text>
+  <path d="M256 17 L278 17" stroke="#c23b25" stroke-width="2.8" fill="none" /><path d="M286.0 17.0 L278.0 21.8 L278.0 12.2 Z" fill="#c23b25"/>
+  <text x="292" y="22" font-size="14" fill="#c23b25" font-weight="700">전류</text>
+  <text x="80" y="144" font-size="14" fill="#222" font-weight="700" text-anchor="middle">서로 수직</text>
+  <text x="80" y="164" font-size="14" fill="#7a1f9a" font-weight="700" text-anchor="middle">힘이 가장 크다</text>
+  <text x="240" y="144" font-size="14" fill="#222" font-weight="700" text-anchor="middle">비스듬함</text>
+  <text x="240" y="164" font-size="14" fill="#7a1f9a" font-weight="700" text-anchor="middle">힘이 작아진다</text>
+  <text x="400" y="144" font-size="14" fill="#222" font-weight="700" text-anchor="middle">서로 나란함</text>
+  <text x="400" y="164" font-size="14" fill="#7a1f9a" font-weight="700" text-anchor="middle">힘을 받지 않는다</text>
+</svg>
