@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-28). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -446,7 +446,6 @@
       "text": "사람이 오랫동안 머물며 과학 실험을 할 수 있게 만든, 지구 둘레를 도는 시설을 우주 ___(이)라고 한다.",
       "answers": [
         "정거장",
-        "정류장",
         "우주 정거장"
       ],
       "explanation": "여러 나라가 함께 만든 국제 우주 정거장이 있어요.",
