@@ -26,8 +26,8 @@
     "short": 1
   },
   "review": {
-    "status": "draft",
-    "note": "Claude 작성 (2026-12-28). Gemini·GPT 검토 전."
+    "status": "reviewed",
+    "note": "Claude 작성, Gemini·GPT 검토 (2026-12-28). 부모님이 정한 곳을 고침."
   },
   "cards": [
     {
@@ -38,7 +38,7 @@
         {
           "type": "key",
           "star": true,
-          "text": "**배설**: 몸속에서 영양소를 분해할 때 생긴 ==노폐물을 몸 밖으로 내보내는 것==이에요."
+          "text": "**배설**: 세포에서 영양소를 분해할 때 생긴 ==노폐물을 몸 밖으로 내보내는 것==이에요."
         },
         {
           "type": "figure",
