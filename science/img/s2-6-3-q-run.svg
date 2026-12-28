@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>쉴 때와 달린 뒤의 맥박 수와 호흡 수</title>
+  <rect x="12" y="12" width="416" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M12 12 L428 12" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 48 L428 48" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 84 L428 84" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 120 L428 120" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 12 L12 120" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M168 12 L168 120" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M298 12 L298 120" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M428 12 L428 120" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="90" y="35.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">1분 동안</text>
+  <text x="233" y="35.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">쉴 때</text>
+  <text x="363" y="35.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">달린 뒤</text>
+  <text x="90" y="71.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">맥박 수(회)</text>
+  <text x="233" y="71.4" font-size="15" fill="#222" text-anchor="middle">72</text>
+  <text x="363" y="71.4" font-size="15" fill="#222" text-anchor="middle">140</text>
+  <text x="90" y="107.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">호흡 수(회)</text>
+  <text x="233" y="107.4" font-size="15" fill="#222" text-anchor="middle">18</text>
+  <text x="363" y="107.4" font-size="15" fill="#222" text-anchor="middle">38</text>
+</svg>

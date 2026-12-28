@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>동맥, 모세혈관, 정맥의 단면</title>
+  <circle cx="80" cy="84" r="46" fill="#e8857a" stroke="#8a2f28" stroke-width="2"/>
+  <circle cx="80" cy="84" r="24" fill="#d9534a" stroke="#8a2f28" stroke-width="1.6"/>
+  <circle cx="240" cy="84" r="13" fill="#e9b0c4" stroke="#7a4a6a" stroke-width="1.6"/>
+  <circle cx="240" cy="84" r="9" fill="#b0508a" stroke="none" stroke-width="0"/>
+  <circle cx="400" cy="84" r="46" fill="#9db8e6" stroke="#2c4a80" stroke-width="2"/>
+  <circle cx="400" cy="84" r="36" fill="#4a78c8" stroke="#2c4a80" stroke-width="1.6"/>
+  <text x="80" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">동맥</text>
+  <text x="80" y="154" font-size="14" fill="#222" text-anchor="middle">벽이 두껍고</text>
+  <text x="80" y="173" font-size="14" fill="#222" text-anchor="middle">탄력이 크다</text>
+  <text x="240" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">모세혈관</text>
+  <text x="240" y="154" font-size="14" fill="#222" text-anchor="middle">벽이 한 겹의</text>
+  <text x="240" y="173" font-size="14" fill="#222" text-anchor="middle">세포로 얇다</text>
+  <text x="400" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">정맥</text>
+  <text x="400" y="154" font-size="14" fill="#222" text-anchor="middle">벽이 얇고</text>
+  <text x="400" y="173" font-size="14" fill="#222" text-anchor="middle">판막이 있다</text>
+</svg>

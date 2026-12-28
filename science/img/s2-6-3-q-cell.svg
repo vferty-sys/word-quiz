@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세포호흡에 쓰이는 물질과 생기는 물질</title>
+  <path d="M130 116 C126 50 200 22 256 30 C330 32 356 76 350 122 C348 182 292 206 236 202 C172 204 132 176 130 116 Z" fill="#fdf3e3" stroke="#b98a5e" stroke-width="2.4" />
+  <circle cx="180" cy="160" r="17" fill="#d9b98a" stroke="#8a6a3a" stroke-width="1.6"/>
+  <text x="180" y="165" font-size="13" fill="#222" text-anchor="middle">핵</text>
+  <ellipse cx="262" cy="116" rx="58" ry="32" fill="#f2a37a" stroke="#a8523a" stroke-width="2"/>
+  <path d="M212 112 C222 92 228 138 238 116 C246 94 252 140 262 116 C270 94 278 140 288 116 C294 98 302 134 312 118" fill="none" stroke="#a8523a" stroke-width="2.4" />
+  <text x="262" y="166" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <rect x="10" y="59" width="92" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="56" y="81.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">포도당</text>
+  <rect x="10" y="123" width="92" height="34" rx="10" fill="#fdeaea" stroke="#c23b25" stroke-width="1.8"/>
+  <text x="56" y="145.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">㉠</text>
+  <path d="M106 78 L191.375 103.431" stroke="#b4500a" stroke-width="3" fill="none" /><path d="M200.0 106.0 L189.8 108.6 L192.9 98.3 Z" fill="#b4500a"/>
+  <path d="M106 138 L191.098 125.326" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M200.0 124.0 L191.9 130.7 L190.3 120.0 Z" fill="#c23b25"/>
+  <rect x="374" y="39" width="100" height="34" rx="10" fill="#eef3fd" stroke="#2557c2" stroke-width="1.8"/>
+  <text x="424" y="61.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">㉡</text>
+  <rect x="374" y="95" width="100" height="34" rx="10" fill="#eaf4ff" stroke="#4a78c8" stroke-width="1.8"/>
+  <text x="424" y="117.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">물</text>
+  <rect x="374" y="151" width="100" height="34" rx="10" fill="#fff8d8" stroke="#a8821a" stroke-width="1.8"/>
+  <text x="424" y="173.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">에너지</text>
+  <path d="M322 104 L362.944 71.5863" stroke="#2557c2" stroke-width="3" fill="none" /><path d="M370.0 66.0 L366.3 75.8 L359.6 67.4 Z" fill="#2557c2"/>
+  <path d="M324 114 L361.008 112.391" stroke="#4a78c8" stroke-width="3" fill="none" /><path d="M370.0 112.0 L361.2 117.8 L360.8 107.0 Z" fill="#4a78c8"/>
+  <path d="M320 128 L362.42 155.149" stroke="#a8821a" stroke-width="3" fill="none" /><path d="M370.0 160.0 L359.5 159.7 L365.3 150.6 Z" fill="#a8821a"/>
+</svg>

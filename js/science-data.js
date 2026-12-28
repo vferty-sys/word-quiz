@@ -418,22 +418,22 @@ window.SCIENCE_BANK = {
         "id": "s2-6-1-l1",
         "order": 1,
         "title": "영양소와 검출 반응",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-1-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-6-1-l2",
         "order": 2,
         "title": "소화 기관과 소화 효소",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-1-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-6-1-l3",
         "order": 3,
         "title": "영양소의 흡수",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-1-l3.json",
+        "status": "review"
        }
       ]
      },
@@ -448,15 +448,15 @@ window.SCIENCE_BANK = {
         "id": "s2-6-2-l1",
         "order": 1,
         "title": "심장과 혈관",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-2-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-6-2-l2",
         "order": 2,
         "title": "혈액과 혈액 순환",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-2-l2.json",
+        "status": "review"
        }
       ]
      },
@@ -471,22 +471,22 @@ window.SCIENCE_BANK = {
         "id": "s2-6-3-l1",
         "order": 1,
         "title": "호흡 기관과 호흡 운동",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-3-l1.json",
+        "status": "review"
        },
        {
         "id": "s2-6-3-l2",
         "order": 2,
         "title": "배설",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-3-l2.json",
+        "status": "review"
        },
        {
         "id": "s2-6-3-l3",
         "order": 3,
         "title": "세포호흡과 기관계의 협력",
-        "file": null,
-        "status": "planned"
+        "file": "s2-6-3-l3.json",
+        "status": "review"
        }
       ]
      }

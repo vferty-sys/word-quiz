@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 228" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>녹말 용액에 침이나 증류수를 넣고 온도를 다르게 한 시험관</title>
+  <rect x="20" y="60" width="190" height="116" rx="6" fill="#dcecfb" stroke="none" stroke-width="0"/>
+  <path d="M20 46 V178 H210 V46" fill="none" stroke="#555" stroke-width="2.2" />
+  <rect x="270" y="60" width="190" height="116" rx="6" fill="#eaf6ff" stroke="none" stroke-width="0"/>
+  <path d="M270 46 V178 H460 V46" fill="none" stroke="#555" stroke-width="2.2" />
+  <path d="M49 88.2 V135 A17 17 0 0 0 83 135 V88.2 Z" fill="#eef1f6" stroke="none" stroke-width="0" />
+  <path d="M49 36 V135 A17 17 0 0 0 83 135 V36" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M45 36 L87 36" stroke="#555" stroke-width="2" fill="none" />
+  <text x="66" y="26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="66" y="200" font-size="13" fill="#222" text-anchor="middle">녹말 용액</text>
+  <text x="66" y="217" font-size="13" fill="#222" text-anchor="middle">+ 증류수</text>
+  <path d="M147 88.2 V135 A17 17 0 0 0 181 135 V88.2 Z" fill="#eef1f6" stroke="none" stroke-width="0" />
+  <path d="M147 36 V135 A17 17 0 0 0 181 135 V36" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M143 36 L185 36" stroke="#555" stroke-width="2" fill="none" />
+  <text x="164" y="26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="164" y="200" font-size="13" fill="#222" text-anchor="middle">녹말 용액</text>
+  <text x="164" y="217" font-size="13" fill="#222" text-anchor="middle">+ 침</text>
+  <path d="M348 88.2 V135 A17 17 0 0 0 382 135 V88.2 Z" fill="#eef1f6" stroke="none" stroke-width="0" />
+  <path d="M348 36 V135 A17 17 0 0 0 382 135 V36" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M344 36 L386 36" stroke="#555" stroke-width="2" fill="none" />
+  <text x="365" y="26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="365" y="200" font-size="13" fill="#222" text-anchor="middle">녹말 용액</text>
+  <text x="365" y="217" font-size="13" fill="#222" text-anchor="middle">+ 침</text>
+  <text x="115" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">37 ℃ 물</text>
+  <text x="365" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">0 ℃ 얼음물</text>
+  <rect x="284" y="76" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+  <rect x="308" y="100" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+  <rect x="404" y="72" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+  <rect x="430" y="96" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+  <rect x="288" y="132" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+  <rect x="420" y="132" width="20" height="16" rx="3" fill="#ffffff" stroke="#9cc4e8" stroke-width="1.4"/>
+</svg>

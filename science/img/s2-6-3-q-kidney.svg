@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 266" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>배설계의 기관 A~D</title>
+  <path d="M132 36 V136" fill="none" stroke="#8a2f28" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 36 V136" fill="none" stroke="#d9534a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 36 V136" fill="none" stroke="#2c4a80" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 36 V136" fill="none" stroke="#4a78c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 66 H96" fill="none" stroke="#8a2f28" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 66 H96" fill="none" stroke="#d9534a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 66 H182" fill="none" stroke="#2c4a80" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 66 H182" fill="none" stroke="#4a78c8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 76 C100 110 106 150 122 186" fill="none" stroke="#a8821a" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 76 C100 110 106 150 122 186" fill="none" stroke="#f3dd86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 76 C178 110 172 150 156 186" fill="none" stroke="#a8821a" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 76 C178 110 172 150 156 186" fill="none" stroke="#f3dd86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(74 70) scale(-.9 .9)">
+  <path d="M0 -40 C30 -40 36 -14 36 0 C36 14 30 40 0 40 C-18 40 -22 22 -12 11 C-6 4 -6 -4 -12 -11 C-22 -22 -18 -40 0 -40 Z" fill="#b5594a" stroke="#6d2a20" stroke-width="2" />
+  </g><g transform="translate(204 70) scale(.9)">
+  <path d="M0 -40 C30 -40 36 -14 36 0 C36 14 30 40 0 40 C-18 40 -22 22 -12 11 C-6 4 -6 -4 -12 -11 C-22 -22 -18 -40 0 -40 Z" fill="#b5594a" stroke="#6d2a20" stroke-width="2" />
+  </g>
+  <path d="M139 176 C176 176 176 224 139 230 C102 224 102 176 139 176 Z" fill="#f3dd86" stroke="#a8821a" stroke-width="2" />
+  <path d="M139 230 V256" fill="none" stroke="#a8821a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M139 230 V256" fill="none" stroke="#f3dd86" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 60 L30 34" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="52" cy="60" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="25" y="39" font-size="18" fill="#b4500a" font-weight="700" text-anchor="end">A</text>
+  <path d="M94 118 L62 140" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="94" cy="118" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="57" y="145" font-size="18" fill="#b4500a" font-weight="700" text-anchor="end">B</text>
+  <path d="M112 204 L62 210" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="112" cy="204" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="57" y="215" font-size="18" fill="#b4500a" font-weight="700" text-anchor="end">C</text>
+  <path d="M139 248 L62 252" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="139" cy="248" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="57" y="257" font-size="18" fill="#b4500a" font-weight="700" text-anchor="end">D</text>
+  <path d="M236 58 L286 40" stroke="#999" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M232 90 L286 196" stroke="#999" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+  <g transform="translate(330 122) scale(2.1)">
+  <path d="M0 -40 C30 -40 36 -14 36 0 C36 14 30 40 0 40 C-18 40 -22 22 -12 11 C-6 4 -6 -4 -12 -11 C-22 -22 -18 -40 0 -40 Z" fill="#e8a08e" stroke="#6d2a20" stroke-width="1.2" />
+  <path d="M2 -30 C22 -30 27 -12 27 0 C27 12 22 30 2 30 C-9 30 -12 18 -5 9 C0 3 0 -3 -5 -9 C-12 -18 -9 -30 2 -30 Z" fill="#c9695a" stroke="#6d2a20" stroke-width="0.8" />
+  <path d="M-14 -3 H-4 C2 -18 10 -14 8 -6 C18 -8 18 8 8 6 C10 14 2 18 -4 3 H-14 V30 H-20 V-3 Z" fill="#f3dd86" stroke="#a8821a" stroke-width="1" />
+  </g>
+  <path d="M398 100 L424 76" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="398" cy="100" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="429" y="81" font-size="18" fill="#b4500a" font-weight="700">㉠</text>
+  <path d="M376 146 L424 150" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="376" cy="146" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="429" y="155" font-size="18" fill="#b4500a" font-weight="700">㉡</text>
+  <path d="M340 124 L424 216" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="340" cy="124" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="429" y="221" font-size="18" fill="#b4500a" font-weight="700">㉢</text>
+</svg>

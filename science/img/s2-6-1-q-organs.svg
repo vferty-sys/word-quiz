@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 308" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>소화계의 여러 기관 A~E</title>
+  <path d="M190 8 C162 8 150 26 150 44 C152 60 160 66 166 74 C130 86 104 90 98 116 V268 C98 292 106 300 130 300 H250 C274 300 282 292 282 268 V116 C276 90 250 86 214 74 C220 66 228 60 230 44 C230 26 218 8 190 8 Z" fill="#fbe3d3" stroke="#d9b29a" stroke-width="1.6" />
+  <path d="M190 46 V66 C190 96 196 104 204 118" fill="none" stroke="#7a4a3a" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 46 V66 C190 96 196 104 204 118" fill="none" stroke="#f0a79a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="190" cy="40" rx="15" ry="6" fill="#d9534a" stroke="#8a2f28" stroke-width="1.4"/>
+  <path d="M196 112 C206 106 214 112 214 120 C222 106 252 112 250 138 C248 164 222 172 206 166 C198 162 196 154 204 152 C216 150 212 130 200 126 Z" fill="#f0958a" stroke="#8a2f28" stroke-width="1.6" />
+  <path d="M118 122 C124 104 176 102 200 116 C192 136 160 150 126 156 C114 152 114 134 118 122 Z" fill="#a8573f" stroke="#6d3020" stroke-width="1.6" />
+  <ellipse cx="166" cy="156" rx="6" ry="10" fill="#6aa84f" stroke="#3f6d2a" stroke-width="1.4" transform="rotate(20 166 156)"/>
+  <path d="M182 178 C196 170 226 172 246 164 C250 170 246 178 230 182 C212 188 190 190 182 178 Z" fill="#f0cf6a" stroke="#a8821a" stroke-width="1.6" />
+  <path d="M128 254 V206 C128 198 134 196 142 196 H238 C248 196 252 200 252 208 V250 C252 268 212 262 192 272 V288" fill="none" stroke="#7a4a3a" stroke-width="17.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 254 V206 C128 198 134 196 142 196 H238 C248 196 252 200 252 208 V250 C252 268 212 262 192 272 V288" fill="none" stroke="#e9b08a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M172 212 H222 C236 212 236 226 222 226 H158 C146 226 146 240 158 240 H222 C234 240 234 252 222 252 H160 C152 252 148 254 142 254" fill="none" stroke="#7a4a3a" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M172 212 H222 C236 212 236 226 222 226 H158 C146 226 146 240 158 240 H222 C234 240 234 252 222 252 H160 C152 252 148 254 142 254" fill="none" stroke="#f4b8b0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 134 L320 114" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="240" cy="134" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="325" y="119" font-size="17" fill="#b4500a" font-weight="700">C</text>
+  <path d="M240 172 L320 162" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="240" cy="172" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="325" y="167" font-size="17" fill="#b4500a" font-weight="700">D</text>
+  <path d="M254 214 L320 218" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="254" cy="214" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="325" y="223" font-size="17" fill="#b4500a" font-weight="700">E</text>
+  <path d="M134 128 L78 112" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="134" cy="128" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="73" y="117" font-size="17" fill="#b4500a" font-weight="700" text-anchor="end">A</text>
+  <path d="M156 233 L78 228" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="156" cy="233" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="73" y="233" font-size="17" fill="#b4500a" font-weight="700" text-anchor="end">B</text>
+</svg>

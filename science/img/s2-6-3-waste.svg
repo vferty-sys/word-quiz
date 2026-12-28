@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>노폐물이 생기고 몸 밖으로 나가는 과정</title>
+  <rect x="8" y="19" width="92" height="34" rx="10" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="54" y="41.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">탄수화물</text>
+  <rect x="8" y="81" width="92" height="34" rx="10" fill="#eef7e6" stroke="#4b8a35" stroke-width="1.8"/>
+  <text x="54" y="103.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">지방</text>
+  <rect x="8" y="161" width="92" height="34" rx="10" fill="#fdeaea" stroke="#b03a34" stroke-width="1.8"/>
+  <text x="54" y="183.4" font-size="15" fill="#222" font-weight="700" text-anchor="middle">단백질</text>
+  <path d="M104 38 L149.055 43.0061" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 44.0 L148.5 48.4 L149.7 37.6 Z" fill="#555"/>
+  <path d="M104 98 L150.768 63.357" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 58.0 L154.0 67.7 L147.6 59.0 Z" fill="#555"/>
+  <path d="M104 46 L151.867 97.413" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 104.0 L147.9 101.1 L155.8 93.7 Z" fill="#555"/>
+  <path d="M104 102 L149.214 112.048" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 114.0 L148.0 117.3 L150.4 106.8 Z" fill="#555"/>
+  <path d="M104 168 L153.789 73.9541" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 66.0 L158.6 76.5 L149.0 71.4 Z" fill="#555"/>
+  <path d="M104 174 L151.273 131.979" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 126.0 L154.9 136.0 L147.7 127.9 Z" fill="#555"/>
+  <path d="M104 180 L149.025 183.335" stroke="#555" stroke-width="2.5" fill="none" /><path d="M158.0 184.0 L148.6 188.7 L149.4 177.9 Z" fill="#555"/>
+  <rect x="162" y="31" width="100" height="34" rx="10" fill="#f3f6fb" stroke="#6a7a96" stroke-width="1.8"/>
+  <text x="212" y="53.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">이산화 탄소</text>
+  <rect x="162" y="97" width="100" height="34" rx="10" fill="#eaf4ff" stroke="#4a78c8" stroke-width="1.8"/>
+  <text x="212" y="119.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물</text>
+  <rect x="162" y="167" width="100" height="34" rx="10" fill="#fff8d8" stroke="#a8821a" stroke-width="1.8"/>
+  <text x="212" y="189.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">암모니아</text>
+  <path d="M266 184 L309 184" stroke="#a8821a" stroke-width="3" fill="none" /><path d="M318.0 184.0 L309.0 189.4 L309.0 178.6 Z" fill="#a8821a"/>
+  <text x="292" y="174" font-size="14" fill="#8a4a3a" font-weight="700" text-anchor="middle">간</text>
+  <rect x="321" y="167" width="62" height="34" rx="10" fill="#fff8d8" stroke="#a8821a" stroke-width="1.8"/>
+  <text x="352" y="189.04" font-size="14" fill="#222" font-weight="700" text-anchor="middle">요소</text>
+  <path d="M266 48 L387 48" stroke="#555" stroke-width="2.5" fill="none" /><path d="M396.0 48.0 L387.0 53.4 L387.0 42.6 Z" fill="#555"/>
+  <path d="M266 110 L387.557 65.1174" stroke="#555" stroke-width="2.5" fill="none" /><path d="M396.0 62.0 L389.4 70.2 L385.7 60.1 Z" fill="#555"/>
+  <path d="M266 118 L387.202 144.105" stroke="#555" stroke-width="2.5" fill="none" /><path d="M396.0 146.0 L386.1 149.4 L388.3 138.8 Z" fill="#555"/>
+  <path d="M386 184 L394.475 173.104" stroke="#555" stroke-width="2.5" fill="none" /><path d="M400.0 166.0 L398.7 176.4 L390.2 169.8 Z" fill="#555"/>
+  <rect x="400" y="24" width="70" height="50" rx="10" fill="#fff" stroke="#c23b25" stroke-width="1.8"/>
+  <text x="435" y="45" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">날숨</text>
+  <text x="435" y="64" font-size="13" fill="#222" text-anchor="middle">(폐)</text>
+  <rect x="400" y="124" width="70" height="50" rx="10" fill="#fff" stroke="#2557c2" stroke-width="1.8"/>
+  <text x="435" y="145" font-size="15" fill="#2557c2" font-weight="700" text-anchor="middle">오줌</text>
+  <text x="435" y="164" font-size="13" fill="#222" text-anchor="middle">(콩팥)</text>
+</svg>

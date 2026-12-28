@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>침의 소화 작용을 알아보는 실험</title>
+  <rect x="16" y="60" width="170" height="120" rx="6" fill="#dcecfb" stroke="none" stroke-width="0"/>
+  <path d="M16 44 V182 H186 V44" fill="none" stroke="#555" stroke-width="2.2" />
+  <path d="M45 87.1 V135 A17 17 0 0 0 79 135 V87.1 Z" fill="#eef1f6" stroke="none" stroke-width="0" />
+  <path d="M45 34 V135 A17 17 0 0 0 79 135 V34" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M41 34 L83 34" stroke="#555" stroke-width="2" fill="none" />
+  <path d="M123 87.1 V135 A17 17 0 0 0 157 135 V87.1 Z" fill="#eef1f6" stroke="none" stroke-width="0" />
+  <path d="M123 34 V135 A17 17 0 0 0 157 135 V34" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M119 34 L161 34" stroke="#555" stroke-width="2" fill="none" />
+  <text x="62" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="140" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="62" y="202" font-size="13" fill="#222" text-anchor="middle">녹말 용액</text>
+  <text x="62" y="219" font-size="13" fill="#222" text-anchor="middle">+ 물</text>
+  <text x="140" y="202" font-size="13" fill="#222" text-anchor="middle">녹말 용액</text>
+  <text x="140" y="219" font-size="13" fill="#222" text-anchor="middle">+ 침</text>
+  <text x="101" y="172" font-size="13" fill="#2557c2" font-weight="700" text-anchor="middle">35~40 ℃ 물</text>
+  <path d="M196 112 L217 112" stroke="#555" stroke-width="2.5" fill="none" /><path d="M226.0 112.0 L217.0 117.4 L217.0 106.6 Z" fill="#555"/>
+  <rect x="236" y="34" width="220" height="44" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M236 34 L456 34" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M236 78 L456 78" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M236 122 L456 122" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M236 166 L456 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M236 34 L236 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M328 34 L328 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M392 34 L392 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M456 34 L456 166" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="282" y="60.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">넣은 용액</text>
+  <text x="360" y="60.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="424" y="60.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="282" y="104.68" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">아이오딘</text>
+  <text x="360" y="104.68" font-size="13" fill="#222" text-anchor="middle">청람색</text>
+  <text x="424" y="104.68" font-size="13" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="282" y="148.68" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">베네딕트</text>
+  <text x="360" y="148.68" font-size="13" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="424" y="148.68" font-size="13" fill="#222" text-anchor="middle">황적색</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 198" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>에너지를 내는 세 가지 영양소</title>
+  <rect x="10" y="10" width="144" height="178" rx="12" fill="#fff6df" stroke="#bbb" stroke-width="1.4"/>
+  <text x="82" y="36" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">탄수화물</text>
+  <ellipse cx="82" cy="86" rx="34" ry="16" fill="#ffffff" stroke="#999" stroke-width="1.4"/>
+  <path d="M44 88 C52 124 112 124 120 88 Z" fill="#7fa6d8" stroke="#44638f" stroke-width="1.6" />
+  <ellipse cx="66" cy="80" rx="4" ry="2" fill="#fff" stroke="#aaa" stroke-width="0.8"/>
+  <ellipse cx="78" cy="76" rx="4" ry="2" fill="#fff" stroke="#aaa" stroke-width="0.8"/>
+  <ellipse cx="92" cy="78" rx="4" ry="2" fill="#fff" stroke="#aaa" stroke-width="0.8"/>
+  <ellipse cx="102" cy="83" rx="4" ry="2" fill="#fff" stroke="#aaa" stroke-width="0.8"/>
+  <ellipse cx="84" cy="84" rx="4" ry="2" fill="#fff" stroke="#aaa" stroke-width="0.8"/>
+  <text x="82" y="146" font-size="14" fill="#222" text-anchor="middle">밥 · 빵 · 고구마</text>
+  <text x="82" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">주된 에너지원</text>
+  <rect x="168" y="10" width="144" height="178" rx="12" fill="#fdeaea" stroke="#bbb" stroke-width="1.4"/>
+  <text x="240" y="36" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">단백질</text>
+  <ellipse cx="222" cy="92" rx="20" ry="25" fill="#f3d7b5" stroke="#a87a4a" stroke-width="1.6"/>
+  <path d="M248 100 C252 72 284 66 286 84 C286 104 258 116 248 100 Z" fill="#c9564a" stroke="#7d2c24" stroke-width="1.6" />
+  <ellipse cx="274" cy="86" rx="5" ry="4" fill="#fff" stroke="#7d2c24" stroke-width="1.2"/>
+  <text x="240" y="146" font-size="14" fill="#222" text-anchor="middle">고기 · 달걀 · 콩</text>
+  <text x="240" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">몸을 구성</text>
+  <rect x="326" y="10" width="144" height="178" rx="12" fill="#eef7e6" stroke="#bbb" stroke-width="1.4"/>
+  <text x="398" y="36" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">지방</text>
+  <path d="M381 116 V80 C381 72 392 72 392 62 V56 H404 V62 C404 72 415 72 415 80 V116 Z" fill="#f3d64a" stroke="#a88a1a" stroke-width="1.8" />
+  <rect x="390" y="48" width="16" height="9" rx="2" fill="#8a5a34" stroke="#5a3a1a" stroke-width="1.2"/>
+  <text x="398" y="146" font-size="14" fill="#222" text-anchor="middle">기름 · 버터 · 땅콩</text>
+  <text x="398" y="172" font-size="14" fill="#2557c2" font-weight="700" text-anchor="middle">몸에 저장</text>
+</svg>

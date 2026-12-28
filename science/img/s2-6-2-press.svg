@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 228" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>혈관에 따른 혈압의 변화</title>
+  <path d="M60 176 H440 M60 176 V24" fill="none" stroke="#333" stroke-width="2" />
+  <text x="10" y="20" font-size="14" fill="#222" font-weight="700">혈압</text>
+  <path d="M186 30 L186 176" stroke="#aaa" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M310 30 L310 176" stroke="#aaa" stroke-width="1.4" fill="none" stroke-dasharray="5 4"/>
+  <path d="M64 48 C90 50 110 52 130 58 C160 66 178 82 190 100 C214 128 260 142 310 150 C350 156 400 162 436 166" fill="none" stroke="#c23b25" stroke-width="4" />
+  <path d="M200 214 L291 214" stroke="#777" stroke-width="2" fill="none" /><path d="M300.0 214.0 L291.0 219.4 L291.0 208.6 Z" fill="#777"/>
+  <text x="196" y="219" font-size="12" fill="#555" text-anchor="end">심장에서 나감</text>
+  <text x="306" y="219" font-size="12" fill="#555">심장으로 들어옴</text>
+  <text x="124" y="196" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">동맥</text>
+  <text x="248" y="196" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">모세혈관</text>
+  <text x="374" y="196" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">정맥</text>
+</svg>

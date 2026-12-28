@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>심장의 네 방 A~D와 심장에 이어진 혈관</title>
+  <path d="M112 96 C112 84 124 82 134 82 H318 C332 82 340 90 340 104 V176 C340 236 276 284 232 290 C180 276 112 236 112 176 Z" fill="#d98a78" stroke="#7d2c24" stroke-width="2" />
+  <path d="M126 98 H190 V150 H126 Z" fill="#a9c3ec" stroke="#44638f" stroke-width="1.4" />
+  <path d="M126 168 H214 V262 C176 246 126 220 126 178 Z" fill="#a9c3ec" stroke="#44638f" stroke-width="1.4" />
+  <path d="M260 98 H326 V150 H260 Z" fill="#f2a39a" stroke="#8a2f28" stroke-width="1.4" />
+  <path d="M236 168 H308 C312 210 270 246 236 262 Z" fill="#f2a39a" stroke="#8a2f28" stroke-width="1.4" />
+  <rect x="142" y="148" width="34" height="22" rx="0" fill="#a9c3ec" stroke="none" stroke-width="0"/>
+  <rect x="270" y="148" width="34" height="22" rx="0" fill="#f2a39a" stroke="none" stroke-width="0"/>
+  <path d="M142 158 L156 172 M176 158 L162 172 M270 158 L284 172 M304 158 L290 172" fill="none" stroke="#fffbe8" stroke-width="4" />
+  <path d="M142 158 L156 172 M176 158 L162 172 M270 158 L284 172 M304 158 L290 172" fill="none" stroke="#6d4a2a" stroke-width="1.2" />
+  <rect x="135" y="42" width="22" height="68" rx="0" fill="#4a78c8" stroke="#2c4a80" stroke-width="1.6"/>
+  <rect x="196" y="42" width="22" height="144" rx="0" fill="#4a78c8" stroke="#2c4a80" stroke-width="1.6"/>
+  <rect x="235" y="42" width="22" height="144" rx="0" fill="#d9534a" stroke="#8a2f28" stroke-width="1.6"/>
+  <rect x="324" y="114" width="66" height="20" rx="0" fill="#d9534a" stroke="#8a2f28" stroke-width="1.6"/>
+  <path d="M146 54 L146 89" stroke="#fff" stroke-width="3" fill="none" /><path d="M146.0 98.0 L140.6 89.0 L151.4 89.0 Z" fill="#fff"/>
+  <path d="M207 172 L207 69" stroke="#fff" stroke-width="3" fill="none" /><path d="M207.0 60.0 L212.4 69.0 L201.6 69.0 Z" fill="#fff"/>
+  <path d="M246 172 L246 69" stroke="#fff" stroke-width="3" fill="none" /><path d="M246.0 60.0 L251.4 69.0 L240.6 69.0 Z" fill="#fff"/>
+  <path d="M382 124 L343 124" stroke="#fff" stroke-width="3" fill="none" /><path d="M334.0 124.0 L343.0 118.6 L343.0 129.4 Z" fill="#fff"/>
+  <text x="158" y="134" font-size="18" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="170" y="212" font-size="18" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="290" y="138" font-size="18" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <text x="268" y="212" font-size="18" fill="#222" font-weight="700" text-anchor="middle">D</text>
+  <text x="140" y="30" font-size="17" fill="#4a78c8" font-weight="700" text-anchor="middle">㉠</text>
+  <text x="201" y="30" font-size="17" fill="#4a78c8" font-weight="700" text-anchor="middle">㉡</text>
+  <text x="258" y="30" font-size="17" fill="#b03a34" font-weight="700" text-anchor="middle">㉢</text>
+  <text x="420" y="129" font-size="17" fill="#b03a34" font-weight="700" text-anchor="middle">㉣</text>
+</svg>

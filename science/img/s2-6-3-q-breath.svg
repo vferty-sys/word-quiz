@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>숨을 쉴 때 갈비뼈와 가로막의 움직임 (가)와 (나)</title>
+  <path d="M98 62 C56 80 52 120 54 208 H194 C196 120 192 80 150 62" fill="#fdf0e6" stroke="#b98a6e" stroke-width="2" />
+  <path d="M110 84 C80.6 78 62 90 60 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 108 C80.6 102 62 114 60 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 132 C80.6 126 62 138 60 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 156 C80.6 150 62 162 60 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 84 C167.4 78 186 90 188 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 108 C167.4 102 186 114 188 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 132 C167.4 126 186 138 188 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 156 C167.4 150 186 162 188 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <g transform="translate(124 96) scale(0.66)">
+  <g transform="scale(-1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <path d="M0 -54 V8" fill="none" stroke="#8a6a4a" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -54 V8" fill="none" stroke="#fbe9d8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M55 200 C93 144 155 144 193 200" fill="none" stroke="#a8423a" stroke-width="6" />
+  <path d="M124 46 L124 31" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M124.0 20.0 L130.6 31.0 L117.4 31.0 Z" fill="#2557c2"/>
+  <path d="M32 92 L43.3104 104.567" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M50.0 112.0 L38.9 108.6 L47.8 100.6 Z" fill="#c23b25"/>
+  <path d="M216 92 L204.69 104.567" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M198.0 112.0 L200.2 100.6 L209.1 108.6 Z" fill="#c23b25"/>
+  <path d="M124 232 L124 194" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M124.0 184.0 L130.0 194.0 L118.0 194.0 Z" fill="#c23b25"/>
+  <path d="M330 62 C276 80 272 120 274 208 H438 C440 120 436 80 382 62" fill="#fdf0e6" stroke="#b98a6e" stroke-width="2" />
+  <path d="M342 84 C304.2 78 282 90 280 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 108 C304.2 102 282 114 280 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 132 C304.2 126 282 138 280 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 156 C304.2 150 282 162 280 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 84 C407.8 78 430 90 432 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 108 C407.8 102 430 114 432 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 132 C407.8 126 430 138 432 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 156 C407.8 150 430 162 432 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <g transform="translate(356 96) scale(0.86)">
+  <g transform="scale(-1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <path d="M0 -54 V8" fill="none" stroke="#8a6a4a" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -54 V8" fill="none" stroke="#fbe9d8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M275 200 C319 196 393 196 437 200" fill="none" stroke="#a8423a" stroke-width="6" />
+  <path d="M356 34 L356 49" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M356.0 60.0 L349.4 49.0 L362.6 49.0 Z" fill="#2557c2"/>
+  <path d="M270 112 L258.69 99.4329" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M252.0 92.0 L263.1 95.4 L254.2 103.4 Z" fill="#c23b25"/>
+  <path d="M442 112 L453.31 99.4329" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M460.0 92.0 L457.8 103.4 L448.9 95.4 Z" fill="#c23b25"/>
+  <path d="M356 206 L356 222" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M356.0 232.0 L350.0 222.0 L362.0 222.0 Z" fill="#c23b25"/>
+  <text x="60" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="292" y="24" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+</svg>

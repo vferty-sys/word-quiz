@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>융털에서 영양소가 흡수되는 곳</title>
+  <rect x="20" y="10" width="210" height="44" rx="10" fill="#fdeaea" stroke="#b03a34" stroke-width="1.8"/>
+  <text x="125" y="38" font-size="16" fill="#b03a34" font-weight="700" text-anchor="middle">모세혈관으로</text>
+  <rect x="50" y="66" width="150" height="30" rx="8" fill="#fff" stroke="#b03a34" stroke-width="1.4"/>
+  <text x="125" y="86" font-size="15" fill="#222" font-weight="700" text-anchor="middle">포도당</text>
+  <rect x="50" y="104" width="150" height="30" rx="8" fill="#fff" stroke="#b03a34" stroke-width="1.4"/>
+  <text x="125" y="124" font-size="15" fill="#222" font-weight="700" text-anchor="middle">아미노산</text>
+  <rect x="50" y="142" width="150" height="30" rx="8" fill="#fff" stroke="#b03a34" stroke-width="1.4"/>
+  <text x="125" y="162" font-size="15" fill="#222" font-weight="700" text-anchor="middle">무기염류</text>
+  <text x="125" y="204" font-size="14" fill="#333" text-anchor="middle">물에 잘 녹는 영양소</text>
+  <rect x="250" y="10" width="210" height="44" rx="10" fill="#fdf7da" stroke="#8a6d00" stroke-width="1.8"/>
+  <text x="355" y="38" font-size="16" fill="#8a6d00" font-weight="700" text-anchor="middle">암죽관으로</text>
+  <rect x="280" y="66" width="150" height="30" rx="8" fill="#fff" stroke="#8a6d00" stroke-width="1.4"/>
+  <text x="355" y="86" font-size="15" fill="#222" font-weight="700" text-anchor="middle">지방산</text>
+  <rect x="280" y="104" width="150" height="30" rx="8" fill="#fff" stroke="#8a6d00" stroke-width="1.4"/>
+  <text x="355" y="124" font-size="15" fill="#222" font-weight="700" text-anchor="middle">모노글리세리드</text>
+  <text x="355" y="204" font-size="14" fill="#333" text-anchor="middle">물에 잘 녹지 않는 영양소</text>
+</svg>

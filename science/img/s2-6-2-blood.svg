@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>혈액을 이루는 혈장과 혈구</title>
+  <path d="M60 40 V170 A26 26 0 0 0 112 170 V40" fill="#fff" stroke="#555" stroke-width="2" />
+  <rect x="62" y="64" width="48" height="60" rx="0" fill="#f6dd8a" stroke="none" stroke-width="0"/>
+  <path d="M62 124 H110 V170 A24 24 0 0 1 62 170 Z" fill="#c23f38" stroke="none" stroke-width="0" />
+  <path d="M62 124 L110 124" stroke="#fff" stroke-width="4" fill="none" />
+  <path d="M52 40 L120 40" stroke="#555" stroke-width="2" fill="none" />
+  <text x="126" y="90" font-size="16" fill="#8a6d00" font-weight="700">혈장</text>
+  <text x="126" y="108" font-size="13" fill="#333">액체 성분</text>
+  <text x="126" y="156" font-size="16" fill="#b03a34" font-weight="700">혈구</text>
+  <text x="126" y="174" font-size="13" fill="#333">세포 성분</text>
+  <path d="M196 160 L223 160" stroke="#555" stroke-width="2.5" fill="none" /><path d="M232.0 160.0 L223.0 165.4 L223.0 154.6 Z" fill="#555"/>
+  <ellipse cx="272" cy="60" rx="20" ry="16" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="272" cy="60" rx="10" ry="7.2" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <g transform="translate(272 120) scale(0.95)">
+  <path d="M-24 -6 C-26 -24 -6 -30 4 -24 C18 -28 30 -14 25 0 C32 14 16 28 4 23 C-10 32 -28 18 -22 6 Z" fill="#f1eefc" stroke="#7a6aa8" stroke-width="1.8" />
+  <path d="M-12 -8 C-10 -18 4 -16 2 -6 C10 -14 18 -4 10 4 C12 14 -2 16 -4 6 C-14 10 -18 0 -12 -8 Z" fill="#8a6fc4" stroke="#5a4590" stroke-width="1.2" />
+  </g>
+  <path d="M262 178 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M280 186 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <text x="312" y="58" font-size="15" fill="#b4500a" font-weight="700">적혈구</text>
+  <text x="312" y="76" font-size="13" fill="#333">산소를 운반</text>
+  <text x="312" y="118" font-size="15" fill="#b4500a" font-weight="700">백혈구</text>
+  <text x="312" y="136" font-size="13" fill="#333">세균을 잡아먹음</text>
+  <text x="312" y="178" font-size="15" fill="#b4500a" font-weight="700">혈소판</text>
+  <text x="312" y="196" font-size="13" fill="#333">피를 굳게 함</text>
+</svg>

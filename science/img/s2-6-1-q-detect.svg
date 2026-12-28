@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 168" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>음식물 A와 B의 영양소 검출 결과</title>
+  <rect x="14" y="12" width="452" height="28" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M14 12 L466 12" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 40 L466 40" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 68 L466 68" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 96 L466 96" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 124 L466 124" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 152 L466 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 12 L14 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M186 12 L186 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M326 12 L326 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M466 12 L466 152" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">넣은 용액</text>
+  <text x="256" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">음식물 A</text>
+  <text x="396" y="31.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">음식물 B</text>
+  <text x="100" y="59.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">아이오딘 용액</text>
+  <text x="256" y="59.04" font-size="14" fill="#222" text-anchor="middle">청람색</text>
+  <text x="396" y="59.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="100" y="87.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">베네딕트 용액(가열)</text>
+  <text x="256" y="87.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="396" y="87.04" font-size="14" fill="#222" text-anchor="middle">황적색</text>
+  <text x="100" y="115.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">뷰렛 용액</text>
+  <text x="256" y="115.04" font-size="14" fill="#222" text-anchor="middle">보라색</text>
+  <text x="396" y="115.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="100" y="143.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">수단 Ⅲ 용액</text>
+  <text x="256" y="143.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="396" y="143.04" font-size="14" fill="#222" text-anchor="middle">선홍색</text>
+</svg>

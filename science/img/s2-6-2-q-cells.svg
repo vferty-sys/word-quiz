@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>현미경으로 본 혈액의 혈구 A, B, C</title>
+  <rect x="14" y="14" width="250" height="180" rx="14" fill="#fdf0c8" stroke="#c9a94a" stroke-width="1.6"/>
+  <ellipse cx="60" cy="54" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="60" cy="54" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <ellipse cx="110" cy="92" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="110" cy="92" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <ellipse cx="56" cy="130" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="56" cy="130" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <ellipse cx="190" cy="48" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="190" cy="48" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <ellipse cx="222" cy="160" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="222" cy="160" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <ellipse cx="118" cy="166" rx="17" ry="13.6" fill="#e0584e" stroke="#8a2f28" stroke-width="1.6"/>
+  <ellipse cx="118" cy="166" rx="8.5" ry="6.12" fill="#c23f38" stroke="none" stroke-width="0"/>
+  <g transform="translate(160 118) scale(1.05)">
+  <path d="M-24 -6 C-26 -24 -6 -30 4 -24 C18 -28 30 -14 25 0 C32 14 16 28 4 23 C-10 32 -28 18 -22 6 Z" fill="#f1eefc" stroke="#7a6aa8" stroke-width="1.8" />
+  <path d="M-12 -8 C-10 -18 4 -16 2 -6 C10 -14 18 -4 10 4 C12 14 -2 16 -4 6 C-14 10 -18 0 -12 -8 Z" fill="#8a6fc4" stroke="#5a4590" stroke-width="1.2" />
+  </g>
+  <path d="M96 40 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M140 60 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M84 168 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M196 176 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M24 90 l5 -6 l6 3 l5 5 l-5 6 l-8 1 Z" fill="#f3cf6a" stroke="#a8821a" stroke-width="1.4" />
+  <path d="M202 48 L300 40" stroke="#666" stroke-width="1.2" fill="none" />
+  <text x="306" y="46" font-size="18" fill="#b4500a" font-weight="700">A</text>
+  <path d="M176 110 L300 100" stroke="#666" stroke-width="1.2" fill="none" />
+  <text x="306" y="106" font-size="18" fill="#b4500a" font-weight="700">B</text>
+  <path d="M206 178 L300 170" stroke="#666" stroke-width="1.2" fill="none" />
+  <text x="306" y="176" font-size="18" fill="#b4500a" font-weight="700">C</text>
+</svg>

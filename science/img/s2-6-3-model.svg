@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 254" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>호흡 운동 모형의 고무막을 당기기 전과 당겼을 때</title>
+  <path d="M105 64 V30 M115 64 V30" fill="none" stroke="#8a6a4a" stroke-width="2" />
+  <path d="M46 188 V96 C46 66 70 62 94 62 H126 C150 62 174 66 174 96 V188" fill="#eef6ff" stroke="#6a86a8" stroke-width="2.4" />
+  <rect x="95" y="52" width="30" height="14" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M110 26 V92" fill="none" stroke="#666" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 26 V92" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 92 L84 112 M110 92 L136 112" fill="none" stroke="#666" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 92 L84 112 M110 92 L136 112" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="131" rx="12.3" ry="15" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <ellipse cx="138" cy="131" rx="12.3" ry="15" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <path d="M44 188 C80 188 140 188 176 188" fill="none" stroke="#5a5a66" stroke-width="5" />
+  <path d="M345 64 V30 M355 64 V30" fill="none" stroke="#8a6a4a" stroke-width="2" />
+  <path d="M286 188 V96 C286 66 310 62 334 62 H366 C390 62 414 66 414 96 V188" fill="#eef6ff" stroke="#6a86a8" stroke-width="2.4" />
+  <rect x="335" y="52" width="30" height="14" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M350 26 V92" fill="none" stroke="#666" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 26 V92" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 92 L324 112 M350 92 L376 112" fill="none" stroke="#666" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M350 92 L324 112 M350 92 L376 112" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="322" cy="140" rx="19.68" ry="24" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <ellipse cx="378" cy="140" rx="19.68" ry="24" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <path d="M284 188 C320 238 380 238 416 188" fill="none" stroke="#5a5a66" stroke-width="5" />
+  <path d="M350 214 L350 233" stroke="#c23b25" stroke-width="4" fill="none" /><path d="M350.0 244.0 L343.4 233.0 L356.6 233.0 Z" fill="#c23b25"/>
+  <path d="M196 126 L255 126" stroke="#777" stroke-width="3" fill="none" /><path d="M264.0 126.0 L255.0 131.4 L255.0 120.6 Z" fill="#777"/>
+  <text x="230" y="112" font-size="13" fill="#555" text-anchor="middle">고무막을</text>
+  <text x="230" y="146" font-size="13" fill="#555" text-anchor="middle">당기면</text>
+  <text x="110" y="214" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">당기기 전</text>
+  <text x="372" y="240" font-size="14" fill="#b4500a" font-weight="700">당겼을 때</text>
+  <path d="M106 40 L60 34" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="106" cy="40" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="55" y="39" font-size="13" fill="#222" font-weight="700" text-anchor="end">유리관</text>
+  <path d="M146 134 L196 78" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="146" cy="134" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="201" y="83" font-size="13" fill="#222" font-weight="700">고무풍선</text>
+  <path d="M90 188 L46 206" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="90" cy="188" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="41" y="211" font-size="13" fill="#222" font-weight="700" text-anchor="end">고무막</text>
+</svg>

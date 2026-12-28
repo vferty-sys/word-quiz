@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>융털의 구조</title>
+  <g transform="translate(130 44) scale(1.05)">
+  <path d="M-46 150 V20 C-46 -34 46 -34 46 20 V150 Z" fill="#fbd3c6" stroke="#b86a56" stroke-width="2" />
+  <path d="M-46 24 L-36 24" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 40 L-36 40" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 56 L-36 56" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 72 L-36 72" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 88 L-36 88" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 104 L-36 104" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 120 L-36 120" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-46 136 L-36 136" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 24 L36 24" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 40 L36 40" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 56 L36 56" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 72 L36 72" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 88 L36 88" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 104 L36 104" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 120 L36 120" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M46 136 L36 136" stroke="#b86a56" stroke-width="1.2" fill="none" />
+  <path d="M-35 150 V22 C-35 -20 35 -20 35 22 V150" fill="none" stroke="#d99a88" stroke-width="1.2" />
+  <path d="M-26 150 V26 C-26 -10 26 -10 26 26 V150" fill="none" stroke="#d9534a" stroke-width="5" />
+  <path d="M26 26 V150" fill="none" stroke="#4a78c8" stroke-width="5" />
+  <path d="M-26 32 C-10 24 10 40 26 32" fill="none" stroke="#a35a9a" stroke-width="2.4" />
+  <path d="M-26 56 C-10 48 10 64 26 56" fill="none" stroke="#a35a9a" stroke-width="2.4" />
+  <path d="M-26 80 C-10 72 10 88 26 80" fill="none" stroke="#a35a9a" stroke-width="2.4" />
+  <path d="M-26 104 C-10 96 10 112 26 104" fill="none" stroke="#a35a9a" stroke-width="2.4" />
+  <path d="M-26 128 C-10 120 10 136 26 128" fill="none" stroke="#a35a9a" stroke-width="2.4" />
+  <path d="M0 150 V24" fill="none" stroke="#a8821a" stroke-width="12.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 150 V24" fill="none" stroke="#f3e08a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M157 92 L214 66" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="157" cy="92" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="219" y="71" font-size="18" fill="#b4500a" font-weight="700">A</text>
+  <path d="M131 128 L214 130" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="131" cy="128" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="219" y="135" font-size="18" fill="#b4500a" font-weight="700">B</text>
+</svg>

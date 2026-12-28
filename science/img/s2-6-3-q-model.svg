@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 254" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>호흡 운동 모형 (가)와 (나)</title>
+  <path d="M105 64 V30 M115 64 V30" fill="none" stroke="#8a6a4a" stroke-width="2" />
+  <path d="M46 188 V96 C46 66 70 62 94 62 H126 C150 62 174 66 174 96 V188" fill="#eef6ff" stroke="#6a86a8" stroke-width="2.4" />
+  <rect x="95" y="52" width="30" height="14" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M110 26 V92" fill="none" stroke="#666" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 26 V92" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 92 L84 112 M110 92 L136 112" fill="none" stroke="#666" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 92 L84 112 M110 92 L136 112" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="82" cy="131" rx="12.3" ry="15" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <ellipse cx="138" cy="131" rx="12.3" ry="15" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <path d="M44 188 C80 188 140 188 176 188" fill="none" stroke="#5a5a66" stroke-width="5" />
+  <path d="M325 64 V30 M335 64 V30" fill="none" stroke="#8a6a4a" stroke-width="2" />
+  <path d="M266 188 V96 C266 66 290 62 314 62 H346 C370 62 394 66 394 96 V188" fill="#eef6ff" stroke="#6a86a8" stroke-width="2.4" />
+  <rect x="315" y="52" width="30" height="14" rx="3" fill="#b98a5e" stroke="#6d4a2a" stroke-width="1.4"/>
+  <path d="M330 26 V92" fill="none" stroke="#666" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 26 V92" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 92 L304 112 M330 92 L356 112" fill="none" stroke="#666" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 92 L304 112 M330 92 L356 112" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="302" cy="140" rx="19.68" ry="24" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <ellipse cx="358" cy="140" rx="19.68" ry="24" fill="#f08a7a" stroke="#a8423a" stroke-width="1.8"/>
+  <path d="M264 188 C300 238 360 238 396 188" fill="none" stroke="#5a5a66" stroke-width="5" />
+  <path d="M330 214 L330 233" stroke="#c23b25" stroke-width="4" fill="none" /><path d="M330.0 244.0 L323.4 233.0 L336.6 233.0 Z" fill="#c23b25"/>
+  <text x="110" y="18" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="330" y="18" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <path d="M148 134 L208 96" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="148" cy="134" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="213" y="101" font-size="17" fill="#b4500a" font-weight="700">A</text>
+  <path d="M152 188 L208 208" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="152" cy="188" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="213" y="213" font-size="17" fill="#b4500a" font-weight="700">B</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>혈장, 여과액, 오줌의 성분 비교표</title>
+  <rect x="12" y="12" width="416" height="38" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M12 12 L428 12" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 50 L428 50" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 88 L428 88" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 126 L428 126" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 164 L428 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M12 12 L12 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 12 L110 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M216 12 L216 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M322 12 L322 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M428 12 L428 164" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="61" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">성분(%)</text>
+  <text x="163" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈장</text>
+  <text x="269" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">여과액</text>
+  <text x="375" y="36.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">오줌</text>
+  <text x="61" y="74.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="163" y="74.4" font-size="15" fill="#222" text-anchor="middle">8.0</text>
+  <text x="269" y="74.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="375" y="74.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="61" y="112.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="163" y="112.4" font-size="15" fill="#222" text-anchor="middle">0.1</text>
+  <text x="269" y="112.4" font-size="15" fill="#222" text-anchor="middle">0.1</text>
+  <text x="375" y="112.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="61" y="150.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="163" y="150.4" font-size="15" fill="#222" text-anchor="middle">0.03</text>
+  <text x="269" y="150.4" font-size="15" fill="#222" text-anchor="middle">0.03</text>
+  <text x="375" y="150.4" font-size="15" fill="#222" text-anchor="middle">2.0</text>
+</svg>

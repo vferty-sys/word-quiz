@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>폐와 온몸에서 일어나는 기체 교환</title>
+  <circle cx="122" cy="88" r="78" fill="#eaf4ff" stroke="#b86a56" stroke-width="3"/>
+  <text x="122" y="52" font-size="16" fill="#222" font-weight="700" text-anchor="middle">폐포</text>
+  <rect x="300" y="44" width="156" height="112" rx="14" fill="#fdf3e3" stroke="#b98a5e" stroke-width="2"/>
+  <circle cx="320" cy="66" r="10" fill="#d9b98a" stroke="#8a6a3a" stroke-width="1.4"/>
+  <text x="378" y="74" font-size="16" fill="#222" font-weight="700" text-anchor="middle">조직 세포</text>
+  <path d="M22 196 H458" fill="none" stroke="#8a4a6a" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 196 H458" fill="none" stroke="#d99ab4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240" y="201" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">모세혈관 속 혈액</text>
+  <path d="M94 112 L94 167" stroke="#c23b25" stroke-width="4" fill="none" /><path d="M94.0 178.0 L87.4 167.0 L100.6 167.0 Z" fill="#c23b25"/>
+  <path d="M142 178 L142 123" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M142.0 112.0 L148.6 123.0 L135.4 123.0 Z" fill="#2557c2"/>
+  <path d="M340 178 L340 123" stroke="#c23b25" stroke-width="4" fill="none" /><path d="M340.0 112.0 L346.6 123.0 L333.4 123.0 Z" fill="#c23b25"/>
+  <path d="M388 112 L388 167" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M388.0 178.0 L381.4 167.0 L394.6 167.0 Z" fill="#2557c2"/>
+  <text x="88" y="118" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">산소</text>
+  <text x="152" y="104" font-size="14" fill="#2557c2" font-weight="700">이산화</text>
+  <text x="152" y="121" font-size="14" fill="#2557c2" font-weight="700">탄소</text>
+  <text x="330" y="128" font-size="14" fill="#c23b25" font-weight="700" text-anchor="end">산소</text>
+  <text x="398" y="108" font-size="14" fill="#2557c2" font-weight="700">이산화</text>
+  <text x="398" y="125" font-size="14" fill="#2557c2" font-weight="700">탄소</text>
+  <text x="118" y="238" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">폐에서의 기체 교환</text>
+  <text x="378" y="238" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">온몸에서의 기체 교환</text>
+</svg>

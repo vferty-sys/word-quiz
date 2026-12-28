@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>들숨과 날숨에서 갈비뼈와 가로막의 움직임</title>
+  <path d="M98 62 C44 80 40 120 42 208 H206 C208 120 204 80 150 62" fill="#fdf0e6" stroke="#b98a6e" stroke-width="2" />
+  <path d="M110 84 C72.2 78 50 90 48 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 108 C72.2 102 50 114 48 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 132 C72.2 126 50 138 48 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M110 156 C72.2 150 50 162 48 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 84 C175.8 78 198 90 200 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 108 C175.8 102 198 114 200 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 132 C175.8 126 198 138 200 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M138 156 C175.8 150 198 162 200 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <g transform="translate(124 96) scale(0.86)">
+  <g transform="scale(-1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <path d="M0 -54 V8" fill="none" stroke="#8a6a4a" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -54 V8" fill="none" stroke="#fbe9d8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M43 200 C87 196 161 196 205 200" fill="none" stroke="#a8423a" stroke-width="6" />
+  <path d="M124 34 L124 49" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M124.0 60.0 L117.4 49.0 L130.6 49.0 Z" fill="#2557c2"/>
+  <path d="M38 112 L26.6896 99.4329" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M20.0 92.0 L31.1 95.4 L22.2 103.4 Z" fill="#c23b25"/>
+  <path d="M210 112 L221.31 99.4329" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M228.0 92.0 L225.8 103.4 L216.9 95.4 Z" fill="#c23b25"/>
+  <path d="M124 206 L124 222" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M124.0 232.0 L118.0 222.0 L130.0 222.0 Z" fill="#c23b25"/>
+  <path d="M330 62 C288 80 284 120 286 208 H426 C428 120 424 80 382 62" fill="#fdf0e6" stroke="#b98a6e" stroke-width="2" />
+  <path d="M342 84 C312.6 78 294 90 292 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 108 C312.6 102 294 114 292 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 132 C312.6 126 294 138 292 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M342 156 C312.6 150 294 162 292 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 84 C399.4 78 418 90 420 102" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 108 C399.4 102 418 114 420 126" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 132 C399.4 126 418 138 420 150" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <path d="M370 156 C399.4 150 418 162 420 174" fill="none" stroke="#c9b48a" stroke-width="6" />
+  <g transform="translate(356 96) scale(0.66)">
+  <g transform="scale(-1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <path d="M0 -54 V8" fill="none" stroke="#8a6a4a" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -54 V8" fill="none" stroke="#fbe9d8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M287 200 C325 144 387 144 425 200" fill="none" stroke="#a8423a" stroke-width="6" />
+  <path d="M356 46 L356 31" stroke="#2557c2" stroke-width="4" fill="none" /><path d="M356.0 20.0 L362.6 31.0 L349.4 31.0 Z" fill="#2557c2"/>
+  <path d="M264 92 L275.31 104.567" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M282.0 112.0 L270.9 108.6 L279.8 100.6 Z" fill="#c23b25"/>
+  <path d="M448 92 L436.69 104.567" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M430.0 112.0 L432.2 100.6 L441.1 108.6 Z" fill="#c23b25"/>
+  <path d="M356 232 L356 194" stroke="#c23b25" stroke-width="3.5" fill="none" /><path d="M356.0 184.0 L362.0 194.0 L350.0 194.0 Z" fill="#c23b25"/>
+  <text x="124" y="18" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">들숨</text>
+  <text x="300" y="18" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">날숨</text>
+  <text x="124" y="252" font-size="13" fill="#222" text-anchor="middle">갈비뼈 위로, 가로막 아래로</text>
+  <text x="356" y="252" font-size="13" fill="#222" text-anchor="middle">갈비뼈 아래로, 가로막 위로</text>
+</svg>

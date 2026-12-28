@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>영양소마다 다른 색깔로 변하는 검출 용액</title>
+  <text x="62" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">녹말</text>
+  <path d="M43 73.2 V127 A19 19 0 0 0 81 127 V73.2 Z" fill="#3a4590" stroke="none" stroke-width="0" />
+  <path d="M43 42 V127 A19 19 0 0 0 81 127 V42" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M39 42 L85 42" stroke="#555" stroke-width="2" fill="none" />
+  <text x="62" y="168" font-size="13" fill="#222" text-anchor="middle">아이오딘 용액</text>
+  <text x="62" y="190" font-size="15" fill="#3a4590" font-weight="700" text-anchor="middle">청람색</text>
+  <text x="181" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">포도당</text>
+  <path d="M162 73.2 V127 A19 19 0 0 0 200 127 V73.2 Z" fill="#e06a2a" stroke="none" stroke-width="0" />
+  <path d="M162 42 V127 A19 19 0 0 0 200 127 V42" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M158 42 L204 42" stroke="#555" stroke-width="2" fill="none" />
+  <text x="181" y="168" font-size="13" fill="#222" text-anchor="middle">베네딕트 용액</text>
+  <text x="181" y="190" font-size="15" fill="#e06a2a" font-weight="700" text-anchor="middle">황적색</text>
+  <text x="300" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">단백질</text>
+  <path d="M281 73.2 V127 A19 19 0 0 0 319 127 V73.2 Z" fill="#8a4fb0" stroke="none" stroke-width="0" />
+  <path d="M281 42 V127 A19 19 0 0 0 319 127 V42" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M277 42 L323 42" stroke="#555" stroke-width="2" fill="none" />
+  <text x="300" y="168" font-size="13" fill="#222" text-anchor="middle">뷰렛 용액</text>
+  <text x="300" y="190" font-size="15" fill="#8a4fb0" font-weight="700" text-anchor="middle">보라색</text>
+  <text x="419" y="24" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">지방</text>
+  <path d="M400 73.2 V127 A19 19 0 0 0 438 127 V73.2 Z" fill="#f0484a" stroke="none" stroke-width="0" />
+  <path d="M400 42 V127 A19 19 0 0 0 438 127 V42" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M396 42 L442 42" stroke="#555" stroke-width="2" fill="none" />
+  <text x="419" y="168" font-size="13" fill="#222" text-anchor="middle">수단 Ⅲ 용액</text>
+  <text x="419" y="190" font-size="15" fill="#f0484a" font-weight="700" text-anchor="middle">선홍색</text>
+  <text x="181" y="208" font-size="12" fill="#555" text-anchor="middle">(넣고 가열)</text>
+</svg>

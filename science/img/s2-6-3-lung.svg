@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>사람의 호흡계와 폐포</title>
+  <path d="M126 26 C126 14 146 12 152 22 C158 34 150 44 138 46" fill="none" stroke="#8a6a4a" stroke-width="0" />
+  <path d="M118 14 C146 8 160 16 160 30 L172 44 L160 48 C160 58 154 62 140 60 L138 76" fill="none" stroke="#b98a6e" stroke-width="2" />
+  <path d="M150 42 C134 40 130 50 130 66" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 42 C134 40 130 50 130 66" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(130 118) scale(1.05)">
+  <g transform="scale(-1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <g transform="scale(1 1)">
+  <path d="M12 6 C24 -26 58 -14 66 22 C74 60 70 92 58 100 C44 104 24 94 12 82 Z" fill="#f4b8b0" stroke="#a35a4a" stroke-width="2" />
+  </g>
+  <path d="M0 -54 V8" fill="none" stroke="#8a6a4a" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -54 V8" fill="none" stroke="#fbe9d8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#8a6a4a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 8 L-26 34 M0 8 L26 34" fill="none" stroke="#fbe9d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M156 42 L206 30" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="156" cy="42" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="211" y="35" font-size="14" fill="#222" font-weight="700">코</text>
+  <path d="M130 84 L206 76" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="130" cy="84" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="211" y="81" font-size="14" fill="#222" font-weight="700">기관</text>
+  <path d="M150 146 L218 128" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="150" cy="146" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="223" y="133" font-size="14" fill="#222" font-weight="700">기관지</text>
+  <path d="M94 178 L44 218" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="94" cy="178" r="2" fill="#444" stroke="none" stroke-width="0"/>
+  <text x="39" y="223" font-size="14" fill="#222" font-weight="700" text-anchor="end">폐</text>
+  <circle cx="174" cy="196" r="11" fill="none" stroke="#555" stroke-width="1.6"/>
+  <path d="M184 192 L276 130" stroke="#999" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+  <path d="M182 204 L276 226" stroke="#999" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+  <g transform="translate(348 160) scale(1.12)">
+  <path d="M0 -62 V-30" fill="none" stroke="#8a6a4a" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 -62 V-30" fill="none" stroke="#fbe9d8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="-24" cy="-16" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="24" cy="-16" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="-34" cy="14" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="34" cy="14" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="-16" cy="38" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="18" cy="38" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <circle cx="0" cy="8" r="20" fill="#fbd9d0" stroke="#b86a56" stroke-width="1.8"/>
+  <path d="M-52 -22 C-30 0 -52 20 -30 44 M-44 -34 C-10 -20 -20 20 6 58" fill="none" stroke="#4a78c8" stroke-width="3" />
+  <path d="M52 -22 C30 0 52 20 30 44 M44 -34 C10 -20 26 20 6 58" fill="none" stroke="#d9534a" stroke-width="3" />
+  </g>
+  <text x="348" y="250" font-size="14" fill="#222" font-weight="700" text-anchor="middle">폐포와 모세혈관</text>
+</svg>
