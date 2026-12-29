@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>자석의 극과 전류를 다르게 한 다섯 경우의 표</title>
+  <rect x="20" y="8" width="440" height="32" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 40 L460 40" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 72 L460 72" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 104 L460 104" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 136 L460 136" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 168 L460 168" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 200 L460 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M80 8 L80 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="50" y="29.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">경우</text>
+  <text x="170" y="29.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">위쪽 극 / 아래쪽 극</text>
+  <text x="320" y="29.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전류의 방향</text>
+  <text x="420" y="29.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전류</text>
+  <text x="50" y="61.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="170" y="61.4" font-size="15" fill="#222" text-anchor="middle">N극 / S극</text>
+  <text x="320" y="61.4" font-size="15" fill="#222" text-anchor="middle">앞 → 뒤</text>
+  <text x="420" y="61.4" font-size="15" fill="#222" text-anchor="middle">1 A</text>
+  <text x="50" y="93.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="170" y="93.4" font-size="15" fill="#222" text-anchor="middle">S극 / N극</text>
+  <text x="320" y="93.4" font-size="15" fill="#222" text-anchor="middle">뒤 → 앞</text>
+  <text x="420" y="93.4" font-size="15" fill="#222" text-anchor="middle">2 A</text>
+  <text x="50" y="125.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="170" y="125.4" font-size="15" fill="#222" text-anchor="middle">N극 / S극</text>
+  <text x="320" y="125.4" font-size="15" fill="#222" text-anchor="middle">뒤 → 앞</text>
+  <text x="420" y="125.4" font-size="15" fill="#222" text-anchor="middle">2 A</text>
+  <text x="50" y="157.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="170" y="157.4" font-size="15" fill="#222" text-anchor="middle">S극 / N극</text>
+  <text x="320" y="157.4" font-size="15" fill="#222" text-anchor="middle">앞 → 뒤</text>
+  <text x="420" y="157.4" font-size="15" fill="#222" text-anchor="middle">2 A</text>
+  <text x="50" y="189.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(마)</text>
+  <text x="170" y="189.4" font-size="15" fill="#222" text-anchor="middle">S극 / N극</text>
+  <text x="320" y="189.4" font-size="15" fill="#222" text-anchor="middle">뒤 → 앞</text>
+  <text x="420" y="189.4" font-size="15" fill="#222" text-anchor="middle">1 A</text>
+</svg>

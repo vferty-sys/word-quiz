@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전기 기구를 쓸 때와 꺼 두었을 때의 소비 전력 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 110 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 144 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">전기 기구</text>
+  <text x="240" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">쓸 때</text>
+  <text x="380" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">플러그만 꽂아 둘 때</text>
+  <text x="100" y="64.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">텔레비전</text>
+  <text x="240" y="64.22" font-size="14.5" fill="#222" text-anchor="middle">120 W</text>
+  <text x="380" y="64.22" font-size="14.5" fill="#222" text-anchor="middle">1 W</text>
+  <text x="100" y="98.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">셋톱박스</text>
+  <text x="240" y="98.22" font-size="14.5" fill="#222" text-anchor="middle">15 W</text>
+  <text x="380" y="98.22" font-size="14.5" fill="#222" text-anchor="middle">12 W</text>
+  <text x="100" y="132.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">전기밥솥</text>
+  <text x="240" y="132.22" font-size="14.5" fill="#222" text-anchor="middle">900 W</text>
+  <text x="380" y="132.22" font-size="14.5" fill="#222" text-anchor="middle">3 W</text>
+</svg>

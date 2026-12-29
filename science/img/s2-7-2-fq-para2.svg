@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>3 Ω인 저항과 저항 R을 병렬로 연결한 회로</title>
+  <path d="M80 120 V196 H400 V120" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M80 120 V52 H400 V120 M80 120 H400" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="80" cy="120" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="400" cy="120" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <rect x="235" y="192" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 179 L235 213" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 187 L245 205" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="188" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="188" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <rect x="235" y="38" width="70" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="270" y="57" font-size="13" fill="#222" font-weight="700" text-anchor="middle">3 Ω</text>
+  <rect x="235" y="106" width="70" height="28" rx="3" fill="#fff3e6" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="270" y="125" font-size="13" fill="#222" font-weight="700" text-anchor="middle">R</text>
+  <path d="M130 36 L177 36" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M186.0 36.0 L177.0 41.4 L177.0 30.6 Z" fill="#c23b25"/>
+  <path d="M130 104 L177 104" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M186.0 104.0 L177.0 109.4 L177.0 98.6 Z" fill="#c23b25"/>
+  <path d="M62 176 L62 143" stroke="#c23b25" stroke-width="3.2" fill="none" /><path d="M62.0 134.0 L67.4 143.0 L56.6 143.0 Z" fill="#c23b25"/>
+  <text x="158" y="26" font-size="15" fill="#c23b25" font-weight="700" text-anchor="middle">4 A</text>
+  <text x="52" y="160" font-size="15" fill="#c23b25" font-weight="700" text-anchor="end">6 A</text>
+</svg>

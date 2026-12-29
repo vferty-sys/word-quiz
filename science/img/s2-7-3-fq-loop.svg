@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>위에서 내려다본 네모 모양 도선과 자기장</title>
+  <rect x="24" y="40" width="60" height="150" rx="0" fill="#e27268" stroke="#555" stroke-width="1.6"/>
+  <text x="54" y="122" font-size="24" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <rect x="396" y="40" width="60" height="150" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.6"/>
+  <text x="426" y="122" font-size="24" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M90 92 L382 92" stroke="#a9cdb3" stroke-width="1.8" fill="none" /><path d="M390.0 92.0 L382.0 96.8 L382.0 87.2 Z" fill="#a9cdb3"/>
+  <path d="M90 138 L382 138" stroke="#a9cdb3" stroke-width="1.8" fill="none" /><path d="M390.0 138.0 L382.0 142.8 L382.0 133.2 Z" fill="#a9cdb3"/>
+  <path d="M170 172 V58 H310 V172 Z" fill="none" stroke="#7a4a2a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 172 V58 H310 V172 Z" fill="none" stroke="#e0a878" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 142 L170 97" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M170.0 88.0 L175.4 97.0 L164.6 97.0 Z" fill="#c23b25"/>
+  <path d="M214 58 L259 58" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M268.0 58.0 L259.0 63.4 L259.0 52.6 Z" fill="#c23b25"/>
+  <path d="M310 88 L310 133" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M310.0 142.0 L304.6 133.0 L315.4 133.0 Z" fill="#c23b25"/>
+  <path d="M268 172 L223 172" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M214.0 172.0 L223.0 166.6 L223.0 177.4 Z" fill="#c23b25"/>
+  <text x="154" y="192" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="154" y="50" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="328" y="50" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="328" y="192" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="240" y="34" font-size="14" fill="#c23b25" font-weight="700" text-anchor="middle">전류</text>
+  <text x="240" y="120" font-size="14" fill="#2f7a45" font-weight="700" text-anchor="middle">자기장</text>
+</svg>

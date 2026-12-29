@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 전구가 1초 동안 쓰는 전기 에너지와 빛에너지 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="60" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전구</text>
+  <text x="190" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">쓰는 전기 에너지</text>
+  <text x="370" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">빛으로 바뀐 에너지</text>
+  <text x="60" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="190" y="64.4" font-size="15" fill="#222" text-anchor="middle">10 J</text>
+  <text x="370" y="64.4" font-size="15" fill="#222" text-anchor="middle">4 J</text>
+  <text x="60" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="190" y="98.4" font-size="15" fill="#222" text-anchor="middle">20 J</text>
+  <text x="370" y="98.4" font-size="15" fill="#222" text-anchor="middle">5 J</text>
+  <text x="60" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="190" y="132.4" font-size="15" fill="#222" text-anchor="middle">40 J</text>
+  <text x="370" y="132.4" font-size="15" fill="#222" text-anchor="middle">6 J</text>
+</svg>

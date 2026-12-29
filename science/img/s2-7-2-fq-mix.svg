@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전구 A, B, C를 연결한 회로</title>
+  <path d="M60 100 V186 H420 V100" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="235" y="182" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M235 169 L235 203" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M245 177 L245 195" stroke="#222" stroke-width="5" fill="none" />
+  <text x="222" y="178" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="259" y="178" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <path d="M60 100 H230" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M230 52 V148 M230 52 H370 M230 148 H370 M370 52 V148 M370 100 H420" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="230" cy="100" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="370" cy="100" r="3.5" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="140" cy="100" r="17" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M128.1 88.1 L151.9 111.9 M151.9 88.1 L128.1 111.9" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="140" y="76" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="300" cy="52" r="17" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M288.1 40.1 L311.9 63.9 M311.9 40.1 L288.1 63.9" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="300" y="28" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="300" cy="148" r="17" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M288.1 136.1 L311.9 159.9 M311.9 136.1 L288.1 159.9" fill="none" stroke="#444" stroke-width="1.6" />
+  <text x="300" y="124" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+</svg>

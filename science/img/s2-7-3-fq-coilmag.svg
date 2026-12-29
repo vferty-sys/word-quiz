@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐르는 코일의 오른쪽에 실로 매단 막대자석</title>
+  <path d="M78 70 L85.5 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M93.5 70 L101 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M109 70 L116.5 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M124.5 70 L132 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M140 70 L147.5 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M155.5 70 L163 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M171 70 L178.5 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M186.5 70 L194 130" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M70 130 C66 110 72 86 78 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M85.5 130 C81.5 110 87.5 86 93.5 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M101 130 C97 110 103 86 109 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M116.5 130 C112.5 110 118.5 86 124.5 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M132 130 C128 110 134 86 140 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M147.5 130 C143.5 110 149.5 86 155.5 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M163 130 C159 110 165 86 171 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M178.5 130 C174.5 110 180.5 86 186.5 70" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M85.5 109 L80.5 95 L93.5 95 Z" fill="#7a1f12"/>
+  <path d="M116.5 109 L111.5 95 L124.5 95 Z" fill="#7a1f12"/>
+  <path d="M147.5 109 L142.5 95 L155.5 95 Z" fill="#7a1f12"/>
+  <path d="M178.5 109 L173.5 95 L186.5 95 Z" fill="#7a1f12"/>
+  <path d="M70 130 V190 H194 V130" fill="none" stroke="#444" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="127" y="186" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M137 173 L137 207" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M127 181 L127 199" stroke="#222" stroke-width="5" fill="none" />
+  <text x="150" y="182" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="113" y="182" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <text x="132" y="58" font-size="15" fill="#222" font-weight="700" text-anchor="middle">코일</text>
+  <path d="M250 22 L450 22" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M350 22 L300 84" stroke="#777" stroke-width="1.4" fill="none" />
+  <path d="M350 22 L400 84" stroke="#777" stroke-width="1.4" fill="none" />
+  <rect x="270" y="84" width="80" height="32" rx="0" fill="#e27268" stroke="#555" stroke-width="1.6"/>
+  <rect x="350" y="84" width="80" height="32" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.6"/>
+  <text x="290.8" y="107" font-size="19" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <text x="409.2" y="107" font-size="19" fill="#222" font-weight="700" text-anchor="middle">S</text>
+</svg>

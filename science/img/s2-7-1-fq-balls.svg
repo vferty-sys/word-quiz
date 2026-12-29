@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>실에 매단 금속 공 A, B, C를 둘씩 가까이 한 모습</title>
+  <path d="M24 24 L140 24" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M68 24 L44 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="44" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="44" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M96 24 L120 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="120" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="120" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M182 24 L298 24" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M194 24 L218 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="218" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="218" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M286 24 L262 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="262" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="262" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <path d="M340 24 L456 24" stroke="#777" stroke-width="4" fill="none" />
+  <path d="M352 24 L376 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="376" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="376" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M444 24 L420 112" stroke="#777" stroke-width="1.6" fill="none" />
+  <circle cx="420" cy="126" r="18" fill="#d5dbe3" stroke="#556" stroke-width="1.6"/>
+  <text x="420" y="132" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="82" y="170" font-size="16" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="240" y="170" font-size="16" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="398" y="170" font-size="16" fill="#222" font-weight="700" text-anchor="middle">(다)</text>
+</svg>

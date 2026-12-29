@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 물체를 문지르기 전과 뒤의 전하의 수 표</title>
+  <rect x="14" y="8" width="452" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M14 8 L466 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 42 L466 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 76 L466 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 110 L466 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M14 8 L14 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M66 8 L66 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M166 8 L166 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M266 8 L266 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M366 8 L366 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M466 8 L466 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물체</text>
+  <text x="116" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전 (+)전하</text>
+  <text x="216" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전 (−)전하</text>
+  <text x="316" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">뒤 (+)전하</text>
+  <text x="416" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">뒤 (−)전하</text>
+  <text x="40" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="116" y="64.4" font-size="15" fill="#222" text-anchor="middle">8개</text>
+  <text x="216" y="64.4" font-size="15" fill="#222" text-anchor="middle">8개</text>
+  <text x="316" y="64.4" font-size="15" fill="#222" text-anchor="middle">8개</text>
+  <text x="416" y="64.4" font-size="15" fill="#222" text-anchor="middle">5개</text>
+  <text x="40" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="116" y="98.4" font-size="15" fill="#222" text-anchor="middle">6개</text>
+  <text x="216" y="98.4" font-size="15" fill="#222" text-anchor="middle">6개</text>
+  <text x="316" y="98.4" font-size="15" fill="#222" text-anchor="middle">6개</text>
+  <text x="416" y="98.4" font-size="15" fill="#222" text-anchor="middle">㉠</text>
+</svg>

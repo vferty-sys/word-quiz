@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 206" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류가 흐르는 코일 A와 B를 나란히 놓은 모습</title>
+  <path d="M68 48 L75.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M83.5 48 L91 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M99 48 L106.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M114.5 48 L122 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M130 48 L137.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M145.5 48 L153 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M161 48 L168.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M176.5 48 L184 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M60 108 C56 88 62 64 68 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M75.5 108 C71.5 88 77.5 64 83.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M91 108 C87 88 93 64 99 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M106.5 108 C102.5 88 108.5 64 114.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M122 108 C118 88 124 64 130 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M137.5 108 C133.5 88 139.5 64 145.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M153 108 C149 88 155 64 161 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M168.5 108 C164.5 88 170.5 64 176.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M77.5 69 L69.5 83 L82.5 83 Z" fill="#7a1f12"/>
+  <path d="M108.5 69 L100.5 83 L113.5 83 Z" fill="#7a1f12"/>
+  <path d="M139.5 69 L131.5 83 L144.5 83 Z" fill="#7a1f12"/>
+  <path d="M170.5 69 L162.5 83 L175.5 83 Z" fill="#7a1f12"/>
+  <path d="M60 108 V176 H184 V108" fill="none" stroke="#444" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="117" y="172" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M117 159 L117 193" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M127 167 L127 185" stroke="#222" stroke-width="5" fill="none" />
+  <text x="104" y="168" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="141" y="168" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <path d="M304 48 L311.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M319.5 48 L327 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M335 48 L342.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M350.5 48 L358 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M366 48 L373.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M381.5 48 L389 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M397 48 L404.5 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M412.5 48 L420 108" fill="none" stroke="#e3b98f" stroke-width="3.4" />
+  <path d="M296 108 C292 88 298 64 304 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M311.5 108 C307.5 88 313.5 64 319.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M327 108 C323 88 329 64 335 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M342.5 108 C338.5 88 344.5 64 350.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M358 108 C354 88 360 64 366 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M373.5 108 C369.5 88 375.5 64 381.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M389 108 C385 88 391 64 397 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M404.5 108 C400.5 88 406.5 64 412.5 48" fill="none" stroke="#c9772e" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M311.5 87 L306.5 73 L319.5 73 Z" fill="#7a1f12"/>
+  <path d="M342.5 87 L337.5 73 L350.5 73 Z" fill="#7a1f12"/>
+  <path d="M373.5 87 L368.5 73 L381.5 73 Z" fill="#7a1f12"/>
+  <path d="M404.5 87 L399.5 73 L412.5 73 Z" fill="#7a1f12"/>
+  <path d="M296 108 V176 H420 V108" fill="none" stroke="#444" stroke-width="2.6" stroke-linejoin="round"/>
+  <rect x="353" y="172" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M363 159 L363 193" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M353 167 L353 185" stroke="#222" stroke-width="5" fill="none" />
+  <text x="376" y="168" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="339" y="168" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <text x="122" y="26" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">코일 A</text>
+  <text x="358" y="26" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">코일 B</text>
+</svg>

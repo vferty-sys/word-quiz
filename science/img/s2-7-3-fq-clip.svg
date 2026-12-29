@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류의 세기에 따라 두 전자석에 붙은 클립의 수</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M167.059 190 V40"/><path d="M264.118 190 V40"/><path d="M361.176 190 V40"/><path d="M70 145 H400"/><path d="M70 100 H400"/><path d="M70 55 H400"/></g>
+  <path d="M70 190 H414 M70 190 V30" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="167.059" y="207" font-size="12" fill="#333" text-anchor="middle">1</text>
+  <text x="264.118" y="207" font-size="12" fill="#333" text-anchor="middle">2</text>
+  <text x="361.176" y="207" font-size="12" fill="#333" text-anchor="middle">3</text>
+  <text x="62" y="194" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="62" y="149" font-size="12" fill="#333" text-anchor="end">6</text>
+  <text x="62" y="104" font-size="12" fill="#333" text-anchor="end">12</text>
+  <text x="62" y="59" font-size="12" fill="#333" text-anchor="end">18</text>
+  <text x="414" y="226" font-size="13" fill="#333" text-anchor="end">전류(A)</text>
+  <text x="8" y="24" font-size="13" fill="#333">붙은 클립의 수(개)</text>
+  <path d="M70.0 190.0 L361.2 55.0" fill="none" stroke="#c23b25" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="167.059" cy="145" r="4.5" fill="#c23b25"/>
+  <circle cx="264.118" cy="100" r="4.5" fill="#c23b25"/>
+  <circle cx="361.176" cy="55" r="4.5" fill="#c23b25"/>
+  <text x="373.176" y="61" font-size="18" fill="#c23b25" font-weight="700">㉠</text>
+  <path d="M70.0 190.0 L361.2 122.5" fill="none" stroke="#2557c2" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="167.059" cy="167.5" r="4.5" fill="#2557c2"/>
+  <circle cx="264.118" cy="145" r="4.5" fill="#2557c2"/>
+  <circle cx="361.176" cy="122.5" r="4.5" fill="#2557c2"/>
+  <text x="373.176" y="128.5" font-size="18" fill="#2557c2" font-weight="700">㉡</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 182" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전기 자동차의 에너지 전환</title>
+  <rect x="14" y="60" width="88" height="62" rx="8" fill="#eef4ff" stroke="#555" stroke-width="1.6"/>
+  <text x="58" y="96" font-size="15" fill="#222" font-weight="700" text-anchor="middle">충전기</text>
+  <rect x="192" y="60" width="96" height="62" rx="8" fill="#eaf6ee" stroke="#555" stroke-width="1.6"/>
+  <text x="240" y="96" font-size="15" fill="#222" font-weight="700" text-anchor="middle">배터리</text>
+  <rect x="378" y="60" width="88" height="62" rx="8" fill="#fff3e6" stroke="#555" stroke-width="1.6"/>
+  <text x="422" y="96" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전동기</text>
+  <path d="M106 91 L179 91" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M188.0 91.0 L179.0 96.4 L179.0 85.6 Z" fill="#c23b25"/>
+  <path d="M292 91 L365 91" stroke="#c23b25" stroke-width="3" fill="none" /><path d="M374.0 91.0 L365.0 96.4 L365.0 85.6 Z" fill="#c23b25"/>
+  <text x="147" y="74" font-size="13.5" fill="#c23b25" font-weight="700" text-anchor="middle">전기 에너지</text>
+  <text x="333" y="74" font-size="13.5" fill="#c23b25" font-weight="700" text-anchor="middle">전기 에너지</text>
+  <path d="M240 126 L240 141" stroke="#555" stroke-width="2.4" fill="none" /><path d="M240.0 150.0 L234.6 141.0 L245.4 141.0 Z" fill="#555"/>
+  <path d="M422 126 L422 141" stroke="#555" stroke-width="2.4" fill="none" /><path d="M422.0 150.0 L416.6 141.0 L427.4 141.0 Z" fill="#555"/>
+  <text x="240" y="170" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">㉠ 에너지로 저장</text>
+  <text x="396" y="170" font-size="13.5" fill="#b4500a" font-weight="700" text-anchor="middle">㉡ 에너지로 바퀴를 돌림</text>
+  <text x="147" y="40" font-size="14" fill="#222" font-weight="700" text-anchor="middle">충전할 때</text>
+  <text x="333" y="40" font-size="14" fill="#222" font-weight="700" text-anchor="middle">달릴 때</text>
+</svg>

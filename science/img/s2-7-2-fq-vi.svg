@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>가로축이 전류이고 세로축이 전압인 그래프</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M334 190 V40"/><path d="M70 147.143 H400"/><path d="M70 61.4286 H400"/></g>
+  <path d="M70 190 H414 M70 190 V30" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="202" y="207" font-size="12" fill="#333" text-anchor="middle">0.1</text>
+  <text x="334" y="207" font-size="12" fill="#333" text-anchor="middle">0.2</text>
+  <text x="62" y="194" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="62" y="151.143" font-size="12" fill="#333" text-anchor="end">2</text>
+  <text x="62" y="65.4286" font-size="12" fill="#333" text-anchor="end">6</text>
+  <text x="414" y="226" font-size="13" fill="#333" text-anchor="end">전류(A)</text>
+  <text x="8" y="24" font-size="13" fill="#333">전압(V)</text>
+  <path d="M70.0 190.0 L334.0 61.4" fill="none" stroke="#c23b25" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="334" cy="61.4286" r="4.5" fill="#c23b25"/>
+  <text x="346" y="67.4286" font-size="17" fill="#c23b25" font-weight="700">A</text>
+  <path d="M70.0 190.0 L334.0 147.1" fill="none" stroke="#2557c2" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="334" cy="147.143" r="4.5" fill="#2557c2"/>
+  <text x="346" y="153.143" font-size="17" fill="#2557c2" font-weight="700">B</text>
+</svg>

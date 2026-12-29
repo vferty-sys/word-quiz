@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전동기의 조건에 따라 1초 동안 도는 횟수 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M90 8 L90 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M210 8 L210 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 8 L320 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="55" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전동기</text>
+  <text x="150" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전지의 전압</text>
+  <text x="265" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">자석</text>
+  <text x="390" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">1초에 도는 횟수</text>
+  <text x="55" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="150" y="64.4" font-size="15" fill="#222" text-anchor="middle">1.5 V</text>
+  <text x="265" y="64.4" font-size="15" fill="#222" text-anchor="middle">약한 자석</text>
+  <text x="390" y="64.4" font-size="15" fill="#222" text-anchor="middle">8번</text>
+  <text x="55" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="150" y="98.4" font-size="15" fill="#222" text-anchor="middle">3 V</text>
+  <text x="265" y="98.4" font-size="15" fill="#222" text-anchor="middle">약한 자석</text>
+  <text x="390" y="98.4" font-size="15" fill="#222" text-anchor="middle">17번</text>
+  <text x="55" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="150" y="132.4" font-size="15" fill="#222" text-anchor="middle">3 V</text>
+  <text x="265" y="132.4" font-size="15" fill="#222" text-anchor="middle">센 자석</text>
+  <text x="390" y="132.4" font-size="15" fill="#222" text-anchor="middle">29번</text>
+</svg>

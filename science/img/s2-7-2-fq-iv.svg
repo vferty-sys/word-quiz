@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 232" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>저항 A, B, C에 걸린 전압과 흐른 전류의 그래프</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M334 190 V40"/><path d="M70 160 H400"/><path d="M70 130 H400"/><path d="M70 70 H400"/></g>
+  <path d="M70 190 H414 M70 190 V30" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="136" y="207" font-size="12" fill="#333" text-anchor="middle">1</text>
+  <text x="202" y="207" font-size="12" fill="#333" text-anchor="middle">2</text>
+  <text x="268" y="207" font-size="12" fill="#333" text-anchor="middle">3</text>
+  <text x="334" y="207" font-size="12" fill="#333" text-anchor="middle">4</text>
+  <text x="62" y="194" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="62" y="164" font-size="12" fill="#333" text-anchor="end">0.2</text>
+  <text x="62" y="134" font-size="12" fill="#333" text-anchor="end">0.4</text>
+  <text x="62" y="74" font-size="12" fill="#333" text-anchor="end">0.8</text>
+  <text x="414" y="226" font-size="13" fill="#333" text-anchor="end">전압(V)</text>
+  <text x="8" y="24" font-size="13" fill="#333">전류(A)</text>
+  <path d="M70.0 190.0 L334.0 70.0" fill="none" stroke="#c23b25" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="334" cy="70" r="4.5" fill="#c23b25"/>
+  <text x="346" y="76" font-size="17" fill="#c23b25" font-weight="700">A</text>
+  <path d="M70.0 190.0 L334.0 130.0" fill="none" stroke="#2557c2" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="334" cy="130" r="4.5" fill="#2557c2"/>
+  <text x="346" y="136" font-size="17" fill="#2557c2" font-weight="700">B</text>
+  <path d="M70.0 190.0 L334.0 160.0" fill="none" stroke="#2f8a4c" stroke-width="3.2" stroke-linejoin="round" />
+  <circle cx="334" cy="160" r="4.5" fill="#2f8a4c"/>
+  <text x="346" y="166" font-size="17" fill="#2f8a4c" font-weight="700">C</text>
+</svg>

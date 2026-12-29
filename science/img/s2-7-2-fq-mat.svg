@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>크기가 같은 세 막대에 같은 전압을 걸었을 때 흐른 전류 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 110 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 144 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M240 8 L240 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="145" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">막대</text>
+  <text x="335" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">흐른 전류(A)</text>
+  <text x="145" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="335" y="64.4" font-size="15" fill="#222" text-anchor="middle">2.4</text>
+  <text x="145" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="335" y="98.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="145" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="335" y="132.4" font-size="15" fill="#222" text-anchor="middle">0.002</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 222" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>위쪽 N극과 아래쪽 S극 사이의 도선이 오른쪽으로 힘을 받는 모습</title>
+  <path d="M180 176 l62 -38 h120 l-62 38 Z" fill="#7aa2e0" stroke="#555" stroke-width="1.5" />
+  <path d="M300 176 l62 -38 v34 l-62 38 Z" fill="#7aa2e0" stroke="#555" stroke-width="1.5" />
+  <rect x="180" y="176" width="120" height="34" rx="0" fill="#7aa2e0" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="200" font-size="19" fill="#222" font-weight="700" text-anchor="middle">S</text>
+  <path d="M205.9 148.9 L336.1 69.1" fill="none" stroke="#7a4a2a" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205.9 148.9 L336.1 69.1" fill="none" stroke="#e0a878" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 50 l62 -38 h120 l-62 38 Z" fill="#e27268" stroke="#555" stroke-width="1.5" />
+  <path d="M300 50 l62 -38 v34 l-62 38 Z" fill="#e27268" stroke="#555" stroke-width="1.5" />
+  <rect x="180" y="50" width="120" height="34" rx="0" fill="#e27268" stroke="#555" stroke-width="1.5"/>
+  <text x="240" y="74" font-size="19" fill="#222" font-weight="700" text-anchor="middle">N</text>
+  <path d="M256 132 L359 132" stroke="#7a1f9a" stroke-width="5" fill="none" /><path d="M372.0 132.0 L359.0 139.8 L359.0 124.2 Z" fill="#7a1f9a"/>
+  <text x="380" y="138" font-size="16" fill="#7a1f9a" font-weight="700">힘</text>
+  <text x="198.9" y="156.9" font-size="14" fill="#222" font-weight="700" text-anchor="end">앞</text>
+  <text x="345.1" y="85.1" font-size="14" fill="#222" font-weight="700">뒤</text>
+</svg>

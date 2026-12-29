@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 88" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>습도에 따라 풍선에 붙은 종이 조각의 수 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M250 8 L250 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M370 8 L370 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="150" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">방 안의 습도(%)</text>
+  <text x="280" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="340" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">50</text>
+  <text x="400" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">80</text>
+  <text x="150" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">붙은 종이 조각의 수(개)</text>
+  <text x="280" y="64.4" font-size="15" fill="#222" text-anchor="middle">24</text>
+  <text x="340" y="64.4" font-size="15" fill="#222" text-anchor="middle">11</text>
+  <text x="400" y="64.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+</svg>

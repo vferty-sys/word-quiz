@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 306" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전류계와 전압계를 서로 다르게 연결한 네 회로</title>
+  <path d="M34 62 H214 V128 H34 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="119" y="124" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M119 111 L119 145" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M129 119 L129 137" stroke="#222" stroke-width="5" fill="none" />
+  <text x="106" y="120" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="143" y="120" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="124" cy="62" r="13" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M114.9 52.9 L133.1 71.1 M133.1 52.9 L114.9 71.1" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M84 62 V18 H164 V62" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="84" cy="62" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="164" cy="62" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="124" cy="18" r="13" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <text x="124" y="24" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="214" cy="95" r="13" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <text x="214" y="101" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">V</text>
+  <text x="24" y="26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <path d="M274 62 H454 V128 H274 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="359" y="124" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M359 111 L359 145" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M369 119 L369 137" stroke="#222" stroke-width="5" fill="none" />
+  <text x="346" y="120" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="383" y="120" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="364" cy="62" r="13" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M354.9 52.9 L373.1 71.1 M373.1 52.9 L354.9 71.1" fill="none" stroke="#444" stroke-width="1.6" />
+  <circle cx="454" cy="95" r="13" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <text x="454" y="101" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="274" cy="95" r="13" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <text x="274" y="101" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">V</text>
+  <text x="264" y="26" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <path d="M34 214 H214 V280 H34 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="119" y="276" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M119 263 L119 297" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M129 271 L129 289" stroke="#222" stroke-width="5" fill="none" />
+  <text x="106" y="272" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="143" y="272" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="124" cy="214" r="13" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M114.9 204.9 L133.1 223.1 M133.1 204.9 L114.9 223.1" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M84 214 V170 H164 V214" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="84" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="164" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="124" cy="170" r="13" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <text x="124" y="176" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">V</text>
+  <path d="M84 214 V244 H164 V214" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="84" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="164" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="124" cy="244" r="13" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <text x="124" y="250" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <text x="24" y="178" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <path d="M274 214 H454 V280 H274 Z" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="359" y="276" width="10" height="8" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M359 263 L359 297" stroke="#222" stroke-width="2.4" fill="none" />
+  <path d="M369 271 L369 289" stroke="#222" stroke-width="5" fill="none" />
+  <text x="346" y="272" font-size="17" fill="#c23b25" font-weight="700" text-anchor="middle">+</text>
+  <text x="383" y="272" font-size="17" fill="#2557c2" font-weight="700" text-anchor="middle">−</text>
+  <circle cx="364" cy="214" r="13" fill="#ffe680" stroke="#444" stroke-width="1.8"/>
+  <path d="M354.9 204.9 L373.1 223.1 M373.1 204.9 L354.9 223.1" fill="none" stroke="#444" stroke-width="1.6" />
+  <path d="M324 214 V170 H404 V214" fill="none" stroke="#444" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="324" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="404" cy="214" r="3" fill="#444" stroke="none" stroke-width="0"/>
+  <circle cx="364" cy="170" r="13" fill="#fff" stroke="#2557c2" stroke-width="2"/>
+  <text x="364" y="176" font-size="16" fill="#2557c2" font-weight="700" text-anchor="middle">V</text>
+  <circle cx="454" cy="247" r="13" fill="#fff" stroke="#c23b25" stroke-width="2"/>
+  <text x="454" y="253" font-size="16" fill="#c23b25" font-weight="700" text-anchor="middle">A</text>
+  <text x="264" y="178" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <path d="M240 8 L240 298" stroke="#ddd" stroke-width="1.2" fill="none" />
+  <path d="M8 152 L472 152" stroke="#ddd" stroke-width="1.2" fill="none" />
+</svg>

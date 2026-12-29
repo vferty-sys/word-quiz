@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 전기 기구의 소비 전력과 하루에 쓰는 시간 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 110 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 144 L440 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M160 8 L160 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M300 8 L300 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전기 기구</text>
+  <text x="230" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소비 전력</text>
+  <text x="370" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">하루에 쓰는 시간</text>
+  <text x="100" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="230" y="64.4" font-size="15" fill="#222" text-anchor="middle">1000 W</text>
+  <text x="370" y="64.4" font-size="15" fill="#222" text-anchor="middle">10분</text>
+  <text x="100" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="230" y="98.4" font-size="15" fill="#222" text-anchor="middle">50 W</text>
+  <text x="370" y="98.4" font-size="15" fill="#222" text-anchor="middle">4시간</text>
+  <text x="100" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="230" y="132.4" font-size="15" fill="#222" text-anchor="middle">200 W</text>
+  <text x="370" y="132.4" font-size="15" fill="#222" text-anchor="middle">30분</text>
+</svg>
