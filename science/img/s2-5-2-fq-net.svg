@@ -10,11 +10,16 @@
   <text x="84" y="119" font-size="14" fill="#333" text-anchor="end">3</text>
   <text x="84" y="155" font-size="14" fill="#333" text-anchor="end">0</text>
   <text x="84" y="191" font-size="14" fill="#333" text-anchor="end">3</text>
-  <text x="168" y="169" font-size="13" fill="#222" text-anchor="middle">1000</text>
-  <text x="212" y="169" font-size="13" fill="#222" text-anchor="middle">2000</text>
-  <text x="272" y="169" font-size="13" fill="#222" text-anchor="middle">3000</text>
-  <text x="332" y="169" font-size="13" fill="#222" text-anchor="middle">4000</text>
-  <text x="392" y="169" font-size="13" fill="#222" text-anchor="middle">5000</text>
+  <path d="M152 150 L152 156" stroke="#333" stroke-width="2" fill="none" />
+  <path d="M212 150 L212 156" stroke="#333" stroke-width="2" fill="none" />
+  <path d="M272 150 L272 156" stroke="#333" stroke-width="2" fill="none" />
+  <path d="M332 150 L332 156" stroke="#333" stroke-width="2" fill="none" />
+  <path d="M392 150 L392 156" stroke="#333" stroke-width="2" fill="none" />
+  <text x="152" y="175" font-size="13" fill="#222" text-anchor="middle">1000</text>
+  <text x="212" y="175" font-size="13" fill="#222" text-anchor="middle">2000</text>
+  <text x="272" y="175" font-size="13" fill="#222" text-anchor="middle">3000</text>
+  <text x="332" y="175" font-size="13" fill="#222" text-anchor="middle">4000</text>
+  <text x="392" y="175" font-size="13" fill="#222" text-anchor="middle">5000</text>
   <text x="16" y="83" font-size="15" fill="#2557c2" font-weight="700">흡수</text>
   <text x="16" y="191" font-size="15" fill="#c23b25" font-weight="700">방출</text>
   <text x="406" y="142" font-size="14" fill="#333" font-weight="700">빛의 세기</text>
