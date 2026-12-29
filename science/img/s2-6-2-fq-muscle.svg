@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
   <title>근육을 지나는 혈액 100 mL에 든 산소의 양 표</title>
-  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
-  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M20 8 L20 110" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M110 8 L110 110" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M285 8 L285 110" stroke="#888" stroke-width="1.2" fill="none" />
-  <path d="M460 8 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
-  <text x="65" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle"></text>
-  <text x="197.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">근육으로 들어가는 혈액</text>
-  <text x="372.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">근육에서 나오는 혈액</text>
-  <text x="65" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">쉴 때</text>
-  <text x="197.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">20 mL</text>
-  <text x="372.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">15 mL</text>
-  <text x="65" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">달릴 때</text>
-  <text x="197.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">20 mL</text>
-  <text x="372.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">5 mL</text>
+  <rect x="8" y="8" width="464" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M8 8 L472 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M8 42 L472 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M8 76 L472 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M8 110 L472 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M8 8 L8 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M152 8 L152 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M312 8 L312 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M472 8 L472 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈액 100 mL 속 산소</text>
+  <text x="232" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">근육으로 들어가는 혈액</text>
+  <text x="392" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">근육에서 나오는 혈액</text>
+  <text x="80" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">쉴 때</text>
+  <text x="232" y="64.4" font-size="15" fill="#222" text-anchor="middle">20 mL</text>
+  <text x="392" y="64.4" font-size="15" fill="#222" text-anchor="middle">15 mL</text>
+  <text x="80" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">달릴 때</text>
+  <text x="232" y="98.4" font-size="15" fill="#222" text-anchor="middle">20 mL</text>
+  <text x="392" y="98.4" font-size="15" fill="#222" text-anchor="middle">5 mL</text>
 </svg>
