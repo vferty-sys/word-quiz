@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 192" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>고무 펌프와 밸브 두 개로 만든 심장 모형</title>
+  <rect x="17.5" y="121.2" width="89" height="57.8" rx="4" fill="#f2a9a2" stroke="none" stroke-width="0"/>
+  <path d="M16 96 V174 Q16 180 22 180 H102 Q108 180 108 174 V96" fill="none" stroke="#555" stroke-width="2" />
+  <rect x="373.5" y="121.2" width="89" height="57.8" rx="4" fill="#f2a9a2" stroke="none" stroke-width="0"/>
+  <path d="M372 96 V174 Q372 180 378 180 H458 Q464 180 464 174 V96" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M62 160 V52 Q62 40 74 40 H176" fill="none" stroke="#7a4a3a" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 160 V52 Q62 40 74 40 H176" fill="none" stroke="#f2c4bf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M304 40 H406 Q418 40 418 52 V112" fill="none" stroke="#7a4a3a" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M304 40 H406 Q418 40 418 52 V112" fill="none" stroke="#f2c4bf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="240" cy="40" rx="66" ry="30" fill="#e0584e" stroke="#8a2f28" stroke-width="2"/>
+  <text x="240" y="46" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">고무 펌프</text>
+  <circle cx="142" cy="40" r="15" fill="#fff" stroke="#555" stroke-width="2"/>
+  <path d="M136 31 L150 40 L136 49 Z" fill="#555" stroke="none" stroke-width="0" />
+  <text x="142" y="76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">밸브</text>
+  <path d="M142 57 L142 63" stroke="#666" stroke-width="1.2" fill="none" />
+  <circle cx="336" cy="40" r="15" fill="#fff" stroke="#555" stroke-width="2"/>
+  <path d="M330 31 L344 40 L330 49 Z" fill="#555" stroke="none" stroke-width="0" />
+  <text x="336" y="76" font-size="15" fill="#222" font-weight="700" text-anchor="middle">밸브</text>
+  <path d="M336 57 L336 63" stroke="#666" stroke-width="1.2" fill="none" />
+  <path d="M206 108 L265 108" stroke="#555" stroke-width="3" fill="none" /><path d="M274.0 108.0 L265.0 113.4 L265.0 102.6 Z" fill="#555"/>
+  <text x="240" y="130" font-size="14" fill="#222" text-anchor="middle">물이 흐르는 방향</text>
+  <text x="240" y="176" font-size="14" fill="#222" text-anchor="middle">밸브는 화살표 쪽으로만 열린다</text>
+</svg>

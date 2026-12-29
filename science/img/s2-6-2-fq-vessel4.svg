@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>심장과 이어진 네 혈관의 특징 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 110 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 144 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 178 L430 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M130 8 L130 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="90" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈관</text>
+  <text x="220" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈액이 흐르는 방향</text>
+  <text x="370" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈액의 산소</text>
+  <text x="90" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="220" y="64.4" font-size="15" fill="#222" text-anchor="middle">심장에서 나간다</text>
+  <text x="370" y="64.4" font-size="15" fill="#222" text-anchor="middle">많다</text>
+  <text x="90" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="220" y="98.4" font-size="15" fill="#222" text-anchor="middle">심장에서 나간다</text>
+  <text x="370" y="98.4" font-size="15" fill="#222" text-anchor="middle">적다</text>
+  <text x="90" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="220" y="132.4" font-size="15" fill="#222" text-anchor="middle">심장으로 들어온다</text>
+  <text x="370" y="132.4" font-size="15" fill="#222" text-anchor="middle">많다</text>
+  <text x="90" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="220" y="166.4" font-size="15" fill="#222" text-anchor="middle">심장으로 들어온다</text>
+  <text x="370" y="166.4" font-size="15" fill="#222" text-anchor="middle">적다</text>
+</svg>

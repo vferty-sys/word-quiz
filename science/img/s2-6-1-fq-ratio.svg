@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>먹은 영양소와 몸을 이루는 성분의 비율 표</title>
+  <rect x="15" y="8" width="450" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M15 8 L465 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 42 L465 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 76 L465 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 110 L465 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 8 L15 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M225 8 L225 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M305 8 L305 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M385 8 L385 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M465 8 L465 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="120" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물을 뺀 나머지의 비율(%)</text>
+  <text x="265" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">탄수화물</text>
+  <text x="345" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">단백질</text>
+  <text x="425" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지방</text>
+  <text x="120" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">하루에 먹은 영양소</text>
+  <text x="265" y="64.4" font-size="15" fill="#222" text-anchor="middle">66</text>
+  <text x="345" y="64.4" font-size="15" fill="#222" text-anchor="middle">18</text>
+  <text x="425" y="64.4" font-size="15" fill="#222" text-anchor="middle">14</text>
+  <text x="120" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">몸을 이루는 성분</text>
+  <text x="265" y="98.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+  <text x="345" y="98.4" font-size="15" fill="#222" text-anchor="middle">47</text>
+  <text x="425" y="98.4" font-size="15" fill="#222" text-anchor="middle">38</text>
+</svg>

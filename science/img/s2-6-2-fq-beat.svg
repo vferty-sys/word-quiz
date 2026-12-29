@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>심장이 뛰는 세 단계의 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M140 8 L140 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M210 8 L210 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M340 8 L340 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="29.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">단계</text>
+  <text x="105" y="29.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">심방</text>
+  <text x="175" y="29.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">심실</text>
+  <text x="275" y="29.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">심방과 심실 사이 판막</text>
+  <text x="405" y="29.68" font-size="12" fill="#222" font-weight="700" text-anchor="middle">심실과 동맥 사이 판막</text>
+  <text x="40" y="63.68" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="105" y="63.68" font-size="13" fill="#222" text-anchor="middle">이완</text>
+  <text x="175" y="63.68" font-size="13" fill="#222" text-anchor="middle">이완</text>
+  <text x="275" y="63.68" font-size="13" fill="#222" text-anchor="middle">열림</text>
+  <text x="405" y="63.68" font-size="13" fill="#222" text-anchor="middle">닫힘</text>
+  <text x="40" y="97.68" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="105" y="97.68" font-size="13" fill="#222" text-anchor="middle">수축</text>
+  <text x="175" y="97.68" font-size="13" fill="#222" text-anchor="middle">이완</text>
+  <text x="275" y="97.68" font-size="13" fill="#222" text-anchor="middle">열림</text>
+  <text x="405" y="97.68" font-size="13" fill="#222" text-anchor="middle">닫힘</text>
+  <text x="40" y="131.68" font-size="13" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="105" y="131.68" font-size="13" fill="#222" text-anchor="middle">이완</text>
+  <text x="175" y="131.68" font-size="13" fill="#222" text-anchor="middle">수축</text>
+  <text x="275" y="131.68" font-size="13" fill="#222" text-anchor="middle">㉠</text>
+  <text x="405" y="131.68" font-size="13" fill="#222" text-anchor="middle">㉡</text>
+</svg>

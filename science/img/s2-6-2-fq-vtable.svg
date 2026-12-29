@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 혈관의 벽 두께와 판막을 비교한 표</title>
+  <rect x="60" y="8" width="360" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M60 8 L420 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 42 L420 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 76 L420 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 110 L420 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 144 L420 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 8 L60 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M150 8 L150 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M290 8 L290 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M420 8 L420 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="105" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈관</text>
+  <text x="220" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">벽의 두께(mm)</text>
+  <text x="355" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">판막</text>
+  <text x="105" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="220" y="64.4" font-size="15" fill="#222" text-anchor="middle">1.0</text>
+  <text x="355" y="64.4" font-size="15" fill="#222" text-anchor="middle">없음</text>
+  <text x="105" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="220" y="98.4" font-size="15" fill="#222" text-anchor="middle">0.5</text>
+  <text x="355" y="98.4" font-size="15" fill="#222" text-anchor="middle">있음</text>
+  <text x="105" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="220" y="132.4" font-size="15" fill="#222" text-anchor="middle">0.001</text>
+  <text x="355" y="132.4" font-size="15" fill="#222" text-anchor="middle">없음</text>
+</svg>

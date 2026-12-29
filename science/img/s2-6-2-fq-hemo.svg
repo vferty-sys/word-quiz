@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>산소와 붙어 있는 헤모글로빈의 비율 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M250 8 L250 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="135" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈액을 뽑은 곳</text>
+  <text x="355" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">산소와 붙은 헤모글로빈(%)</text>
+  <text x="135" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가) 폐를 막 지난 혈액</text>
+  <text x="355" y="64.4" font-size="15" fill="#222" text-anchor="middle">98</text>
+  <text x="135" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나) 온몸을 막 지난 혈액</text>
+  <text x="355" y="98.4" font-size="15" fill="#222" text-anchor="middle">72</text>
+</svg>

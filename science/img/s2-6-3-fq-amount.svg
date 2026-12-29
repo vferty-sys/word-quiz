@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>하루 동안 여과된 양과 오줌으로 나간 양 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 110 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 144 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M140 8 L140 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M285 8 L285 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="95" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물질</text>
+  <text x="212.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">여과된 양</text>
+  <text x="357.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">오줌으로 나간 양</text>
+  <text x="95" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">물</text>
+  <text x="212.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">180 L</text>
+  <text x="357.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">1.5 L</text>
+  <text x="95" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">포도당</text>
+  <text x="212.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">160 g</text>
+  <text x="357.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">0 g</text>
+  <text x="95" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">요소</text>
+  <text x="212.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">54 g</text>
+  <text x="357.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">30 g</text>
+</svg>

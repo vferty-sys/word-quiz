@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 192" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>팔의 정맥을 누르고 심장 쪽으로 쓸어 올린 뒤의 모습</title>
+  <path d="M20 62 C100 52 200 44 300 40 C360 38 420 34 462 30 L462 168 C420 170 360 166 300 160 C200 150 100 140 20 132 Z" fill="#fbe3d3" stroke="#c79a80" stroke-width="2" />
+  <path d="M30 98 C80 96 110 96 150 96" fill="none" stroke="#4a78c8" stroke-width="9" />
+  <path d="M150 96 C200 95 240 95 292 95" fill="none" stroke="#c8d3ea" stroke-width="5" />
+  <path d="M292 95 C340 94 400 94 456 92" fill="none" stroke="#4a78c8" stroke-width="9" />
+  <ellipse cx="292" cy="95" rx="12" ry="9" fill="#4a78c8" stroke="none" stroke-width="0"/>
+  <path d="M140 100 C132 124 128 150 132 180 L168 180 C168 150 166 124 158 100 A10 10 0 0 0 140 100 Z" fill="#f3cdb6" stroke="#b07d62" stroke-width="1.8" />
+  <path d="M143 103 A7 7 0 0 1 156 103 L154 112 H145 Z" fill="#fff1ea" stroke="#c79a80" stroke-width="1" />
+  <text x="176" y="178" font-size="14" fill="#222" font-weight="700">손가락으로 누름</text>
+  <text x="150" y="78" font-size="19" fill="#b4500a" font-weight="700" text-anchor="middle">P</text>
+  <text x="292" y="78" font-size="19" fill="#b4500a" font-weight="700" text-anchor="middle">Q</text>
+  <text x="222" y="118" font-size="14" fill="#222" text-anchor="middle">혈액이 없음</text>
+  <text x="56" y="122" font-size="15" fill="#222" font-weight="700" text-anchor="middle">손 쪽</text>
+  <text x="410" y="122" font-size="15" fill="#222" font-weight="700" text-anchor="middle">심장 쪽</text>
+</svg>

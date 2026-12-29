@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 세포에서 마이토콘드리아가 차지하는 비율 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="145" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">세포</text>
+  <text x="375" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">마이토콘드리아의 비율(%)</text>
+  <text x="145" y="64.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">(가) 쉬지 않고 뛰는 심장의 근육 세포</text>
+  <text x="375" y="64.22" font-size="14.5" fill="#222" text-anchor="middle">35</text>
+  <text x="145" y="98.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">(나) 팔의 근육 세포</text>
+  <text x="375" y="98.22" font-size="14.5" fill="#222" text-anchor="middle">6</text>
+  <text x="145" y="132.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">(다) 피부 겉쪽의 세포</text>
+  <text x="375" y="132.22" font-size="14.5" fill="#222" text-anchor="middle">2</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>숨을 한 번 쉬는 동안 폐 속의 압력</title>
+  <path d="M60 30 V176" fill="none" stroke="#333" stroke-width="2" />
+  <path d="M60 103 H440" fill="none" stroke="#777" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="8" y="18" font-size="13" fill="#333">폐 속의 압력</text>
+  <text x="446" y="100" font-size="13" fill="#333">바깥</text>
+  <text x="446" y="116" font-size="13" fill="#333">압력</text>
+  <text x="52" y="48" font-size="13" fill="#333" text-anchor="end">높음</text>
+  <text x="52" y="170" font-size="13" fill="#333" text-anchor="end">낮음</text>
+  <path d="M250 34 V176" fill="none" stroke="#ccc" stroke-width="1.3" />
+  <path d="M60 103 C90 103 100 160 150 160 C204 160 214 103 250 103 C286 103 296 46 346 46 C398 46 410 103 440 103" fill="none" stroke="#2557c2" stroke-width="3.4" />
+  <text x="155" y="198" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">㉠</text>
+  <text x="345" y="198" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">㉡</text>
+  <path d="M130 194 L77 194" stroke="#999" stroke-width="1.6" fill="none" /><path d="M70.0 194.0 L77.0 189.8 L77.0 198.2 Z" fill="#999"/>
+  <path d="M180 194 L235 194" stroke="#999" stroke-width="1.6" fill="none" /><path d="M242.0 194.0 L235.0 198.2 L235.0 189.8 Z" fill="#999"/>
+  <path d="M320 194 L265 194" stroke="#999" stroke-width="1.6" fill="none" /><path d="M258.0 194.0 L265.0 189.8 L265.0 198.2 Z" fill="#999"/>
+  <path d="M370 194 L429 194" stroke="#999" stroke-width="1.6" fill="none" /><path d="M436.0 194.0 L429.0 198.2 L429.0 189.8 Z" fill="#999"/>
+</svg>

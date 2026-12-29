@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>하루 동안 소화관을 지나는 물의 양 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M270 8 L270 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="145" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">하루 동안 소화관을 지나는 물</text>
+  <text x="365" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">양(mL)</text>
+  <text x="145" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">음식물과 소화액에 들어 있던 물</text>
+  <text x="365" y="64.4" font-size="15" fill="#222" text-anchor="middle">9000</text>
+  <text x="145" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">소장에서 흡수된 물</text>
+  <text x="365" y="98.4" font-size="15" fill="#222" text-anchor="middle">7800</text>
+  <text x="145" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">대장에서 흡수된 물</text>
+  <text x="365" y="132.4" font-size="15" fill="#222" text-anchor="middle">1050</text>
+</svg>

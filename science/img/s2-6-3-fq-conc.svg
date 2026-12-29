@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 128" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 기체의 농도를 네 곳에서 비교한 표</title>
+  <rect x="10" y="8" width="460" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 44 L470 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 80 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 116 L470 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M275 8 L275 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="55" y="31.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">농도(상댓값)</text>
+  <text x="135" y="31.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">폐포</text>
+  <text x="222.5" y="31.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">폐로 가는 혈액</text>
+  <text x="327.5" y="31.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">폐에서 온 혈액</text>
+  <text x="425" y="31.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">조직 세포</text>
+  <text x="55" y="67.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">기체 X</text>
+  <text x="135" y="67.22" font-size="14.5" fill="#222" text-anchor="middle">100</text>
+  <text x="222.5" y="67.22" font-size="14.5" fill="#222" text-anchor="middle">40</text>
+  <text x="327.5" y="67.22" font-size="14.5" fill="#222" text-anchor="middle">95</text>
+  <text x="425" y="67.22" font-size="14.5" fill="#222" text-anchor="middle">30</text>
+  <text x="55" y="103.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">기체 Y</text>
+  <text x="135" y="103.22" font-size="14.5" fill="#222" text-anchor="middle">40</text>
+  <text x="222.5" y="103.22" font-size="14.5" fill="#222" text-anchor="middle">46</text>
+  <text x="327.5" y="103.22" font-size="14.5" fill="#222" text-anchor="middle">40</text>
+  <text x="425" y="103.22" font-size="14.5" fill="#222" text-anchor="middle">50</text>
+</svg>

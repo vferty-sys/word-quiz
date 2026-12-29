@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>들숨과 날숨에 들어 있는 기체의 비율 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 110 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 8 L350 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="105" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">기체의 비율(%)</text>
+  <text x="215" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">질소</text>
+  <text x="305" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">산소</text>
+  <text x="395" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">이산화 탄소</text>
+  <text x="105" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">들숨</text>
+  <text x="215" y="64.4" font-size="15" fill="#222" text-anchor="middle">78</text>
+  <text x="305" y="64.4" font-size="15" fill="#222" text-anchor="middle">21</text>
+  <text x="395" y="64.4" font-size="15" fill="#222" text-anchor="middle">0.04</text>
+  <text x="105" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">날숨</text>
+  <text x="215" y="98.4" font-size="15" fill="#222" text-anchor="middle">78</text>
+  <text x="305" y="98.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="395" y="98.4" font-size="15" fill="#222" text-anchor="middle">4</text>
+</svg>

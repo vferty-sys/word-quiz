@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 영양소가 하는 일을 비교한 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 110 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 144 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 8 L110 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="70" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">영양소</text>
+  <text x="195" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">에너지원으로 쓰인다</text>
+  <text x="365" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">몸을 구성한다</text>
+  <text x="70" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="195" y="64.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="365" y="64.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="70" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="195" y="98.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="365" y="98.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="70" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="195" y="132.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="365" y="132.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+</svg>

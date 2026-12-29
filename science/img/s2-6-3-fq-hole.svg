@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>고무막을 당긴 호흡 운동 모형 두 개. 한 병에는 구멍이 있다</title>
+  <text x="120" y="16" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="350" y="16" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <path d="M104 40 H136 V54 C136 66 178 70 178 88 V168 H62 V88 C62 70 104 66 104 54 Z" fill="#eef6fc" stroke="none" stroke-width="0" />
+  <path d="M104 40 V54 C104 66 62 70 62 88 V168" fill="none" stroke="#4a7fa8" stroke-width="2.4" />
+  <path d="M136 40 V54 C136 66 178 70 178 88 V168" fill="none" stroke="#4a7fa8" stroke-width="2.4" />
+  <ellipse cx="97" cy="130" rx="21" ry="26.25" fill="#f6a9a0" stroke="#a8433a" stroke-width="1.8"/>
+  <ellipse cx="143" cy="130" rx="21" ry="26.25" fill="#f6a9a0" stroke="#a8433a" stroke-width="1.8"/>
+  <path d="M120 26 V84 M120 84 L97 98 V103.75 M120 84 L143 98 V103.75" fill="none" stroke="#666" stroke-width="5" />
+  <path d="M120 26 V84 M120 84 L97 98 V103.75 M120 84 L143 98 V103.75" fill="none" stroke="#fff" stroke-width="2.2" />
+  <rect x="102" y="34" width="36" height="12" rx="3" fill="#b98a5a" stroke="#6d4a2a" stroke-width="1.5"/>
+  <path d="M120 26 V48" fill="none" stroke="#666" stroke-width="5" />
+  <path d="M120 25 V48" fill="none" stroke="#fff" stroke-width="2.2" />
+  <path d="M62 168 C84 196 156 196 178 168" fill="#f3d27a" stroke="#a8821a" stroke-width="2.4" />
+  <path d="M120 192 L120 205" stroke="#555" stroke-width="3" fill="none" /><path d="M120.0 214.0 L114.6 205.0 L125.4 205.0 Z" fill="#555"/>
+  <path d="M334 40 H366 V54 C366 66 408 70 408 88 V168 H292 V88 C292 70 334 66 334 54 Z" fill="#eef6fc" stroke="none" stroke-width="0" />
+  <path d="M334 40 V54 C334 66 292 70 292 88 V168" fill="none" stroke="#4a7fa8" stroke-width="2.4" />
+  <path d="M366 40 V54 C366 66 408 70 408 88 V112" fill="none" stroke="#4a7fa8" stroke-width="2.4" />
+  <path d="M408 126 V168" fill="none" stroke="#4a7fa8" stroke-width="2.4" />
+  <ellipse cx="327" cy="130" rx="10" ry="12.5" fill="#f6a9a0" stroke="#a8433a" stroke-width="1.8"/>
+  <ellipse cx="373" cy="130" rx="10" ry="12.5" fill="#f6a9a0" stroke="#a8433a" stroke-width="1.8"/>
+  <path d="M350 26 V84 M350 84 L327 98 V117.5 M350 84 L373 98 V117.5" fill="none" stroke="#666" stroke-width="5" />
+  <path d="M350 26 V84 M350 84 L327 98 V117.5 M350 84 L373 98 V117.5" fill="none" stroke="#fff" stroke-width="2.2" />
+  <rect x="332" y="34" width="36" height="12" rx="3" fill="#b98a5a" stroke="#6d4a2a" stroke-width="1.5"/>
+  <path d="M350 26 V48" fill="none" stroke="#666" stroke-width="5" />
+  <path d="M350 25 V48" fill="none" stroke="#fff" stroke-width="2.2" />
+  <path d="M292 168 C314 196 386 196 408 168" fill="#f3d27a" stroke="#a8821a" stroke-width="2.4" />
+  <path d="M350 192 L350 205" stroke="#555" stroke-width="3" fill="none" /><path d="M350.0 214.0 L344.6 205.0 L355.4 205.0 Z" fill="#555"/>
+  <text x="418" y="104" font-size="15" fill="#222" font-weight="700">구멍</text>
+  <path d="M412 119 L426 108" stroke="#666" stroke-width="1.2" fill="none" />
+  <text x="192" y="134" font-size="14" fill="#333">고무풍선</text>
+  <path d="M188 130 L160 130" stroke="#666" stroke-width="1.2" fill="none" />
+  <text x="192" y="180" font-size="14" fill="#333">고무막</text>
+  <path d="M188 176 L164 180" stroke="#666" stroke-width="1.2" fill="none" />
+</svg>

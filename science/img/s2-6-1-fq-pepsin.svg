@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>달걀흰자 조각이 든 네 시험관의 조건 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 110 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 144 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 178 L450 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M340 8 L340 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="65" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시험관</text>
+  <text x="220" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">함께 넣은 것</text>
+  <text x="395" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물의 온도</text>
+  <text x="65" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="220" y="64.4" font-size="15" fill="#222" text-anchor="middle">펩신 + 물</text>
+  <text x="395" y="64.4" font-size="15" fill="#222" text-anchor="middle">37 ℃</text>
+  <text x="65" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="220" y="98.4" font-size="15" fill="#222" text-anchor="middle">묽은 염산 + 물</text>
+  <text x="395" y="98.4" font-size="15" fill="#222" text-anchor="middle">37 ℃</text>
+  <text x="65" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="220" y="132.4" font-size="15" fill="#222" text-anchor="middle">펩신 + 묽은 염산</text>
+  <text x="395" y="132.4" font-size="15" fill="#222" text-anchor="middle">37 ℃</text>
+  <text x="65" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="220" y="166.4" font-size="15" fill="#222" text-anchor="middle">펩신 + 묽은 염산</text>
+  <text x="395" y="166.4" font-size="15" fill="#222" text-anchor="middle">0 ℃</text>
+</svg>

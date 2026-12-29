@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>소장 조각에 넣은 포도당이 줄어드는 모습</title>
+  <g stroke="#ddd" stroke-dasharray="4 4"><path d="M66 121 H366"/><path d="M66 46 H366"/></g>
+  <path d="M66 196 H380 M66 196 V36" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="66" y="213" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="166" y="213" font-size="12" fill="#333" text-anchor="middle">10</text>
+  <text x="266" y="213" font-size="12" fill="#333" text-anchor="middle">20</text>
+  <text x="366" y="213" font-size="12" fill="#333" text-anchor="middle">30</text>
+  <text x="58" y="200" font-size="12" fill="#333" text-anchor="end">0</text>
+  <text x="58" y="125" font-size="12" fill="#333" text-anchor="end">50</text>
+  <text x="58" y="50" font-size="12" fill="#333" text-anchor="end">100</text>
+  <text x="380" y="232" font-size="13" fill="#333" text-anchor="end">시간(분)</text>
+  <text x="8" y="30" font-size="13" fill="#333">남은 포도당의 양(%)</text>
+  <path d="M66.0 46.0 C74.3 56.5 99.3 92.5 116.0 109.0 C132.7 125.5 149.3 135.5 166.0 145.0 C182.7 154.5 199.3 160.5 216.0 166.0 C232.7 171.5 241.0 174.2 266.0 178.0 C291.0 181.8 349.3 186.8 366.0 188.5" fill="none" stroke="#c23b25" stroke-width="3.4"/>
+  <path d="M66.0 46.0 C74.3 49.0 99.3 58.5 116.0 64.0 C132.7 69.5 149.3 74.2 166.0 79.0 C182.7 83.8 199.3 88.5 216.0 92.5 C232.7 96.5 241.0 98.2 266.0 103.0 C291.0 107.8 349.3 118.0 366.0 121.0" fill="none" stroke="#2557c2" stroke-width="3.4"/>
+  <text x="374" y="185.5" font-size="18" fill="#c23b25" font-weight="700">㉠</text>
+  <text x="374" y="126" font-size="18" fill="#2557c2" font-weight="700">㉡</text>
+</svg>

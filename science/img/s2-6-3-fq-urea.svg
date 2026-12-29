@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 사람이 먹은 음식과 오줌 속 요소의 양 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M90 8 L90 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="55" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">사람</text>
+  <text x="200" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">하루 동안 주로 먹은 음식</text>
+  <text x="385" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">오줌 속 요소(g)</text>
+  <text x="55" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="200" y="64.4" font-size="15" fill="#222" text-anchor="middle">흰밥, 고구마, 과일</text>
+  <text x="385" y="64.4" font-size="15" fill="#222" text-anchor="middle">13</text>
+  <text x="55" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="200" y="98.4" font-size="15" fill="#222" text-anchor="middle">닭가슴살, 달걀, 두부</text>
+  <text x="385" y="98.4" font-size="15" fill="#222" text-anchor="middle">34</text>
+</svg>

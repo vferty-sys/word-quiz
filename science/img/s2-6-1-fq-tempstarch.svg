@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 92" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>온도에 따라 녹말이 모두 분해될 때까지 걸린 시간 표</title>
+  <rect x="10" y="8" width="460" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 44 L470 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 80 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M160 8 L160 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M290 8 L290 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 8 L350 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M410 8 L410 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="85" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물의 온도(℃)</text>
+  <text x="225" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0</text>
+  <text x="320" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="380" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">37</text>
+  <text x="440" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">60</text>
+  <text x="85" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">녹말이 없어진 때</text>
+  <text x="225" y="67.4" font-size="15" fill="#222" text-anchor="middle">30분 뒤에도 있음</text>
+  <text x="320" y="67.4" font-size="15" fill="#222" text-anchor="middle">14분</text>
+  <text x="380" y="67.4" font-size="15" fill="#222" text-anchor="middle">5분</text>
+  <text x="440" y="67.4" font-size="15" fill="#222" text-anchor="middle">26분</text>
+</svg>

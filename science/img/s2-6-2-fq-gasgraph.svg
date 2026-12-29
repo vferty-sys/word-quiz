@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>혈액이 흐르는 동안 산소의 양이 달라지는 모습</title>
+  <path d="M50 26 V160 H462" fill="none" stroke="#333" stroke-width="2" />
+  <text x="8" y="16" font-size="13" fill="#333">혈액 속 산소의 양</text>
+  <text x="462" y="206" font-size="13" fill="#333" text-anchor="end">혈액이 흐르는 차례</text>
+  <rect x="52" y="28" width="78" height="131" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <rect x="130" y="28" width="74" height="131" rx="0" fill="#eef1f6" stroke="none" stroke-width="0"/>
+  <rect x="204" y="28" width="96" height="131" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <rect x="300" y="28" width="74" height="131" rx="0" fill="#eef1f6" stroke="none" stroke-width="0"/>
+  <rect x="374" y="28" width="78" height="131" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+  <path d="M52 50 H124 C150 50 176 132 204 132 H300 C328 132 350 50 378 50 H452" fill="none" stroke="#c23b25" stroke-width="3.6" />
+  <text x="91" y="180" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="167" y="180" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="252" y="180" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="337" y="180" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="413" y="180" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">E</text>
+</svg>

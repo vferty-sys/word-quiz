@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>한 변이 2 cm인 감자 조각과 이것을 한 변 1 cm로 자른 8조각</title>
+  <path d="M60 72 h84 v84 h-84 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M60 72 l35.28 -35.28 h84 l-35.28 35.28 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M144 72 l35.28 -35.28 v84 l-35.28 35.28 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <text x="102" y="178" font-size="15" fill="#222" text-anchor="middle">2 cm</text>
+  <text x="120" y="202" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(가) 1조각</text>
+  <path d="M204 104 L237 104" stroke="#555" stroke-width="3" fill="none" /><path d="M246.0 104.0 L237.0 109.4 L237.0 98.6 Z" fill="#555"/>
+  <path d="M268 52 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M268 52 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M300 52 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M318 52 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M318 52 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M350 52 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M368 52 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M368 52 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M400 52 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M418 52 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M418 52 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M450 52 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M268 118 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M268 118 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M300 118 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M318 118 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M318 118 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M350 118 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M368 118 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M368 118 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M400 118 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M418 118 h32 v32 h-32 Z" fill="#eec766" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M418 118 l13.44 -13.44 h32 l-13.44 13.44 Z" fill="#f7d98a" stroke="#8a6a1a" stroke-width="1.6" />
+  <path d="M450 118 l13.44 -13.44 v32 l-13.44 13.44 Z" fill="#d9ab42" stroke="#8a6a1a" stroke-width="1.6" />
+  <text x="284" y="174" font-size="14" fill="#222" text-anchor="middle">1 cm</text>
+  <text x="364" y="202" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">(나) 8조각</text>
+</svg>

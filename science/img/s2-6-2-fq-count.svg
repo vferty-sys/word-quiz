@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>어떤 사람의 혈액 검사 결과 표</title>
+  <rect x="15" y="8" width="450" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M15 8 L465 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 42 L465 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 76 L465 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 110 L465 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 144 L465 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 8 L15 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M205 8 L205 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M335 8 L335 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M465 8 L465 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="110" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">혈액 1 mm³ 속의 수(개)</text>
+  <text x="270" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">건강한 사람</text>
+  <text x="400" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">이 사람</text>
+  <text x="110" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">적혈구</text>
+  <text x="270" y="64.4" font-size="15" fill="#222" text-anchor="middle">500만</text>
+  <text x="400" y="64.4" font-size="15" fill="#222" text-anchor="middle">490만</text>
+  <text x="110" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">백혈구</text>
+  <text x="270" y="98.4" font-size="15" fill="#222" text-anchor="middle">7천</text>
+  <text x="400" y="98.4" font-size="15" fill="#222" text-anchor="middle">2만</text>
+  <text x="110" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">혈소판</text>
+  <text x="270" y="132.4" font-size="15" fill="#222" text-anchor="middle">25만</text>
+  <text x="400" y="132.4" font-size="15" fill="#222" text-anchor="middle">24만</text>
+</svg>

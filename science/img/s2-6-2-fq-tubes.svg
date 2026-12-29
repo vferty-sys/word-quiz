@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 204" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 사람의 혈액을 가라앉힌 모습</title>
+  <path d="M61 50.56 V143 A29 29 0 0 0 119 143 V50.56 Z" fill="#f3dd8c" stroke="none" stroke-width="0" />
+  <path d="M61 34 V143 A29 29 0 0 0 119 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M57 34 L123 34" stroke="#555" stroke-width="2" fill="none" />
+  <clipPath id="t90"><rect x="60" y="118.566" width="60" height="140"/></clipPath>
+  <path d="M61 34 V143 A29 29 0 0 0 119 143 V34 Z" fill="#b5302a" stroke="none" stroke-width="0" clip-path="url(#t90)"/>
+  <path d="M61 34 V143 A29 29 0 0 0 119 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <text x="90" y="24" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="128" y="150.283" font-size="15" fill="#222" font-weight="700">44 %</text>
+  <path d="M211 50.56 V143 A29 29 0 0 0 269 143 V50.56 Z" fill="#f3dd8c" stroke="none" stroke-width="0" />
+  <path d="M211 34 V143 A29 29 0 0 0 269 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M207 34 L273 34" stroke="#555" stroke-width="2" fill="none" />
+  <clipPath id="t240"><rect x="210" y="142.854" width="60" height="140"/></clipPath>
+  <path d="M211 34 V143 A29 29 0 0 0 269 143 V34 Z" fill="#b5302a" stroke="none" stroke-width="0" clip-path="url(#t240)"/>
+  <path d="M211 34 V143 A29 29 0 0 0 269 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <text x="240" y="24" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="278" y="162.427" font-size="15" fill="#222" font-weight="700">24 %</text>
+  <path d="M361 50.56 V143 A29 29 0 0 0 419 143 V50.56 Z" fill="#f3dd8c" stroke="none" stroke-width="0" />
+  <path d="M361 34 V143 A29 29 0 0 0 419 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <path d="M357 34 L423 34" stroke="#555" stroke-width="2" fill="none" />
+  <clipPath id="t390"><rect x="360" y="116.138" width="60" height="140"/></clipPath>
+  <path d="M361 34 V143 A29 29 0 0 0 419 143 V34 Z" fill="#b5302a" stroke="none" stroke-width="0" clip-path="url(#t390)"/>
+  <path d="M361 34 V143 A29 29 0 0 0 419 143 V34" fill="none" stroke="#555" stroke-width="2" />
+  <text x="390" y="24" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="428" y="149.069" font-size="15" fill="#222" font-weight="700">46 %</text>
+  <text x="278" y="74" font-size="14" fill="#333">액체 성분</text>
+  <text x="278" y="134" font-size="14" fill="#333"></text>
+  <text x="240" y="194" font-size="14" fill="#222" text-anchor="middle">아래쪽 숫자는 세포 성분이 차지하는 비율</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 음식물에 네 가지 용액을 넣은 결과 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M165 8 L165 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M370 8 L370 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="30.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">음식물</text>
+  <text x="117.5" y="30.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">아이오딘 용액</text>
+  <text x="222.5" y="30.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">베네딕트(가열)</text>
+  <text x="325" y="30.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">뷰렛 용액</text>
+  <text x="420" y="30.04" font-size="13" fill="#222" font-weight="700" text-anchor="middle">수단 Ⅲ 용액</text>
+  <text x="40" y="64.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="117.5" y="64.04" font-size="14" fill="#222" text-anchor="middle">청람색</text>
+  <text x="222.5" y="64.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="325" y="64.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="420" y="64.04" font-size="14" fill="#222" text-anchor="middle">선홍색</text>
+  <text x="40" y="98.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="117.5" y="98.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="222.5" y="98.04" font-size="14" fill="#222" text-anchor="middle">황적색</text>
+  <text x="325" y="98.04" font-size="14" fill="#222" text-anchor="middle">보라색</text>
+  <text x="420" y="98.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="40" y="132.04" font-size="14" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="117.5" y="132.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="222.5" y="132.04" font-size="14" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="325" y="132.04" font-size="14" fill="#222" text-anchor="middle">보라색</text>
+  <text x="420" y="132.04" font-size="14" fill="#222" text-anchor="middle">선홍색</text>
+</svg>

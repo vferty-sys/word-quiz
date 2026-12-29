@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 기관의 특징을 비교한 표</title>
+  <rect x="15" y="8" width="450" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M15 8 L465 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 42 L465 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 76 L465 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 110 L465 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 144 L465 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 178 L465 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 8 L15 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M75 8 L75 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M200 8 L200 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M330 8 L330 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M465 8 L465 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="45" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">기관</text>
+  <text x="137.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">음식물이 지나감</text>
+  <text x="265" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">소화 효소가 나옴</text>
+  <text x="397.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">영양소를 주로 흡수</text>
+  <text x="45" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="137.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="265" y="64.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="397.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="45" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="137.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="265" y="98.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="397.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="45" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="137.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">○</text>
+  <text x="265" y="132.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="397.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="45" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="137.5" y="166.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="265" y="166.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+  <text x="397.5" y="166.4" font-size="15" fill="#222" text-anchor="middle">×</text>
+</svg>

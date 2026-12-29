@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>과자 한 봉지의 영양 성분 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 110 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 8 L350 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="105" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">한 봉지(60 g)</text>
+  <text x="215" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">탄수화물</text>
+  <text x="305" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">단백질</text>
+  <text x="395" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">지방</text>
+  <text x="105" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">들어 있는 양</text>
+  <text x="215" y="64.4" font-size="15" fill="#222" text-anchor="middle">36 g</text>
+  <text x="305" y="64.4" font-size="15" fill="#222" text-anchor="middle">4 g</text>
+  <text x="395" y="64.4" font-size="15" fill="#222" text-anchor="middle">16 g</text>
+  <text x="105" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">1 g의 에너지</text>
+  <text x="215" y="98.4" font-size="15" fill="#222" text-anchor="middle">4 kcal</text>
+  <text x="305" y="98.4" font-size="15" fill="#222" text-anchor="middle">4 kcal</text>
+  <text x="395" y="98.4" font-size="15" fill="#222" text-anchor="middle">9 kcal</text>
+</svg>
