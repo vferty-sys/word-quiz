@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>이산화 탄소의 농도와 광합성량 표</title>
+  <rect x="15" y="8" width="450" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M15 8 L465 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 44 L465 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 80 L465 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 116 L465 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 8 L15 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M185 8 L185 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M241 8 L241 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M297 8 L297 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M353 8 L353 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M409 8 L409 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M465 8 L465 116" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">이산화 탄소 농도(%)</text>
+  <text x="213" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0.02</text>
+  <text x="269" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0.04</text>
+  <text x="325" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0.08</text>
+  <text x="381" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0.12</text>
+  <text x="437" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">0.16</text>
+  <text x="100" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">센 빛의 광합성량</text>
+  <text x="213" y="67.4" font-size="15" fill="#222" text-anchor="middle">9</text>
+  <text x="269" y="67.4" font-size="15" fill="#222" text-anchor="middle">18</text>
+  <text x="325" y="67.4" font-size="15" fill="#222" text-anchor="middle">33</text>
+  <text x="381" y="67.4" font-size="15" fill="#222" text-anchor="middle">36</text>
+  <text x="437" y="67.4" font-size="15" fill="#222" text-anchor="middle">36</text>
+  <text x="100" y="103.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">약한 빛의 광합성량</text>
+  <text x="213" y="103.4" font-size="15" fill="#222" text-anchor="middle">9</text>
+  <text x="269" y="103.4" font-size="15" fill="#222" text-anchor="middle">15</text>
+  <text x="325" y="103.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="381" y="103.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+  <text x="437" y="103.4" font-size="15" fill="#222" text-anchor="middle">16</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>광합성과 호흡을 비교한 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 178 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M150 8 L150 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle"></text>
+  <text x="230" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">광합성</text>
+  <text x="390" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">호흡</text>
+  <text x="80" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가) 일어나는 곳</text>
+  <text x="230" y="64.4" font-size="15" fill="#222" text-anchor="middle">엽록체가 있는 세포</text>
+  <text x="390" y="64.4" font-size="15" fill="#222" text-anchor="middle">엽록체가 없는 세포</text>
+  <text x="80" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나) 일어나는 때</text>
+  <text x="230" y="98.4" font-size="15" fill="#222" text-anchor="middle">빛이 있을 때</text>
+  <text x="390" y="98.4" font-size="15" fill="#222" text-anchor="middle">빛이 없을 때</text>
+  <text x="80" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다) 쓰는 기체</text>
+  <text x="230" y="132.4" font-size="15" fill="#222" text-anchor="middle">이산화 탄소</text>
+  <text x="390" y="132.4" font-size="15" fill="#222" text-anchor="middle">산소</text>
+  <text x="80" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라) 에너지</text>
+  <text x="230" y="166.4" font-size="15" fill="#222" text-anchor="middle">포도당에 저장</text>
+  <text x="390" y="166.4" font-size="15" fill="#222" text-anchor="middle">포도당에서 꺼냄</text>
+</svg>

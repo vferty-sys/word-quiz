@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 봉지의 조건과 석회수의 변화 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 110 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 144 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M90 8 L90 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M200 8 L200 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 8 L320 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="60" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">봉지</text>
+  <text x="145" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">넣은 것</text>
+  <text x="260" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">둔 곳</text>
+  <text x="385" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">석회수의 변화</text>
+  <text x="60" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="145" y="64.4" font-size="15" fill="#222" text-anchor="middle">시금치</text>
+  <text x="260" y="64.4" font-size="15" fill="#222" text-anchor="middle">어두운 곳</text>
+  <text x="385" y="64.4" font-size="15" fill="#222" text-anchor="middle">뿌옇게 흐려짐</text>
+  <text x="60" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="145" y="98.4" font-size="15" fill="#222" text-anchor="middle">시금치</text>
+  <text x="260" y="98.4" font-size="15" fill="#222" text-anchor="middle">빛이 드는 곳</text>
+  <text x="385" y="98.4" font-size="15" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="60" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="145" y="132.4" font-size="15" fill="#222" text-anchor="middle">없음</text>
+  <text x="260" y="132.4" font-size="15" fill="#222" text-anchor="middle">어두운 곳</text>
+  <text x="385" y="132.4" font-size="15" fill="#222" text-anchor="middle">변화 없음</text>
+</svg>

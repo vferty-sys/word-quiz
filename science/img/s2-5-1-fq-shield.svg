@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>전등과 검정말 사이에 물이 든 수조를 놓은 실험</title>
+  <path d="M66 68 L92 56 L92 104 L66 92 Z" fill="#f4d06f" stroke="#8a6d00" stroke-width="1.8" />
+  <rect x="46" y="71" width="20" height="18" rx="3" fill="#777" stroke="#444" stroke-width="1.4"/>
+  <path d="M56 89 V154 M36 154 H76" fill="none" stroke="#555" stroke-width="3" />
+  <path d="M100 64 H330" fill="none" stroke="#f0c93a" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M100 82 H330" fill="none" stroke="#f0c93a" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M100 100 H330" fill="none" stroke="#f0c93a" stroke-width="2" stroke-dasharray="7 5"/>
+  <rect x="178" y="50" width="44" height="104" rx="3" fill="#d9eefb" stroke="#4a7fa8" stroke-width="2"/>
+  <rect x="330" y="50" width="86" height="104" rx="4" fill="#d9eefb" stroke="#555" stroke-width="2"/>
+  <path d="M373 150 V68" fill="none" stroke="#2f7d3d" stroke-width="3" />
+  <ellipse cx="365" cy="137.16" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 365 137.16)"/>
+  <ellipse cx="381" cy="137.16" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 381 137.16)"/>
+  <ellipse cx="365" cy="120.76" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 365 120.76)"/>
+  <ellipse cx="381" cy="120.76" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 381 120.76)"/>
+  <ellipse cx="365" cy="104.36" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 365 104.36)"/>
+  <ellipse cx="381" cy="104.36" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 381 104.36)"/>
+  <ellipse cx="365" cy="87.96" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 365 87.96)"/>
+  <ellipse cx="381" cy="87.96" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 381 87.96)"/>
+  <ellipse cx="365" cy="71.56" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(28 365 71.56)"/>
+  <ellipse cx="381" cy="71.56" rx="8.5" ry="3" fill="#5fb35f" stroke="#2f7d3d" stroke-width="1" transform="rotate(-28 381 71.56)"/>
+  <circle cx="360" cy="66" r="3.4" fill="#fff" stroke="#5a8fb0" stroke-width="1.2"/>
+  <circle cx="386" cy="74" r="3.4" fill="#fff" stroke="#5a8fb0" stroke-width="1.2"/>
+  <circle cx="372" cy="58" r="3.4" fill="#fff" stroke="#5a8fb0" stroke-width="1.2"/>
+  <path d="M20 156 L460 156" stroke="#999" stroke-width="2" fill="none" />
+  <text x="68" y="178" font-size="15" fill="#222" font-weight="700" text-anchor="middle">전등</text>
+  <text x="200" y="178" font-size="15" fill="#222" font-weight="700" text-anchor="middle">물이 든 투명한 수조</text>
+  <text x="373" y="178" font-size="15" fill="#222" font-weight="700" text-anchor="middle">검정말</text>
+  <path d="M262 36 L111 36" stroke="#555" stroke-width="2" fill="none" /><path d="M102.0 36.0 L111.0 30.6 L111.0 41.4 Z" fill="#555"/>
+  <path d="M214 36 L319 36" stroke="#555" stroke-width="2" fill="none" /><path d="M328.0 36.0 L319.0 41.4 L319.0 30.6 Z" fill="#555"/>
+  <text x="215" y="28" font-size="14" fill="#222" text-anchor="middle">거리를 바꾼다</text>
+</svg>

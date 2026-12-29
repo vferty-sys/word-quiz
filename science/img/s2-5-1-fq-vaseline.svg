@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 잎에 바셀린을 바른 곳과 용액을 떨어뜨린 결과 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 110 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 144 L440 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 178 L440 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M270 8 L270 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="70" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">잎</text>
+  <text x="185" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">바셀린을 바른 곳</text>
+  <text x="355" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">용액을 떨어뜨린 결과</text>
+  <text x="70" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="185" y="64.4" font-size="15" fill="#222" text-anchor="middle">바르지 않음</text>
+  <text x="355" y="64.4" font-size="15" fill="#222" text-anchor="middle">매우 진한 청람색</text>
+  <text x="70" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="185" y="98.4" font-size="15" fill="#222" text-anchor="middle">앞면만</text>
+  <text x="355" y="98.4" font-size="15" fill="#222" text-anchor="middle">진한 청람색</text>
+  <text x="70" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="185" y="132.4" font-size="15" fill="#222" text-anchor="middle">뒷면만</text>
+  <text x="355" y="132.4" font-size="15" fill="#222" text-anchor="middle">옅은 청람색</text>
+  <text x="70" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="185" y="166.4" font-size="15" fill="#222" text-anchor="middle">앞면과 뒷면 모두</text>
+  <text x="355" y="166.4" font-size="15" fill="#222" text-anchor="middle">변화 없음</text>
+</svg>

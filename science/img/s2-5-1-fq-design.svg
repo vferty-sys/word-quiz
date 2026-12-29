@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 188" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 실험의 조건 표</title>
+  <rect x="10" y="8" width="460" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 42 L470 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 76 L470 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 110 L470 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 144 L470 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 178 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M195 8 L195 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M300 8 L300 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 178" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="40" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">실험</text>
+  <text x="132.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">전등과의 거리</text>
+  <text x="247.5" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물의 온도</text>
+  <text x="385" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">탄산수소 나트륨 농도</text>
+  <text x="40" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="132.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">10 cm</text>
+  <text x="247.5" y="64.4" font-size="15" fill="#222" text-anchor="middle">20 ℃</text>
+  <text x="385" y="64.4" font-size="15" fill="#222" text-anchor="middle">1 %</text>
+  <text x="40" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="132.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">10 cm</text>
+  <text x="247.5" y="98.4" font-size="15" fill="#222" text-anchor="middle">30 ℃</text>
+  <text x="385" y="98.4" font-size="15" fill="#222" text-anchor="middle">1 %</text>
+  <text x="40" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="132.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">20 cm</text>
+  <text x="247.5" y="132.4" font-size="15" fill="#222" text-anchor="middle">20 ℃</text>
+  <text x="385" y="132.4" font-size="15" fill="#222" text-anchor="middle">1 %</text>
+  <text x="40" y="166.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="132.5" y="166.4" font-size="15" fill="#222" text-anchor="middle">20 cm</text>
+  <text x="247.5" y="166.4" font-size="15" fill="#222" text-anchor="middle">30 ℃</text>
+  <text x="385" y="166.4" font-size="15" fill="#222" text-anchor="middle">2 %</text>
+</svg>

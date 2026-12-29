@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 90" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 식물에 용액을 떨어뜨린 결과 표</title>
+  <rect x="10" y="8" width="460" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M10 8 L470 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 44 L470 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 80 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M10 8 L10 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 8 L110 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M195 8 L195 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M370 8 L370 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M470 8 L470 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="60" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">식물</text>
+  <text x="152.5" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">감자</text>
+  <text x="237.5" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">쌀</text>
+  <text x="325" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">양파</text>
+  <text x="420" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">해바라기씨</text>
+  <text x="60" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">색깔 변화</text>
+  <text x="152.5" y="67.4" font-size="15" fill="#222" text-anchor="middle">청람색</text>
+  <text x="237.5" y="67.4" font-size="15" fill="#222" text-anchor="middle">청람색</text>
+  <text x="325" y="67.4" font-size="15" fill="#222" text-anchor="middle">변화 없음</text>
+  <text x="420" y="67.4" font-size="15" fill="#222" text-anchor="middle">변화 없음</text>
+</svg>

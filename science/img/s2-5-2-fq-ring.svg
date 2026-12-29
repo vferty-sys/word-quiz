@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 226" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>줄기의 껍질을 고리 모양으로 벗기고 몇 주 뒤의 모습</title>
+  <path d="M214 214 V150 H266 V214 Z" fill="#a3764a" stroke="#6d4a2a" stroke-width="1.8" />
+  <path d="M222 150 V128 H258 V150 Z" fill="#f3e3c4" stroke="#c9a77a" stroke-width="1.4" />
+  <path d="M212 128 C202 118 206 104 216 98 V20 H264 V98 C274 104 278 118 268 128 Z" fill="#a3764a" stroke="#6d4a2a" stroke-width="1.8" />
+  <path d="M264 62 C300 56 326 50 352 38" fill="none" stroke="#8a6238" stroke-width="7" />
+  <path d="M264 184 C300 180 326 178 350 172" fill="none" stroke="#8a6238" stroke-width="7" />
+  <g transform="translate(300 40) rotate(-30)">
+  <path d="M-23 0 C-11.5 -14.52 11.5 -14.52 23 0 C11.5 14.52 -11.5 14.52 -23 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-23 0 H21.16" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.35 0 L-4.6 -5.94 M-10.35 0 L-4.6 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.3 0 L3.45 -5.94 M-2.3 0 L3.45 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M5.75 0 L11.5 -5.94 M5.75 0 L11.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(338 28) rotate(20)">
+  <path d="M-23 0 C-11.5 -14.52 11.5 -14.52 23 0 C11.5 14.52 -11.5 14.52 -23 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-23 0 H21.16" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.35 0 L-4.6 -5.94 M-10.35 0 L-4.6 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.3 0 L3.45 -5.94 M-2.3 0 L3.45 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M5.75 0 L11.5 -5.94 M5.75 0 L11.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(196 40) rotate(28)">
+  <path d="M-23 0 C-11.5 -14.52 11.5 -14.52 23 0 C11.5 14.52 -11.5 14.52 -23 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-23 0 H21.16" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.35 0 L-4.6 -5.94 M-10.35 0 L-4.6 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.3 0 L3.45 -5.94 M-2.3 0 L3.45 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M5.75 0 L11.5 -5.94 M5.75 0 L11.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <g transform="translate(188 74) rotate(-14)">
+  <path d="M-23 0 C-11.5 -14.52 11.5 -14.52 23 0 C11.5 14.52 -11.5 14.52 -23 0 Z" fill="#8fce8f" stroke="#2f7d3d" stroke-width="1.8" />
+  <path d="M-23 0 H21.16" fill="none" stroke="#2f7d3d" stroke-width="1.6" />
+  <path d="M-10.35 0 L-4.6 -5.94 M-10.35 0 L-4.6 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M-2.3 0 L3.45 -5.94 M-2.3 0 L3.45 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  <path d="M5.75 0 L11.5 -5.94 M5.75 0 L11.5 5.94" fill="none" stroke="#2f7d3d" stroke-width="1" />
+  </g>
+  <path d="M352 49 V38" fill="none" stroke="#6d4a2a" stroke-width="2.4" />
+  <circle cx="352" cy="62" r="15" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6"/>
+  <path d="M350 181 V170" fill="none" stroke="#6d4a2a" stroke-width="2.4" />
+  <circle cx="350" cy="194" r="15" fill="#e2574c" stroke="#9c2f27" stroke-width="1.6"/>
+  <text x="384" y="68" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="384" y="200" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="60" y="144" font-size="14" fill="#222" font-weight="700">벗긴 껍질 자리</text>
+  <path d="M156 139 L205 139" stroke="#555" stroke-width="2" fill="none" /><path d="M214.0 139.0 L205.0 144.4 L205.0 133.6 Z" fill="#555"/>
+  <text x="60" y="116" font-size="14" fill="#222" font-weight="700">부풀어 오름</text>
+  <path d="M142 111 L191 111" stroke="#555" stroke-width="2" fill="none" /><path d="M200.0 111.0 L191.0 116.4 L191.0 105.6 Z" fill="#555"/>
+  <path d="M60 215 L420 215" stroke="#7a5530" stroke-width="2.6" fill="none" />
+</svg>

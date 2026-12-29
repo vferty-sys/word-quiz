@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 비커에 넣은 물과 1분 동안의 기포 수 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M90 8 L90 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 8 L320 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="55" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">비커</text>
+  <text x="205" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">넣은 물</text>
+  <text x="390" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">1분 동안 기포 수</text>
+  <text x="55" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="205" y="64.4" font-size="15" fill="#222" text-anchor="middle">끓였다가 식힌 물</text>
+  <text x="390" y="64.4" font-size="15" fill="#222" text-anchor="middle">0개</text>
+  <text x="55" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="205" y="98.4" font-size="15" fill="#222" text-anchor="middle">수돗물</text>
+  <text x="390" y="98.4" font-size="15" fill="#222" text-anchor="middle">11개</text>
+  <text x="55" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="205" y="132.4" font-size="15" fill="#222" text-anchor="middle">탄산수소 나트륨을 녹인 물</text>
+  <text x="390" y="132.4" font-size="15" fill="#222" text-anchor="middle">32개</text>
+</svg>

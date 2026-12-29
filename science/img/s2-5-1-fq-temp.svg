@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 90" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>물의 온도와 1분 동안의 기포 수 표</title>
+  <rect x="15" y="8" width="450" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M15 8 L465 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 44 L465 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 80 L465 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M15 8 L15 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M165 8 L165 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M225 8 L225 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M285 8 L285 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M345 8 L345 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M405 8 L405 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M465 8 L465 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="90" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">물의 온도(℃)</text>
+  <text x="195" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">10</text>
+  <text x="255" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="315" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">30</text>
+  <text x="375" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">40</text>
+  <text x="435" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">50</text>
+  <text x="90" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">1분 동안 기포 수</text>
+  <text x="195" y="67.4" font-size="15" fill="#222" text-anchor="middle">6</text>
+  <text x="255" y="67.4" font-size="15" fill="#222" text-anchor="middle">17</text>
+  <text x="315" y="67.4" font-size="15" fill="#222" text-anchor="middle">31</text>
+  <text x="375" y="67.4" font-size="15" fill="#222" text-anchor="middle">34</text>
+  <text x="435" y="67.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+</svg>

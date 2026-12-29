@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 시험관의 조건과 결과 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M160 8 L160 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M360 8 L360 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="90" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시험관</text>
+  <text x="210" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="310" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="410" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="90" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">비춘 빛</text>
+  <text x="210" y="64.4" font-size="15" fill="#222" text-anchor="middle">센 빛</text>
+  <text x="310" y="64.4" font-size="15" fill="#222" text-anchor="middle">약한 빛</text>
+  <text x="410" y="64.4" font-size="15" fill="#222" text-anchor="middle">포일로 감쌈</text>
+  <text x="90" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">나중 색깔</text>
+  <text x="210" y="98.4" font-size="15" fill="#222" text-anchor="middle">파란색</text>
+  <text x="310" y="98.4" font-size="15" fill="#222" text-anchor="middle">초록색</text>
+  <text x="410" y="98.4" font-size="15" fill="#222" text-anchor="middle">노란색</text>
+</svg>

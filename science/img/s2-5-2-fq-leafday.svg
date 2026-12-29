@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 90" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>하루 동안 잎에 들어 있는 녹말의 양 표</title>
+  <rect x="30" y="8" width="420" height="36" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 44 L450 44" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 80 L450 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M210 8 L210 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M270 8 L270 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M330 8 L330 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M390 8 L390 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 80" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="120" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시각</text>
+  <text x="240" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">6시</text>
+  <text x="300" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">12시</text>
+  <text x="360" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">18시</text>
+  <text x="420" y="31.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">24시</text>
+  <text x="120" y="67.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">잎의 녹말 양(상댓값)</text>
+  <text x="240" y="67.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+  <text x="300" y="67.4" font-size="15" fill="#222" text-anchor="middle">14</text>
+  <text x="360" y="67.4" font-size="15" fill="#222" text-anchor="middle">23</text>
+  <text x="420" y="67.4" font-size="15" fill="#222" text-anchor="middle">11</text>
+</svg>

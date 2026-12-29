@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 222" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>절반을 포일로 가린 얼룩무늬 잎</title>
+  <path d="M240 186 V214" fill="none" stroke="#2f7d3d" stroke-width="5" />
+  <path d="M240 22 C300 26 330 66 330 104 C330 146 292 180 240 188 C188 180 150 146 150 104 C150 66 180 26 240 22 Z" fill="#fdfdf4" stroke="#7a9a5a" stroke-width="2" />
+  <path d="M240 48 C278 52 298 78 298 104 C298 132 276 154 240 162 C204 154 182 132 182 104 C182 78 202 52 240 48 Z" fill="#6cbf63" stroke="none" stroke-width="0" />
+  <clipPath id="r"><rect x="240" y="0" width="120" height="230"/></clipPath>
+  <path d="M240 22 C300 26 330 66 330 104 C330 146 292 180 240 188 C188 180 150 146 150 104 C150 66 180 26 240 22 Z" fill="#aab2bd" stroke="#6d7682" stroke-width="2" opacity=".5" clip-path="url(#r)"/>
+  <path d="M240 24 L240 190" stroke="#4f7a3a" stroke-width="2" fill="none" />
+  <path d="M110 118 L208 112" stroke="#222" stroke-width="1.4" fill="none" />
+  <circle cx="110" cy="118" r="13" fill="#fff" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="110" y="124" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <path d="M110 60 L170 76" stroke="#222" stroke-width="1.4" fill="none" />
+  <circle cx="110" cy="60" r="13" fill="#fff" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="110" y="66" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <path d="M370 118 L272 112" stroke="#222" stroke-width="1.4" fill="none" />
+  <circle cx="370" cy="118" r="13" fill="#fff" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="370" y="124" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <path d="M370 60 L310 76" stroke="#222" stroke-width="1.4" fill="none" />
+  <circle cx="370" cy="60" r="13" fill="#fff" stroke="#b4500a" stroke-width="1.8"/>
+  <text x="370" y="66" font-size="17" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <text x="62" y="176" font-size="15" fill="#222" font-weight="700" text-anchor="middle">햇빛을 받음</text>
+  <text x="418" y="176" font-size="15" fill="#222" font-weight="700" text-anchor="middle">포일로 가림</text>
+  <circle cx="56" cy="134" r="11" fill="#ffd54a" stroke="#d99a00" stroke-width="2"/>
+  <path d="M71 134 L78 134" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M66.6066 144.607 L71.5563 149.556" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M56 149 L56 156" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M45.3934 144.607 L40.4437 149.556" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M41 134 L34 134" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M45.3934 123.393 L40.4437 118.444" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M56 119 L56 112" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <path d="M66.6066 123.393 L71.5563 118.444" stroke="#d99a00" stroke-width="2.4" fill="none" />
+  <rect x="400" y="132" width="36" height="20" rx="3" fill="#c4cad3" stroke="#7a828e" stroke-width="1.6"/>
+</svg>

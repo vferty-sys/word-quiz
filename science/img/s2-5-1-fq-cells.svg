@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>잎의 세 세포를 관찰한 결과 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M80 8 L80 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M330 8 L330 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="50" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">세포</text>
+  <text x="205" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">모양과 배열</text>
+  <text x="395" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">엽록체 수(개)</text>
+  <text x="50" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">X</text>
+  <text x="205" y="64.4" font-size="15" fill="#222" text-anchor="middle">퍼즐 조각처럼 맞물려 있다</text>
+  <text x="395" y="64.4" font-size="15" fill="#222" text-anchor="middle">0</text>
+  <text x="50" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">Y</text>
+  <text x="205" y="98.4" font-size="15" fill="#222" text-anchor="middle">길쭉하고 빽빽하게 늘어서 있다</text>
+  <text x="395" y="98.4" font-size="15" fill="#222" text-anchor="middle">42</text>
+  <text x="50" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">Z</text>
+  <text x="205" y="132.4" font-size="15" fill="#222" text-anchor="middle">콩팥 모양 두 개가 마주 본다</text>
+  <text x="395" y="132.4" font-size="15" fill="#222" text-anchor="middle">11</text>
+</svg>
