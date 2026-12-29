@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 별에 대해 알려진 값 표</title>
+  <rect x="100" y="8" width="280" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M100 8 L380 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 42 L380 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 76 L380 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 110 L380 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 144 L380 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M100 8 L100 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M180 8 L180 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="140" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="280" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">알려진 값</text>
+  <text x="140" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="280" y="64.4" font-size="15" fill="#222" text-anchor="middle">거리 2 pc</text>
+  <text x="140" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="280" y="98.4" font-size="15" fill="#222" text-anchor="middle">거리 5광년</text>
+  <text x="140" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="280" y="132.4" font-size="15" fill="#222" text-anchor="middle">연주 시차 1″</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>조사하려는 것 세 가지 표</title>
+  <rect x="20" y="8" width="440" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M20 8 L460 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 42 L460 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 76 L460 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 110 L460 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 144 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M20 8 L20 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M70 8 L70 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M460 8 L460 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="45" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle"></text>
+  <text x="265" y="30.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">조사하려는 것</text>
+  <text x="45" y="64.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">㉠</text>
+  <text x="265" y="64.22" font-size="14.5" fill="#222" text-anchor="middle">목성 가까이 날아가 목성의 구름을 조사한다.</text>
+  <text x="45" y="98.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">㉡</text>
+  <text x="265" y="98.22" font-size="14.5" fill="#222" text-anchor="middle">대기의 영향 없이 아주 먼 은하를 관측한다.</text>
+  <text x="45" y="132.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">㉢</text>
+  <text x="265" y="132.22" font-size="14.5" fill="#222" text-anchor="middle">사람이 여러 달 머물며 과학 실험을 한다.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 88" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>눈에서 연필까지의 거리에 따른 시차 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M320 8 L320 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="150" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">눈에서 연필까지(cm)</text>
+  <text x="290" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">20</text>
+  <text x="350" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">30</text>
+  <text x="410" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">60</text>
+  <text x="150" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">두 눈으로 잰 시차</text>
+  <text x="290" y="64.4" font-size="15" fill="#222" text-anchor="middle">18°</text>
+  <text x="350" y="64.4" font-size="15" fill="#222" text-anchor="middle">12°</text>
+  <text x="410" y="64.4" font-size="15" fill="#222" text-anchor="middle">6°</text>
+</svg>

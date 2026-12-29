@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>1년 동안 별 S가 보인 자리</title>
+  <rect x="16" y="14" width="448" height="96" rx="8" fill="#0f1a33" stroke="#33415f" stroke-width="1.4"/>
+  <circle cx="229.0" cy="74.6" r="1.5" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="85.6" cy="22.9" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="142.4" cy="86.8" r="1.5" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="283.8" cy="66.7" r="1.5" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="86.8" cy="57.2" r="1.0" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="415.4" cy="26.7" r="1.6" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="56.2" cy="77.0" r="1.1" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="198.8" cy="89.4" r="0.8" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="50.3" cy="95.2" r="1.3" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="63.3" cy="101.0" r="1.7" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="72.6" cy="55.9" r="0.9" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="159.0" cy="71.7" r="1.0" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="325.0" cy="26.1" r="1.0" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="376.4" cy="54.0" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="281.5" cy="60.1" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="37.2" cy="80.1" r="1.8" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="445.8" cy="75.1" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="180.9" cy="77.2" r="1.5" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="73.2" cy="40.8" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="244.9" cy="86.8" r="1.3" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="36.2" cy="87.8" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="248.2" cy="39.8" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="191.7" cy="83.8" r="0.9" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="261.6" cy="36.2" r="1.5" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="39.9" cy="44.1" r="1.1" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="299.2" cy="26.2" r="1.3" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="114.2" cy="44.6" r="1.3" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="438.2" cy="60.5" r="1.8" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="96.4" cy="95.9" r="1.2" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="105.7" cy="81.9" r="1.7" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="26.9" cy="43.5" r="1.6" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="171.7" cy="41.3" r="0.8" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="41.3" cy="71.5" r="1.8" fill="#dfe7ff" opacity=".8"/>
+  <circle cx="455.3" cy="62.3" r="0.8" fill="#dfe7ff" opacity=".8"/>
+  <path d="M60.0 54.0 L63.2 61.6 L71.4 62.3 L65.1 67.7 L67.1 75.7 L60.0 71.4 L52.9 75.7 L54.9 67.7 L48.6 62.3 L56.8 61.6 Z" fill="#ffd54a" stroke="#fff" stroke-width="0.8"/>
+  <text x="60" y="42" font-size="15" fill="#ffd54a" font-weight="700" text-anchor="middle">1월</text>
+  <path d="M240.0 54.0 L243.2 61.6 L251.4 62.3 L245.1 67.7 L247.1 75.7 L240.0 71.4 L232.9 75.7 L234.9 67.7 L228.6 62.3 L236.8 61.6 Z" fill="#ffd54a" stroke="#fff" stroke-width="0.8"/>
+  <text x="240" y="42" font-size="15" fill="#ffd54a" font-weight="700" text-anchor="middle">4월·10월</text>
+  <path d="M420.0 54.0 L423.2 61.6 L431.4 62.3 L425.1 67.7 L427.1 75.7 L420.0 71.4 L412.9 75.7 L414.9 67.7 L408.6 62.3 L416.8 61.6 Z" fill="#ffd54a" stroke="#fff" stroke-width="0.8"/>
+  <text x="420" y="42" font-size="15" fill="#ffd54a" font-weight="700" text-anchor="middle">7월</text>
+  <path d="M60 128 L420 128" stroke="#333" stroke-width="2" fill="none" />
+  <path d="M60 122 L60 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <path d="M132 122 L132 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <path d="M204 122 L204 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <path d="M276 122 L276 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <path d="M348 122 L348 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <path d="M420 122 L420 134" stroke="#333" stroke-width="1.6" fill="none" />
+  <text x="60" y="152" font-size="13" fill="#222" text-anchor="middle">0</text>
+  <text x="132" y="152" font-size="13" fill="#222" text-anchor="middle">0.1</text>
+  <text x="204" y="152" font-size="13" fill="#222" text-anchor="middle">0.2</text>
+  <text x="276" y="152" font-size="13" fill="#222" text-anchor="middle">0.3</text>
+  <text x="348" y="152" font-size="13" fill="#222" text-anchor="middle">0.4</text>
+  <text x="420" y="152" font-size="13" fill="#222" text-anchor="middle">0.5</text>
+  <text x="240" y="174" font-size="14" fill="#222" font-weight="700" text-anchor="middle">하늘에서 잰 각도(″)</text>
+</svg>

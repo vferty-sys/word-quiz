@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 192" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>점을 찍은 고무줄을 늘이기 전과 늘인 뒤 (눈금은 cm)</title>
+  <text x="10" y="57" font-size="14" fill="#222" font-weight="700">처음</text>
+  <rect x="54" y="45" width="276" height="14" rx="6" fill="#f3c9a5" stroke="#a8622a" stroke-width="1.4"/>
+  <text x="62" y="36" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="114" y="36" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="218" y="36" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="322" y="36" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <circle cx="62" cy="52" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="114" cy="52" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="218" cy="52" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="322" cy="52" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <path d="M62 72 L452 72" stroke="#555" stroke-width="1.4" fill="none" />
+  <path d="M62 68 L62 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M88 68 L88 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M114 68 L114 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M140 68 L140 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M166 68 L166 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M192 68 L192 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M218 68 L218 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M244 68 L244 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M270 68 L270 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M296 68 L296 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M322 68 L322 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M348 68 L348 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M374 68 L374 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M400 68 L400 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M426 68 L426 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M452 68 L452 76" stroke="#555" stroke-width="1.2" fill="none" />
+  <text x="62" y="90" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="88" y="90" font-size="12" fill="#333" text-anchor="middle">1</text>
+  <text x="114" y="90" font-size="12" fill="#333" text-anchor="middle">2</text>
+  <text x="140" y="90" font-size="12" fill="#333" text-anchor="middle">3</text>
+  <text x="166" y="90" font-size="12" fill="#333" text-anchor="middle">4</text>
+  <text x="192" y="90" font-size="12" fill="#333" text-anchor="middle">5</text>
+  <text x="218" y="90" font-size="12" fill="#333" text-anchor="middle">6</text>
+  <text x="244" y="90" font-size="12" fill="#333" text-anchor="middle">7</text>
+  <text x="270" y="90" font-size="12" fill="#333" text-anchor="middle">8</text>
+  <text x="296" y="90" font-size="12" fill="#333" text-anchor="middle">9</text>
+  <text x="322" y="90" font-size="12" fill="#333" text-anchor="middle">10</text>
+  <text x="348" y="90" font-size="12" fill="#333" text-anchor="middle">11</text>
+  <text x="374" y="90" font-size="12" fill="#333" text-anchor="middle">12</text>
+  <text x="400" y="90" font-size="12" fill="#333" text-anchor="middle">13</text>
+  <text x="426" y="90" font-size="12" fill="#333" text-anchor="middle">14</text>
+  <text x="452" y="90" font-size="12" fill="#333" text-anchor="middle">15</text>
+  <text x="10" y="147" font-size="14" fill="#222" font-weight="700">나중</text>
+  <rect x="54" y="135" width="406" height="14" rx="6" fill="#f3c9a5" stroke="#a8622a" stroke-width="1.4"/>
+  <text x="62" y="126" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="140" y="126" font-size="16" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="62" cy="142" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="140" cy="142" r="5.5" fill="#c23b25" stroke="#fff" stroke-width="1.2"/>
+  <path d="M62 162 L452 162" stroke="#555" stroke-width="1.4" fill="none" />
+  <path d="M62 158 L62 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M88 158 L88 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M114 158 L114 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M140 158 L140 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M166 158 L166 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M192 158 L192 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M218 158 L218 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M244 158 L244 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M270 158 L270 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M296 158 L296 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M322 158 L322 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M348 158 L348 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M374 158 L374 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M400 158 L400 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M426 158 L426 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <path d="M452 158 L452 166" stroke="#555" stroke-width="1.2" fill="none" />
+  <text x="62" y="180" font-size="12" fill="#333" text-anchor="middle">0</text>
+  <text x="88" y="180" font-size="12" fill="#333" text-anchor="middle">1</text>
+  <text x="114" y="180" font-size="12" fill="#333" text-anchor="middle">2</text>
+  <text x="140" y="180" font-size="12" fill="#333" text-anchor="middle">3</text>
+  <text x="166" y="180" font-size="12" fill="#333" text-anchor="middle">4</text>
+  <text x="192" y="180" font-size="12" fill="#333" text-anchor="middle">5</text>
+  <text x="218" y="180" font-size="12" fill="#333" text-anchor="middle">6</text>
+  <text x="244" y="180" font-size="12" fill="#333" text-anchor="middle">7</text>
+  <text x="270" y="180" font-size="12" fill="#333" text-anchor="middle">8</text>
+  <text x="296" y="180" font-size="12" fill="#333" text-anchor="middle">9</text>
+  <text x="322" y="180" font-size="12" fill="#333" text-anchor="middle">10</text>
+  <text x="348" y="180" font-size="12" fill="#333" text-anchor="middle">11</text>
+  <text x="374" y="180" font-size="12" fill="#333" text-anchor="middle">12</text>
+  <text x="400" y="180" font-size="12" fill="#333" text-anchor="middle">13</text>
+  <text x="426" y="180" font-size="12" fill="#333" text-anchor="middle">14</text>
+  <text x="452" y="180" font-size="12" fill="#333" text-anchor="middle">15</text>
+</svg>

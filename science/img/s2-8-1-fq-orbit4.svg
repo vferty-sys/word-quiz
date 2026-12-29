@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>위에서 내려다본 지구의 공전 궤도와 별 S</title>
+  <circle cx="240" cy="186" r="74" fill="none" stroke="#7d8aa5" stroke-width="1.8"/>
+  <circle cx="240" cy="186" r="21" fill="#ffb300" opacity=".28"/>
+  <circle cx="240" cy="186" r="14" fill="#ffc93c" stroke="#c77f00" stroke-width="1.4"/>
+  <text x="240" y="222" font-size="14" fill="#7a5a00" font-weight="700" text-anchor="middle">태양</text>
+  <path d="M240.0 15.0 L243.4 23.3 L252.4 24.0 L245.6 29.8 L247.6 38.5 L240.0 33.9 L232.4 38.5 L234.4 29.8 L227.6 24.0 L236.6 23.3 Z" fill="#ffd54a" stroke="#8a6500" stroke-width="1.2"/>
+  <text x="260" y="34" font-size="16" fill="#7a5a00" font-weight="700">별 S</text>
+  <circle cx="166" cy="186" r="11" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M159.4 183.8 q3.3 -6.6 8.8 -3.3 q1.1 6.6 -3.3 7.7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="140" y="192" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="240" cy="260" r="11" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M233.4 257.8 q3.3 -6.6 8.8 -3.3 q1.1 6.6 -3.3 7.7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="240" y="292" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <circle cx="314" cy="186" r="11" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M307.4 183.8 q3.3 -6.6 8.8 -3.3 q1.1 6.6 -3.3 7.7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="340" y="192" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <circle cx="240" cy="112" r="11" fill="#4f93e0" stroke="#1f4f8f" stroke-width="1.4"/>
+  <path d="M233.4 109.8 q3.3 -6.6 8.8 -3.3 q1.1 6.6 -3.3 7.7 Z" fill="#5fae62" stroke="none" stroke-width="0" />
+  <text x="264" y="104" font-size="18" fill="#b4500a" font-weight="700" text-anchor="middle">D</text>
+  <path d="M182.017 232.669 L186.26 236.912" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M193.3 244.0 L182.0 241.2 L190.5 232.7 Z" fill="#2557c2"/>
+  <path d="M286.669 243.983 L290.912 239.74" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M298.0 232.7 L295.2 244.0 L286.7 235.5 Z" fill="#2557c2"/>
+  <path d="M297.983 139.331 L293.74 135.088" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M286.7 128.0 L298.0 130.8 L289.5 139.3 Z" fill="#2557c2"/>
+  <path d="M193.331 128.017 L189.088 132.26" stroke="#2557c2" stroke-width="2.4" fill="none" /><path d="M182.0 139.3 L184.8 128.0 L193.3 136.5 Z" fill="#2557c2"/>
+</svg>

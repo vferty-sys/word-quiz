@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 88" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>태양과 세 별의 표면 온도 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M240 8 L240 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="205" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="275" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">태양</text>
+  <text x="345" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="415" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <text x="100" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">표면 온도(℃)</text>
+  <text x="205" y="64.4" font-size="15" fill="#222" text-anchor="middle">3300</text>
+  <text x="275" y="64.4" font-size="15" fill="#222" text-anchor="middle">5500</text>
+  <text x="345" y="64.4" font-size="15" fill="#222" text-anchor="middle">9700</text>
+  <text x="415" y="64.4" font-size="15" fill="#222" text-anchor="middle">25000</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>우주 탐사의 역사 표</title>
+  <rect x="50" y="8" width="380" height="32" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 40 L430 40" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 72 L430 72" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 104 L430 104" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 136 L430 136" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 168 L430 168" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 200 L430 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M140 8 L140 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 200" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="95" y="29.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">연도</text>
+  <text x="285" y="29.22" font-size="13.5" fill="#222" font-weight="700" text-anchor="middle">우주로 간 것</text>
+  <text x="95" y="61.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">1957</text>
+  <text x="285" y="61.22" font-size="14.5" fill="#222" text-anchor="middle">스푸트니크 1호</text>
+  <text x="95" y="93.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">1969</text>
+  <text x="285" y="93.22" font-size="14.5" fill="#222" text-anchor="middle">아폴로 11호</text>
+  <text x="95" y="125.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">1977</text>
+  <text x="285" y="125.22" font-size="14.5" fill="#222" text-anchor="middle">보이저 1호와 2호</text>
+  <text x="95" y="157.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">1990</text>
+  <text x="285" y="157.22" font-size="14.5" fill="#222" text-anchor="middle">허블 우주 망원경</text>
+  <text x="95" y="189.22" font-size="14.5" fill="#b4500a" font-weight="700" text-anchor="middle">2022</text>
+  <text x="285" y="189.22" font-size="14.5" fill="#222" text-anchor="middle">누리호(발사 성공), 다누리</text>
+</svg>

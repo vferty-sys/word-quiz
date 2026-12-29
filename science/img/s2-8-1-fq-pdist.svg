@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 별을 관측하여 얻은 각도 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 110 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 144 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 8 L110 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M330 8 L330 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 144" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="220" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">잰 것</text>
+  <text x="380" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">각도</text>
+  <text x="80" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">A</text>
+  <text x="220" y="64.4" font-size="15" fill="#222" text-anchor="middle">6개월 간격으로 잰 시차</text>
+  <text x="380" y="64.4" font-size="15" fill="#222" text-anchor="middle">0.36″</text>
+  <text x="80" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">B</text>
+  <text x="220" y="98.4" font-size="15" fill="#222" text-anchor="middle">연주 시차</text>
+  <text x="380" y="98.4" font-size="15" fill="#222" text-anchor="middle">0.24″</text>
+  <text x="80" y="132.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">C</text>
+  <text x="220" y="132.4" font-size="15" fill="#222" text-anchor="middle">6개월 간격으로 잰 시차</text>
+  <text x="380" y="132.4" font-size="15" fill="#222" text-anchor="middle">0.42″</text>
+</svg>

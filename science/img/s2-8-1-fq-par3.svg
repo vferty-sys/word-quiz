@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>세 별의 겉보기 등급과 연주 시차 표</title>
+  <rect x="60" y="8" width="360" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M60 8 L420 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 42 L420 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 76 L420 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 110 L420 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M60 8 L60 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M210 8 L210 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M280 8 L280 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 8 L350 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M420 8 L420 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="135" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="245" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">A</text>
+  <text x="315" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">B</text>
+  <text x="385" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">C</text>
+  <text x="135" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">겉보기 등급</text>
+  <text x="245" y="64.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+  <text x="315" y="64.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+  <text x="385" y="64.4" font-size="15" fill="#222" text-anchor="middle">3</text>
+  <text x="135" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">연주 시차</text>
+  <text x="245" y="98.4" font-size="15" fill="#222" text-anchor="middle">0.02″</text>
+  <text x="315" y="98.4" font-size="15" fill="#222" text-anchor="middle">0.10″</text>
+  <text x="385" y="98.4" font-size="15" fill="#222" text-anchor="middle">0.05″</text>
+</svg>

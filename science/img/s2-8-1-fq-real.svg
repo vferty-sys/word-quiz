@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>태양, 시리우스, 북극성의 겉보기 등급과 절대 등급 표</title>
+  <rect x="40" y="8" width="400" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M40 8 L440 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 42 L440 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 76 L440 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 110 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M40 8 L40 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M260 8 L260 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M350 8 L350 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M440 8 L440 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="105" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">천체</text>
+  <text x="215" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">태양</text>
+  <text x="305" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">시리우스</text>
+  <text x="395" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">북극성</text>
+  <text x="105" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">겉보기 등급</text>
+  <text x="215" y="64.4" font-size="15" fill="#222" text-anchor="middle">−26.8</text>
+  <text x="305" y="64.4" font-size="15" fill="#222" text-anchor="middle">−1.5</text>
+  <text x="395" y="64.4" font-size="15" fill="#222" text-anchor="middle">2.1</text>
+  <text x="105" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">절대 등급</text>
+  <text x="215" y="98.4" font-size="15" fill="#222" text-anchor="middle">4.8</text>
+  <text x="305" y="98.4" font-size="15" fill="#222" text-anchor="middle">1.4</text>
+  <text x="395" y="98.4" font-size="15" fill="#222" text-anchor="middle">−3.7</text>
+</svg>

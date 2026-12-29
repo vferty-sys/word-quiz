@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 202" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>옆에서 본 우리은하와 태양계에서 본 세 방향</title>
+  <rect x="14" y="12" width="452" height="178" rx="8" fill="#0f1a33" stroke="#33415f" stroke-width="1.4"/>
+  <ellipse cx="200" cy="112" rx="164" ry="9.84" fill="#8fb0ff" opacity=".5"/>
+  <ellipse cx="200" cy="112" rx="157.44" ry="4.92" fill="#e6eeff" opacity=".8"/>
+  <ellipse cx="200" cy="112" rx="42.64" ry="26.24" fill="#ffe3a3"/>
+  <circle cx="123.8" cy="140.8" r="1.6" fill="#ffc27a"/>
+  <circle cx="257.1" cy="82.8" r="1.6" fill="#ffc27a"/>
+  <circle cx="286.8" cy="70.6" r="1.6" fill="#ffc27a"/>
+  <circle cx="69.0" cy="155.8" r="1.6" fill="#ffc27a"/>
+  <circle cx="198.6" cy="47.8" r="1.6" fill="#ffc27a"/>
+  <circle cx="172.9" cy="145.7" r="1.6" fill="#ffc27a"/>
+  <circle cx="66.2" cy="158.8" r="1.6" fill="#ffc27a"/>
+  <circle cx="192.8" cy="168.3" r="1.6" fill="#ffc27a"/>
+  <circle cx="245.4" cy="43.5" r="1.6" fill="#ffc27a"/>
+  <circle cx="78.2" cy="139.9" r="1.6" fill="#ffc27a"/>
+  <circle cx="76.8" cy="57.3" r="1.6" fill="#ffc27a"/>
+  <circle cx="199.3" cy="62.3" r="1.6" fill="#ffc27a"/>
+  <circle cx="100.2" cy="64.3" r="1.6" fill="#ffc27a"/>
+  <circle cx="71.0" cy="82.2" r="1.6" fill="#ffc27a"/>
+  <circle cx="300.5" cy="168.4" r="1.6" fill="#ffc27a"/>
+  <circle cx="306.2" cy="160.6" r="1.6" fill="#ffc27a"/>
+  <circle cx="298.4" cy="112" r="5.5" fill="#ff4d3a" stroke="#fff" stroke-width="1.6"/>
+  <text x="298.4" y="138" font-size="14" fill="#ffb3a8" font-weight="700" text-anchor="middle">태양계</text>
+  <path d="M288.4 112 L252.4 112" stroke="#ffe04d" stroke-width="3" fill="none" /><path d="M242.4 112.0 L252.4 106.0 L252.4 118.0 Z" fill="#ffe04d"/>
+  <text x="264.4" y="98" font-size="17" fill="#ffe04d" font-weight="700" text-anchor="middle">㉠</text>
+  <path d="M308.4 112 L392.4 112" stroke="#ffe04d" stroke-width="3" fill="none" /><path d="M402.4 112.0 L392.4 118.0 L392.4 106.0 Z" fill="#ffe04d"/>
+  <text x="388.4" y="102" font-size="17" fill="#ffe04d" font-weight="700" text-anchor="middle">㉡</text>
+  <path d="M298.4 102 L298.4 50" stroke="#ffe04d" stroke-width="3" fill="none" /><path d="M298.4 40.0 L304.4 50.0 L292.4 50.0 Z" fill="#ffe04d"/>
+  <text x="308.4" y="54" font-size="17" fill="#ffe04d" font-weight="700">㉢</text>
+</svg>

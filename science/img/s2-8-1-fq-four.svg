@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>네 별의 겉보기 등급과 절대 등급 표</title>
+  <rect x="30" y="8" width="420" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M30 8 L450 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 42 L450 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 76 L450 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 110 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M30 8 L30 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M170 8 L170 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M240 8 L240 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M310 8 L310 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M380 8 L380 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M450 8 L450 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="100" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별</text>
+  <text x="205" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(가)</text>
+  <text x="275" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(나)</text>
+  <text x="345" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(다)</text>
+  <text x="415" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">(라)</text>
+  <text x="100" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">겉보기 등급</text>
+  <text x="205" y="64.4" font-size="15" fill="#222" text-anchor="middle">1</text>
+  <text x="275" y="64.4" font-size="15" fill="#222" text-anchor="middle">2</text>
+  <text x="345" y="64.4" font-size="15" fill="#222" text-anchor="middle">−1</text>
+  <text x="415" y="64.4" font-size="15" fill="#222" text-anchor="middle">4</text>
+  <text x="100" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">절대 등급</text>
+  <text x="205" y="98.4" font-size="15" fill="#222" text-anchor="middle">1</text>
+  <text x="275" y="98.4" font-size="15" fill="#222" text-anchor="middle">−3</text>
+  <text x="345" y="98.4" font-size="15" fill="#222" text-anchor="middle">1</text>
+  <text x="415" y="98.4" font-size="15" fill="#222" text-anchor="middle">6</text>
+</svg>

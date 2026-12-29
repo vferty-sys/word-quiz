@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 264" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>다섯 별의 색과 절대 등급</title>
+  <rect x="70" y="34" width="384" height="180" rx="0" fill="#f7f8fb" stroke="#333" stroke-width="1.6"/>
+  <path d="M70 70 L454 70" stroke="#d5d9e2" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+  <path d="M70 106 L454 106" stroke="#d5d9e2" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+  <path d="M70 142 L454 142" stroke="#d5d9e2" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+  <path d="M70 178 L454 178" stroke="#d5d9e2" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+  <text x="62" y="38" font-size="13" fill="#333" text-anchor="end">−10</text>
+  <text x="62" y="74" font-size="13" fill="#333" text-anchor="end">−5</text>
+  <text x="62" y="110" font-size="13" fill="#333" text-anchor="end">0</text>
+  <text x="62" y="146" font-size="13" fill="#333" text-anchor="end">5</text>
+  <text x="62" y="182" font-size="13" fill="#333" text-anchor="end">10</text>
+  <text x="62" y="218" font-size="13" fill="#333" text-anchor="end">15</text>
+  <text x="8" y="20" font-size="14" fill="#222" font-weight="700">절대 등급</text>
+  <text x="262" y="254" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별의 색</text>
+  <text x="118" y="234" font-size="14" fill="#222" font-weight="700" text-anchor="middle">청백색</text>
+  <text x="214" y="234" font-size="14" fill="#222" font-weight="700" text-anchor="middle">흰색</text>
+  <text x="310" y="234" font-size="14" fill="#222" font-weight="700" text-anchor="middle">노란색</text>
+  <text x="406" y="234" font-size="14" fill="#222" font-weight="700" text-anchor="middle">붉은색</text>
+  <circle cx="310" cy="142" r="8" fill="#ffe04d" stroke="#444" stroke-width="1.5"/>
+  <text x="323" y="148" font-size="16" fill="#b4500a" font-weight="700">태양</text>
+  <circle cx="118" cy="55.6" r="8" fill="#a9c6ff" stroke="#444" stroke-width="1.5"/>
+  <text x="131" y="61.6" font-size="16" fill="#b4500a" font-weight="700">㉠</text>
+  <circle cx="214" cy="185.2" r="8" fill="#ffffff" stroke="#444" stroke-width="1.5"/>
+  <text x="227" y="191.2" font-size="16" fill="#b4500a" font-weight="700">㉡</text>
+  <circle cx="406" cy="70" r="8" fill="#ff5a3c" stroke="#444" stroke-width="1.5"/>
+  <text x="419" y="76" font-size="16" fill="#b4500a" font-weight="700">㉢</text>
+  <circle cx="406" cy="192.4" r="8" fill="#ff5a3c" stroke="#444" stroke-width="1.5"/>
+  <text x="419" y="198.4" font-size="16" fill="#b4500a" font-weight="700">㉣</text>
+</svg>

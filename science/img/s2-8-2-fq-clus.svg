@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 122" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title>두 성단 P와 Q의 별의 수와 색 표</title>
+  <rect x="50" y="8" width="380" height="34" rx="0" fill="#e8eef8" stroke="none" stroke-width="1.5"/>
+  <path d="M50 8 L430 8" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 42 L430 42" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 76 L430 76" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 110 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M50 8 L50 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M110 8 L110 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M250 8 L250 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <path d="M430 8 L430 110" stroke="#888" stroke-width="1.2" fill="none" />
+  <text x="80" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">성단</text>
+  <text x="180" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">별의 수</text>
+  <text x="340" y="30.4" font-size="14" fill="#222" font-weight="700" text-anchor="middle">붉은색 별의 비율</text>
+  <text x="80" y="64.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">P</text>
+  <text x="180" y="64.4" font-size="15" fill="#222" text-anchor="middle">약 800개</text>
+  <text x="340" y="64.4" font-size="15" fill="#222" text-anchor="middle">5 %</text>
+  <text x="80" y="98.4" font-size="15" fill="#b4500a" font-weight="700" text-anchor="middle">Q</text>
+  <text x="180" y="98.4" font-size="15" fill="#222" text-anchor="middle">약 20만 개</text>
+  <text x="340" y="98.4" font-size="15" fill="#222" text-anchor="middle">70 %</text>
+</svg>
