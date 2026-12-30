@@ -5,7 +5,7 @@
 // 설정 잠금(js/settings-lock.js): 잠가 두면 [설정]에 들어올 때마다 부모님 비밀번호를 묻는다
 //   params.unlocked: 잠금 화면에서 맞게 넣고 들어왔다, params.notice: 위에 보여 줄 안내
 // 문법 출제 기록 초기화 (U4, 08 문서 4장 7): 단원 하나 또는 모든 단원. 점수·⭐·오답노트·시험 기록은 그대로
-// 과학 출제 기록 초기화 (SC5, docs/science/S1 4장): 레슨 하나 또는 모든 레슨. 점수·⭐·오답노트·시험 기록·카드 본 날은 그대로
+// 과학 출제 기록 초기화 (SC5, docs/science/S1 4장): 레슨 하나, 종합 시험(SC7), 또는 모두. 점수·⭐·👑·오답노트·시험 기록·카드 본 날은 그대로
 // 선물 뽑기 (U17, 05 문서 "진행도·선물 뽑기"): 선물 상자까지 칸(5~100), 선물 이름 4~8칸 [저장],
 //   하루에 채울 수 있는 칸(1~50, 처음 10), 받은 선물 목록과 [줬어요] (꽝은 줄 것이 없어 버튼이 없다)
 
@@ -16,7 +16,7 @@ Screens.settings = (function () {
   var LOCK_ON = "잠겨 있어요 — [설정]에 들어올 때마다 이 비밀번호를 물어요";
   var LOCK_OFF = "아직 잠금이 없어요 — 아이가 설정을 바꾸지 못하게 비밀번호를 만들어 두세요";
   var GRAMMAR_RESET_CONFIRM = "{what}의 문법 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·오답노트·시험 기록은 그대로예요.";
-  var SCIENCE_RESET_CONFIRM = "{what}의 과학 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·오답노트·시험 기록은 그대로예요.";
+  var SCIENCE_RESET_CONFIRM = "{what}의 과학 출제 기록을 지울까요?\n모든 문제가 처음부터 다시 나와요. 점수·⭐·👑·오답노트·시험 기록은 그대로예요.";
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -156,7 +156,7 @@ Screens.settings = (function () {
     return card;
   }
 
-  // 과학 출제 기록 칸 (SC5): 고른 레슨(또는 모든 레슨)의 출제 기록을 지운다
+  // 과학 출제 기록 칸 (SC5): 고른 레슨(또는 모든 레슨과 종합 시험)의 출제 기록을 지운다. "종합 시험"만 고를 수도 있다 (SC7)
   // 예: "Ⅰ-1 ① 순물질과 혼합물, 녹는점과 끓는점 (출제 기록 10문제)" 고르고 [출제 기록 초기화] → 그 레슨 문제가 다시 처음부터 나온다
   function scienceCard() {
     var studentId = App.data.currentStudentId;
@@ -164,7 +164,7 @@ Screens.settings = (function () {
     card.id = "science-reset-card";
     card.appendChild(el("h2", "", "과학 출제 기록"));
     card.appendChild(el("p", "", "과학 시험은 아직 안 나온 문제부터 내요. 출제 기록을 지우면 그 레슨의 모든 문제가 처음부터 다시 나와요."));
-    card.appendChild(el("p", "hint", "점수·⭐·오답노트·시험 기록은 지우지 않아요."));
+    card.appendChild(el("p", "hint", "점수·⭐·👑·오답노트·시험 기록은 지우지 않아요."));
     var select = el("select", "settings-input grammar-reset-select");
     select.id = "science-reset-lesson";
     card.appendChild(field("지울 레슨", select));
@@ -178,13 +178,17 @@ Screens.settings = (function () {
     message.setAttribute("role", "status");
     card.appendChild(message);
 
-    // 고르기 칸: 모든 레슨 + 열린 레슨마다 (출제 기록 N문제)
+    // 고르기 칸: 모든 레슨·종합 시험, 종합 시험만(SC7), 열린 레슨마다 (출제 기록 N문제)
     function fill() {
       var keep = select.value || "all";
       select.innerHTML = "";
-      var all = el("option", "", "모든 레슨 (출제 기록 " + ScienceQuiz.shownCount(App.data, studentId, null) + "문제)");
+      var finalCount = ScienceQuiz.finalShownCount(App.data, studentId);
+      var all = el("option", "", "모든 레슨·종합 시험 (출제 기록 " + (ScienceQuiz.shownCount(App.data, studentId, null) + finalCount) + "문제)");
       all.value = "all";
       select.appendChild(all);
+      var fin = el("option", "", "종합 시험 (출제 기록 " + finalCount + "문제)");
+      fin.value = "final";
+      select.appendChild(fin);
       Science.openLessons().forEach(function (l) {
         var option = el("option", "", Science.lessonLabel(l.id) + " (출제 기록 " + ScienceQuiz.shownCount(App.data, studentId, l.id) + "문제)");
         option.value = l.id;
@@ -194,10 +198,15 @@ Screens.settings = (function () {
     }
 
     resetBtn.addEventListener("click", function () {
-      var lessonId = select.value === "all" ? null : select.value;
-      var what = lessonId ? Science.lessonLabel(lessonId) : "모든 레슨";
+      var all = select.value === "all";
+      var fin = select.value === "final";
+      var lessonId = all || fin ? null : select.value;
+      var what = all ? "모든 레슨·종합 시험" : fin ? "종합 시험" : Science.lessonLabel(lessonId);
       if (!App.confirm(SCIENCE_RESET_CONFIRM.replace("{what}", what))) return;
-      var saved = App.changeAndSave(function () { ScienceQuiz.resetHistory(App.data, studentId, lessonId); });
+      var saved = App.changeAndSave(function () {
+        if (!fin) ScienceQuiz.resetHistory(App.data, studentId, lessonId);
+        if (all || fin) ScienceQuiz.resetFinalHistory(App.data, studentId);
+      });
       message.textContent = saved ? what + "의 출제 기록을 지웠어요" : App.saveFailMessage();
       message.className = "settings-message " + (saved ? "message-ok" : "message-error");
       fill();
@@ -270,7 +279,8 @@ Screens.settings = (function () {
       "문법 기본 시험 처음 통과 1칸 · 고난이도 처음 통과 1칸(100점이면 2칸) · " +
       "이미 클리어한 과·단원은 마지막 시험을 다시 통과하면 1칸(받은 뒤 " + Rewards.REST_DAYS + "일 동안은 0칸) · " +
       "오답 시험 클리어 " + Rewards.SPECIAL_POINTS.wrong + "칸 · 전체 랜덤 시험 클리어 " + Rewards.SPECIAL_POINTS.random + "칸(각각 하루 한 번) · " +
-      "종합 시험 통과 " + Rewards.FINAL_POINTS + "칸 · 문법 오답 다시 풀기를 다 맞히면 1칸"));
+      "과학 레슨 처음 통과 1칸 · 중단원 시험 처음 통과 " + Rewards.CHAPTER_POINTS + "칸 · " +
+      "문법·과학 종합 시험 통과 " + Rewards.FINAL_POINTS + "칸 · 문법·과학 오답 다시 풀기를 다 맞히면 1칸"));
 
     var now = Rewards.prizesOf(App.data);
     var examples = ["용돈 1,000원", "게임 30분", "좋아하는 간식", Rewards.NOTHING];

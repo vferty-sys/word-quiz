@@ -7,6 +7,7 @@
 //   채점 보류인 영작은 그 줄 아래에 펼치고 [맞음] [틀림]으로 부모님이 판정한다 (결과 화면과 같은 판정 칸, 09 문서 2장 5)
 //   AI가 채점한 영작(U5)은 결과 칸에 "AI 인정 N"·"AI 오답 N"을 달고, 그 줄 아래에 펼쳐 AI 의견과 함께 보여 준다 (보기만)
 // [과학] 탭 (SC5, docs/science/S1 4장): 날짜, 레슨, 시험(시험·오답 다시 풀기), 결과(통과 ⭐·실패·끝), 점수
+//   중단원 시험(SC6)은 "통과 🏆", 종합 시험(SC7)은 "과학 종합 시험 (Ⅰ-1 · Ⅰ-2 · Ⅱ-1)"·"통과 👑"
 // params = { tab: "word" | "grammar" | "science", unlocked(문법 판정 비밀번호를 이 화면에서 이미 넣음) }
 
 Screens.records = (function () {
@@ -172,7 +173,7 @@ Screens.records = (function () {
     table.appendChild(thead);
     var tbody = el("tbody");
     rows.forEach(function (r) {
-      var tr = el("tr");
+      var tr = el("tr", r.final ? "record-final" : "");
       [r.when, r.lessonName, r.kindLabel].forEach(function (text) { tr.appendChild(el("td", "", text)); });
       var result = el("td");
       result.appendChild(el("span", r.attempt.retry ? "record-done" : r.passed ? "record-pass" : "record-fail", r.resultLabel));

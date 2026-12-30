@@ -7,6 +7,11 @@
 // (SC6) 중단원 시험 (S4 6장): 중단원 레슨이 다 준비되고 모두 ⭐이면 열린다. 레슨 문제은행에서 10문제(5지선다 7·OX 1·단답 2)를
 //   레슨마다 고르게 나눠 뽑고, 80점 이상이면 🏆. 점수는 science[학생].chapters[중단원 id]에, 기록은 attempts에 level "chapter"로.
 //   낸 문제는 그 레슨 출제 기록에 남기고, 틀린 문제는 그 레슨 오답 목록에 더한다 (2026-12-23 부모님 결정)
+// (SC7) 종합 시험 (S4 7장): 🏆를 받은 중단원을 3개 이상 골라 종합 문제은행(science/final)에서 25문제(5지선다 20·단답 5)를
+//   중단원마다 고르게 나눠 낸다. 90점(23개) 이상이면 그 시험에 들어간 중단원마다 👑
+//   저장: science[학생].final = { history: { [중단원 id]: { [문제 id]: … } }, scores: { [중단원 id]: [{ at, score, attemptId }] },
+//         wrong: { [중단원 id]: [문제 id] } } — 레슨·중단원 시험 자료와 섞지 않는다. 처음 쓸 때 만든다 (저장 형식 9 그대로)
+//   기록은 attempts에 level "final": 종합 시험은 chapterIds(고른 중단원), 종합 오답 다시 풀기는 chapterId(중단원 하나) + retry
 
 var ScienceQuiz = (function () {
   var PASS_SCORE = 100; // 레슨 시험 통과 점수: 5문제를 다 맞혀야 ⭐ (2026-12-23 부모님 결정, 처음 S4 문서는 80점이었다)
@@ -16,6 +21,9 @@ var ScienceQuiz = (function () {
   var DEFAULT_PLAN = { mc: 3, ox: 1, short: 1 }; // index.json testPlan.lesson이 없을 때
   var CHAPTER_PASS_SCORE = 80; // 중단원 시험 통과 점수 → 🏆 (S4 6장, index.json passRate.chapter 0.8)
   var DEFAULT_CHAPTER_PLAN = { mc: 7, ox: 1, short: 2 }; // index.json testPlan.chapter가 없을 때 (S4 6장)
+  var FINAL_PASS_SCORE = 90; // 종합 시험 통과 점수 → 👑 (25문제 중 23개, S4 7장, 2026-12-23 부모님 결정)
+  var FINAL_MIN_CHAPTERS = 3; // 종합 시험에 골라야 하는 중단원 수 (S4 7장)
+  var DEFAULT_FINAL_PLAN = { mc: 20, ox: 0, short: 5 }; // index.json testPlan.final이 없을 때 (S4 7장)
   var CIRCLED = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧"];
 
   function isObject(x) {
@@ -210,6 +218,141 @@ var ScienceQuiz = (function () {
     return items;
   }
 
+  // ===== 종합 시험 (SC7, S4 7장) =====
+
+  // 종합 시험 유형별 문제 수: index.json testPlan.final → 기본 (5지선다 20, 단답 5)
+  function finalPlan() {
+    var bank = typeof window !== "undefined" ? window.SCIENCE_BANK : null;
+    var idx = bank && bank.index && isObject(bank.index.testPlan) ? bank.index.testPlan.final : null;
+    return planOf(isObject(idx) ? idx : DEFAULT_FINAL_PLAN);
+  }
+
+  // 종합 시험 한 번의 문제 수. 예: → 25
+  function finalTotal() {
+    var p = finalPlan();
+    return TYPES.reduce(function (n, t) { return n + p[t]; }, 0);
+  }
+
+  // 통과하려면 맞혀야 하는 개수. 예: 25문제, 90점 → 23 (22개는 88점)
+  function finalNeed() {
+    return Math.ceil(finalTotal() * FINAL_PASS_SCORE / 100);
+  }
+
+  // 중단원의 종합 문제 (모양이 맞는 것만). 종합 문제은행이 없으면 []
+  function finalQuestions(chapterId) {
+    var d = Science.finalData(chapterId);
+    return d && Array.isArray(d.questions) ? d.questions.filter(usable) : [];
+  }
+
+  function finalQuestionOf(chapterId, id) {
+    var list = finalQuestions(chapterId);
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+
+  // 종합 시험에 고를 수 있는 중단원인지: 중단원 시험 🏆 + 종합 문제가 있음
+  // 예: 🏆 받은 s2-1-1 → true, 🏆 없는 중단원 → false
+  function finalSelectable(data, studentId, chapterId) {
+    return finalQuestions(chapterId).length > 0 && chapterPassed(data, studentId, chapterId);
+  }
+
+  // 고를 수 있는 중단원 id (목차 순서). 예: Ⅰ-1·Ⅱ-1만 🏆 → ["s2-1-1", "s2-2-1"]
+  function finalChapters(data, studentId) {
+    return Science.allChapters().map(function (x) { return x.chapter.id; })
+      .filter(function (id) { return finalSelectable(data, studentId, id); });
+  }
+
+  // 종합 시험이 열렸나 (고를 수 있는 중단원 3개 이상). 예: 🏆 2개 → false, 3개 → true
+  function finalOpen(data, studentId) {
+    return finalChapters(data, studentId).length >= FINAL_MIN_CHAPTERS;
+  }
+
+  // 고른 중단원으로 시험을 볼 수 있나: 3개 이상, 겹치지 않고, 모두 고를 수 있는 중단원
+  // 예: ["s2-1-1", "s2-1-2", "s2-2-1"] 모두 🏆 → true, 2개만 → false, 같은 중단원 두 번 → false
+  function finalReady(data, studentId, chapterIds) {
+    if (!Array.isArray(chapterIds) || chapterIds.length < FINAL_MIN_CHAPTERS) return false;
+    return chapterIds.every(function (id, i) {
+      return chapterIds.indexOf(id) === i && finalSelectable(data, studentId, id);
+    });
+  }
+
+  // 목차 순서로 세운 중단원 id. 예: ["s2-2-1", "s2-1-1"] → ["s2-1-1", "s2-2-1"]
+  function sortChapters(ids) {
+    return Science.allChapters().map(function (x) { return x.chapter.id; })
+      .filter(function (id) { return ids.indexOf(id) >= 0; });
+  }
+
+  // 종합 시험 문제 나누기 (S4 7장, 문법 finalShares와 같은 방법): 중단원 순서를 섞은 뒤 25문제를 고르게 나누고
+  // (남는 문제는 섞은 순서 앞 중단원부터 하나씩 더), 5지선다 → 단답 순서로 중단원을 돌아가며 자리가 남은 곳에 한 문제씩 놓는다
+  // 문제가 모자란 중단원은 건너뛴다. 결과 [{ chapterId, pools, counts: { mc, ox, short } }] (섞은 순서)
+  // 예: 3개 → 9·8·8문제, 4개 → 7·6·6·6, 19개 → 여섯 곳 2문제·나머지 1문제
+  function finalShares(chapterIds, rng) {
+    var p = finalPlan();
+    var total = finalTotal();
+    var order = Random.shuffle(chapterIds, rng);
+    var shares = order.map(function (id, i) {
+      var all = finalQuestions(id);
+      var pools = {};
+      var counts = {};
+      TYPES.forEach(function (t) {
+        pools[t] = all.filter(function (q) { return q.type === t; });
+        counts[t] = 0;
+      });
+      return { chapterId: id, pools: pools, counts: counts, used: 0,
+        quota: Math.floor(total / order.length) + (i < total % order.length ? 1 : 0) };
+    });
+    var cursor = 0;
+    TYPES.forEach(function (t) {
+      for (var k = 0; k < p[t]; k++) {
+        for (var tries = 0; tries < shares.length; tries++) {
+          var sh = shares[(cursor + tries) % shares.length];
+          if (sh.used < sh.quota && sh.counts[t] < sh.pools[t].length) {
+            sh.counts[t]++;
+            sh.used++;
+            cursor = (cursor + tries + 1) % shares.length;
+            break;
+          }
+        }
+      }
+    });
+    return shares;
+  }
+
+  // 종합 시험 한 번: 중단원마다 finalShares 개수만큼 그 중단원 종합 문제에서 고른다 (안 나온 문제 먼저, 3장 규칙)
+  // history = { [중단원 id]: 종합 출제 기록 }. 문제마다 item.chapterId. 5지선다 20 → 단답 5 순서, 유형 안에서는 섞는다
+  function buildFinalTest(chapterIds, history, rng) {
+    var hs = isObject(history) ? history : {};
+    var shares = finalShares(chapterIds, rng);
+    var items = [];
+    TYPES.forEach(function (t) {
+      var chosen = [];
+      shares.forEach(function (sh) {
+        pick(sh.pools[t], sh.counts[t], isObject(hs[sh.chapterId]) ? hs[sh.chapterId] : {}, rng).forEach(function (q) {
+          chosen.push({ q: q, chapterId: sh.chapterId });
+        });
+      });
+      Random.shuffle(chosen, rng).forEach(function (c) {
+        var item = itemOf(c.q, rng);
+        item.chapterId = c.chapterId;
+        items.push(item);
+      });
+    });
+    return items;
+  }
+
+  // 카드 id의 레슨 ([카드 다시 보기]). 예: "s2-1-1-l2-c3" → "s2-1-1-l2", 모르는 모양 → null
+  function lessonOfCard(cardRef) {
+    var m = /^(.+-l\d+)-c\d+$/.exec(String(cardRef || ""));
+    return m ? m[1] : null;
+  }
+
+  // 종합 시험 이름 (결과·기록). 예: 3개 → "과학 종합 시험 (Ⅰ-1 · Ⅰ-2 · Ⅱ-1)", 7개부터 → "과학 종합 시험 (중단원 7개)"
+  function finalLabel(chapterIds) {
+    var ids = sortChapters(Array.isArray(chapterIds) ? chapterIds : []);
+    if (ids.length === 0) return "과학 종합 시험";
+    return "과학 종합 시험 (" + (ids.length <= 6 ? ids.map(Science.chapterCode).join(" · ") : "중단원 " + ids.length + "개") + ")";
+  }
+
   // ===== 채점 (S4 2장) =====
 
   // 단답 다듬기: 띄어쓰기·마침표 등을 지우고 소문자로
@@ -278,7 +421,8 @@ var ScienceQuiz = (function () {
 
   // ===== 저장 (S1 5장) =====
 
-  var SLOTS = ["history", "scores", "wrong", "cardsSeen", "chapters"]; // chapters: 중단원 시험 점수 (SC6)
+  var SLOTS = ["history", "scores", "wrong", "cardsSeen", "chapters", "final"]; // chapters: 중단원 시험 점수 (SC6), final: 종합 시험 (SC7)
+  var FINAL_SLOTS = ["history", "scores", "wrong"]; // final 안쪽 칸 (모두 중단원별)
 
   // 학생의 과학 자료. 없거나 모양이 틀린 칸은 빈 칸으로 만든다 (자료를 바꿀 때 쓴다)
   function state(data, studentId) {
@@ -286,6 +430,7 @@ var ScienceQuiz = (function () {
     if (!isObject(data.science[studentId])) data.science[studentId] = {};
     var s = data.science[studentId];
     SLOTS.forEach(function (k) { if (!isObject(s[k])) s[k] = {}; });
+    FINAL_SLOTS.forEach(function (k) { if (!isObject(s.final[k])) s.final[k] = {}; });
     return s;
   }
 
@@ -294,6 +439,9 @@ var ScienceQuiz = (function () {
     var s = data && isObject(data.science) && isObject(data.science[studentId]) ? data.science[studentId] : {};
     var out = {};
     SLOTS.forEach(function (k) { out[k] = isObject(s[k]) ? s[k] : {}; });
+    var fin = {};
+    FINAL_SLOTS.forEach(function (k) { fin[k] = isObject(out.final[k]) ? out.final[k] : {}; });
+    out.final = fin;
     return out;
   }
 
@@ -306,9 +454,13 @@ var ScienceQuiz = (function () {
   // 결과 화면이 나올 때: 낸 문제마다 lastShown = 지금, shownCount + 1 (S4 3장. 중간에 그만두면 부르지 않는다)
   // 예: 처음 본 mc01 → { lastShown: now, shownCount: 1 }, 두 번째 → shownCount 2
   function recordShown(data, studentId, lessonId, questionIds, nowMs) {
-    var s = state(data, studentId);
-    if (!isObject(s.history[lessonId])) s.history[lessonId] = {};
-    var h = s.history[lessonId];
+    addShown(state(data, studentId).history, lessonId, questionIds, nowMs);
+  }
+
+  // history[key]에 낸 문제를 적는다 (key: 레슨 id, 종합 시험은 중단원 id)
+  function addShown(history, key, questionIds, nowMs) {
+    if (!isObject(history[key])) history[key] = {};
+    var h = history[key];
     questionIds.forEach(function (id) {
       var old = isObject(h[id]) ? h[id] : {};
       h[id] = { lastShown: nowMs, shownCount: (typeof old.shownCount === "number" ? old.shownCount : 0) + 1 };
@@ -324,8 +476,12 @@ var ScienceQuiz = (function () {
   // 예: 5문제 다 맞힘 → { kind: "science", lessonId, score: 100, result: "pass", items: [5개] }
   // (SC6) opts.chapterId가 있으면 중단원 시험: { kind: "science", level: "chapter", chapterId, … }, 문제마다 lessonId, 80점 이상 "pass"
   //   예: 10문제 중 8개 → { level: "chapter", chapterId: "s2-1-1", score: 80, result: "pass" }
+  // (SC7) opts.level "final"이면 종합 시험: 문제마다 chapterId, 90점 이상 "pass"
+  //   종합 시험 → { level: "final", chapterIds: [고른 중단원, 목차 순서], … } / 종합 오답 다시 풀기 → { level: "final", retry: true, chapterId, result: "done" }
+  //   예: 25문제 중 23개 → { level: "final", chapterIds: ["s2-1-1", "s2-1-2", "s2-2-1"], score: 92, result: "pass" }
   function toAttempt(opts) {
-    var chapter = !opts.retry && typeof opts.chapterId === "string";
+    var fin = opts.level === "final";
+    var chapter = !fin && !opts.retry && typeof opts.chapterId === "string";
     var items = opts.results.map(function (r) {
       var q = r.item.question;
       var given = q.type === "mc" ? (typeof r.given === "number" ? String(r.item.options[r.given]) : "")
@@ -333,9 +489,10 @@ var ScienceQuiz = (function () {
         : String(r.given === null || r.given === undefined ? "" : r.given).trim();
       var it = { questionId: q.id, type: q.type, given: given, correct: r.correct === true };
       if (chapter) it.lessonId = r.item.lessonId;
+      if (fin) it.chapterId = r.item.chapterId;
       return it;
     });
-    var sum = summarize(items, chapter ? CHAPTER_PASS_SCORE : PASS_SCORE);
+    var sum = summarize(items, fin ? FINAL_PASS_SCORE : chapter ? CHAPTER_PASS_SCORE : PASS_SCORE);
     var a = {
       id: AppStorage.newId(),
       studentId: opts.studentId,
@@ -349,7 +506,11 @@ var ScienceQuiz = (function () {
       result: opts.retry ? "done" : (sum.passed ? "pass" : "fail"),
       items: items
     };
-    if (chapter) {
+    if (fin) {
+      a.level = "final";
+      if (opts.retry) a.chapterId = opts.chapterId;
+      else a.chapterIds = sortChapters(opts.chapterIds || []);
+    } else if (chapter) {
       a.level = "chapter";
       a.chapterId = opts.chapterId;
     } else {
@@ -375,11 +536,17 @@ var ScienceQuiz = (function () {
   // - 오답 다시 풀기: 출제 기록과 점수는 그대로(S4 5장), 맞힌 문제는 오답 목록에서 뺀다(오답 졸업), 틀린 문제는 남는다
   // 예: 시험에서 mc04 틀림 → wrong["s2-1-1-l1"]에 "s2-1-1-l1-mc04", 오답 다시 풀기에서 mc04 맞힘 → 목록에서 빠짐
   // (SC6) 중단원 시험: 문제마다 그 레슨(it.lessonId) 출제 기록에 남기고, 틀린 문제는 그 레슨 오답 목록에, 점수는 chapters[중단원 id]에
+  // (SC7) 종합 시험: 문제마다 그 중단원(it.chapterId)의 final 칸에 출제 기록·오답, 점수는 고른 중단원마다 같은 점수를 하나씩
+  //   예: Ⅰ-1·Ⅰ-2·Ⅱ-1 종합 92점 → final.scores의 세 중단원에 각각 92 (세 곳 모두 👑)
   function record(data, attempt, nowMs) {
     var s = state(data, attempt.studentId);
     var lessonId = attempt.lessonId;
     if (!Array.isArray(data.attempts)) data.attempts = [];
     data.attempts.push(attempt);
+    if (attempt.level === "final") {
+      recordFinal(s.final, attempt, nowMs);
+      return;
+    }
     if (attempt.level === "chapter") {
       var byLesson = {};
       attempt.items.forEach(function (it) {
@@ -403,18 +570,42 @@ var ScienceQuiz = (function () {
     });
   }
 
-  // 레슨의 오답 목록 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 예: ["…-mc04", "…-mc04", "없는id"] → [mc04 문제]
-  function wrongOf(data, studentId, lessonId) {
-    var list = peek(data, studentId).wrong[lessonId];
+  // 종합 시험 결과를 final 칸(f)에 넣는다 (SC7). 종합 오답 다시 풀기는 맞힌 문제만 오답에서 뺀다 (출제 기록·점수는 그대로)
+  function recordFinal(f, attempt, nowMs) {
+    attempt.items.forEach(function (it) {
+      if (typeof it.chapterId !== "string") return;
+      if (it.correct === false) addWrong(f, it.chapterId, it.questionId);
+      else if (it.correct === true && attempt.retry) removeWrong(f, it.chapterId, it.questionId);
+      if (!attempt.retry) addShown(f.history, it.chapterId, [it.questionId], nowMs);
+    });
+    if (attempt.retry) return;
+    attempt.chapterIds.forEach(function (id) {
+      if (!Array.isArray(f.scores[id])) f.scores[id] = [];
+      f.scores[id].push({ at: attempt.endedAt, score: attempt.score, attemptId: attempt.id });
+    });
+  }
+
+  // 오답 id 목록을 문제로 (겹친 id와 지금 문제은행에 없는 id는 뺀다). find(id) → 문제 또는 null
+  function questionsFrom(list, find) {
     var seen = {};
     var out = [];
     (Array.isArray(list) ? list : []).forEach(function (id) {
       if (seen[id]) return;
       seen[id] = true;
-      var q = questionOf(lessonId, id);
+      var q = find(id);
       if (q) out.push(q);
     });
     return out;
+  }
+
+  // 레슨의 오답 목록 (겹친 id와 지금 문제은행에 없는 id는 뺀다). 예: ["…-mc04", "…-mc04", "없는id"] → [mc04 문제]
+  function wrongOf(data, studentId, lessonId) {
+    return questionsFrom(peek(data, studentId).wrong[lessonId], function (id) { return questionOf(lessonId, id); });
+  }
+
+  // 중단원의 종합 오답 목록 (SC7). 예: ["s2-1-1-fmc04"] → [fmc04 문제]
+  function finalWrongOf(data, studentId, chapterId) {
+    return questionsFrom(peek(data, studentId).final.wrong[chapterId], function (id) { return finalQuestionOf(chapterId, id); });
   }
 
   // 오답 다시 풀기 문제: 오답 목록에서 최대 10문제 (섞어서)
@@ -422,6 +613,15 @@ var ScienceQuiz = (function () {
   function buildRetry(data, studentId, lessonId, rng) {
     return Random.shuffle(wrongOf(data, studentId, lessonId), rng).slice(0, RETRY_MAX)
       .map(function (q) { return itemOf(q, rng); });
+  }
+
+  // 종합 오답 다시 풀기 문제 (SC7): 그 중단원의 종합 오답에서 최대 10문제 (섞어서). 문제마다 item.chapterId
+  function buildFinalRetry(data, studentId, chapterId, rng) {
+    return Random.shuffle(finalWrongOf(data, studentId, chapterId), rng).slice(0, RETRY_MAX).map(function (q) {
+      var item = itemOf(q, rng);
+      item.chapterId = chapterId;
+      return item;
+    });
   }
 
   // 레슨 점수 목록 (모양이 맞는 것만)
@@ -462,6 +662,25 @@ var ScienceQuiz = (function () {
     return best !== null && best >= CHAPTER_PASS_SCORE;
   }
 
+  // 중단원 👑 (SC7, 이 중단원이 들어간 종합 시험에서 90점 이상을 한 번이라도 받음). 예: [88, 92] → true, [88] → false
+  function finalPassed(data, studentId, chapterId) {
+    var list = peek(data, studentId).final.scores[chapterId];
+    return (Array.isArray(list) ? list : []).some(function (x) {
+      return isObject(x) && typeof x.score === "number" && x.score >= FINAL_PASS_SCORE;
+    });
+  }
+
+  // 종합 시험 출제 기록이 있는 문제 수 (SC7, 설정). 예: 종합 시험 한 번 → 25
+  function finalShownCount(data, studentId) {
+    var h = peek(data, studentId).final.history;
+    return Object.keys(h).reduce(function (n, id) { return n + (isObject(h[id]) ? Object.keys(h[id]).length : 0); }, 0);
+  }
+
+  // 종합 시험 출제 기록 지우기 (SC7, 설정). 점수·👑·종합 오답·기록은 그대로
+  function resetFinalHistory(data, studentId) {
+    state(data, studentId).final.history = {};
+  }
+
   // 출제 기록이 있는 문제 수 (lessonId가 null이면 모든 레슨). 예: 견본 레슨 시험 2번 → 10
   function shownCount(data, studentId, lessonId) {
     var h = peek(data, studentId).history;
@@ -500,6 +719,25 @@ var ScienceQuiz = (function () {
     PASS_SCORE: PASS_SCORE,
     CHAPTER_PASS_SCORE: CHAPTER_PASS_SCORE,
     RETRY_MAX: RETRY_MAX,
+    FINAL_PASS_SCORE: FINAL_PASS_SCORE,
+    FINAL_MIN_CHAPTERS: FINAL_MIN_CHAPTERS,
+    finalPlan: finalPlan,
+    finalTotal: finalTotal,
+    finalNeed: finalNeed,
+    finalQuestions: finalQuestions,
+    finalSelectable: finalSelectable,
+    finalChapters: finalChapters,
+    finalOpen: finalOpen,
+    finalReady: finalReady,
+    finalShares: finalShares,
+    buildFinalTest: buildFinalTest,
+    finalWrongOf: finalWrongOf,
+    buildFinalRetry: buildFinalRetry,
+    finalPassed: finalPassed,
+    finalShownCount: finalShownCount,
+    resetFinalHistory: resetFinalHistory,
+    finalLabel: finalLabel,
+    lessonOfCard: lessonOfCard,
     chapterPlan: chapterPlan,
     chapterLessons: chapterLessons,
     chapterStatus: chapterStatus,

@@ -8,6 +8,7 @@
 //   문법 종합 시험 통과 2칸, 문법 오답 다시 풀기를 다 맞히면 1칸 (그때마다)
 //   과학 레슨 시험(SC5, 2026-12-23 부모님 결정): 처음 통과(5문제 다 맞힘) 1칸, ⭐ 레슨을 다시 통과하면 1칸(7일 쉼),
 //     과학 오답 다시 풀기를 다 맞히면 1칸 (그때마다). 고난이도가 없는 문법 단원과 같은 규칙
+//   과학 종합 시험(SC7) 통과 2칸, 종합 오답 다시 풀기를 다 맞히면 1칸 (그때마다, 문법 종합 시험과 같다)
 //   지난 통과는 기록(data.attempts)에서 찾고, 칸을 준 기록에는 reward(준 칸 수)를 남긴다 (별 초기화를 해도 기록은 남는다)
 // 목표 칸(처음 20칸, 부모님이 [설정]에서 바꿈)이 차면 선물 상자가 하나 생긴다. 넘친 칸은 다음 상자로 이어지고, 상자는 쌓인다
 // 상자를 열면 캡슐 뽑기 기계로 부모님이 [설정]에서 적은 선물 4~8칸 가운데 하나가 같은 확률로 나온다
@@ -27,7 +28,7 @@ var Rewards = (function () {
   var MAX_PRIZES = 8;
   var NOTHING = "꽝"; // 줄 것이 없는 칸
   var SPECIAL_POINTS = { wrong: 2, random: 3 }; // 오답 시험·전체 랜덤 시험 클리어 (하루 한 번)
-  var FINAL_POINTS = 2;  // 문법 종합 시험 통과
+  var FINAL_POINTS = 2;  // 문법·과학 종합 시험 통과
   var CHAPTER_POINTS = 2; // 과학 중단원 시험 처음 통과 (SC6, S1 4장). 🏆 중단원 다시 통과는 1칸(7일 쉼, 2026-12-23 부모님 결정)
   var RETRY_POINTS = 1;  // 문법 오답 다시 풀기를 다 맞힘
   var REST_DAYS = 7;     // 이미 클리어한 단어장·단원이 칸을 준 뒤 쉬는 날 수
@@ -283,6 +284,7 @@ var Rewards = (function () {
   // 예: 오답 다시 풀기 다 맞힘 → 1, 하나라도 틀림 → 0 / 레슨 시험 처음 통과 → 1, 실패 → 0
   //     ⭐ 레슨 다시 통과 → 1 (7일 안에 칸을 받았으면 0)
   //     (SC6) 중단원 시험 처음 통과 → 2, 🏆 중단원 다시 통과 → 1 (7일 안에 칸을 받았으면 0), 실패 → 0
+  //     (SC7) 종합 시험 통과 → 2 (할 때마다), 실패 → 0 / 종합 오답 다시 풀기 다 맞힘 → 1
   function sciencePointsFor(data, studentId, attempt) {
     if (!isObject(attempt)) return 0;
     if (attempt.level === "chapter") {
@@ -297,6 +299,7 @@ var Rewards = (function () {
       return all ? RETRY_POINTS : 0;
     }
     if (attempt.result !== "pass") return 0;
+    if (attempt.level === "final") return FINAL_POINTS;
     var h = lessonHistory(data, studentId, attempt.lessonId, attempt.id);
     if (!h.passed) return 1;
     return resting(h.list) ? 0 : 1;

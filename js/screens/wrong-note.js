@@ -9,6 +9,8 @@
 // 오답 졸업(U15, 02 문서 "오답 졸업"): 졸업한 단어는 표에서 빠지고(틀린 횟수는 졸업 뒤부터), 단어 칸 위에 "오답에서 졸업한 단어 N개"
 // [과학] 탭 (SC5, docs/science/S4 5장): 레슨마다 틀린 문제(오답 목록)와 정답·해설, [오답 다시 풀기 (최대 10문제)]
 //   맞히면 오답 목록에서 빠진다(오답 졸업). 출제 기록은 바꾸지 않는다 (js/science-quiz.js)
+//   (SC7, S4 7장) 종합 시험에서 틀린 문제는 그 문제의 중단원 칸에 따로: 👑 "Ⅰ-1 물질의 특성 · 종합 시험" · [종합 오답 다시 풀기 (N문제)]
+//   순서는 목차 순서: 중단원의 레슨 칸들 다음에 그 중단원의 종합 칸
 // params = { tab: "word" | "grammar" | "science", checked(단어 칸: 체크해 둘 영어 목록) }
 
 Screens.wrongNote = (function () {
@@ -100,14 +102,19 @@ Screens.wrongNote = (function () {
     return list;
   }
 
-  // 레슨마다 과학 오답 목록의 문제 (SC5). 남는 문제가 없는 레슨은 뺀다
+  // 레슨마다 과학 오답 목록의 문제 (SC5) + 중단원마다 종합 오답 (SC7). 남는 문제가 없는 칸은 뺀다
   // 예: 견본 레슨 오답 ["…-mc04", "…-ox02"] → [{ lesson: 견본, questions: [mc04, ox02] }]
+  //     Ⅰ-1 종합 오답 ["s2-1-1-fmc04"] → [{ finalChapter: Ⅰ-1 중단원, questions: [fmc04] }]
   function scienceGroups() {
     var studentId = App.data.currentStudentId;
     var groups = [];
-    Science.openLessons().forEach(function (l) {
-      var questions = ScienceQuiz.wrongOf(App.data, studentId, l.id);
-      if (questions.length > 0) groups.push({ lesson: l, questions: questions });
+    Science.allChapters().forEach(function (x) {
+      Science.lessons(x.chapter).filter(Science.isOpen).forEach(function (l) {
+        var questions = ScienceQuiz.wrongOf(App.data, studentId, l.id);
+        if (questions.length > 0) groups.push({ lesson: l, questions: questions });
+      });
+      var fin = ScienceQuiz.finalWrongOf(App.data, studentId, x.chapter.id);
+      if (fin.length > 0) groups.push({ finalChapter: x.chapter, questions: fin });
     });
     return groups;
   }
@@ -118,19 +125,28 @@ Screens.wrongNote = (function () {
       screen.appendChild(el("p", "empty", "아직 틀린 과학 문제가 없어요"));
       return;
     }
-    screen.appendChild(el("p", "hint", "과학 시험에서 틀린 문제가 레슨별로 모여요. [오답 다시 풀기]에서 맞히면 여기서 지워져요."));
+    var anyFinal = groups.some(function (g) { return !!g.finalChapter; });
+    screen.appendChild(el("p", "hint", "과학 시험에서 틀린 문제가 레슨별로 모여요. [오답 다시 풀기]에서 맞히면 여기서 지워져요." +
+      (anyFinal ? " 종합 시험에서 틀린 문제는 중단원마다 따로 모여요." : "")));
     var area = el("div", "wrong-units");
     area.id = "science-wrong-lessons";
     groups.forEach(function (g) {
-      var section = el("section", "wrong-unit");
-      section.setAttribute("data-lesson", g.lesson.id);
+      var fin = g.finalChapter || null; // 종합 시험에서 틀린 문제 칸 (SC7)
+      var section = el("section", "wrong-unit" + (fin ? " science-wrong-final" : ""));
+      section.setAttribute(fin ? "data-final-chapter" : "data-lesson", fin ? fin.id : g.lesson.id);
       var head = el("div", "wrong-unit-head");
-      head.appendChild(el("h2", "", Science.lessonLabel(g.lesson.id)));
-      head.appendChild(el("span", "wrong-unit-count", "틀린 문제 " + g.questions.length + "개"));
+      var name = el("h2", "", fin ? "" : Science.lessonLabel(g.lesson.id));
+      if (fin) {
+        name.appendChild(Deco.icon("crown", 28));
+        name.appendChild(document.createTextNode(Science.chapterShortLabel(fin.id) + " · 종합 시험"));
+      }
+      head.appendChild(name);
+      head.appendChild(el("span", "wrong-unit-count", (fin ? "종합 틀린 문제 " : "틀린 문제 ") + g.questions.length + "개"));
       var retryBtn = el("button", "btn btn-primary btn-science-retry",
-        "오답 다시 풀기 (" + Math.min(g.questions.length, ScienceQuiz.RETRY_MAX) + "문제)");
+        (fin ? "종합 " : "") + "오답 다시 풀기 (" + Math.min(g.questions.length, ScienceQuiz.RETRY_MAX) + "문제)");
       retryBtn.addEventListener("click", function () {
-        App.go("scienceTest", { lessonId: g.lesson.id, retry: true, from: "wrongNote" });
+        App.go("scienceTest", fin ? { level: "final", chapterId: fin.id, retry: true }
+          : { lessonId: g.lesson.id, retry: true, from: "wrongNote" });
       });
       head.appendChild(retryBtn);
       section.appendChild(head);

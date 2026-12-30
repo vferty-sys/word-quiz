@@ -14,13 +14,20 @@
 // (SC6) 중단원 시험 (params.chapterId, S4 6장): 레슨을 모두 ⭐ 통과한 중단원만. 레슨마다 고르게 10문제, 위에 "중단원 시험 3 / 10"
 //   그만두면 단원 화면으로. 끝나면 80점 이상 🏆, 처음 통과 2칸·🏆 다시 통과 1칸(7일 쉼), 통과는 클리어(자동 백업)
 //   틀린 문제는 그 문제의 레슨 오답 목록에 더한다 (2026-12-23 부모님 결정)
+// (SC7) 종합 시험 (params.level "final", chapterIds, S4 7장): 🏆 중단원을 3개 이상 고른 것. 25문제(5지선다 20·단답 5), 위에 "종합 시험 3 / 25"
+//   그만두면 중단원 고르기 화면으로(고른 것 그대로). 90점 이상이면 고른 중단원 모두 👑, 진행도 2칸, 통과는 클리어(자동 백업)
+//   틀린 문제는 그 문제의 중단원 종합 오답에 따로 모은다. 종합 오답 다시 풀기는 중단원 하나씩 ({ level: "final", chapterId, retry: true })
 // params = { lessonId, retry(오답 다시 풀기), from("wrongNote": 오답노트에서 옴, 없으면 레슨 화면) } 또는 { chapterId }
+//          또는 { level: "final", chapterIds } 또는 { level: "final", chapterId, retry: true }
 
 Screens.scienceTest = (function () {
   var QUIT_CONFIRM = "그만할까요? 지금까지 푼 문제는 기록되지 않아요.";
   var TITLE = "과학 시험";
   var RETRY_TITLE = "과학 오답 다시 풀기";
   var CHAPTER_TITLE = "중단원 시험";
+  var FINAL_TITLE = "종합 시험";
+  var FINAL_RETRY_TITLE = "종합 오답 다시 풀기";
+  var FINAL_LOCKED = "종합 시험은 중단원 시험을 통과(🏆)한 중단원을 3개 이상 골라야 볼 수 있어요";
   var DELAY = 800;        // 정답 뒤 넘어가기까지
   var CLICK_GUARD = 300;  // 새 문제가 나온 뒤 이 시간 동안은 보기를 눌러도 무시
   var OK_GUARD = 700;     // 틀린 뒤 이 시간 동안은 [확인]이 눌리지 않는다
@@ -77,15 +84,25 @@ Screens.scienceTest = (function () {
     params = params || {};
     var studentId = App.data.currentStudentId;
     var hasScience = typeof Science !== "undefined";
-    var chapterId = typeof params.chapterId === "string" ? params.chapterId : null;
+    var isFinal = params.level === "final";                 // 종합 시험·종합 오답 다시 풀기 (SC7)
+    var finalTest = isFinal && !params.retry;               // 여러 중단원을 고른 종합 시험
+    var finalIds = finalTest && Array.isArray(params.chapterIds) ? params.chapterIds : [];
+    var finalChapterId = isFinal && !finalTest ? params.chapterId : null; // 종합 오답 다시 풀기의 중단원
+    var chapterId = !isFinal && typeof params.chapterId === "string" ? params.chapterId : null; // 중단원 시험 (SC6)
     var chapterFound = chapterId && hasScience ? Science.findChapter(chapterId) : null;
-    var found = !chapterId && hasScience ? Science.findLesson(params.lessonId) : null;
-    var screen = el("div", "screen quiz-screen science-test" + (chapterId ? " science-chapter-test-screen" : ""));
+    var found = !chapterId && !isFinal && hasScience ? Science.findLesson(params.lessonId) : null;
+    var screen = el("div", "screen quiz-screen science-test" + (chapterId ? " science-chapter-test-screen" : "") +
+      (isFinal ? " grammar-test-final science-final-test" : ""));
     var retry = !chapterId && !!params.retry;
     var fromNote = params.from === "wrongNote";
     var chapterOpen = !!chapterFound && ScienceQuiz.chapterStatus(App.data, studentId, chapterId).open;
+    var finalOk = finalTest && hasScience && ScienceQuiz.finalReady(App.data, studentId, finalIds);
     var items;
-    if (chapterId) {
+    if (finalTest) {
+      items = finalOk ? ScienceQuiz.buildFinalTest(finalIds, ScienceQuiz.peek(App.data, studentId).final.history, api.rng) : [];
+    } else if (isFinal) {
+      items = hasScience ? ScienceQuiz.buildFinalRetry(App.data, studentId, finalChapterId, api.rng) : [];
+    } else if (chapterId) {
       var histories = {};
       ScienceQuiz.chapterLessons(chapterId).forEach(function (l) {
         histories[l.id] = ScienceQuiz.historyOf(App.data, studentId, l.id);
@@ -97,16 +114,21 @@ Screens.scienceTest = (function () {
         : ScienceQuiz.buildTest(found.lesson.id, ScienceQuiz.historyOf(App.data, studentId, found.lesson.id), api.rng);
     }
 
-    // 그만두거나 돌아갈 곳: 중단원 시험은 단원 화면, 오답노트에서 왔으면 오답노트 [과학] 칸, 아니면 레슨 화면
+    // 그만두거나 돌아갈 곳: 중단원 시험은 단원 화면, 종합 시험은 중단원 고르기(고른 것 그대로), 종합 오답은 오답노트,
+    // 오답노트에서 왔으면 오답노트 [과학] 칸, 아니면 레슨 화면
     function goBack() {
-      if (chapterFound) App.go("scienceUnit", { unitId: chapterFound.unit.id });
+      if (finalTest) App.go("scienceFinal", { chapterIds: finalIds });
+      else if (isFinal) App.go("wrongNote", { tab: "science" });
+      else if (chapterFound) App.go("scienceUnit", { unitId: chapterFound.unit.id });
       else if (fromNote) App.go("wrongNote", { tab: "science" });
       else if (found) App.go("scienceLesson", { lessonId: found.lesson.id });
       else App.go("scienceHome");
     }
 
     if (items.length === 0) {
-      screen.appendChild(el("p", "notice", chapterId
+      screen.appendChild(el("p", "notice", finalTest ? FINAL_LOCKED
+        : isFinal ? "이 중단원에는 다시 풀 종합 틀린 문제가 없어요"
+        : chapterId
         ? (!chapterFound ? "과학 중단원을 찾을 수 없어요" : !chapterOpen ? "중단원 시험은 레슨을 모두 ⭐ 통과하면 열려요" : "이 중단원에는 낼 문제가 없어요")
         : !found ? "과학 레슨을 찾을 수 없어요"
         : retry ? "이 레슨에는 다시 풀 틀린 문제가 없어요" : "이 레슨에는 낼 문제가 없어요"));
@@ -201,7 +223,8 @@ Screens.scienceTest = (function () {
       if (locked) later(function () { locked = false; }, CLICK_GUARD);
       waitingOk = false;
       okReady = false;
-      top.set(chapterId ? CHAPTER_TITLE : retry ? RETRY_TITLE : TITLE, index, items.length);
+      top.set(finalTest ? FINAL_TITLE : isFinal ? FINAL_RETRY_TITLE : chapterId ? CHAPTER_TITLE : retry ? RETRY_TITLE : TITLE,
+        index, items.length);
       typeChip.textContent = ScienceQuiz.TYPE_LABEL[q.type];
       typeChip.className = "gq-type sq-type-" + q.type;
       questionBox.innerHTML = "";
@@ -334,7 +357,9 @@ Screens.scienceTest = (function () {
       var attempt = ScienceQuiz.toAttempt({
         studentId: studentId,
         lessonId: lessonId,
-        chapterId: chapterId,
+        level: isFinal ? "final" : null,
+        chapterId: isFinal ? finalChapterId : chapterId,
+        chapterIds: finalIds,
         retry: retry,
         startedAt: startedAt,
         endedAt: new Date().toISOString(),
@@ -349,7 +374,9 @@ Screens.scienceTest = (function () {
       var autoBackup = saved && !retry && attempt.result === "pass" ? AutoBackup.run() : null;
       App.go("scienceResult", {
         lessonId: lessonId,
-        chapterId: chapterId,
+        level: isFinal ? "final" : null,
+        chapterId: isFinal ? finalChapterId : chapterId,
+        chapterIds: finalIds,
         retry: retry,
         from: params.from,
         attemptId: attempt.id,

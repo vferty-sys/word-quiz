@@ -1,5 +1,5 @@
 // science.js — 과학 칸 목차·개념카드 로직 (SC2 목차 docs/science/S2_UNITS.md, SC3 개념카드 S3_CONCEPT_CARDS.md)
-// 묶음 파일(js/science-data.js)의 window.SCIENCE_BANK = { index, lessons } 를 읽어 대단원 → 중단원 → 레슨 목차를 만든다
+// 묶음 파일(js/science-data.js)의 window.SCIENCE_BANK = { index, lessons, final } 을 읽어 대단원 → 중단원 → 레슨 목차를 만든다
 // 화면 코드(screens/science-unit.js, science-lesson.js, home.js 과학 칸)는 여기 함수만 쓴다
 // 과학 자료(science/) 내용은 고치지 않는다. 순서·이름은 index.json 값만 따른다 (S2 3장)
 //   대단원 순서: textbookOrder가 있으면 그것, 없으면 order (같으면 order → id)
@@ -174,6 +174,27 @@ var Science = (function () {
     return unitRoman(f.unit) + "-" + chapterNumber(f.unit, f.chapter) + " " + chapterTitle(f.chapter);
   }
 
+  // 중단원 번호만 (종합 시험 이름, SC7). 예: "s2-1-1" → "Ⅰ-1", 목차에 없는 id → "?"
+  function chapterCode(id) {
+    var f = findChapter(id);
+    return f ? unitRoman(f.unit) + "-" + chapterNumber(f.unit, f.chapter) : "?";
+  }
+
+  // 중단원 모두 (목차 순서, SC7). 예: → [{ unit: Ⅰ, chapter: "s2-1-1" }, { unit: Ⅰ, chapter: "s2-1-2" }, …] (19개)
+  function allChapters() {
+    var out = [];
+    units().forEach(function (u) {
+      chapters(u).forEach(function (c) { out.push({ unit: u, chapter: c }); });
+    });
+    return out;
+  }
+
+  // 묶음 파일 안의 중단원 종합 시험 문제은행 (SC7, science/final/{중단원 id}.json). 없으면 null
+  function finalData(chapterId) {
+    var b = bank();
+    return b && b.final && Object.prototype.hasOwnProperty.call(b.final, chapterId) ? b.final[chapterId] : null;
+  }
+
   // 열린 레슨 모두 (목차 순서). 예: 지금 → [견본 레슨 1개]
   function openLessons() {
     var out = [];
@@ -332,6 +353,9 @@ var Science = (function () {
     findLesson: findLesson,
     findChapter: findChapter,
     chapterShortLabel: chapterShortLabel,
+    chapterCode: chapterCode,
+    allChapters: allChapters,
+    finalData: finalData,
     unitRoman: unitRoman,
     unitLabel: unitLabel,
     chapterTitle: chapterTitle,

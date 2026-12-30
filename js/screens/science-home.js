@@ -3,6 +3,7 @@
 // 위에 [홈으로]·"과학 다락방 · 중2 과학2", 칸 안: 안내, 학년 탭(과학 자료가 있는 중2만, 다른 학년은 "준비 중"),
 //   교과서 차례 안내(textbook.matched가 아닐 때), 대단원 줄 8개, 요약 줄
 // 대단원 줄을 누르면 과학 단원 화면(S21: 중단원·레슨 목록)
+// (SC7) 맨 아래 [종합 시험] 줄 (S4 7장, 문법 칸과 같은 모양): 🏆 중단원이 3개 이상이면 열려서 중단원 고르기 화면(S26)으로
 // params = {} (없음)
 
 Screens.scienceHome = (function () {
@@ -103,6 +104,8 @@ Screens.scienceHome = (function () {
       " · 중단원 " + c.chapters + " · 레슨 " + c.lessons + " · 열린 레슨 " + c.open);
     summary.id = "science-summary";
     column.appendChild(summary);
+    var finalRow = Object.prototype.hasOwnProperty.call(Screens, "scienceFinal") ? Screens.scienceFinal.entryRow() : null;
+    if (finalRow) column.appendChild(finalRow);
     screen.appendChild(column);
     container.appendChild(screen);
   }

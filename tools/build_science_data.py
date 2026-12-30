@@ -16,8 +16,12 @@
 묶은 모양:
     window.SCIENCE_BANK = {
       "index": science/index.json 내용,
-      "lessons": { "s2-1-1-l1": science/s2-1-1-l1.json 내용, ... }
+      "lessons": { "s2-1-1-l1": science/s2-1-1-l1.json 내용, ... },
+      "final": { "s2-1-1": science/final/s2-1-1.json 내용, ... }
     };
+
+종합 시험 문제은행(SC7, S4 7장)은 science/final/{중단원 id}.json이다. 검토가 끝난(review.status "reviewed") 파일만 묶는다.
+문제의 cardRef는 그 중단원의 묶인 레슨 카드여야 한다 ([카드 다시 보기]가 그 카드를 연다).
 """
 
 import json
@@ -27,6 +31,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCIENCE_DIR = os.path.join(ROOT, "science")
+FINAL_DIR = os.path.join(SCIENCE_DIR, "final")
 INDEX_PATH = os.path.join(SCIENCE_DIR, "index.json")
 OUT_PATH = os.path.join(ROOT, "js", "science-data.js")
 TYPES = ("mc", "ox", "short")
@@ -181,9 +186,34 @@ def check_lesson(lesson, entry, plan, problems, seen_ids):
             problems.append("%s: %s 문제가 %d개라 시험 %d문제를 낼 수 없어요" % (lesson_id, t, counts[t], use.get(t, 0)))
 
 
+def check_final(data, chapter_id, card_ids, plan, problems, seen_ids):
+    # 종합 시험 문제은행 하나 (SC7). OX는 없다. 예: s2-1-1.json → 문제 id는 "s2-1-1-fmc01"·"s2-1-1-fsa01"
+    if not isinstance(data, dict) or data.get("id") != chapter_id or data.get("kind") != "final":
+        problems.append("science/final/%s.json: id는 중단원 id, kind는 final이어야 해요" % chapter_id)
+        return
+    questions = data.get("questions")
+    if not isinstance(questions, list) or not questions:
+        problems.append("%s 종합: 문제(questions)가 없어요" % chapter_id)
+        return
+    counts = dict((t, 0) for t in TYPES)
+    for q in questions:
+        kind = check_question(q, chapter_id, card_ids, problems, seen_ids)
+        if kind:
+            counts[kind] += 1
+        if kind == "ox":
+            problems.append("%s 종합 문제 %s: 종합 시험에는 OX를 넣지 않아요" % (chapter_id, q.get("id")))
+        if isinstance(q, dict) and not re.match(r"^%s-f(mc|sa)\d+$" % re.escape(chapter_id), str(q.get("id"))):
+            problems.append("%s 종합 문제 %s: 문제 id는 -fmc01·-fsa01 모양이어야 해요" % (chapter_id, q.get("id")))
+    # 중단원 하나에서 가장 많이 나오는 때는 3개를 골랐을 때다 (5지선다 20 ÷ 3, 단답 5 ÷ 3)
+    for t in TYPES:
+        need = -(-plan.get(t, 0) // 3)
+        if counts[t] < need:
+            problems.append("%s 종합: %s 문제가 %d개라 모자라요 (%d개 이상)" % (chapter_id, t, counts[t], need))
+
+
 def build():
     problems = []
-    bank = {"index": None, "lessons": {}}
+    bank = {"index": None, "lessons": {}, "final": {}}
     index = read_json(INDEX_PATH, problems)
     if index is None:
         return None, problems
@@ -192,9 +222,14 @@ def build():
     if not isinstance(plan, dict) or any(not isinstance(plan.get(t), int) or plan.get(t) < 0 for t in TYPES):
         problems.append("science/index.json: testPlan.lesson에 mc, ox, short 개수가 있어야 해요")
         plan = {}
-    seen_ids, ids = set(), set()
+    final_plan = (index.get("testPlan") or {}).get("final") if isinstance(index, dict) else None
+    if not isinstance(final_plan, dict) or any(not isinstance(final_plan.get(t), int) or final_plan.get(t) < 0 for t in TYPES):
+        problems.append("science/index.json: testPlan.final에 mc, ox, short 개수가 있어야 해요")
+        final_plan = {}
+    seen_ids, ids, chapter_ids = set(), set(), set()
     for unit in index.get("units") or []:
         for chapter in unit.get("chapters") or []:
+            chapter_ids.add(chapter.get("id"))
             for entry in chapter.get("lessons") or []:
                 lid = entry.get("id")
                 if not is_text(lid) or lid in ids:
@@ -212,8 +247,20 @@ def build():
                     continue
                 check_lesson(lesson, entry, plan, problems, seen_ids)
                 bank["lessons"][lid] = lesson
+            # 종합 시험 문제은행 (SC7): 파일이 있고 검토가 끝났을 때만
+            path = os.path.join(FINAL_DIR, "%s.json" % chapter.get("id"))
+            if os.path.isfile(path):
+                data = read_json(path, problems)
+                if isinstance(data, dict) and (data.get("review") or {}).get("status") == "reviewed":
+                    card_ids = set(card.get("id") for entry in chapter.get("lessons") or [] if entry.get("id") in bank["lessons"]
+                                   for card in bank["lessons"][entry["id"]].get("cards") or [])
+                    check_final(data, chapter["id"], card_ids, final_plan, problems, seen_ids)
+                    bank["final"][chapter["id"]] = data
     if not ids:
         problems.append("science/index.json: 레슨이 하나도 없어요")
+    for name in sorted(os.listdir(FINAL_DIR)) if os.path.isdir(FINAL_DIR) else []:
+        if name.endswith(".json") and name[:-5] not in chapter_ids:
+            problems.append("science/final/%s: 목차에 없는 중단원이에요" % name)
     body = json.dumps(bank, ensure_ascii=False, indent=1)
     return HEADER + "window.SCIENCE_BANK = " + body + ";\n", problems
 
@@ -241,8 +288,8 @@ def main(argv):
         return 0
     with open(OUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
-    print("js/science-data.js를 다시 만들었어요 (%d바이트, 묶은 레슨 %d개)."
-          % (len(text.encode("utf-8")), text.count('"cards":')))
+    print("js/science-data.js를 다시 만들었어요 (%d바이트, 묶은 레슨 %d개, 종합 시험 중단원 %d개)."
+          % (len(text.encode("utf-8")), text.count('"cards":'), text.count('"kind": "final"')))
     return 0
 
 

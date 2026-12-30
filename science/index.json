@@ -20,11 +20,17 @@
       "mc": 7,
       "ox": 1,
       "short": 2
+    },
+    "final": {
+      "mc": 20,
+      "ox": 0,
+      "short": 5
     }
   },
   "passRate": {
     "lesson": 1.0,
-    "chapter": 0.8
+    "chapter": 0.8,
+    "final": 0.9
   },
   "units": [
     {

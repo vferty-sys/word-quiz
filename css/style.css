@@ -6362,3 +6362,41 @@ h3 {
   display: inline-flex;
   align-items: center;
 }
+
+/* 과학 SC7: 종합 시험 (중단원 고르기·오답노트 종합 칸). 나머지는 문법 종합 시험(U8) 모양을 같이 쓴다 */
+.unit-num.science-final-num {
+  width: auto;
+  min-width: 58px;
+  padding: 0 10px;
+  font-size: 19px;
+  border-radius: 21px;
+  white-space: nowrap;
+}
+.science-final-row {
+  margin-top: 14px;
+}
+.wrong-unit.science-wrong-final {
+  background: #241c38;
+  border: 1.5px solid #5b4796;
+}
+.science-wrong-final .wrong-unit-head h2 {
+  color: #c9b8ff;
+}
+.science-wrong-final .wrong-unit-head h2 .icon {
+  margin-right: 8px;
+  vertical-align: -4px;
+}
+/* 중단원이 19줄이라 [종합 시험 시작]은 화면 아래에 늘 보이게 한다 */
+.science-final-screen .actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin: 0;
+  padding: 14px 0 18px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), #000 32%);
+}
+.science-final-screen .unit-title,
+.science-final-screen .final-unit-lock,
+.science-wrong-final .wrong-unit-head h2 {
+  word-break: keep-all;
+}

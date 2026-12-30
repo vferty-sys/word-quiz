@@ -6,6 +6,7 @@
 // (SC6) 중단원 칸 맨 아래 "🏆 중단원 시험" 줄 (S4 6장): 레슨을 모두 ⭐ 통과하면 열리고(누르면 과학 시험 화면), 아니면 누를 수 없고 몇 개 남았는지
 //   "레슨 N개에서 10문제 · 80점 이상이면 🏆" / "레슨을 모두 ⭐ 통과하면 열려요 (⭐ 1 / 3)" / "레슨이 다 준비되면 열려요"
 //   통과하면 🏆, 열렸으면 받을 수 있는 칸 🎁2(처음)·🎁1(다시, 7일 쉬는 중이면 없음)
+//   (SC7) 이 중단원이 들어간 종합 시험을 통과했으면 🏆 옆에 👑 (S4 7장)
 // params = { unitId }
 
 Screens.scienceUnit = (function () {
@@ -74,6 +75,12 @@ Screens.scienceUnit = (function () {
       badge.appendChild(Deco.icon("trophy", 28));
       badge.setAttribute("aria-label", "중단원 통과");
       btn.appendChild(badge);
+    }
+    if (ScienceQuiz.finalPassed(App.data, studentId, c.id)) {
+      var crown = el("span", "science-lesson-star science-chapter-crown");
+      crown.appendChild(Deco.icon("crown", 28));
+      crown.setAttribute("aria-label", "종합 시험 통과");
+      btn.appendChild(crown);
     }
     if (open) {
       var gift = Rewards.giftLabel(App.data, studentId, Rewards.chapterGift(App.data, studentId, c.id));
